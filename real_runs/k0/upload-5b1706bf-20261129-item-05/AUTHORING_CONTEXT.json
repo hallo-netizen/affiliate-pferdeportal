@@ -1,0 +1,164 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Was dürfen Pferde mit Magenproblemen nicht fressen?",
+    "target_keyword": "Was dürfen Pferde mit Magenproblemen nicht fressen?",
+    "category": "pferdeernaehrung-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "fedcb1206f3983424daea443845c9b43392e84b19178b20f5b3bd59cd635685d"
+  },
+  "content_profile": {
+    "search_intent": "Welche Futtermittel und Fütterungsweisen bei Pferden mit Magenproblemen ungünstig sein können."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids",
+          "source_title": "MSD Veterinary Manual: Feeding the Sick Horse and Other Equids"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+          "source_title": "MSD Veterinary Manual: Gastric Ulcers in Horses"
+        }
+      ],
+      "claims": [
+        "Bei Magengeschwüren empfiehlt das MSD Veterinary Manual möglichst kontinuierlichen Raufutterzugang und höchstens vier Stunden ohne Raufutter.",
+        "Kraftfutterreiche Rationen und Futterentzug gehören zu den Risikofaktoren für Magengeschwüre.",
+        "Kraftfutter mit niedrigem bis mäßigem Gehalt an nichtstrukturellen Kohlenhydraten kann in mehreren kleinen Mahlzeiten bedarfsgerecht gefüttert werden.",
+        "Konzentrierte hypertonische Elektrolytlösungen oder Pasten können Magengeschwüre reizen oder verschlimmern."
+      ],
+      "fresh_research_reference_date": "2026-11-29"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Was dürfen Pferde mit Magenproblemen nicht fressen?",
+      "topic": "Was dürfen Pferde mit Magenproblemen nicht fressen?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdeernaehrung-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Was dürfen Pferde mit Magenproblemen nicht fressen?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids",
+        "source_title": "MSD Veterinary Manual: Feeding the Sick Horse and Other Equids",
+        "evidence_text": "not exceeding 4 hours without access to forage",
+        "evidence_text_sha256": "fc1bde15ca84eb5742ddbc87a502291d77fa442417b357c045c040f2db5a79d8",
+        "statement": "Bei Magengeschwüren empfiehlt das MSD Veterinary Manual möglichst kontinuierlichen Raufutterzugang und höchstens vier Stunden ohne Raufutter.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual: Gastric Ulcers in Horses",
+        "evidence_text": "high concentrate diets and periods of food restriction",
+        "evidence_text_sha256": "01f86a7c660d0837f73076093ae1dbec91feae61f240701c0859581f351f6fa1",
+        "statement": "Kraftfutterreiche Rationen und Futterentzug gehören zu den Risikofaktoren für Magengeschwüre.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids",
+        "source_title": "MSD Veterinary Manual: Feeding the Sick Horse and Other Equids",
+        "evidence_text": "Concentrates with low-moderate NSC content can be fed in multiple small meals per individual needs.",
+        "evidence_text_sha256": "671a568a202c989ae797c0642c221c5a64c76054bca3f97a2102b38d471dcd8b",
+        "statement": "Kraftfutter mit niedrigem bis mäßigem Gehalt an nichtstrukturellen Kohlenhydraten kann in mehreren kleinen Mahlzeiten bedarfsgerecht gefüttert werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids",
+        "source_title": "MSD Veterinary Manual: Feeding the Sick Horse and Other Equids",
+        "evidence_text": "hypertonic solutions or pastes can irritate or exacerbate the effects of ulcers",
+        "evidence_text_sha256": "026fa77ad4597b4a1a394491f482b1f7c8588944b3c0f327639f200b2164e0be",
+        "statement": "Konzentrierte hypertonische Elektrolytlösungen oder Pasten können Magengeschwüre reizen oder verschlimmern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "Kategorie",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
+        "anchor": "Magenfutter",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdeernaehrung-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Magenprobleme",
+      "Kraftfutter",
+      "Raufutter",
+      "Magengeschwüre",
+      "Magenfutter",
+      "Pferd",
+      "Fütterung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die individuelle Futterentscheidung beziehungsweise praktische Vorgehensweise erfordert eine klare Erläuterung; eine Tabelle bietet keinen zusätzlichen belastbaren Vergleichsnutzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
