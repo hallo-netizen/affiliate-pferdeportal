@@ -1,0 +1,88 @@
+882:      * Render one compact product card for article-bottom recommendations.
+883:      * This deliberately does NOT reuse the generic banner renderer: article
+884:      * product cards have their own markup contract so global banner CSS can
+885:      * never turn them back into oversized ad blocks or underlined link text.
+886:      */
+887:     private function article_plan_render_product_card_markup($banner, $post_id, $context, $group, $slot_type = 'post_bottom_products') {
+888:         if (!is_array($banner) || !is_array($context) || !is_array($group)) {
+889:             return '';
+890:         }
+891:         $mode = isset($banner['mode']) ? sanitize_key((string) $banner['mode']) : 'image_link';
+892:         if ($mode === 'html') {
+893:             return '';
+894:         }
+895: 
+896:         $subid = $this->build_subid($post_id, $context, $group, $slot_type);
+897:         $replacements = array(
+898:             '{post_id}' => (string) $post_id,
+940:         $rel = $target === '_blank' ? 'sponsored nofollow noopener noreferrer' : 'sponsored nofollow';
+941:         $offers = method_exists($this, 'multiprovider_matching_offers_for_banner') ? $this->multiprovider_matching_offers_for_banner($banner, $context, $slot_type) : array();
+942:         $multi = count($offers) > 1;
+943: 
+944:         $out = $multi
+945:             ? '<span class="ppar-article-product-link ppar-article-product-link--multi">'
+946:             : '<a class="ppar-article-product-link" href="' . esc_url($url) . '" target="' . esc_attr($target) . '" rel="' . esc_attr($rel) . '">';
+947:         if ($image_url !== '') {
+948:             $out .= '<span class="ppar-article-product-media"><img class="ppar-article-product-image" src="' . esc_url($image_url) . '" alt="' . esc_attr($title !== '' ? $title : $button) . '" loading="lazy"></span>';
+949:         }
+950:         $out .= '<span class="ppar-article-product-body">';
+951:         if ($title !== '') { $out .= '<strong class="ppar-article-product-title">' . esc_html($title) . '</strong>'; }
+952:         if ($description !== '') { $out .= '<span class="ppar-article-product-description">' . esc_html($description) . '</span>'; }
+953:         if ($price !== '' || $availability !== '') {
+954:             $out .= '<span class="ppar-article-product-meta">';
+955:             if ($price !== '') { $out .= '<strong class="ppar-article-product-price">' . esc_html($price . ($currency !== '' ? ' ' . $currency : '')) . '</strong>'; }
+956:             if ($availability !== '') { $out .= '<span class="ppar-article-product-availability">' . esc_html($availability) . '</span>'; }
+957:             $out .= '</span>';
+958:         }
+959:         if ($seller_name !== '') {
+960:             $out .= '<span class="ppar-article-product-seller">Verkauf durch ' . esc_html($seller_name) . '</span>';
+961:         }
+962:         if ($multi && method_exists($this, 'multiprovider_render_offer_buttons')) {
+963:             $out .= $this->multiprovider_render_offer_buttons($offers, 'article');
+964:         } else {
+965:             $out .= '<span class="ppar-article-product-cta">' . esc_html($button) . '</span>';
+966:         }
+967:         $out .= '</span>' . ($multi ? '</span>' : '</a>');
+968:         return $out;
+969:     }
+970: 
+971:     private function article_plan_render_products($post_id, $campaign_post_ids, $admin_test = false, $preview_count = 0) {
+972:         $campaign_post_ids = array_slice(array_values(array_unique(array_filter(array_map('absint', (array) $campaign_post_ids)))), 0, 3);
+973:         $desired_count = count($campaign_post_ids);
+974:         $campaigns = array();
+975:         $excluded_ids = $campaign_post_ids;
+976:         $seen = array();
+1036:             }
+1037:             $resolved_campaign_post_id = absint($campaign['post_id'] ?? 0);
+1038:             $banner['url'] = $this->build_click_tracking_url($resolved_campaign_post_id, $post_id, 'post_bottom_products');
+1039:             $html = $this->article_plan_render_product_card_markup($banner, $post_id, $this->get_content_context($post_id), $group, 'post_bottom_products');
+1040:             if (trim((string) $html) !== '') {
+1041:                 $cards[] = '<div class="ppar-article-product-card">' . $html . '</div>';
+1042:             }
+1043:         }
+1044:         if ($admin_test && $preview_count > count($cards)) {
+1045:             while (count($cards) < min(3, max(0, (int) $preview_count))) {
+1046:                 $cards[] = '<div class="ppar-article-product-card ppar-article-product-test-surface" aria-hidden="true"></div>';
+1047:             }
+1048:         }
+1049:         if (empty($cards)) {
+1050:             return '';
+1051:         }
+1052:         $count = count($cards);
+1053:         $out = '<section class="ppar-article-product-block" data-ppar-product-count="' . $count . '">';
+1054:         if (!$admin_test) {
+1055:             $out .= $this->get_disclosure_html($post_id);
+1056:         }
+1057:         $out .= '<div class="ppar-article-section-label">Produktvorschläge</div>';
+1058:         $out .= '<div class="ppar-article-product-grid ppar-article-product-count-' . $count . '">' . implode('', $cards) . '</div></section>';
+1059:         return $out;
+1060:     }
+1061: 
+1062:     private function article_plan_apply_to_content($content, $post_id, $suppress_inline_banner = false) {
+1063:         $preview = $this->article_preview_for_post($post_id);
+1064:         if ($preview) {
+1065:             $anchor = $this->article_plan_find_anchor((string) $content);
+1066:             $banner_id = $suppress_inline_banner ? 0 : absint($preview['banner_campaign_ids'][0] ?? 0);
+1067:             if ($banner_id > 0 && !empty($anchor)) {
+1068:                 $offset = $this->article_plan_find_render_offset($content, $anchor);
+1069:                 $banner_html = $this->article_plan_render_banner_campaign($post_id, $banner_id, true);

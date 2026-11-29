@@ -1,0 +1,367 @@
+54: .ppar-banner-description {
+55:     display: block;
+56:     line-height: 1.45;
+57: }
+58: 
+59: .ppar-banner-button {
+60:     display: inline-block;
+61:     margin-top: 0.35rem;
+62:     padding: 0.55rem 0.85rem;
+63:     border: 1px solid currentColor;
+64:     border-radius: 999px;
+65:     font-weight: 600;
+66: }
+67: 
+68: @media (max-width: 640px) {
+69:     .ppar-banner-link {
+70:         display: block;
+483:     line-height: 1.25;
+484:     letter-spacing: 0;
+485:     text-transform: none;
+486: }
+487: 
+488: .ppar-article-product-grid {
+489:     display: grid;
+490:     grid-template-columns: repeat(3, minmax(0, 1fr));
+491:     gap: 1.1rem;
+492:     align-items: stretch;
+493: }
+494: 
+495: .ppar-article-product-count-1 {
+496:     grid-template-columns: minmax(0, 370px);
+497: }
+498: 
+499: .ppar-article-product-count-2 {
+500:     grid-template-columns: repeat(2, minmax(0, 1fr));
+501: }
+502: 
+503: .ppar-article-product-card {
+504:     min-width: 0;
+505:     min-height: 100%;
+506:     padding: 0;
+507:     overflow: hidden;
+508:     border: 1px solid #e7ebe7;
+509:     border-radius: 18px;
+510:     background: #fff;
+511:     box-shadow: none;
+512:     transition: border-color .18s ease, transform .18s ease;
+513: }
+514: 
+515: .ppar-article-product-card:hover,
+516: .ppar-article-product-card:focus-within {
+517:     border-color: #C89214;
+518: }
+519: 
+520: .ppar-article-product-link {
+521:     display: flex;
+522:     flex-direction: column;
+523:     height: 100%;
+524:     color: #35422A !important;
+525:     text-decoration: none !important;
+526: }
+527: 
+528: .ppar-article-product-link:hover,
+529: .ppar-article-product-link:focus,
+530: .ppar-article-product-link:active,
+531: .ppar-article-product-link * {
+532:     text-decoration: none !important;
+533: }
+534: 
+535: .ppar-article-product-media {
+536:     display: flex;
+537:     align-items: center;
+538:     justify-content: center;
+539:     width: 100%;
+540:     height: 190px;
+541:     padding: 0.9rem;
+542:     overflow: hidden;
+543:     background: #f8f8f5;
+544:     border-bottom: 1px solid #eef0ec;
+545: }
+546: 
+555:     object-position: center;
+556:     border: 0;
+557:     border-radius: 0;
+558: }
+559: 
+560: .ppar-article-product-body {
+561:     display: flex;
+562:     flex: 1 1 auto;
+563:     flex-direction: column;
+564:     gap: 0.65rem;
+565:     padding: 1rem;
+566: }
+567: 
+568: .ppar-article-product-title {
+569:     display: -webkit-box;
+570:     overflow: hidden;
+571:     color: #C89214;
+603: .ppar-article-product-availability {
+604:     color: #687066;
+605:     font-size: 0.82rem;
+606: }
+607: 
+608: .ppar-article-product-cta {
+609:     display: block;
+610:     width: 100%;
+611:     margin-top: auto;
+612:     padding: 0.7rem 1rem;
+613:     border: 1px solid #35422A;
+614:     border-radius: 0;
+615:     background: #35422A;
+616:     color: #fff;
+617:     font-size: 0.92rem;
+618:     font-weight: 700;
+619:     line-height: 1.2;
+620:     text-align: center;
+621:     transition: background-color .18s ease, border-color .18s ease;
+622: }
+623: 
+624: .ppar-article-product-link:hover .ppar-article-product-cta,
+625: .ppar-article-product-link:focus .ppar-article-product-cta {
+626:     border-color: #C89214;
+627:     background: #C89214;
+628:     color: #fff;
+629: }
+630: 
+631: @media (min-width: 761px) and (max-width: 1023px) {
+632:     .ppar-article-product-grid,
+633:     .ppar-article-product-count-2,
+634:     .ppar-article-product-count-3 {
+635:         grid-template-columns: repeat(2, minmax(0, 1fr));
+636:     }
+637: 
+638:     .ppar-article-product-count-1 {
+639:         grid-template-columns: minmax(0, 370px);
+640:     }
+641: 
+642:     .ppar-article-product-count-3 .ppar-article-product-card:nth-child(3) {
+643:         grid-column: 1 / -1;
+644:         width: min(370px, 100%);
+645:         justify-self: center;
+646:     }
+647: }
+648: 
+649: @media (max-width: 760px) {
+650:     .ppar-article-product-grid,
+651:     .ppar-article-product-count-1,
+652:     .ppar-article-product-count-2,
+653:     .ppar-article-product-count-3 {
+654:         grid-template-columns: minmax(0, 1fr);
+655:     }
+656: 
+657:     .ppar-article-product-media {
+658:         height: 175px;
+659:     }
+660: }
+661: 
+662: /* Automatische Ermittlung des realen Banner-Seitenverhältnisses im Browser. */
+663: .ppar-banner-format-square .ppar-banner-image-wrap,
+664: .ppar-banner-format-portrait .ppar-banner-image-wrap {
+665:     margin-left: auto;
+666:     margin-right: auto;
+667: }
+668: 
+743:     height: auto;
+744:     margin: 0 auto;
+745: }
+746: 
+747: /* V6.60.0: Multi-Provider-Buttons nur innerhalb bestehender Produktkarten. */
+748: .ppar-article-product-link--multi,
+749: .ppar-banner-link--multi {
+750:     cursor: default;
+751: }
+752: 
+753: .ppar-article-product-actions {
+754:     display: grid;
+755:     gap: 0.5rem;
+756:     width: 100%;
+757:     margin-top: auto;
+758: }
+759: 
+786:     flex-wrap: wrap;
+787:     gap: 0.45rem;
+788:     margin-top: 0.35rem;
+789: }
+790: 
+791: .ppar-banner-offer-button {
+792:     display: inline-block;
+793:     padding: 0.55rem 0.85rem;
+794:     border: 1px solid #35422A;
+795:     border-radius: 0;
+796:     background: #35422A;
+797:     color: #fff !important;
+798:     font-weight: 600;
+799:     line-height: 1.2;
+800:     text-decoration: none !important;
+801:     transition: background-color .18s ease, border-color .18s ease;
+802: }
+803: 
+804: .ppar-banner-offer-button:hover,
+805: .ppar-banner-offer-button:focus {
+806:     border-color: #C89214;
+807:     background: #C89214;
+808:     color: #fff !important;
+809:     text-decoration: none !important;
+810: }
+811: 
+812: /* V6.61.12 – consolidated category-product live-DOM geometry.
+813:    Real renderer/design chain:
+814:    .is-real[data-pa266-slot="category_product_N"]
+815:      > .ppar-affiliate-slot[data-ppar-slot="category_product_N"]
+816:        > .ppar-affiliate-disclosure + .ppar-affiliate-content
+1006:     gap: 6px !important;
+1007:     margin: 4px 0 0 !important;
+1008:     min-height: 18px !important;
+1009:     text-align: center !important;
+1010: }
+1011: :is(.is-real[data-pa266-slot^="category_product_"], .is-real[data-pa255-slot^="category_product_"]) .ppar-banner-button,
+1012: :is(.is-real[data-pa266-slot^="category_product_"], .is-real[data-pa255-slot^="category_product_"]) .ppar-banner-actions {
+1013:     box-sizing: border-box !important;
+1014:     flex: 0 0 auto !important;
+1015:     width: 100% !important;
+1016:     margin: auto 0 0 !important;
+1017: }
+1018: :is(.is-real[data-pa266-slot^="category_product_"], .is-real[data-pa255-slot^="category_product_"]) .ppar-banner-actions { display:grid !important; grid-template-columns:1fr !important; gap:4px !important; }
+1019: :is(.is-real[data-pa266-slot^="category_product_"], .is-real[data-pa255-slot^="category_product_"]) .ppar-banner-offer-button,
+1020: :is(.is-real[data-pa266-slot^="category_product_"], .is-real[data-pa255-slot^="category_product_"]) .ppar-banner-button {
+1021:     box-sizing: border-box !important;
+1022:     display: flex !important;
+1023:     align-items: center !important;
+1024:     justify-content: center !important;
+1025:     width: 100% !important;
+1026:     height: 42px !important;
+1027:     min-height: 42px !important;
+1028:     max-height: 42px !important;
+1029:     margin: 0 !important;
+1030:     padding: 0 8px !important;
+1031:     border-radius: 0 !important;
+1032:     font-size: 10px !important;
+1033:     line-height: 1 !important;
+1034: }
+1035: :is(.is-real[data-pa266-slot^="category_product_"], .is-real[data-pa255-slot^="category_product_"]) .ppar-banner-button { margin-top:auto !important; }
+1036: 
+1037: @media (max-width:900px) and (min-width:621px) {
+1038:     .pa272-product-grid.count-3 > .is-real:first-child .ppar-affiliate-disclosure:not(.ppar-affiliate-disclosure--reserve),
+1039:     .pa273-product-grid.count-3 > .is-real:first-child .ppar-affiliate-disclosure:not(.ppar-affiliate-disclosure--reserve),
+1040:     .pa266-product-grid.count-3 > .is-real:first-child .ppar-affiliate-disclosure:not(.ppar-affiliate-disclosure--reserve),
+1041:     .pa255-product-grid.count-3 > .is-real:first-child .ppar-affiliate-disclosure:not(.ppar-affiliate-disclosure--reserve) { width: calc(200% + 18px) !important; }
+1042: }
+1043: @media (max-width:620px) {
+1044:     .pa272-product-grid.count-3 > .is-real:first-child .ppar-affiliate-disclosure:not(.ppar-affiliate-disclosure--reserve),
+1045:     .pa273-product-grid.count-3 > .is-real:first-child .ppar-affiliate-disclosure:not(.ppar-affiliate-disclosure--reserve),
+1046:     .pa266-product-grid.count-3 > .is-real:first-child .ppar-affiliate-disclosure:not(.ppar-affiliate-disclosure--reserve),
+1203:     text-align: center !important;
+1204:     opacity: .76 !important;
+1205:     background: transparent !important;
+1206: }
+1207: .ppar-affiliate-slot.ppar-overview-wide-banner-slot .ppar-banner-text,
+1208: .ppar-affiliate-slot.ppar-overview-wide-banner-slot .ppar-banner-button {
+1209:     display: none !important;
+1210: }
+1211: .pa356-partner.pa359-partner:has(.ppar-overview-wide-banner-slot),
+1212: .pa255-network:has(.ppar-overview-wide-banner-slot),
+1213: .pa266-network:has(.ppar-overview-wide-banner-slot),
+1214: .ppar-overview-banner-v67266:has(.ppar-overview-wide-banner-slot) {
+1215:     box-sizing: border-box !important;
+1216:     display: block !important;
+1217:     grid-column: 1 / -1 !important;
+1218:     width: 100% !important;
+1219:     max-width: none !important;
+1406: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-banner-title,
+1407: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-banner-description,
+1408: body.single-uge_term .ppar-glossary-affiliate-slot-v67251>.ppar-affiliate-label{display:none!important}
+1409: body.single-uge_term .ppar-glossary-affiliate-slot-v67251>.ppar-affiliate-disclosure{margin:10px 0 0!important;font-size:11px!important;line-height:1.35!important;opacity:.76!important}
+1410: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-banner-text{display:block!important;margin:12px 0 0!important}
+1411: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-banner-button{
+1412:   box-sizing:border-box!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+1413:   width:auto!important;min-width:0!important;max-width:none!important;height:40px!important;min-height:40px!important;max-height:40px!important;
+1414:   margin:0!important;padding:0 16px!important;border:1px solid var(--g)!important;border-radius:0!important;
+1415:   background:var(--g)!important;color:#fff!important;font-size:11px!important;line-height:1!important;font-weight:700!important;
+1416:   letter-spacing:.06em!important;text-transform:uppercase!important;text-decoration:none!important;
+1417: }
+1418: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-banner-link:hover .ppar-banner-button,
+1419: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-banner-link:focus-visible .ppar-banner-button{background:var(--o)!important;border-color:var(--o)!important;color:#fff!important}
+1420: @media(max-width:840px){
+1421:  body.single-uge_term .ppar-glossary-affiliate-slot-v67251{padding:15px 14px 14px!important}
+1422:  body.single-uge_term .ppar-glossary-adhead-v67251{font-size:22px!important}
+1423: }
+1424: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-glossary-banner-media-v67251{display:block!important;width:100%!important;margin:0!important;padding:0!important;text-decoration:none!important;line-height:0!important}
+1425: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-glossary-cta-wrap-v67251{margin:12px 0 0!important}
+1426: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-glossary-banner-cta-v67251{display:inline-flex!important;text-decoration:none!important}
+1427: \n\n/* V6.72.53 – Glossar LIVE geometry/design rootfix. */
+1428: @media(min-width:841px){
+1429:   body.single-uge_term .ppar-glossary-banner-desktop-v67244{display:block!important;min-width:0!important;margin:0!important}
+1430:   body.single-uge_term .pftk-gsingle-aside-v150490>.ppar-glossary-banner-desktop-v67244{grid-column:auto!important;grid-row:auto!important;align-self:auto!important}
+1431: }
+1432: body.single-uge_term .ppar-glossary-adhead-v67251{font-size:25px!important;line-height:1.1!important}
+1433: body.single-uge_term .ppar-glossary-adicon-v67251 svg{fill:none!important;stroke:currentColor!important;stroke-width:1.7!important}
+1434: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-glossary-cta-wrap-v67251,
+1435: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-glossary-banner-cta-v67251,
+1436: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-banner-button{width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+1437: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-glossary-banner-cta-v67251{display:flex!important}
+1438: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-banner-button{display:flex!important}
+1439: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-glossary-banner-cta-v67251:hover .ppar-banner-button,
+1440: body.single-uge_term .ppar-glossary-affiliate-slot-v67251 .ppar-glossary-banner-cta-v67251:focus-visible .ppar-banner-button{background:var(--o)!important;border-color:var(--o)!important;color:#fff!important}
+1441: @media(max-width:840px){
+1442:   body.single-uge_term .pftk-gsingle-aside-v150490{display:grid!important;gap:22px!important;margin-top:22px!important}
+1443:   body.single-uge_term .ppar-glossary-banner-mobile-v67244{margin:22px 0 0!important}
+1444:   body.single-uge_term .ppar-glossary-adhead-v67251{font-size:25px!important}
+1445: }
+1446: 
+1447: 
+1448: 
+1449: /* V6.72.87 KISS – Glossar Desktop bleibt normal im vorhandenen Aside-Flow. */
+1450: @media(min-width:841px){
+1451:   body.single-uge_term .ppar-glossary-banner-desktop-v67244{position:static!important;right:auto!important;top:auto!important;transform:none!important;width:100%!important;max-width:100%!important;margin:0!important}
+1653:   width:100%!important;
+1654:   margin:12px 0 0!important;
+1655:   padding:0!important;
+1656:   text-decoration:none!important;
+1657: }
+1658: body.single-post .ppar-slot-post_inline_banner .ppar-banner-button{
+1659:   box-sizing:border-box!important;
+1660:   display:inline-flex!important;
+1661:   align-items:center!important;
+1662:   justify-content:center!important;
+1663:   width:auto!important;
+1664:   min-width:0!important;
+1665:   height:40px!important;
+1666:   min-height:40px!important;
+1667:   max-height:40px!important;
+1668:   margin:0!important;
+1669:   padding:0 16px!important;
+1676:   font-weight:700!important;
+1677:   letter-spacing:.06em!important;
+1678:   text-transform:uppercase!important;
+1679:   text-decoration:none!important;
+1680: }
+1681: body.single-post .ppar-slot-post_inline_banner .ppar-glossary-banner-cta-v67251:hover .ppar-banner-button,
+1682: body.single-post .ppar-slot-post_inline_banner .ppar-glossary-banner-cta-v67251:focus-visible .ppar-banner-button{
+1683:   background:#C89214!important;
+1684:   border-color:#C89214!important;
+1685:   color:#fff!important;
+1686: }
+1687: body.single-post .ppar-slot-post_inline_banner>.ppar-affiliate-disclosure{
+1688:   margin:8px 0 0!important;
+1689:   padding:0!important;
+1690:   font-size:10px!important;
+1691:   line-height:1.35!important;
+1692:   text-align:center!important;
+1693:   opacity:.76!important;
+1694:   background:#fff!important;
+1695: }
+1696: @media(max-width:640px){
+1697:   body.single-post .ppar-slot-post_inline_banner .ppar-glossary-banner-cta-v67251,
+1698:   body.single-post .ppar-slot-post_inline_banner .ppar-banner-button{
+1699:     width:100%!important;
+1700:     max-width:100%!important;
+1701:   }
+1702: }
+1703: 
+1704: 
+1705: /* V6.72.78 – nur niedrige Querbanner; CTA im Seitenstil; Journal-Altdesign neutralisiert. */
+1706: .ppar-affiliate-slot.ppar-overview-wide-banner-slot .ppar-overview-wide-banner-cta-wrap{
+1707:     display:flex!important;
+1708:     justify-content:flex-end!important;
+1709:     width:100%!important;

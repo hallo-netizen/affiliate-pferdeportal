@@ -1,0 +1,17 @@
+1256:         return array_values($offers);
+1257:     }
+1258: 
+1259:     public function multiprovider_render_offer_buttons($offers,$surface='article') {
+1260:         $offers=array_values((array)$offers); if (!$offers) { return ''; }
+1261:         $wrap=$surface==='article'?'ppar-article-product-actions':'ppar-banner-actions'; $button=$surface==='article'?'ppar-article-product-offer-button':'ppar-banner-offer-button';
+1262:         $out='<span class="'.esc_attr($wrap).'">'; foreach ($offers as $offer) { $url=esc_url((string)($offer['url']??'')); if ($url==='') { continue; } $out.='<a class="'.esc_attr($button).'" href="'.$url.'" target="_blank" rel="sponsored nofollow noopener noreferrer">'.esc_html((string)($offer['label']??'Angebot ansehen')).'</a>'; } return $out.'</span>';
+1263:     }
+1264: 
+1265:     public function multiprovider_filter_candidates_by_strategy($candidates) {
+1266:         return array_values(array_filter(array_values((array)$candidates),function($candidate){
+1267:             $campaign=is_array($candidate)?($candidate['campaign']??null):null;
+1268:             return !is_array($campaign) || sanitize_key((string)($campaign['network']??''))!=='idealo' || $this->idealo_standalone_campaign_allowed($campaign);
+1269:         }));
+1270:     }
+1271: 
+1272:     public function multiprovider_reorder_candidates($candidates,$mode='separate') {

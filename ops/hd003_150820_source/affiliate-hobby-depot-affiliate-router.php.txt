@@ -1,0 +1,34 @@
+3041:             list($editorial_width, $editorial_height) = $this->article_banner_dimensions($banner);
+3042:             $editorial_width = max(1, absint($editorial_width));
+3043:             $editorial_height = max(1, absint($editorial_height));
+3044:             $media = '<a class="ppar-glossary-banner-media-v67251" href="' . esc_url($url) . '" target="' . esc_attr($target) . '" rel="' . esc_attr($rel) . '">'
+3045:                 . '<span class="ppar-banner-image-wrap"><img class="ppar-banner-image" src="' . esc_url($image_url) . '" alt="Anzeige" width="' . $editorial_width . '" height="' . $editorial_height . '" loading="lazy" decoding="async"></span></a>';
+3046:             $cta = '<a class="ppar-glossary-banner-cta-v67251" href="' . esc_url($url) . '" target="' . esc_attr($target) . '" rel="' . esc_attr($rel) . '"><span class="ppar-banner-button">Mehr erfahren</span></a>';
+3047:             return $media . '<!--ppar-glossary-cta-v67251-->' . $cta;
+3048:         }
+3049: 
+3050:         $offers = array();
+3051:         if ($creative_type === 'product' && $category_product_slot && method_exists($this, 'multiprovider_matching_offers_for_banner')) {
+3052:             $offers = $this->multiprovider_matching_offers_for_banner($banner, $context, $slot_type);
+3053:         }
+3054:         $multi = count($offers) > 1;
+3055:         $category_product_link_attr = $category_product_slot
+3056:             ? ' data-ppar-category-product-card="1" style="box-sizing:border-box!important;display:grid!important;grid-template-rows:150px minmax(210px,1fr)!important;align-items:stretch!important;width:100%!important;height:auto!important;min-height:360px!important;max-height:none!important;overflow:hidden!important"'
+3057:             : '';
+3078:                 $out .= '<span class="ppar-banner-seller">Verkauf durch ' . esc_html($seller_name) . '</span>';
+3079:             }
+3080:             if ($multi && method_exists($this, 'multiprovider_render_offer_buttons')) {
+3081:                 $out .= $this->multiprovider_render_offer_buttons($offers, 'banner');
+3082:             } elseif ($button !== '') {
+3083:                 $out .= '<span class="ppar-banner-button">' . esc_html($button) . '</span>';
+3084:             }
+3085:             $out .= '</span>';
+3086:         }
+3087:         $out .= $multi ? '</span>' : '</a>';
+3088:         return $out;
+3089:     }
+3090: 
+3091:     private function filter_allowed_banner_html($html) {
+3092:         $allowed = array(
+3093:             'a' => array(
+3094:                 'href' => true,
