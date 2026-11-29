@@ -1,0 +1,153 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie alt ist ein fünfzehnjähriges Pferd in Menschenjahren?",
+    "target_keyword": "Wie alt ist ein 15-jähriges Pferd in Menschenjahren?",
+    "category": "pferdewissen-grundlagen",
+    "article_type": "FAQ",
+    "plan_slot": "d6630195b993254969f747d39f17b406576eb47f304b6c5d35b2d9df80aaddd7"
+  },
+  "content_profile": {
+    "search_intent": "Welchem ungefähren menschlichen Lebensalter entspricht ein fünfzehnjähriges Pferd?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/horse-owners/introduction-to-horses/description-and-physical-characteristics-of-horses",
+          "source_title": "MSD Veterinary Manual: Description and Physical Characteristics of Horses"
+        },
+        {
+          "source_url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union",
+          "source_title": "Wikipedia: Europäische Union"
+        },
+        {
+          "source_url": "https://profiles-vetmed.umn.edu/article/30-new-20-equine-nutrition-golden-years",
+          "source_title": "University of Minnesota College of Veterinary Medicine"
+        }
+      ],
+      "claims": [
+        "Pferde erreichen laut MSD im Durchschnitt 25 bis 30 Lebensjahre.",
+        "Die Tabelle der Lebenserwartung für Deutschland nennt 81,1 Jahre im Durchschnitt.",
+        "Die geriatriche Lebensphase beginnt bei Pferden typischerweise um 20 Jahre."
+      ],
+      "fresh_research_reference_date": "2026-11-29"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wie alt ist ein 15-jähriges Pferd in Menschenjahren?",
+      "topic": "Wie alt ist ein fünfzehnjähriges Pferd in Menschenjahren?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdewissen-grundlagen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wie alt ist ein fünfzehnjähriges Pferd in Menschenjahren?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/introduction-to-horses/description-and-physical-characteristics-of-horses",
+        "source_title": "MSD Veterinary Manual: Description and Physical Characteristics of Horses",
+        "evidence_text": "horses live 25–30 years",
+        "evidence_text_sha256": "4f4499a5582afb094b991831c37c4c5a9947488606083dcc1a8a75630e442caa",
+        "statement": "Pferde erreichen laut MSD im Durchschnitt 25 bis 30 Lebensjahre.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union",
+        "source_title": "Wikipedia: Europäische Union",
+        "evidence_text": "Deutschland 81,1 78,7 83,5",
+        "evidence_text_sha256": "4911524561713673c254611bf2c72d6c0cc2a70c531c727d5eea9192fc3ff7a4",
+        "statement": "Die Tabelle der Lebenserwartung für Deutschland nennt 81,1 Jahre im Durchschnitt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://profiles-vetmed.umn.edu/article/30-new-20-equine-nutrition-golden-years",
+        "source_title": "University of Minnesota College of Veterinary Medicine",
+        "evidence_text": "a horse’s geriatric years typically start around age 20",
+        "evidence_text_sha256": "9f7efd1929149719c2c0d5fd416455439b4260b3fd365183f5648b286d4e8c04",
+        "statement": "Die geriatriche Lebensphase beginnt bei Pferden typischerweise um 20 Jahre.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdewissen-grundlagen/",
+        "anchor": "Pferdewissen & Grundlagen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
+        "anchor": "Pferdehaltung Grundlagen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdewissen-grundlagen/",
+        "active": true
+      },
+      {
+        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdewissen-grundlagen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Alter",
+      "Pferd",
+      "Menschenjahre",
+      "Lebensjahre",
+      "Lebenserwartung",
+      "Senior"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Ein proportionaler Modellwert ist nur eine Orientierung, keine medizinische Umrechnung; eine Alterstabelle wäre irreführend."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
