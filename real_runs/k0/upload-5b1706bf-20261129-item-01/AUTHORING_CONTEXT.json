@@ -1,0 +1,185 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Seniorenmüsli von Höveler für Pferde beurteilen",
+    "target_keyword": "senior müsli pferd höveler",
+    "category": "gesundheit-senioren-seniorenfutter-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "e443e9dd26c8def33550f64343b2786365d14102af72c986861efddeffa40090"
+  },
+  "content_profile": {
+    "search_intent": "Seniorenmüsli der Marke Höveler für Pferde anhand seiner Zusammensetzung und Eignung für ältere Pferde beurteilen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.equiva.com/hoeveler-muesli-pur.senior-346760",
+          "source_title": "EQUIVA: Höveler Pur.Senior"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+          "source_title": "University of Minnesota Extension: Caring for your senior horse"
+        }
+      ],
+      "claims": [
+        "Höveler Pur.Senior wird beim Händler als kohlenhydratreduziertes Seniorenmüsli für stoffwechselempfindliche Pferde beschrieben.",
+        "Pur.Senior lässt sich mit Wasser aufweichen.",
+        "Luzerne und Erbsenflocken liefern Aminosäuren.",
+        "Pur.Senior wird als energieärmere Rezeptur beschrieben; bei Gewichtsverlust ist der individuelle Energiebedarf zu berücksichtigen.",
+        "Die Gesamtration muss genügend Vitamine und Mineralstoffe liefern."
+      ],
+      "fresh_research_reference_date": "2026-11-29"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "senior müsli pferd höveler",
+      "topic": "Seniorenmüsli von Höveler für Pferde beurteilen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "gesundheit-senioren-seniorenfutter-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Seniorenmüsli der Marke Höveler für Pferde anhand seiner Zusammensetzung und Eignung für ältere Pferde beurteilen.",
+      "decision_criteria": [
+        "Zusammensetzung",
+        "Kauvermögen",
+        "Energiebedarf",
+        "Mineralstoffe"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.equiva.com/hoeveler-muesli-pur.senior-346760",
+        "source_title": "EQUIVA: Höveler Pur.Senior",
+        "evidence_text": "Kohlenhydratreduzierte Formel für empfindlichen Stoffwechsel",
+        "evidence_text_sha256": "f800382ade96b10c3776cad39e69bbc1517a78ff58bddafd76276eba8d3c3b9f",
+        "statement": "Höveler Pur.Senior wird beim Händler als kohlenhydratreduziertes Seniorenmüsli für stoffwechselempfindliche Pferde beschrieben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.equiva.com/hoeveler-muesli-pur.senior-346760",
+        "source_title": "EQUIVA: Höveler Pur.Senior",
+        "evidence_text": "Leicht verdaulich durch Aufweichen mit Wasser",
+        "evidence_text_sha256": "25f9ee8bb72d2f73870e05ca54b324bf278973da578a82a7fbd168587962fc55",
+        "statement": "Pur.Senior lässt sich mit Wasser aufweichen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.equiva.com/hoeveler-muesli-pur.senior-346760",
+        "source_title": "EQUIVA: Höveler Pur.Senior",
+        "evidence_text": "Luzerne und Erbsenflocken für eine optimale Versorgung mit Aminosäuren",
+        "evidence_text_sha256": "980210f9170da45e0c0bf2c905c6a0b76274d30224d03b69861f74b494ab1b36",
+        "statement": "Luzerne und Erbsenflocken liefern Aminosäuren.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.equiva.com/hoeveler-muesli-pur.senior-346760",
+        "source_title": "EQUIVA: Höveler Pur.Senior",
+        "evidence_text": "enthält Höveler Pur.Senior weniger Energie",
+        "evidence_text_sha256": "626f78edddd21a726345a1be5df42aee448ec5100452dffc575099d0ffe20da9",
+        "statement": "Pur.Senior wird als energieärmere Rezeptur beschrieben; bei Gewichtsverlust ist der individuelle Energiebedarf zu berücksichtigen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+        "source_title": "University of Minnesota Extension: Caring for your senior horse",
+        "evidence_text": "enough vitamins and minerals",
+        "evidence_text_sha256": "df51fe4bbe95d8f356a31b041e961cfb74161787f5fd123edf2431f9a18a7bca",
+        "statement": "Die Gesamtration muss genügend Vitamine und Mineralstoffe liefern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/gesundheit-senioren-seniorenfutter-beratung/",
+        "anchor": "Kategorie",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/gesundheit-senioren-seniorenfutter/",
+        "anchor": "Seniorenfutter",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/gesundheit-senioren-seniorenfutter-beratung/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/gesundheit-senioren-seniorenfutter/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "gesundheit-senioren-seniorenfutter-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Seniorenmüsli",
+      "Höveler",
+      "Pur.Senior",
+      "Zusammensetzung",
+      "Wasser",
+      "Energie",
+      "Pferd",
+      "Seniorenfutter"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die individuelle Futterentscheidung beziehungsweise praktische Vorgehensweise erfordert eine klare Erläuterung; eine Tabelle bietet keinen zusätzlichen belastbaren Vergleichsnutzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
