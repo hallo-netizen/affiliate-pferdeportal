@@ -1,0 +1,62 @@
+name: HD003 1.50.816 complete article design candidate
+on:
+  push:
+    branches: [hobbyroom/hd003-150816-all-articles-20261129]
+    paths: [.github/workflows/hd003_150816_build.yml]
+permissions:
+  contents: write
+jobs:
+  build-test-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build from verified 1.50.814 and lint all original PHP
+        run: python3 ops/hd003_150816_source/build.py /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.816_BEITRAGSDESIGN.zip
+      - name: Actual PHP renderer and negative cases
+        run: php ops/hd003_150816_source/test.php
+      - name: Browser simulation from real rendered PHP at desktop tablet and phone
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+          python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+            b=p.chromium.launch(headless=True)
+            page=b.new_page()
+            page.route('https://**/*',lambda r:r.abort())
+            page.goto('file:///tmp/hd003-article-fixture.html')
+            for w in [1440,1024,900,768,767,390,360]:
+              page.set_viewport_size({'width':w,'height':900})
+              page.wait_for_timeout(150)
+              result=page.evaluate("""()=>{const g=document.querySelector('.hd-article-body-grid-v150804'),a=document.querySelector('.hd-article-affiliate-v150816'),r=document.querySelector('.hd-article-reading-v150804'),s=document.querySelector('.hd-article-sidebar-v150804');return {cols:getComputedStyle(g).gridTemplateColumns.split(' ').length,adCount:document.querySelectorAll('.hd-article-affiliate-v150816').length,inReading:r.contains(a),inSidebar:s.contains(a),overflow:document.documentElement.scrollWidth>innerWidth,hero:document.querySelectorAll('.hd-article-photo-hero-v150789 img').length,table:!!document.querySelector('.hd-article-table-scroll-v150816'),link:!!s.querySelector('a[href]')}}""")
+              assert result['cols']==(2 if w>=768 else 1),(w,result)
+              assert result['adCount']==1 and result['inReading']==(w<768) and result['inSidebar']==(w>=768),(w,result)
+              assert not result['overflow'] and result['hero']==1 and result['table'] and result['link'],(w,result)
+              print('BROWSER PASS',w,result)
+            b.close()
+          PY
+      - name: Release exact tested complete candidate and keep current intact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          FILE=/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.816_BEITRAGSDESIGN.zip
+          sha256sum "$FILE"
+          OFFICE=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT
+          mkdir -p "$OFFICE/CANDIDATES"
+          cp "$FILE" "$OFFICE/CANDIDATES/"
+          cat >"$OFFICE/CANDIDATES/CANDIDATE_1.50.816_STATUS.md" <<'EOF'
+          HD003 1.50.816 – tested article design candidate, derived from original 1.50.814.
+          Original current retained. Only original article renderer and plugin version changed.
+          All regular single posts, no claim or fade; matching duplicate images removed; other images and source links preserved.
+          Real existing post_inline_banner moved to sidebar on desktop/tablet and into reading flow on phones, without duplicate or second request. No empty or fabricated ads.
+          PHP fixture and browser tests on rendered fixture passed. Actual live WordPress, real partner inventory and product card sidebar supply are not confirmed. No other plugin modified.
+          EOF
+          sha256sum "$FILE" >> "$OFFICE/CANDIDATES/CANDIDATE_1.50.816_STATUS.md"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$OFFICE/CANDIDATES/HOBBY_DEPOT_DESIGN_HD003_1.50.816_BEITRAGSDESIGN.zip" "$OFFICE/CANDIDATES/CANDIDATE_1.50.816_STATUS.md"
+          git commit -m 'Archive tested HD003 1.50.816 article candidate, preserve 1.50.814 CURRENT'
+          git push origin HEAD
+          gh release create hobby-hd003-1.50.816-article-design-20261129 "$FILE" --target hobbyroom/hd003-150816-all-articles-20261129 --title 'Hobby Depot HD003 1.50.816 – Beitragsdesign Testkandidat' --notes-file "$OFFICE/CANDIDATES/CANDIDATE_1.50.816_STATUS.md" --prerelease
