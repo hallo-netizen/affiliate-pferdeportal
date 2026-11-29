@@ -18,16 +18,13 @@
         {
           "source_url": "https://uelzener.de/magazin/pferd/haeufige-fragen/pferd-tot/",
           "source_title": "Uelzener: Was tun, wenn dein Pferd verstorben ist"
-        },
-        {
-          "source_url": "https://www.gesetze-im-internet.de/tiernebg/__4.html",
-          "source_title": "TierNebG § 4"
         }
       ],
       "claims": [
-        "Die Uelzener nennt für eine Pferdeeinäscherung eine ungefähre Spanne von 1800 bis 3500 Euro, abhängig von Gewicht und Anbieter.",
-        "Transportkosten können zusätzlich anfallen.",
-        "Die zuständige Behörde kann eine Ausnahmegenehmigung für die Verbrennung von Equiden erteilen."
+        "Der Versicherer Uelzener nennt als Orientierung für die Einäscherung eines Pferdes etwa 1800 bis 3500 Euro.",
+        "Für den Transport des verstorbenen Pferdes können zusätzliche Kosten anfallen.",
+        "Für die Einäscherung ist eine behördliche Ausnahmegenehmigung erforderlich.",
+        "Eine Leistung aus einer bestehenden Pferdelebensversicherung kann für Bestattungskosten genutzt werden."
       ],
       "fresh_research_reference_date": "2026-11-29"
     },
@@ -54,7 +51,7 @@
         "source_title": "Uelzener: Was tun, wenn dein Pferd verstorben ist",
         "evidence_text": "zwischen ca. 1800 Euro und 3500 Euro",
         "evidence_text_sha256": "86309ccecfa6374265c91e8f2d6fb699f4ff1b860c2f3fb2e3db594cd66ee027",
-        "statement": "Die Uelzener nennt für eine Pferdeeinäscherung eine ungefähre Spanne von 1800 bis 3500 Euro, abhängig von Gewicht und Anbieter.",
+        "statement": "Der Versicherer Uelzener nennt als Orientierung für die Einäscherung eines Pferdes etwa 1800 bis 3500 Euro.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -65,18 +62,29 @@
         "source_title": "Uelzener: Was tun, wenn dein Pferd verstorben ist",
         "evidence_text": "Hinzu kommen die Kosten für den Transport",
         "evidence_text_sha256": "4befc879bb5c610ced13f2d45931642bdfd848de338bbb868479286c5cfaaf7b",
-        "statement": "Transportkosten können zusätzlich anfallen.",
+        "statement": "Für den Transport des verstorbenen Pferdes können zusätzliche Kosten anfallen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F3": {
-        "source_url": "https://www.gesetze-im-internet.de/tiernebg/__4.html",
-        "source_title": "TierNebG § 4",
-        "evidence_text": "Die zuständige Behörde kann Ausnahmen von § 3 Absatz 1 Satz 1 bis 3 genehmigen für Equiden",
-        "evidence_text_sha256": "dd1a25518929c15d8821e9de343eee1c9f6e0d054bf5098694683e875d2bceff",
-        "statement": "Die zuständige Behörde kann eine Ausnahmegenehmigung für die Verbrennung von Equiden erteilen.",
+        "source_url": "https://uelzener.de/magazin/pferd/haeufige-fragen/pferd-tot/",
+        "source_title": "Uelzener: Was tun, wenn dein Pferd verstorben ist",
+        "evidence_text": "Dafür ist eine Ausnahmegenehmigung nach § 4 Abs. 2 TierNebG nötig",
+        "evidence_text_sha256": "b3877d5d8483779ef9131c1d80dad024c87412547a8fe3305fd54f43441df037",
+        "statement": "Für die Einäscherung ist eine behördliche Ausnahmegenehmigung erforderlich.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://uelzener.de/magazin/pferd/haeufige-fragen/pferd-tot/",
+        "source_title": "Uelzener: Was tun, wenn dein Pferd verstorben ist",
+        "evidence_text": "Mit dem Geld aus einer Lebensversicherung lassen sich beispielsweise Bestattungskosten bezahlen",
+        "evidence_text_sha256": "fb2dcf727cea0c946a511a60051575b3cb9c3f0ae31d9c7387a3615ba9bee24f",
+        "statement": "Eine Leistung aus einer bestehenden Pferdelebensversicherung kann für Bestattungskosten genutzt werden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -86,12 +94,14 @@
     "required_fact_ids": [
       "F1",
       "F2",
-      "F3"
+      "F3",
+      "F4"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
-      "F3"
+      "F3",
+      "F4"
     ],
     "bound_links": [
       {
@@ -102,8 +112,8 @@
       },
       {
         "role": "further_information",
-        "href": "/wissen/wissen-versicherungen-und-recht/pferdekrankenversicherung/",
-        "anchor": "Pferdekrankenversicherung",
+        "href": "/wissen/wissen-versicherungen-und-recht/",
+        "anchor": "Versicherungen & Recht",
         "block": "further_information"
       }
     ],
@@ -113,8 +123,9 @@
         "active": true
       },
       {
-        "href": "/wissen/wissen-versicherungen-und-recht/pferdekrankenversicherung/",
-        "active": true
+        "href": "/wissen/wissen-versicherungen-und-recht/",
+        "active": true,
+        "official_name": "Versicherungen & Recht"
       }
     ],
     "runtime_link_roles": [
