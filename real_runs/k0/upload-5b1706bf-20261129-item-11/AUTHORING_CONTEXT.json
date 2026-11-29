@@ -1,0 +1,188 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Mash für alte Pferde nach Futterstruktur und Nährstoffbedarf auswählen",
+    "target_keyword": "Welches mash für alte pferde?",
+    "category": "mash-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "e18454be71cafd177b6604b095c74f48f9b47ec48111f3a5943ed8f75394d24d"
+  },
+  "content_profile": {
+    "search_intent": "Geeignete Mashvarianten für ältere Pferde anhand von Futterstruktur, Zusammensetzung und individuellem Bedarf auswählen, abgegrenzt von der allgemeinen Eignungsfrage."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-underweight-horse",
+          "source_title": "University of Minnesota Extension: Caring for the underweight horse"
+        },
+        {
+          "source_url": "https://www.marstall.de/bergwiesen-mash/12.5kg?p=0",
+          "source_title": "marstall Bergwiesen-Mash"
+        },
+        {
+          "source_url": "https://www.marstall.de/mashtogo",
+          "source_title": "marstall Mash"
+        }
+      ],
+      "claims": [
+        "Bei älteren Pferden können abgenutzte oder fehlende Zähne das Kauen von Raufutter erschweren.",
+        "Der Hersteller bezeichnet Bergwiesen-Mash auch für alte Pferde als geeignet.",
+        "Bergwiesen-Mash enthält keine zugesetzten Vitamine und Mineralstoffe.",
+        "marstall Mash enthält keine zugesetzten Vitamine und Mineralstoffe und ist als Ergänzungsfuttermittel deklariert.",
+        "Bergwiesen-Mash wird mit der eineinhalbfachen Wassermenge nach Volumen angerührt."
+      ],
+      "fresh_research_reference_date": "2026-11-29"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "Welches mash für alte pferde?",
+      "topic": "Mash für alte Pferde nach Futterstruktur und Nährstoffbedarf auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mash-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Geeignete Mashvarianten für ältere Pferde anhand von Futterstruktur, Zusammensetzung und individuellem Bedarf auswählen, abgegrenzt von der allgemeinen Eignungsfrage.",
+      "decision_criteria": [
+        "Kauvermögen",
+        "Futterstruktur",
+        "Mineralstoffe",
+        "Zubereitung"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-underweight-horse",
+        "source_title": "University of Minnesota Extension: Caring for the underweight horse",
+        "evidence_text": "Many older horses have worn or missing teeth, which can make chewing forage hard.",
+        "evidence_text_sha256": "2cadffa719339456a50ce729f7ed2fa2672ca17459b1d3dc2b72e7ce7959c5b2",
+        "statement": "Bei älteren Pferden können abgenutzte oder fehlende Zähne das Kauen von Raufutter erschweren.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.marstall.de/bergwiesen-mash/12.5kg?p=0",
+        "source_title": "marstall Bergwiesen-Mash",
+        "evidence_text": "marstall Bergwiesen-Mash ist auch für alte Tiere geeignet",
+        "evidence_text_sha256": "e0539aee8f2c2052de0e42cb9ce0cefe20561ea7a776eba164ee9dd3a412f558",
+        "statement": "Der Hersteller bezeichnet Bergwiesen-Mash auch für alte Pferde als geeignet.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.marstall.de/bergwiesen-mash/12.5kg?p=0",
+        "source_title": "marstall Bergwiesen-Mash",
+        "evidence_text": "marstall Bergwiesen-Mash enthält keine zugesetzten Vitamine und Mineralstoffe",
+        "evidence_text_sha256": "09edd8a156c368cb1e2b805f3d39b6ef0156e989c7eed2713908412c57b12a99",
+        "statement": "Bergwiesen-Mash enthält keine zugesetzten Vitamine und Mineralstoffe.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.marstall.de/mashtogo",
+        "source_title": "marstall Mash",
+        "evidence_text": "marstall Mash enthält keine zugesetzten Vitamine und Mineralstoffe",
+        "evidence_text_sha256": "e6129af7c2804246fb0eb5e2407ebf3bab7afe5ceb7320be6751bf23fba6add0",
+        "statement": "marstall Mash enthält keine zugesetzten Vitamine und Mineralstoffe und ist als Ergänzungsfuttermittel deklariert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.marstall.de/bergwiesen-mash/12.5kg?p=0",
+        "source_title": "marstall Bergwiesen-Mash",
+        "evidence_text": "mit der 1,5-fachen Menge (ca. 1,5 bis 3,0 Liter) heißem Wasser anrühren",
+        "evidence_text_sha256": "3f56c5c7f5ecfb9872e0bf41ea3b4066ab64073a6cb7cd10c267d25c6204d3c7",
+        "statement": "Bergwiesen-Mash wird mit der eineinhalbfachen Wassermenge nach Volumen angerührt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mash-beratung/",
+        "anchor": "Kategorie",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
+        "anchor": "Mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mash-beratung/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mash-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Mash",
+      "alte Pferde",
+      "Kauvermögen",
+      "Nährstoffe",
+      "Futterstruktur",
+      "Raufutter",
+      "Pferd"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die individuelle Futterentscheidung beziehungsweise praktische Vorgehensweise erfordert eine klare Erläuterung; eine Tabelle bietet keinen zusätzlichen belastbaren Vergleichsnutzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
