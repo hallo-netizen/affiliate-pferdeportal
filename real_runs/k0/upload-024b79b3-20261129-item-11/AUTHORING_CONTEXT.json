@@ -106,8 +106,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/gesundheitsvorsorge-grundlagen-beratung/",
-        "anchor": "Beratung Gesundheitsvorsorge Grundlagen",
+        "href": "/wissen/wissen-buecher-und-ratgeber/gesundheitsvorsorge-grundlagen/",
+        "anchor": "Gesundheitsvorsorge Grundlagen",
         "block": "further_information"
       }
     ],
@@ -117,8 +117,9 @@
         "active": true
       },
       {
-        "href": "/category/gesundheitsvorsorge-grundlagen-beratung/",
-        "active": true
+        "href": "/wissen/wissen-buecher-und-ratgeber/gesundheitsvorsorge-grundlagen/",
+        "active": true,
+        "official_name": "Gesundheitsvorsorge Grundlagen"
       }
     ],
     "runtime_link_roles": [
