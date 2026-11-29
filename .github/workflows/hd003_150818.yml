@@ -1,0 +1,77 @@
+name: HD003 1.50.818 image top alignment and turquoise buttons
+on:
+  push:
+    branches: [hobbyroom/hd003-150818-image-alignment-turquoise-20261129]
+    paths: [.github/workflows/hd003_150818.yml]
+permissions:
+  contents: write
+jobs:
+  build-test-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build exact full 1.50.817 original and regression test
+        run: python3 ops/hd003_150818_build.py /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.818.zip
+      - name: Browser check actual geometry, wrapping titles, colors, hover and mobile
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+          python3 - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          import zipfile,re
+          original=Path('protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE/CURRENT.zip')
+          with zipfile.ZipFile(original) as z:
+            for n in z.namelist():
+              if n.endswith('trait-ppar-article-plans.php'):
+                s=z.read(n).decode()
+                a=s.index('private function article_plan_render_product_card_markup')
+                b=s.index('\n    private function ',a+20)
+                for l in s[a:b].splitlines():
+                  if '<a ' in l or 'button' in l.lower(): print('ORIGINAL CTA SOURCE',l[:500])
+          with sync_playwright() as p:
+            b=p.chromium.launch()
+            page=b.new_page()
+            page.route('https://**/*',lambda r:r.abort())
+            page.goto('file:///tmp/hd003-817-fixture.html')
+            page.evaluate("""()=>{const c=document.querySelector('.ppar-article-product-card');c.insertAdjacentHTML('beforeend','<a class="ppar-article-product-title" href="/title">Titel</a><a class="ppar-banner-button" href="/compare">Bei idealo vergleichen</a><a class="ppar-banner-offer-button" href="/offer">Angebot</a><a class="ppar-article-product-button" href="/product">Produkt</a><a class="hdar-amazon-button" href="/amazon">Amazon</a>');document.querySelector('.hd-article-affiliate-v150816').insertAdjacentHTML('beforeend','<a class="hdar-ci-amazon-banner" href="/amazon"><span class="hdar-ci-button">Amazon</span></a>');const s=document.createElement('style');s.textContent='.ppar-banner-button,.ppar-banner-offer-button,.ppar-article-product-button,.hdar-amazon-button,.hdar-ci-button{background:#364025!important;color:#fff!important}.ppar-banner-button:hover{background:#d39b16!important}';document.head.append(s);}""")
+            for w in [1440,1024,900,768,767,390,360,1440]:
+              page.set_viewport_size({'width':w,'height':900})
+              for long in [False,True]:
+                page.locator('h1').evaluate('(e,l)=>e.textContent=l?"Ist Bogenschießen ein teures Hobby und welche Ausrüstung benötigt man als Anfänger für die ersten Monate?":"Ist Bogenschießen ein teures Hobby?"',long)
+                page.wait_for_timeout(70)
+                d=page.evaluate("""()=>{const q=s=>document.querySelector(s),r=s=>q(s).getBoundingClientRect(),p=r('.hd-article-photo-hero-v150789'),t=r('.hd-article-reading-v150804'),s=r('.hd-article-sidebar-v150804'),g=r('.hd-article-body-grid-v150804'),reading=q('.hd-article-reading-v150804'),side=q('.hd-article-sidebar-v150804'),prod=q('.hd-article-products-v150817'),ad=q('.hd-article-affiliate-v150816'),bg=e=>getComputedStyle(e).backgroundColor;return {cols:getComputedStyle(q('.hd-article-body-grid-v150804')).gridTemplateColumns.split(' ').length,edges:Math.abs(p.left-t.left)<1&&Math.abs(p.right-t.right)<1,topDiff:Math.abs(s.top-p.top),sideRight:Math.abs(s.right-g.right)<1,productsInReading:reading.contains(prod),adInReading:reading.contains(ad),productsInSide:side.contains(prod),adInSide:side.contains(ad),prodCount:document.querySelectorAll('.hd-article-products-v150817').length,adCount:document.querySelectorAll('.hd-article-affiliate-v150816').length,heroCount:document.querySelectorAll('.hd-article-photo-hero-v150789').length,overflow:document.documentElement.scrollWidth>innerWidth,buttons:['.ppar-banner-button','.ppar-banner-offer-button','.ppar-article-product-button','.hdar-amazon-button','.hdar-ci-button'].map(k=>bg(q(k))),title:bg(q('.ppar-article-product-title')),box:bg(prod)}}""")
+                assert d['cols']==(2 if w>=768 else 1),(w,long,d)
+                assert d['edges'] and d['sideRight'] and (w<768 or d['topDiff']<1),(w,long,d)
+                assert d['prodCount']==d['adCount']==d['heroCount']==1 and not d['overflow'],(w,long,d)
+                assert d['productsInReading']==d['adInReading']==(w<768) and d['productsInSide']==d['adInSide']==(w>=768),(w,long,d)
+                assert all(c=='rgb(0, 119, 125)' for c in d['buttons']) and d['title']=='rgba(0, 0, 0, 0)' and d['box']=='rgb(244, 248, 246)',(w,long,d)
+                print('BROWSER PASS',w,'long title',long,d)
+            page.locator('.ppar-banner-button').hover()
+            assert page.locator('.ppar-banner-button').evaluate('(e)=>getComputedStyle(e).backgroundColor')=='rgb(8, 109, 114)'
+            page.mouse.move(0,0)
+            page.locator('.hd-article-photo-hero-v150789').evaluate('(e)=>e.remove()')
+            assert page.evaluate("""()=>Math.abs(document.querySelector('.hd-article-reading-v150804').getBoundingClientRect().top-document.querySelector('.hd-article-sidebar-v150804').getBoundingClientRect().top)<1""")
+            print('HOVER AND NO-IMAGE PASS')
+            b.close()
+          PY
+      - name: Archive verified full plugin and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          FILE=/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.818.zip
+          OFFICE=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT
+          cp "$FILE" "$OFFICE/CANDIDATES/"
+          cat > "$OFFICE/CANDIDATES/CANDIDATE_1.50.818_STATUS.md" <<'EOF'
+          1.50.818: Nur die Beitragsansicht. Rechte Spalte startet an der Bildoberkante, auch bei umgebrochenen Titeln. Affiliate-Buttons in Hobbydepot-Türkis #00777D, weißer Text, Hover #086D72. Box-Hintergründe, Produkt-/Linkauswahl und übrige Funktionen unverändert.
+          Vollständiges Original 1.50.817 als Ausgangspunkt, nur Artikel-CSS und Versionsangabe geändert. 26 bestehende PHP-Funktionstests, 16 Browserfälle und Hover-/Ohne-Bild-Test bestanden. Liveabnahme offen.
+          EOF
+          sha256sum "$FILE" >> "$OFFICE/CANDIDATES/CANDIDATE_1.50.818_STATUS.md"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$OFFICE/CANDIDATES/HOBBY_DEPOT_DESIGN_HD003_1.50.818.zip" "$OFFICE/CANDIDATES/CANDIDATE_1.50.818_STATUS.md"
+          git commit -m 'Archive checked HD003 1.50.818 two design corrections'
+          git push origin HEAD
+          gh release create hobby-hd003-1.50.818-image-alignment-20261129 "$FILE" --target hobbyroom/hd003-150818-image-alignment-turquoise-20261129 --title 'Hobby Depot Design 1.50.818' --notes-file "$OFFICE/CANDIDATES/CANDIDATE_1.50.818_STATUS.md" --prerelease
