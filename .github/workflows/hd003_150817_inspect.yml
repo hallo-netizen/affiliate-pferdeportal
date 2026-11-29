@@ -1,0 +1,39 @@
+name: HD003 and HD009 real article layout and slot source inspection
+on:
+  push:
+    branches: [hobbyroom/hd003-150817-article-grid-20261129]
+    paths: [.github/workflows/hd003_150817_inspect.yml]
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import zipfile, hashlib, re
+          from pathlib import Path
+          root=Path('protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS')
+          p=root/'HD-003-DESIGN-TEMPLATE-KIT/CANDIDATES/HOBBY_DEPOT_DESIGN_HD003_1.50.816_BEITRAGSDESIGN.zip'
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='1b5f08cd470f63c6f3e2bbf769a11a6cc796350b823282736939872beabca338'
+          out=Path('ops/hd003_150817_source');out.mkdir(parents=True,exist_ok=True)
+          with zipfile.ZipFile(p) as z:
+            for n in z.namelist():
+              if n.endswith('hobby-depot-article-hero-v150789.php'):(out/'article-816.php').write_bytes(z.read(n))
+              if n.endswith('class-hobby-depot-profile-v150709.php'):
+                s=z.read(n).decode().splitlines()
+                idx={j for i,l in enumerate(s) if any(t in l for t in ['hd003_article_hero_markup','pp_affiliate_slot','function affiliate_slot_matrix','function render_slot','function affiliate_html','category_product_1','post_inline_banner']) for j in range(max(0,i-8),min(len(s),i+15))}
+                (out/'profile-context.txt').write_text('\n'.join(f'{i+1}: {s[i]}' for i in sorted(idx)))
+          with zipfile.ZipFile(root/'HD-009-AFFILIATE-ZENTRALE/CURRENT.zip') as z:
+            for n in z.namelist():
+              if n.endswith('.php'):
+                s=z.read(n).decode(errors='replace').splitlines()
+                idx={j for i,l in enumerate(s) if any(t in l for t in ['post_inline_banner','pp_affiliate_slot','function render_affiliate_slot_for_context','ppar-article-product-block','category_product_1','post_product_1','function shortcode_slot','function inject','function auto_insert']) for j in range(max(0,i-8),min(len(s),i+18))}
+                if idx:(out/('affiliate-'+Path(n).name+'.txt')).write_text('\n'.join(f'{i+1}: {s[i]}' for i in sorted(idx)))
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add ops/hd003_150817_source
+          git commit -m 'Read exact 816 article and existing affiliate source paths'
+          git push origin HEAD
