@@ -16,7 +16,7 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://gesetze-im-internet.de/got_2022/anlage.html",
+          "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
           "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte (GOT)"
         },
         {
@@ -59,7 +59,7 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://gesetze-im-internet.de/got_2022/anlage.html",
+        "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
         "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte (GOT)",
         "evidence_text": "Euthanasie durch Injektion, Pferd, Hausequiden, Kameliden 73,90",
         "evidence_text_sha256": "cd4e5e40961d40a9f93d47a200a4ed78a7d2304c2b2518afe511c58c6fb31b9e",
