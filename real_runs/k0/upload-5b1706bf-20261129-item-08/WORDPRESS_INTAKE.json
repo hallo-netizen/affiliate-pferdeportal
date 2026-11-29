@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Mash für Pferde zubereiten und sicher verfüttern",
+      "target_keyword": "mash pferde zubereiten",
+      "category": "mash-anwendung",
+      "article_type": "Pflege",
+      "plan_slot": "50b50addc429ad96731353c4341d4c0f5426334025c931d4b61ab91c1bc8bb6f"
+    }
+  ],
+  "batch_sha256": "011aefca92e28aa435831a449c85a3933bea5adca0ac054ea6bf8887c48c954f"
+}

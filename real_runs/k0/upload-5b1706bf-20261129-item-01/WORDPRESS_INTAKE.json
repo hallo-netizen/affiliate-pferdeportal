@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Seniorenmüsli von Höveler für Pferde beurteilen",
+      "target_keyword": "senior müsli pferd höveler",
+      "category": "gesundheit-senioren-seniorenfutter-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "e443e9dd26c8def33550f64343b2786365d14102af72c986861efddeffa40090"
+    }
+  ],
+  "batch_sha256": "d09872b7f410ac0977696f67d2c99c8c849232bd8d78abdf8c285e596b6db9f2"
+}

@@ -1,0 +1,228 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 11,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Seniorenmüsli von Höveler für Pferde beurteilen",
+        "target_keyword": "senior müsli pferd höveler",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "e443e9dd26c8def33550f64343b2786365d14102af72c986861efddeffa40090"
+      },
+      {
+        "title": "Günstiges Seniorenmüsli für Pferde nach Tageskosten auswählen",
+        "target_keyword": "senior müsli pferd günstig",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "bfe8bb3baebc4a052d88118008d7d71d523577dc0c664006735013e8b577b66e"
+      },
+      {
+        "title": "Seniorenmüsli für Pferde anhand von Tests vergleichen",
+        "target_keyword": "senior müsli pferd test",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Vergleich",
+        "plan_slot": "9e2b27e78cb2933e0952aa6ec1b65aa76c1c25608e5efaaca86853a9b6837580"
+      },
+      {
+        "title": "Was neutralisiert die Magensäure beim Pferd?",
+        "target_keyword": "Was neutralisiert Magensäure beim Pferd?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "79a5a9d8db48ffe78370dfd7e843e5cad71ed0a74d2ff64e2589f6050f0c1602"
+      },
+      {
+        "title": "Was dürfen Pferde mit Magenproblemen nicht fressen?",
+        "target_keyword": "Was dürfen Pferde mit Magenproblemen nicht fressen?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "fedcb1206f3983424daea443845c9b43392e84b19178b20f5b3bd59cd635685d"
+      },
+      {
+        "title": "Mash für Pferde ohne Zuckerzusatz und mit wenig Zucker",
+        "target_keyword": "pferde mash ohne zucker",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "263a60720a1c60766feb1635d8f9e65af51445eab27108ef83c10f8d6878da67"
+      },
+      {
+        "title": "Wie viel Wasser braucht Mash für Pferde?",
+        "target_keyword": "mash pferd wie viel wasser",
+        "category": "mash-faq",
+        "article_type": "FAQ",
+        "plan_slot": "6440f9b0c68ff62fce7ce7b9781d599049a117824c0f05ea1a95a07c14ced348"
+      },
+      {
+        "title": "Mash für Pferde zubereiten und sicher verfüttern",
+        "target_keyword": "mash pferde zubereiten",
+        "category": "mash-anwendung",
+        "article_type": "Pflege",
+        "plan_slot": "50b50addc429ad96731353c4341d4c0f5426334025c931d4b61ab91c1bc8bb6f"
+      },
+      {
+        "title": "Kräutermash für Pferde nach Zusammensetzung auswählen",
+        "target_keyword": "kräuter-mash für pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "b0b7d7170c222a68aad65a62946b0bb0bb6a942fce3ed919b3eb1862b531dceb"
+      },
+      {
+        "title": "Mash für dünne Pferde zur Gewichtszunahme auswählen",
+        "target_keyword": "mash für dünne pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "f532a83e16b7f4ff2d7f7c8b8a2af1c04594bd64464572c4ea8e03fec4343805"
+      },
+      {
+        "title": "Mash für alte Pferde nach Futterstruktur und Nährstoffbedarf auswählen",
+        "target_keyword": "Welches mash für alte pferde?",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "e18454be71cafd177b6604b095c74f48f9b47ec48111f3a5943ed8f75394d24d"
+      }
+    ],
+    "batch_sha256": "5b1706bfd6e45a5afa7ac84619477a58fd42fe41723a6ae9f290b1a328f05e2f"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Seniorenmüsli von Höveler für Pferde beurteilen",
+        "target_keyword": "senior müsli pferd höveler",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "e443e9dd26c8def33550f64343b2786365d14102af72c986861efddeffa40090"
+      },
+      "order_id": "TXE-0493da0ce9f00f8bfd83c0d68ea5ad85",
+      "article_id": "article:adc9b5c19dbadcfb23d7d2d8",
+      "search_intent": "Seniorenmüsli der Marke Höveler für Pferde anhand seiner Zusammensetzung und Eignung für ältere Pferde beurteilen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Günstiges Seniorenmüsli für Pferde nach Tageskosten auswählen",
+        "target_keyword": "senior müsli pferd günstig",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "bfe8bb3baebc4a052d88118008d7d71d523577dc0c664006735013e8b577b66e"
+      },
+      "order_id": "TXE-946df39a0f4ee2736272b51e499ebc90",
+      "article_id": "article:0eb174c7c7d8f3c099183d54",
+      "search_intent": "Günstige Seniorenmüslis speziell als Müslifutter für Pferde anhand der Kosten und benötigten Futtermenge auswählen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Seniorenmüsli für Pferde anhand von Tests vergleichen",
+        "target_keyword": "senior müsli pferd test",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Vergleich",
+        "plan_slot": "9e2b27e78cb2933e0952aa6ec1b65aa76c1c25608e5efaaca86853a9b6837580"
+      },
+      "order_id": "TXE-0f9b9e63751f64e6342373d84a010002",
+      "article_id": "article:6b4071cd46b7e6ca6d92af94",
+      "search_intent": "Tests und vergleichbare Produktangaben speziell für Seniorenmüsli für Pferde bewerten, abgegrenzt von allgemeinen Seniorenfuttertests."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was neutralisiert die Magensäure beim Pferd?",
+        "target_keyword": "Was neutralisiert Magensäure beim Pferd?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "79a5a9d8db48ffe78370dfd7e843e5cad71ed0a74d2ff64e2589f6050f0c1602"
+      },
+      "order_id": "TXE-c62f4280c8bae28d30b21139d82ac04c",
+      "article_id": "article:c8e68e4269c8b2aaa4f478f5",
+      "search_intent": "Welche Mechanismen und Fütterungsfaktoren die Magensäure beim Pferd puffern oder neutralisieren können."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was dürfen Pferde mit Magenproblemen nicht fressen?",
+        "target_keyword": "Was dürfen Pferde mit Magenproblemen nicht fressen?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "fedcb1206f3983424daea443845c9b43392e84b19178b20f5b3bd59cd635685d"
+      },
+      "order_id": "TXE-66cf192acfbe2e79ba805ca879554fe3",
+      "article_id": "article:e42230f91f1be677a890e1b0",
+      "search_intent": "Welche Futtermittel und Fütterungsweisen bei Pferden mit Magenproblemen ungünstig sein können."
+    },
+    {
+      "metadata_binding": {
+        "title": "Mash für Pferde ohne Zuckerzusatz und mit wenig Zucker",
+        "target_keyword": "pferde mash ohne zucker",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "263a60720a1c60766feb1635d8f9e65af51445eab27108ef83c10f8d6878da67"
+      },
+      "order_id": "TXE-6fde4c614d186a5f3688bc5c2fdf8925",
+      "article_id": "article:75e1c260c152dfc3d823e9e8",
+      "search_intent": "Mash für Pferde ohne Zuckerzusatz beziehungsweise mit geringem Zuckergehalt anhand der Deklaration auswählen und die Begriffe unterscheiden."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie viel Wasser braucht Mash für Pferde?",
+        "target_keyword": "mash pferd wie viel wasser",
+        "category": "mash-faq",
+        "article_type": "FAQ",
+        "plan_slot": "6440f9b0c68ff62fce7ce7b9781d599049a117824c0f05ea1a95a07c14ced348"
+      },
+      "order_id": "TXE-0776e410ec807237e006f4144b5123f2",
+      "article_id": "article:213ef5c1d2124dedc3938839",
+      "search_intent": "Welche Wassermenge beim Anrühren von Mash für Pferde benötigt wird und warum die Herstellerangaben maßgeblich sind."
+    },
+    {
+      "metadata_binding": {
+        "title": "Mash für Pferde zubereiten und sicher verfüttern",
+        "target_keyword": "mash pferde zubereiten",
+        "category": "mash-anwendung",
+        "article_type": "Pflege",
+        "plan_slot": "50b50addc429ad96731353c4341d4c0f5426334025c931d4b61ab91c1bc8bb6f"
+      },
+      "order_id": "TXE-53d0f402ad10cb4d3f4936aefc0e1f08",
+      "article_id": "article:e3caaab95342ecd2198bd74a",
+      "search_intent": "Mash für Pferde vom Abmessen über Anrühren, Einweichen und Kontrolle bis zur Futtergabe vorbereiten; Schwerpunkt praktischer Ablauf statt isolierter Wassermenge."
+    },
+    {
+      "metadata_binding": {
+        "title": "Kräutermash für Pferde nach Zusammensetzung auswählen",
+        "target_keyword": "kräuter-mash für pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "b0b7d7170c222a68aad65a62946b0bb0bb6a942fce3ed919b3eb1862b531dceb"
+      },
+      "order_id": "TXE-335a963dd2c1e65f3251258c5b3f5fb4",
+      "article_id": "article:a0372a5afbc2b21566faf3b1",
+      "search_intent": "Kräuterhaltiges Mash für Pferde anhand seiner Kräuterzusammensetzung und Eignung auswählen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Mash für dünne Pferde zur Gewichtszunahme auswählen",
+        "target_keyword": "mash für dünne pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "f532a83e16b7f4ff2d7f7c8b8a2af1c04594bd64464572c4ea8e03fec4343805"
+      },
+      "order_id": "TXE-162f0dcfe5df8a048f9274964fdc0dda",
+      "article_id": "article:55c6050ce26e3931b5fed34a",
+      "search_intent": "Mash für untergewichtige Pferde anhand der Energieversorgung und seiner Rolle in der Gesamtration auswählen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Mash für alte Pferde nach Futterstruktur und Nährstoffbedarf auswählen",
+        "target_keyword": "Welches mash für alte pferde?",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "e18454be71cafd177b6604b095c74f48f9b47ec48111f3a5943ed8f75394d24d"
+      },
+      "order_id": "TXE-47f2d8ddd986d28b405dcb128435ab09",
+      "article_id": "article:c0dc71c682d1d8d0537ac94c",
+      "search_intent": "Geeignete Mashvarianten für ältere Pferde anhand von Futterstruktur, Zusammensetzung und individuellem Bedarf auswählen, abgegrenzt von der allgemeinen Eignungsfrage."
+    }
+  ],
+  "manifest_sha256": "52dfa942ad8287be1e2864a401589ca7f31dfc2f6b9d0f8beb3eb18642d98a5a"
+}

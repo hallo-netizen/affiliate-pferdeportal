@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Was dürfen Pferde mit Magenproblemen nicht fressen?",
+      "target_keyword": "Was dürfen Pferde mit Magenproblemen nicht fressen?",
+      "category": "pferdeernaehrung-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "fedcb1206f3983424daea443845c9b43392e84b19178b20f5b3bd59cd635685d"
+    }
+  ],
+  "batch_sha256": "978031a49ef78aa22ce84b44dfc93ab953525f4bed02632c0c756d978ccaf1b0"
+}

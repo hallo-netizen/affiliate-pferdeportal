@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Seniorenmüsli für Pferde anhand von Tests vergleichen",
+      "target_keyword": "senior müsli pferd test",
+      "category": "gesundheit-senioren-seniorenfutter-beratung",
+      "article_type": "Vergleich",
+      "plan_slot": "9e2b27e78cb2933e0952aa6ec1b65aa76c1c25608e5efaaca86853a9b6837580"
+    }
+  ],
+  "batch_sha256": "4a53af83e1fdd18ca5728b27a0b971c208aa273a48766f2c98d0b839734297c9"
+}

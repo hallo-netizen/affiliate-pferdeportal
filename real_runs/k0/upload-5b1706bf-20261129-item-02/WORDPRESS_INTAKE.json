@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Günstiges Seniorenmüsli für Pferde nach Tageskosten auswählen",
+      "target_keyword": "senior müsli pferd günstig",
+      "category": "gesundheit-senioren-seniorenfutter-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "bfe8bb3baebc4a052d88118008d7d71d523577dc0c664006735013e8b577b66e"
+    }
+  ],
+  "batch_sha256": "78489cd83daafcb2f8b9da90deda7c940973c7ed4091818b21a6fa6b9b760dfb"
+}

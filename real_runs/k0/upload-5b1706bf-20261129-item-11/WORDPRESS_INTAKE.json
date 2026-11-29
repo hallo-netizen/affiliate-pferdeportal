@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Mash für alte Pferde nach Futterstruktur und Nährstoffbedarf auswählen",
+      "target_keyword": "Welches mash für alte pferde?",
+      "category": "mash-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "e18454be71cafd177b6604b095c74f48f9b47ec48111f3a5943ed8f75394d24d"
+    }
+  ],
+  "batch_sha256": "c20bf6fed2de4874e27d8a7e24367d802835da4c046564e3c7952b38a83bf2e0"
+}

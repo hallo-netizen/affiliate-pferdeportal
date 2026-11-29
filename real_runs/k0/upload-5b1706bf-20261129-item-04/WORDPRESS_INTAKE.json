@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Was neutralisiert die Magensäure beim Pferd?",
+      "target_keyword": "Was neutralisiert Magensäure beim Pferd?",
+      "category": "pferdegesundheit-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "79a5a9d8db48ffe78370dfd7e843e5cad71ed0a74d2ff64e2589f6050f0c1602"
+    }
+  ],
+  "batch_sha256": "c88671de4e7afeb5b22baac43e449234ba556955319c8838abedb3f9e1fd4549"
+}

@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Mash für dünne Pferde zur Gewichtszunahme auswählen",
+      "target_keyword": "mash für dünne pferde",
+      "category": "mash-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "f532a83e16b7f4ff2d7f7c8b8a2af1c04594bd64464572c4ea8e03fec4343805"
+    }
+  ],
+  "batch_sha256": "1a5ab3dad03af7428544e3a5f00c76a3c7d8ea8c37db10dbf3898163996be745"
+}

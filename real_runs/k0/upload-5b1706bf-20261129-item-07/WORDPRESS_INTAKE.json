@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie viel Wasser braucht Mash für Pferde?",
+      "target_keyword": "mash pferd wie viel wasser",
+      "category": "mash-faq",
+      "article_type": "FAQ",
+      "plan_slot": "6440f9b0c68ff62fce7ce7b9781d599049a117824c0f05ea1a95a07c14ced348"
+    }
+  ],
+  "batch_sha256": "8155f6077ef25566d0f029fad07c6fda27951249b78eae1b1062fffe5ee95142"
+}

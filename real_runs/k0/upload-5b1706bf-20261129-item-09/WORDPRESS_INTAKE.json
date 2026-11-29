@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Kräutermash für Pferde nach Zusammensetzung auswählen",
+      "target_keyword": "kräuter-mash für pferde",
+      "category": "mash-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "b0b7d7170c222a68aad65a62946b0bb0bb6a942fce3ed919b3eb1862b531dceb"
+    }
+  ],
+  "batch_sha256": "e9404eea9fdd833e4ed58c6bb85e1d35660eae1121dcaa979957b4e5f6271ecd"
+}
