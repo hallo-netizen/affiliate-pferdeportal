@@ -1,3 +1,6 @@
+# Nutzerabnahme 29.11.2026: bis auf Weiteres PASS
+In CURRENT übernommen; ursprünglicher Testnachweis folgt.
+
 HD003 1.50.817; built from exact installed 1.50.816.
 Hab & Bewahr grid: title, image and reading in the same left column, right sidebar starts alongside the title.
 Native article product block and existing post slots are displayed once, preserving original affiliate links. No fake public cards; admin-only compact empty-slot status. Real products and Amazon link depend on existing HD009 supply. Related editorial posts only, no category links in sidebar. Mobile product after section one, banner after section three, single DOM node each.
