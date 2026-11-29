@@ -1,0 +1,22 @@
+{
+  "contract": "K0_RESEARCH_RETURN_V1",
+  "status": "REPAIR_REQUIRED",
+  "owner": "SAME_RESEARCH_OWNER",
+  "identity": {
+    "title": "Wie alt ist ein fünfzehnjähriges Pferd in Menschenjahren?",
+    "target_keyword": "Wie alt ist ein 15-jähriges Pferd in Menschenjahren?",
+    "category": "pferdewissen-grundlagen",
+    "article_type": "FAQ",
+    "plan_slot": "d6630195b993254969f747d39f17b406576eb47f304b6c5d35b2d9df80aaddd7"
+  },
+  "run_instance_id": "run:e5d6a7d76d68ae3cdab78750",
+  "return_to": "AUTHORING_CONTEXT.json",
+  "issues": [
+    {
+      "fact_id": "F2",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    }
+  ],
+  "next_action": "RESEARCH_AGAIN_OR_PROVE_ORIGINAL_SOURCE_AND_RESUBMIT_SAME_RUN",
+  "publish_allowed": false
+}
