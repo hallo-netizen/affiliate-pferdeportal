@@ -1,0 +1,39 @@
+name: HD003 1.50.820 product card 1-2-3 geometry
+on:
+  push:
+    branches: [hobbyroom/hd003-150820-product-card-layout-20261129]
+    paths: [.github/workflows/hd003_150820_build.yml]
+permissions:
+  contents: write
+jobs:
+  build-test-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build exact 1.50.819 original and test PHP
+        run: python3 ops/hd003_150820_source/build.py /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.820.zip
+      - name: Reproduce original bug and test 1-2-3 products with original affiliate CSS
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+          python3 ops/hd003_150820_source/test_browser.py
+      - name: Archive and release exact tested ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          FILE=/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.820.zip
+          OFFICE=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT
+          cp "$FILE" "$OFFICE/CANDIDATES/"
+          cat > "$OFFICE/CANDIDATES/CANDIDATE_1.50.820_STATUS.md" <<'EOF'
+          HD003 1.50.820 – Artikel-Produktkarten: vorhandene native und generische Fallback-Karten in der schmalen Beitragsspalte durchgehend vertikal, Bild über Text, Schaltflächen volle Breite. 1, 2 oder 3 Produkte unabhängig von Darstellungsform. Produktwahl, Tracking, übrige Werbeflächen und Box-Hintergründe unverändert. Original 1.50.819 erhalten.
+          Reproduktion des alten Layoutfehlers mit Original-Affiliate-CSS, 63 Browserfälle mit nachgebildetem Originalmarkup, 26 bestehende PHP-Funktionsprüfungen, ZIP und PHP-Syntax bestanden. Live-Sichtprüfung offen.
+          EOF
+          sha256sum "$FILE" >> "$OFFICE/CANDIDATES/CANDIDATE_1.50.820_STATUS.md"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$OFFICE/CANDIDATES/HOBBY_DEPOT_DESIGN_HD003_1.50.820.zip" "$OFFICE/CANDIDATES/CANDIDATE_1.50.820_STATUS.md"
+          git commit -m 'Archive checked 1.50.820 article product card geometry'
+          git push origin HEAD
+          gh release create hobby-hd003-1.50.820-product-card-layout-20261129 "$FILE" --target hobbyroom/hd003-150820-product-card-layout-20261129 --title 'Hobby Depot Design 1.50.820' --notes-file "$OFFICE/CANDIDATES/CANDIDATE_1.50.820_STATUS.md" --prerelease
