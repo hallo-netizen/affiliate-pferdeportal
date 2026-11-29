@@ -16,7 +16,7 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
+          "source_url": "https://www.gesetze-im-internet.de/got_2022/BJNR140100022.html",
           "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte (GOT)"
         },
         {
@@ -55,7 +55,7 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
+        "source_url": "https://www.gesetze-im-internet.de/got_2022/BJNR140100022.html",
         "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte (GOT)",
         "evidence_text": "Stationäre Unterbringung pro Tag ohne Behandlung und ohne Futterkosten, Pferd, Hausequiden, Kameliden 29,33",
         "evidence_text_sha256": "0954226057397703899d33de360c34241ee159810f698805a2c5cfa860697183",
@@ -77,7 +77,7 @@
         ]
       },
       "F3": {
-        "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
+        "source_url": "https://www.gesetze-im-internet.de/got_2022/BJNR140100022.html",
         "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte (GOT)",
         "evidence_text": "Überwachung von Intensivpatienten, exklusive der tierärztlichen Leistungen, pro Tag 100,00",
         "evidence_text_sha256": "e76be8f197b2f1b49c21d54012435aff38fae6fd566a88436741e8e211c26d18",
