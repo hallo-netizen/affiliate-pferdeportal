@@ -1,0 +1,39 @@
+name: HD003 product card source inspection
+on:
+  push:
+    branches: [hobbyroom/hd003-150820-product-card-layout-20261129]
+    paths: [.github/workflows/hd003_150820_inspect.yml]
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import zipfile,re,hashlib
+          base=Path('protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS')
+          src=base/'HD-003-DESIGN-TEMPLATE-KIT/CURRENT.zip'
+          assert hashlib.sha256(src.read_bytes()).hexdigest()=='3a0e7bca6a7d95eb6f79b3e875be7b78b944eb8a06837dd4805b693944b441a9'
+          out=Path('ops/hd003_150820_source');out.mkdir(exist_ok=True)
+          with zipfile.ZipFile(src) as z:
+            for n in z.namelist():
+              if n.endswith('hobby-depot-article-hero-v150789.php'):(out/'article.php').write_bytes(z.read(n))
+              if n.endswith(('.php','.css')):
+                s=z.read(n).decode(errors='replace'); ls=s.splitlines()
+                ids={j for i,l in enumerate(ls) if re.search(r'ppar-article-product-(?:count|link|card|media|grid|body|cta)|ppar-banner-(?:offer-button|button)',l) for j in range(max(0,i-4),min(len(ls),i+9))}
+                if ids:(out/('design-'+Path(n).name+'.txt')).write_text('\n'.join(f'{i+1}: {ls[i]}' for i in sorted(ids)))
+          with zipfile.ZipFile(base/'HD-009-AFFILIATE-ZENTRALE/CURRENT.zip') as z:
+            for n in z.namelist():
+              if n.endswith(('.php','.css')):
+                s=z.read(n).decode(errors='replace');ls=s.splitlines()
+                ids={j for i,l in enumerate(ls) if re.search(r'ppar-article-product-(?:count|link|card|media|grid|body|cta)|ppar-banner-(?:offer-button|button)|function article_plan_render_product_card_markup',l) for j in range(max(0,i-5),min(len(ls),i+12))}
+                if ids:(out/('affiliate-'+Path(n).name+'.txt')).write_text('\n'.join(f'{i+1}: {ls[i]}' for i in sorted(ids)))
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add ops/hd003_150820_source
+          git commit -m 'Inspect original article card CSS and native HTML for 1/2/3 offers'
+          git push origin HEAD
