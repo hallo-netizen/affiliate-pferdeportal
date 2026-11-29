@@ -1,0 +1,251 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Seniorenmüsli für Pferde anhand von Tests vergleichen",
+    "target_keyword": "senior müsli pferd test",
+    "category": "gesundheit-senioren-seniorenfutter-beratung",
+    "article_type": "Vergleich",
+    "plan_slot": "9e2b27e78cb2933e0952aa6ec1b65aa76c1c25608e5efaaca86853a9b6837580"
+  },
+  "content_profile": {
+    "search_intent": "Tests und vergleichbare Produktangaben speziell für Seniorenmüsli für Pferde bewerten, abgegrenzt von allgemeinen Seniorenfuttertests."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.marstall.de/senior-aktiv",
+          "source_title": "marstall Senior-Aktiv"
+        },
+        {
+          "source_url": "https://www.marstall.de/senior-plus/",
+          "source_title": "marstall Senior-Plus"
+        }
+      ],
+      "claims": [
+        "Senior-Aktiv ist ein getreidefreies Aufbaumüsli.",
+        "Senior-Plus enthält Gerstenflocken, Maisflocken und Hafer.",
+        "Senior-Aktiv deklariert 4,20 Prozent Stärke und 6,80 Prozent Zucker.",
+        "Senior-Plus kann trocken oder angefeuchtet gefüttert werden.",
+        "Senior-Plus enthält laut Deklaration 12,30 Prozent Rohprotein.",
+        "Senior-Aktiv lässt sich eingeweicht anbieten.",
+        "Die Herstellerempfehlung für Senior-Aktiv geht von einer Raufuttermenge von mindestens 1,5 Kilogramm Heu je 100 Kilogramm Lebendgewicht täglich aus."
+      ],
+      "fresh_research_reference_date": "2026-11-29"
+    },
+    "production_plan_item": {
+      "article_type": "Vergleich",
+      "target_keyword": "senior müsli pferd test",
+      "topic": "Seniorenmüsli für Pferde anhand von Tests vergleichen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "gesundheit-senioren-seniorenfutter-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "comparison_targets": [
+        "Senior-Aktiv",
+        "Senior-Plus"
+      ],
+      "comparison_criteria": [
+        "Getreideanteil",
+        "Zubereitung",
+        "Rohprotein",
+        "Stärke und Zucker",
+        "Fütterungsempfehlung"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.marstall.de/senior-aktiv",
+        "source_title": "marstall Senior-Aktiv",
+        "evidence_text": "getreidefreies Aufbau-Müsli",
+        "evidence_text_sha256": "ba69cb80faecad90e2c024945d99638264431629ccb8486e489c553af4c211d6",
+        "statement": "Senior-Aktiv ist ein getreidefreies Aufbaumüsli.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.marstall.de/senior-plus/",
+        "source_title": "marstall Senior-Plus",
+        "evidence_text": "Gerstenflocken (33,00 %), Maisflocken (27,00 %), Hafer (10,00 %)",
+        "evidence_text_sha256": "589e7c7b42e56bda0e0d979862c6c417fe47886907648574509350028e106533",
+        "statement": "Senior-Plus enthält Gerstenflocken, Maisflocken und Hafer.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.marstall.de/senior-aktiv",
+        "source_title": "marstall Senior-Aktiv",
+        "evidence_text": "Stärke 4,20 % Zucker 6,80 %",
+        "evidence_text_sha256": "bfd1aecd9057ef49110885227dcc8c58b56937cbf37585ae69dbceefe3c4bece",
+        "statement": "Senior-Aktiv deklariert 4,20 Prozent Stärke und 6,80 Prozent Zucker.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.marstall.de/senior-plus/",
+        "source_title": "marstall Senior-Plus",
+        "evidence_text": "Senior-Plus kann trocken oder angefeuchtet (als Mash) gefüttert werden.",
+        "evidence_text_sha256": "84df0bafe6a85b109ef23cd31d6f15e177d2c453c3b0f81ace1a6dd52f015c44",
+        "statement": "Senior-Plus kann trocken oder angefeuchtet gefüttert werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.marstall.de/senior-plus/",
+        "source_title": "marstall Senior-Plus",
+        "evidence_text": "Rohprotein 12,30 %",
+        "evidence_text_sha256": "745b12a096660dc081155b2cd5336787e782dfaede47da3823e4deccd0d8d8bd",
+        "statement": "Senior-Plus enthält laut Deklaration 12,30 Prozent Rohprotein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F6": {
+        "source_url": "https://www.marstall.de/senior-aktiv",
+        "source_title": "marstall Senior-Aktiv",
+        "evidence_text": "auch eingeweicht verfüttert werden",
+        "evidence_text_sha256": "94feec879932dd4fc01d51de872362fdd4ba35b2909b03f05027002a3f01b7cf",
+        "statement": "Senior-Aktiv lässt sich eingeweicht anbieten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F7": {
+        "source_url": "https://www.marstall.de/senior-aktiv",
+        "source_title": "marstall Senior-Aktiv",
+        "evidence_text": "mind. 1,5 kg/100 kg Lebendgewicht (LG) und Tag",
+        "evidence_text_sha256": "de96a503a7c416aac0d65b5a44b0ffa1f5076ac0a065c48200ad0feb2df1bd17",
+        "statement": "Die Herstellerempfehlung für Senior-Aktiv geht von einer Raufuttermenge von mindestens 1,5 Kilogramm Heu je 100 Kilogramm Lebendgewicht täglich aus.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/gesundheit-senioren-seniorenfutter-beratung/",
+        "anchor": "Kategorie",
+        "block": "options"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/gesundheit-senioren-seniorenfutter/",
+        "anchor": "Seniorenfutter",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/gesundheit-senioren-seniorenfutter-beratung/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/gesundheit-senioren-seniorenfutter/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "gesundheit-senioren-seniorenfutter-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Seniorenmüsli",
+      "Tests",
+      "Vergleich",
+      "Stärke",
+      "Rohprotein",
+      "Getreide",
+      "Pferd",
+      "Seniorenfutter"
+    ],
+    "comparison_source_bindings": [
+      {
+        "source_label": "Senior-Aktiv",
+        "nearest_option_heading": "Senior-Aktiv",
+        "source_url": "https://www.marstall.de/senior-aktiv",
+        "source_fact_id": "F1"
+      },
+      {
+        "source_label": "Senior-Plus",
+        "nearest_option_heading": "Senior-Plus",
+        "source_url": "https://www.marstall.de/senior-plus/",
+        "source_fact_id": "F2"
+      }
+    ],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "INCLUDE_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Zwei konkret deklarierte Ergänzungsfutter lassen sich anhand mehrerer unabhängiger Merkmale gegenüberstellen; dies ist kein Labortest.",
+      "reader_question": "senior müsli pferd test",
+      "reader_benefit": "Die deklarierte Rezeptur und Zubereitung der zwei konkreten Seniorenfutter werden direkt gegenübergestellt.",
+      "why_not_prose": "Eine Matrix macht Unterschiede und gemeinsame Merkmale je Kriterium direkt sichtbar.",
+      "comparison_axes": [
+        "Getreideanteil",
+        "Zubereitung",
+        "Rohprotein",
+        "Stärke und Zucker",
+        "Fütterungsempfehlung"
+      ],
+      "source_fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7"
+      ]
+    },
+    "semantic_rule_results": {
+      "table.value_required_if_present": "PASS"
+    },
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
