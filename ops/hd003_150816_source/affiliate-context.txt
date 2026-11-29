@@ -1,0 +1,14 @@
+79:         add_filter('render_block', [__CLASS__, 'suppress_theme_template_parts'], 99999, 2);
+80:         add_action('wp_footer', [__CLASS__, 'render_footer'], 5);
+81:         add_shortcode('affiliate_portal_startseite', [__CLASS__, 'shortcode_start']);
+82:         add_filter('ppar_affiliate_slot_matrix', [__CLASS__, 'affiliate_slot_matrix'], 20, 3);
+83:         add_filter('pftk_leaf_category_design_owns_affiliate_slots', [__CLASS__, 'owns_leaf_slots'], 20, 2);
+84:         add_action('admin_menu', [__CLASS__, 'admin_menu']);
+85:         add_action('init', [__CLASS__, 'maybe_seed_demo_posts_v150637'], 30);
+5571:             'start_after_topics' => $wide + ['target_contexts'=>['start']],
+5572:             'hub_after_cards' => $wide + ['target_contexts'=>['hub1','hub2']],
+5573:             'product_after_category_tiles' => $wide + ['target_contexts'=>['hub2','category','leaf','leaf_category']],
+5574:             'post_inline_banner' => $wide + ['target_types'=>['post'],'target_contexts'=>['classic_post']],
+5575:             'journal_banner' => $wide + ['target_contexts'=>['journal']],
+5576:             'anzeigenmarkt_top_banner' => $wide + ['target_contexts'=>['anzeigenmarkt']],
+5577:             'hub_product_1' => $product + ['target_contexts'=>['start','hub1']],
