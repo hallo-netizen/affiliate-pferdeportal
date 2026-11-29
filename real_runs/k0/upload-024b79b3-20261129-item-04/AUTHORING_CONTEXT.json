@@ -1,0 +1,164 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Was tun, wenn ein altes Pferd nicht mehr frisst?",
+    "target_keyword": "Was kann ich tun, wenn mein altes Pferd nicht mehr frisst?",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "a6af74a5823a446b076b1ae72331f3bb2d2deb8f240b8da0b6410850bf75bd93"
+  },
+  "content_profile": {
+    "search_intent": "Welche Ursachen und notwendigen tierärztlichen Maßnahmen sind zu beachten, wenn ein altes Pferd nicht mehr frisst?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://int.worldhorsewelfare.org/advice/colic-in-horses",
+          "source_title": "World Horse Welfare: Colic in horses"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horses-teeth",
+          "source_title": "University of Minnesota Extension: Caring for your horse’s teeth"
+        }
+      ],
+      "claims": [
+        "Verminderte Futteraufnahme und weniger Kot können frühe Kolikanzeichen sein.",
+        "Bei Kolikzeichen soll sofort der Tierarzt kontaktiert werden.",
+        "Fallen Futterwickel aus dem Maul, kann das auf Zahnprobleme hinweisen.",
+        "Bei Kolikverdacht kann der Tierarzt bis zum Eintreffen Wasserzugang ohne Futter empfehlen."
+      ],
+      "fresh_research_reference_date": "2026-11-29"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Was kann ich tun, wenn mein altes Pferd nicht mehr frisst?",
+      "topic": "Was tun, wenn ein altes Pferd nicht mehr frisst?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Was tun, wenn ein altes Pferd nicht mehr frisst?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://int.worldhorsewelfare.org/advice/colic-in-horses",
+        "source_title": "World Horse Welfare: Colic in horses",
+        "evidence_text": "eating less, and/or passing fewer droppings than normal",
+        "evidence_text_sha256": "0267e130f635efaf154d3808a978adaddf674dae7f7880837de2facf579f6497",
+        "statement": "Verminderte Futteraufnahme und weniger Kot können frühe Kolikanzeichen sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://int.worldhorsewelfare.org/advice/colic-in-horses",
+        "source_title": "World Horse Welfare: Colic in horses",
+        "evidence_text": "make an emergency call to your vet at the first signs of colic",
+        "evidence_text_sha256": "af21cb6f88faf8a92e86dc9bd0c0319c46731febda451382363bc8b4223bf3d4",
+        "statement": "Bei Kolikzeichen soll sofort der Tierarzt kontaktiert werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horses-teeth",
+        "source_title": "University of Minnesota Extension: Caring for your horse’s teeth",
+        "evidence_text": "dropping clumps of hay or grain from their mouth",
+        "evidence_text_sha256": "7d0d2d2be65621db3a162d98facd19f2035bee202872b0bfe59accf3e09f4656",
+        "statement": "Fallen Futterwickel aus dem Maul, kann das auf Zahnprobleme hinweisen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://int.worldhorsewelfare.org/advice/colic-in-horses",
+        "source_title": "World Horse Welfare: Colic in horses",
+        "evidence_text": "allowing continued access to water but not feed",
+        "evidence_text_sha256": "51db883e55df808dc5b8844246d4f003b8de6b258ef4ec5bccce4a4f25d31060",
+        "statement": "Bei Kolikverdacht kann der Tierarzt bis zum Eintreffen Wasserzugang ohne Futter empfehlen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "Pferdegesundheit verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/gesundheit/gesundheit-senioren/seniorenfutter/",
+        "anchor": "Fütterung im Alter",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/gesundheit/gesundheit-senioren/seniorenfutter/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferd",
+      "frisst",
+      "Futter",
+      "Kolik",
+      "Tierarzt",
+      "Zahnprobleme",
+      "Futteraufnahme"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die akute Abklärung und die Reihenfolge der Maßnahmen müssen im Fließtext eindeutig dargestellt werden."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
