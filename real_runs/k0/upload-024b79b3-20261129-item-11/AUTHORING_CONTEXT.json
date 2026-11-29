@@ -1,0 +1,153 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wann sollte man ein altes Pferd einschläfern lassen?",
+    "target_keyword": "Wann sollte man ein altes Pferd einschläfern lassen?",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "b5caab79041968300b186774514699f516e92d6c6815483ea1f5bbbaab157502"
+  },
+  "content_profile": {
+    "search_intent": "Wann können Gesundheitszustand, Schmerzen und Lebensqualität bei einem alten Pferd Anlass für eine tierärztliche Entscheidung über das Einschläfern sein?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.worldhorsewelfare.org/advice/equine-end-of-life",
+          "source_title": "World Horse Welfare: Equine end of life"
+        },
+        {
+          "source_url": "https://eu.worldhorsewelfare.org/what-we-do/sport-and-leisure-horses/life-after-competition",
+          "source_title": "World Horse Welfare: Life after competition"
+        },
+        {
+          "source_url": "https://www.gesetze-im-internet.de/tierschg/BJNR012770972.html",
+          "source_title": "Tierschutzgesetz"
+        }
+      ],
+      "claims": [
+        "Die Lebensqualität des Pferdes ist für die Entscheidung zentral.",
+        "Lebensqualität soll bei der Entscheidung höher gewichtet werden als die Lebensdauer.",
+        "Das Tierschutzgesetz berücksichtigt nicht behebbare Schmerzen oder Leiden beim Weiterleben gebrechlicher oder kranker Tiere."
+      ],
+      "fresh_research_reference_date": "2026-11-29"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wann sollte man ein altes Pferd einschläfern lassen?",
+      "topic": "Wann sollte man ein altes Pferd einschläfern lassen?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wann sollte man ein altes Pferd einschläfern lassen?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.worldhorsewelfare.org/advice/equine-end-of-life",
+        "source_title": "World Horse Welfare: Equine end of life",
+        "evidence_text": "Considering your horse’s quality of life is imperative",
+        "evidence_text_sha256": "8f5c719815d18bba47569d3574dfe72ca80308d2197710061d0470219ed23f99",
+        "statement": "Die Lebensqualität des Pferdes ist für die Entscheidung zentral.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://eu.worldhorsewelfare.org/what-we-do/sport-and-leisure-horses/life-after-competition",
+        "source_title": "World Horse Welfare: Life after competition",
+        "evidence_text": "quality of life is always considered more important than quantity of life",
+        "evidence_text_sha256": "87a1efd1362f193a71341cdedc6f9506df0f9a04510d2341ffe9476efd9422da",
+        "statement": "Lebensqualität soll bei der Entscheidung höher gewichtet werden als die Lebensdauer.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.gesetze-im-internet.de/tierschg/BJNR012770972.html",
+        "source_title": "Tierschutzgesetz",
+        "evidence_text": "nicht behebbaren Schmerzen oder Leiden",
+        "evidence_text_sha256": "38b8a21f4f0383f44d276d3812fc5eb0f8fd86c068d8f6212637150eacfe23fa",
+        "statement": "Das Tierschutzgesetz berücksichtigt nicht behebbare Schmerzen oder Leiden beim Weiterleben gebrechlicher oder kranker Tiere.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "Pferdegesundheit verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/gesundheitsvorsorge-grundlagen-beratung/",
+        "anchor": "Beratung Gesundheitsvorsorge Grundlagen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/category/gesundheitsvorsorge-grundlagen-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Einschläfern",
+      "Pferd",
+      "Lebensqualität",
+      "Schmerzen",
+      "Tierarzt",
+      "Gesundheit"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Lebensqualität und Prognose müssen individuell mit dem Tierarzt beurteilt werden, ohne schematische Punktetabelle."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
