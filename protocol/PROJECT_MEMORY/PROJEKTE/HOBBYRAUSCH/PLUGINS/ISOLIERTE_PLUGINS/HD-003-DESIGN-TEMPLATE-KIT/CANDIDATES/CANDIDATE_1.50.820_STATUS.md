@@ -1,0 +1,3 @@
+HD003 1.50.820 – Artikel-Produktkarten: vorhandene native und generische Fallback-Karten in der schmalen Beitragsspalte durchgehend vertikal, Bild über Text, Schaltflächen volle Breite. 1, 2 oder 3 Produkte unabhängig von Darstellungsform. Produktwahl, Tracking, übrige Werbeflächen und Box-Hintergründe unverändert. Original 1.50.819 erhalten.
+Reproduktion des alten Layoutfehlers mit Original-Affiliate-CSS, 63 Browserfälle mit nachgebildetem Originalmarkup, 26 bestehende PHP-Funktionsprüfungen, ZIP und PHP-Syntax bestanden. Live-Sichtprüfung offen.
+4cd694521aebc14ff062c03ad5c0097a20132c0752d13dcb25671c2cd997f398  /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.820.zip
