@@ -24,14 +24,14 @@
           "source_title": "World Horse Welfare: Life after competition"
         },
         {
-          "source_url": "https://www.gesetze-im-internet.de/tierschg/BJNR012770972.html",
-          "source_title": "Tierschutzgesetz"
+          "source_url": "https://uelzener.de/magazin/pferd/tiergesundheit/sterbehilfe-euthanasie-beim-pferd/",
+          "source_title": "Uelzener: Sterbehilfe beim Pferd"
         }
       ],
       "claims": [
         "Die Lebensqualität des Pferdes ist für die Entscheidung zentral.",
         "Lebensqualität soll bei der Entscheidung höher gewichtet werden als die Lebensdauer.",
-        "Das Tierschutzgesetz berücksichtigt nicht behebbare Schmerzen oder Leiden beim Weiterleben gebrechlicher oder kranker Tiere."
+        "Wenn Behandlungen erfolglos bleiben und das Pferd ohne Aussicht auf Besserung großem Leid ausgesetzt ist, kann das Einschläfern aus Tierschutzgründen angezeigt sein."
       ],
       "fresh_research_reference_date": "2026-11-29"
     },
@@ -76,11 +76,11 @@
         ]
       },
       "F3": {
-        "source_url": "https://www.gesetze-im-internet.de/tierschg/BJNR012770972.html",
-        "source_title": "Tierschutzgesetz",
-        "evidence_text": "nicht behebbaren Schmerzen oder Leiden",
-        "evidence_text_sha256": "38b8a21f4f0383f44d276d3812fc5eb0f8fd86c068d8f6212637150eacfe23fa",
-        "statement": "Das Tierschutzgesetz berücksichtigt nicht behebbare Schmerzen oder Leiden beim Weiterleben gebrechlicher oder kranker Tiere.",
+        "source_url": "https://uelzener.de/magazin/pferd/tiergesundheit/sterbehilfe-euthanasie-beim-pferd/",
+        "source_title": "Uelzener: Sterbehilfe beim Pferd",
+        "evidence_text": "Sind alle bisherigen Behandlungen erfolglos geblieben und ist das Tier großem Leid ohne Aussicht auf Besserung ausgesetzt, ist das Einschläfern aus Tierschutzgründen angezeigt, um dem Pferd weitere Schmerzen zu ersparen.",
+        "evidence_text_sha256": "6a1f1e0b509ce666702c6fd15dd55fb12c33d92f26707b61d0a98c128680965c",
+        "statement": "Wenn Behandlungen erfolglos bleiben und das Pferd ohne Aussicht auf Besserung großem Leid ausgesetzt ist, kann das Einschläfern aus Tierschutzgründen angezeigt sein.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
