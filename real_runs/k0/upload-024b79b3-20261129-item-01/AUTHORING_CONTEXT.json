@@ -1,0 +1,173 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Futter für alte Pferde mit Zahnproblemen auswählen",
+    "target_keyword": "futter für alte pferde mit zahnproblemen",
+    "category": "gesundheit-senioren-seniorenfutter-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "fdfdd0cde5fceea2ff567ffd6587e66ac2a401059e9b5af64511336df8b9d842"
+  },
+  "content_profile": {
+    "search_intent": "Geeignetes Futter für alte Pferde mit Zahnproblemen nach Kauvermögen, Konsistenz und Nährstoffversorgung auswählen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+          "source_title": "University of Minnesota Extension: Caring for your senior horse"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horses-teeth",
+          "source_title": "University of Minnesota Extension: Caring for your horse’s teeth"
+        },
+        {
+          "source_url": "https://www.marstall.de/senior-aktiv",
+          "source_title": "marstall Senior-Aktiv"
+        }
+      ],
+      "claims": [
+        "Bei stark eingeschränktem Kauvermögen können geeignete Seniorpellets die Versorgung erleichtern.",
+        "Fallen Futterwickel aus dem Maul, kann das auf Zahnprobleme hinweisen.",
+        "Senior-Aktiv lässt sich eingeweicht anbieten.",
+        "Die Gesamtration muss genügend Vitamine und Mineralstoffe liefern."
+      ],
+      "fresh_research_reference_date": "2026-11-29"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "futter für alte pferde mit zahnproblemen",
+      "topic": "Futter für alte Pferde mit Zahnproblemen auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "gesundheit-senioren-seniorenfutter-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Geeignetes Futter für alte Pferde mit Zahnproblemen nach Kauvermögen, Konsistenz und Nährstoffversorgung auswählen.",
+      "decision_criteria": [
+        "Kauvermögen",
+        "Futterkonsistenz",
+        "Raufutter",
+        "Nährstoffe"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+        "source_title": "University of Minnesota Extension: Caring for your senior horse",
+        "evidence_text": "particularly if its teeth are too worn to effectively chew hay.",
+        "evidence_text_sha256": "0bb6df096223ac6f2431efc68ba66e190f71ebb465c3e4a5aebc6d9013c0eff0",
+        "statement": "Bei stark eingeschränktem Kauvermögen können geeignete Seniorpellets die Versorgung erleichtern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horses-teeth",
+        "source_title": "University of Minnesota Extension: Caring for your horse’s teeth",
+        "evidence_text": "dropping clumps of hay or grain from their mouth",
+        "evidence_text_sha256": "7d0d2d2be65621db3a162d98facd19f2035bee202872b0bfe59accf3e09f4656",
+        "statement": "Fallen Futterwickel aus dem Maul, kann das auf Zahnprobleme hinweisen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.marstall.de/senior-aktiv",
+        "source_title": "marstall Senior-Aktiv",
+        "evidence_text": "auch eingeweicht verfüttert werden",
+        "evidence_text_sha256": "94feec879932dd4fc01d51de872362fdd4ba35b2909b03f05027002a3f01b7cf",
+        "statement": "Senior-Aktiv lässt sich eingeweicht anbieten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+        "source_title": "University of Minnesota Extension: Caring for your senior horse",
+        "evidence_text": "enough vitamins and minerals",
+        "evidence_text_sha256": "df51fe4bbe95d8f356a31b041e961cfb74161787f5fd123edf2431f9a18a7bca",
+        "statement": "Die Gesamtration muss genügend Vitamine und Mineralstoffe liefern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/gesundheit-senioren-seniorenfutter-beratung/",
+        "anchor": "Beratung Seniorenfutter",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/gesundheit/gesundheit-senioren/seniorenfutter/",
+        "anchor": "Fütterung im Alter",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/gesundheit-senioren-seniorenfutter-beratung/",
+        "active": true
+      },
+      {
+        "href": "/gesundheit/gesundheit-senioren/seniorenfutter/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "gesundheit-senioren-seniorenfutter-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Futter",
+      "Zahnprobleme",
+      "Zähne",
+      "Kauvermögen",
+      "Pferd",
+      "Fütterung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Wahl richtet sich individuell nach Zahnstatus und Kauvermögen; eine Matrix würde die Einzelfallentscheidung verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
