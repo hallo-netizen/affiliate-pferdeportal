@@ -116,8 +116,8 @@
       },
       {
         "role": "further_information",
-        "href": "/gesundheit/gesundheit-senioren/seniorenfutter/",
-        "anchor": "Fütterung im Alter",
+        "href": "/category/gesundheit-senioren-seniorenfutter-beratung/",
+        "anchor": "Beratung Seniorenfutter",
         "block": "further_information"
       }
     ],
@@ -127,8 +127,9 @@
         "active": true
       },
       {
-        "href": "/gesundheit/gesundheit-senioren/seniorenfutter/",
-        "active": true
+        "href": "/category/gesundheit-senioren-seniorenfutter-beratung/",
+        "active": true,
+        "official_name": "Beratung Seniorenfutter"
       }
     ],
     "runtime_link_roles": [
