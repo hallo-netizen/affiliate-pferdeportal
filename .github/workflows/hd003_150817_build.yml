@@ -1,0 +1,60 @@
+name: HD003 1.50.817 complete Hab-style article grid
+on:
+  push:
+    branches: [hobbyroom/hd003-150817-article-grid-20261129]
+    paths: [.github/workflows/hd003_150817_build.yml]
+permissions:
+  contents: write
+jobs:
+  build-test-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build from exact installed 1.50.816 and lint all PHP
+        run: python3 ops/hd003_150817_source/build.py /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.817_BEITRAGSRaster.zip
+      - name: Actual article renderer and affiliate output regression tests
+        run: php ops/hd003_150817_source/test.php
+      - name: Browser geometry and advertisement placement checks
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+          python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+            b=p.chromium.launch()
+            page=b.new_page()
+            page.route('https://**/*',lambda r:r.abort())
+            page.goto('file:///tmp/hd003-817-fixture.html')
+            for w in [1440,1024,900,768,767,390,360,1440]:
+              page.set_viewport_size({'width':w,'height':900})
+              page.wait_for_timeout(120)
+              d=page.evaluate("""()=>{const q=s=>document.querySelector(s),r=s=>q(s).getBoundingClientRect(),m=r('.hd-article-main-v150817'),p=r('.hd-article-photo-hero-v150789'),t=r('.hd-article-reading-v150804'),s=r('.hd-article-sidebar-v150804'),g=r('.hd-article-body-grid-v150804'),reading=q('.hd-article-reading-v150804'),side=q('.hd-article-sidebar-v150804'),prod=q('.hd-article-products-v150817'),ad=q('.hd-article-affiliate-v150816');return {cols:getComputedStyle(q('.hd-article-body-grid-v150804')).gridTemplateColumns.split(' ').length,edges:Math.abs(p.left-t.left)<1&&Math.abs(p.right-t.right)<1&&Math.abs(p.right-m.right)<1,sideTop:Math.abs(s.top-m.top)<1,sideRight:Math.abs(s.right-g.right)<1,productsInReading:reading.contains(prod),adInReading:reading.contains(ad),productsInSide:side.contains(prod),adInSide:side.contains(ad),prodCount:document.querySelectorAll('.hd-article-products-v150817').length,adCount:document.querySelectorAll('.hd-article-affiliate-v150816').length,heroCount:document.querySelectorAll('.hd-article-photo-hero-v150789').length,overflow:document.documentElement.scrollWidth>innerWidth}}""")
+              assert d['cols']==(2 if w>=768 else 1),(w,d)
+              assert d['edges'] and d['sideRight'] and (w<768 or d['sideTop']),(w,d)
+              assert d['prodCount']==d['adCount']==d['heroCount']==1 and not d['overflow'],(w,d)
+              assert d['productsInReading']==d['adInReading']==(w<768) and d['productsInSide']==d['adInSide']==(w>=768),(w,d)
+              print('BROWSER PASS',w,d)
+            b.close()
+          PY
+      - name: Archive and release tested full design plugin
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          FILE=/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.817_BEITRAGSRaster.zip
+          OFFICE=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT
+          cp "$FILE" "$OFFICE/CANDIDATES/"
+          cat > "$OFFICE/CANDIDATES/CANDIDATE_1.50.817_STATUS.md" <<'EOF'
+          HD003 1.50.817; built from exact installed 1.50.816.
+          Hab & Bewahr grid: title, image and reading in the same left column, right sidebar starts alongside the title.
+          Native article product block and existing post slots are displayed once, preserving original affiliate links. No fake public cards; admin-only compact empty-slot status. Real products and Amazon link depend on existing HD009 supply. Related editorial posts only, no category links in sidebar. Mobile product after section one, banner after section three, single DOM node each.
+          PHP fixture and Chromium geometry tests passed. Actual production database and WordPress live test are not part of these simulations. Other plugins unmodified. 1.50.816 retained.
+          EOF
+          sha256sum "$FILE" >> "$OFFICE/CANDIDATES/CANDIDATE_1.50.817_STATUS.md"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$OFFICE/CANDIDATES/HOBBY_DEPOT_DESIGN_HD003_1.50.817_BEITRAGSRaster.zip" "$OFFICE/CANDIDATES/CANDIDATE_1.50.817_STATUS.md"
+          git commit -m 'Archive tested HD003 1.50.817 article grid candidate'
+          git push origin HEAD
+          gh release create hobby-hd003-1.50.817-article-grid-20261129 "$FILE" --target hobbyroom/hd003-150817-article-grid-20261129 --title 'Hobby Depot HD003 1.50.817 – Beitragsraster' --notes-file "$OFFICE/CANDIDATES/CANDIDATE_1.50.817_STATUS.md" --prerelease
