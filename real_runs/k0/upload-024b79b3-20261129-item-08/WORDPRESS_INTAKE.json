@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Seniorenfutter für Pferde zur gesunden Gewichtszunahme auswählen",
+      "target_keyword": "pferdefutter senior zunehmen",
+      "category": "gesundheit-senioren-seniorenfutter-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "25a3a8e7b39eb6c298df124c1fff2d37069ae025edddf71e4e072f9987a9cbe2"
+    }
+  ],
+  "batch_sha256": "a7a4605746f00fc418fb2f57f6ed16891312cfef7c0a7044530ea60318168e92"
+}

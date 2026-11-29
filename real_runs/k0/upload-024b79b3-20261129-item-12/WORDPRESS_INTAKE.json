@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie teuer ist ein Tag in der Pferdeklinik?",
+      "target_keyword": "Wie teuer ist ein Tag in der Pferdeklinik?",
+      "category": "recht-finanzen-organisation",
+      "article_type": "FAQ",
+      "plan_slot": "bcb8bcc5f08c1c1bca247bcb64ec173ec168ea83f38ddc17531b87b79c2d9b99"
+    }
+  ],
+  "batch_sha256": "51b3a207ea2b524634adef018d0ef93480c6f87a793a1ecd61ae7841e72c9d45"
+}

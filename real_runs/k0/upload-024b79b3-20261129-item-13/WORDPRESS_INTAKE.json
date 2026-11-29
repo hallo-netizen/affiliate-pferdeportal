@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Seniorenfutter für Pferde nach Nährstoffbedarf auswählen",
+      "target_keyword": "pferde seniorenfutter",
+      "category": "gesundheit-senioren-seniorenfutter-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "9a02db472d6f01644f716f489281afcb28e5522b92686fe7141cbbaf21e28672"
+    }
+  ],
+  "batch_sha256": "8e709444ca5da9ece0b346d9eafcb12727452eaed9478b7a761740ed16ca9bbe"
+}

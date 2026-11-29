@@ -1,0 +1,266 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 13,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Futter für alte Pferde mit Zahnproblemen auswählen",
+        "target_keyword": "futter für alte pferde mit zahnproblemen",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "fdfdd0cde5fceea2ff567ffd6587e66ac2a401059e9b5af64511336df8b9d842"
+      },
+      {
+        "title": "Wie viel kostet das Einschläfern eines Pferdes?",
+        "target_keyword": "Wie viel kostet das Einschläfern beim Pferd?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "a3c6f9423a584c9275e44bf67f76b5be45a08763762b56547a84958f14906392"
+      },
+      {
+        "title": "Seniorenfutter für Pferde anhand von Tests vergleichen",
+        "target_keyword": "pferdefutter senior test",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Vergleich",
+        "plan_slot": "a242e971a31fa42e0d7e0962e887781cc07d84f4e73b4003ae1e3a95daf35247"
+      },
+      {
+        "title": "Was tun, wenn ein altes Pferd nicht mehr frisst?",
+        "target_keyword": "Was kann ich tun, wenn mein altes Pferd nicht mehr frisst?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "a6af74a5823a446b076b1ae72331f3bb2d2deb8f240b8da0b6410850bf75bd93"
+      },
+      {
+        "title": "Günstiges Seniorenfutter für Pferde nach Tageskosten auswählen",
+        "target_keyword": "senior pferdefutter günstig",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "6208b3d01feecb3bad32c02903f478fb101d7d5cb4575a012c91f20afedc0f5f"
+      },
+      {
+        "title": "Wie hoch sind die Kosten für ein MRT beim Pferd?",
+        "target_keyword": "Wie hoch sind die Kosten für ein MRT bei einem Pferd?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "ba81bf8f772f640e2d413c509d5023b75c33c349a449d57fb98869fd2512f252"
+      },
+      {
+        "title": "Wie viel kostet die Einäscherung eines Pferdes?",
+        "target_keyword": "Wie teuer ist eine Einäscherung beim Pferd?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "fea134af9905b9ba6ecf32ed86de6ba6924d0aa477adfb65799428a9e61c730a"
+      },
+      {
+        "title": "Seniorenfutter für Pferde zur gesunden Gewichtszunahme auswählen",
+        "target_keyword": "pferdefutter senior zunehmen",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "25a3a8e7b39eb6c298df124c1fff2d37069ae025edddf71e4e072f9987a9cbe2"
+      },
+      {
+        "title": "Welche Operation ist beim Pferd am teuersten?",
+        "target_keyword": "Was ist die teuerste OP beim Pferd?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "d52d4071632e4023b4d16fc53bbe35caab0a725136ac07e8c725538ef900b594"
+      },
+      {
+        "title": "Wie alt ist ein fünfzehnjähriges Pferd in Menschenjahren?",
+        "target_keyword": "Wie alt ist ein 15-jähriges Pferd in Menschenjahren?",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "FAQ",
+        "plan_slot": "d6630195b993254969f747d39f17b406576eb47f304b6c5d35b2d9df80aaddd7"
+      },
+      {
+        "title": "Wann sollte man ein altes Pferd einschläfern lassen?",
+        "target_keyword": "Wann sollte man ein altes Pferd einschläfern lassen?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "b5caab79041968300b186774514699f516e92d6c6815483ea1f5bbbaab157502"
+      },
+      {
+        "title": "Wie teuer ist ein Tag in der Pferdeklinik?",
+        "target_keyword": "Wie teuer ist ein Tag in der Pferdeklinik?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "bcb8bcc5f08c1c1bca247bcb64ec173ec168ea83f38ddc17531b87b79c2d9b99"
+      },
+      {
+        "title": "Seniorenfutter für Pferde nach Nährstoffbedarf auswählen",
+        "target_keyword": "pferde seniorenfutter",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "9a02db472d6f01644f716f489281afcb28e5522b92686fe7141cbbaf21e28672"
+      }
+    ],
+    "batch_sha256": "336be23bc619060361df898b5cf03606f4eb9bbf1c755b431dd728b1ce7688c4"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Futter für alte Pferde mit Zahnproblemen auswählen",
+        "target_keyword": "futter für alte pferde mit zahnproblemen",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "fdfdd0cde5fceea2ff567ffd6587e66ac2a401059e9b5af64511336df8b9d842"
+      },
+      "order_id": "TXE-d15d154c8735bc55c442e2a1fff04e1e",
+      "article_id": "article:65dbbdc2b9062e5fe8a008d5",
+      "search_intent": "Geeignetes Futter für alte Pferde mit Zahnproblemen nach Kauvermögen, Konsistenz und Nährstoffversorgung auswählen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie viel kostet das Einschläfern eines Pferdes?",
+        "target_keyword": "Wie viel kostet das Einschläfern beim Pferd?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "a3c6f9423a584c9275e44bf67f76b5be45a08763762b56547a84958f14906392"
+      },
+      "order_id": "TXE-dbd84b9c078ce21ec541da755efc3a03",
+      "article_id": "article:2cd640bb8c8a61f3aaa760a5",
+      "search_intent": "Welche Kosten entstehen bei der tierärztlichen Einschläferung eines Pferdes und welche Faktoren beeinflussen die Rechnung?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Seniorenfutter für Pferde anhand von Tests vergleichen",
+        "target_keyword": "pferdefutter senior test",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Vergleich",
+        "plan_slot": "a242e971a31fa42e0d7e0962e887781cc07d84f4e73b4003ae1e3a95daf35247"
+      },
+      "order_id": "TXE-8615d6db8960824c0da9dec2f0176f5c",
+      "article_id": "article:a1da6e66d8387d8589d5bf93",
+      "search_intent": "Tests von Seniorenfutter für Pferde anhand aussagekräftiger Prüfkriterien, Zusammensetzung und Bedarf vergleichend einordnen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was tun, wenn ein altes Pferd nicht mehr frisst?",
+        "target_keyword": "Was kann ich tun, wenn mein altes Pferd nicht mehr frisst?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "a6af74a5823a446b076b1ae72331f3bb2d2deb8f240b8da0b6410850bf75bd93"
+      },
+      "order_id": "TXE-3447889eca74f1b440ac8bc8646c0c68",
+      "article_id": "article:c8d7324262b06cf212eaade5",
+      "search_intent": "Welche Ursachen und notwendigen tierärztlichen Maßnahmen sind zu beachten, wenn ein altes Pferd nicht mehr frisst?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Günstiges Seniorenfutter für Pferde nach Tageskosten auswählen",
+        "target_keyword": "senior pferdefutter günstig",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "6208b3d01feecb3bad32c02903f478fb101d7d5cb4575a012c91f20afedc0f5f"
+      },
+      "order_id": "TXE-c428da472cc284c2c941c8a7c149633d",
+      "article_id": "article:f27853984cda33a90a1d6c65",
+      "search_intent": "Günstiges Seniorenfutter für Pferde anhand der Kosten je bedarfsgerechter Tagesration auswählen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie hoch sind die Kosten für ein MRT beim Pferd?",
+        "target_keyword": "Wie hoch sind die Kosten für ein MRT bei einem Pferd?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "ba81bf8f772f640e2d413c509d5023b75c33c349a449d57fb98869fd2512f252"
+      },
+      "order_id": "TXE-5eaf6b0696684f39d7f1bfebe3c301fd",
+      "article_id": "article:806cdd2c92b300453e75adca",
+      "search_intent": "Welche Kosten entstehen bei einer MRT-Untersuchung eines Pferdes und wovon hängt die Rechnung ab?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie viel kostet die Einäscherung eines Pferdes?",
+        "target_keyword": "Wie teuer ist eine Einäscherung beim Pferd?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "fea134af9905b9ba6ecf32ed86de6ba6924d0aa477adfb65799428a9e61c730a"
+      },
+      "order_id": "TXE-2e225e04aa96507bf160c7b2d44459cb",
+      "article_id": "article:8a3333cc3465126556bdfb22",
+      "search_intent": "Welche Kosten entstehen bei der Einäscherung eines Pferdes und welche Leistungen beeinflussen den Preis?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Seniorenfutter für Pferde zur gesunden Gewichtszunahme auswählen",
+        "target_keyword": "pferdefutter senior zunehmen",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "25a3a8e7b39eb6c298df124c1fff2d37069ae025edddf71e4e072f9987a9cbe2"
+      },
+      "order_id": "TXE-08fb3b9550e523fbd48ce885935da207",
+      "article_id": "article:58d3ca02e5c752ce3b58a26d",
+      "search_intent": "Seniorenfutter für Pferde auswählen, die gezielt und gesund an Gewicht zunehmen müssen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Welche Operation ist beim Pferd am teuersten?",
+        "target_keyword": "Was ist die teuerste OP beim Pferd?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "d52d4071632e4023b4d16fc53bbe35caab0a725136ac07e8c725538ef900b594"
+      },
+      "order_id": "TXE-456f4725ad6f8023e11cc7b399f3199b",
+      "article_id": "article:cf60d1346fe77098b6fe5673",
+      "search_intent": "Welche Operationen beim Pferd können die höchsten Kosten verursachen und warum ist eine pauschale Rangfolge schwierig?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie alt ist ein fünfzehnjähriges Pferd in Menschenjahren?",
+        "target_keyword": "Wie alt ist ein 15-jähriges Pferd in Menschenjahren?",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "FAQ",
+        "plan_slot": "d6630195b993254969f747d39f17b406576eb47f304b6c5d35b2d9df80aaddd7"
+      },
+      "order_id": "TXE-38e37ab19ead6f08e2f048c7a0b2bf1d",
+      "article_id": "article:4d5729eea15c265146bbd1b1",
+      "search_intent": "Welchem ungefähren menschlichen Lebensalter entspricht ein fünfzehnjähriges Pferd?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Wann sollte man ein altes Pferd einschläfern lassen?",
+        "target_keyword": "Wann sollte man ein altes Pferd einschläfern lassen?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "b5caab79041968300b186774514699f516e92d6c6815483ea1f5bbbaab157502"
+      },
+      "order_id": "TXE-b56eb4b02a59d48bf37492cee016d663",
+      "article_id": "article:b959c9e8697296cc7c322462",
+      "search_intent": "Wann können Gesundheitszustand, Schmerzen und Lebensqualität bei einem alten Pferd Anlass für eine tierärztliche Entscheidung über das Einschläfern sein?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie teuer ist ein Tag in der Pferdeklinik?",
+        "target_keyword": "Wie teuer ist ein Tag in der Pferdeklinik?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "bcb8bcc5f08c1c1bca247bcb64ec173ec168ea83f38ddc17531b87b79c2d9b99"
+      },
+      "order_id": "TXE-1956f0abf4412f8ce988ab0b6c7c713c",
+      "article_id": "article:b0fa98f726d247dd0fe5b1dd",
+      "search_intent": "Welche Kosten entstehen pro Tag bei einem stationären Aufenthalt in einer Pferdeklinik und welche Zusatzleistungen beeinflussen sie?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Seniorenfutter für Pferde nach Nährstoffbedarf auswählen",
+        "target_keyword": "pferde seniorenfutter",
+        "category": "gesundheit-senioren-seniorenfutter-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "9a02db472d6f01644f716f489281afcb28e5522b92686fe7141cbbaf21e28672"
+      },
+      "order_id": "TXE-086154fde32adb63081057e1b6f9dfb5",
+      "article_id": "article:d454c104bc2e1ba2511acdc6",
+      "search_intent": "Seniorenfutter für Pferde grundsätzlich nach Bedarf, Zusammensetzung und bestehender Futterration auswählen."
+    }
+  ],
+  "manifest_sha256": "414d0a914e688fa5a426c7dfafba7ccb7a09fc14e937bf65da52befc71325cd0"
+}

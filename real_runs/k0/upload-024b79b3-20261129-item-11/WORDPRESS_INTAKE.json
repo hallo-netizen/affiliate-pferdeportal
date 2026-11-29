@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wann sollte man ein altes Pferd einschläfern lassen?",
+      "target_keyword": "Wann sollte man ein altes Pferd einschläfern lassen?",
+      "category": "pferdegesundheit-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "b5caab79041968300b186774514699f516e92d6c6815483ea1f5bbbaab157502"
+    }
+  ],
+  "batch_sha256": "871e4cacf7d67df01858c890238f2f5bcd86007875ea5bba1d7a0942a61be339"
+}

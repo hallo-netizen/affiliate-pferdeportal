@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie hoch sind die Kosten für ein MRT beim Pferd?",
+      "target_keyword": "Wie hoch sind die Kosten für ein MRT bei einem Pferd?",
+      "category": "recht-finanzen-organisation",
+      "article_type": "FAQ",
+      "plan_slot": "ba81bf8f772f640e2d413c509d5023b75c33c349a449d57fb98869fd2512f252"
+    }
+  ],
+  "batch_sha256": "b0f8e75f44c1b0f481141d720bf0eb5baa36472b3f5fc61659467abc40cc9096"
+}

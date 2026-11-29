@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie viel kostet die Einäscherung eines Pferdes?",
+      "target_keyword": "Wie teuer ist eine Einäscherung beim Pferd?",
+      "category": "recht-finanzen-organisation",
+      "article_type": "FAQ",
+      "plan_slot": "fea134af9905b9ba6ecf32ed86de6ba6924d0aa477adfb65799428a9e61c730a"
+    }
+  ],
+  "batch_sha256": "659fc744b797d055183c33b0a285d419223342cf1e1b52487fa1a51c17724104"
+}

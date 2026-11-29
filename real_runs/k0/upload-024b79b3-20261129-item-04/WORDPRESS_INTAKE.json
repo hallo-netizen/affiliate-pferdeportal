@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Was tun, wenn ein altes Pferd nicht mehr frisst?",
+      "target_keyword": "Was kann ich tun, wenn mein altes Pferd nicht mehr frisst?",
+      "category": "pferdegesundheit-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "a6af74a5823a446b076b1ae72331f3bb2d2deb8f240b8da0b6410850bf75bd93"
+    }
+  ],
+  "batch_sha256": "e2610ed0e89ecf9c39100aa2c997192cda8d294c915c4f995661e6964e25828a"
+}
