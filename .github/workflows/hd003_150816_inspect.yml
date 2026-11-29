@@ -1,0 +1,38 @@
+name: HD003 1.50.814 original article source inspection
+on:
+  push:
+    branches: [hobbyroom/hd003-150816-all-articles-20261129]
+    paths: [.github/workflows/hd003_150816_inspect.yml]
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and expose exact existing article renderer for targeted changes
+        run: |
+          set -e
+          python3 - <<'PY'
+          import zipfile, hashlib
+          from pathlib import Path
+          p=Path('protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/CURRENT.zip')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='263284e057b9c2a3cc57cc4807301ab2e74c1daeae8dfeb0a16191c49a9dc18f'
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              out=Path('ops/hd003_150816_source')
+              out.mkdir(parents=True,exist_ok=True)
+              for n in z.namelist():
+                  if n.endswith('hobby-depot-article-hero-v150789.php'):
+                      (out/'article-original.php').write_bytes(z.read(n))
+                  if n.endswith('class-hobby-depot-profile-v150709.php'):
+                      s=z.read(n).decode()
+                      lines=s.splitlines()
+                      indices={j for i,l in enumerate(lines) if any(t in l.lower() for t in ['ppar_', 'affiliate_shortcode','amazon_banner','post_sidebar','post_inline_banner']) for j in range(max(0,i-3),min(len(lines),i+4))}
+                      (out/'affiliate-context.txt').write_text('\n'.join(f'{i+1}: {lines[i]}' for i in sorted(indices)))
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add ops/hd003_150816_source
+          git commit -m 'Extract exact HD003 1.50.814 existing article source for isolated design fix'
+          git push origin HEAD
