@@ -1,0 +1,164 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Was neutralisiert die Magensäure beim Pferd?",
+    "target_keyword": "Was neutralisiert Magensäure beim Pferd?",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "79a5a9d8db48ffe78370dfd7e843e5cad71ed0a74d2ff64e2589f6050f0c1602"
+  },
+  "content_profile": {
+    "search_intent": "Welche Mechanismen und Fütterungsfaktoren die Magensäure beim Pferd puffern oder neutralisieren können."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids",
+          "source_title": "MSD Veterinary Manual: Feeding the Sick Horse and Other Equids"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+          "source_title": "MSD Veterinary Manual: Gastric Ulcers in Horses"
+        }
+      ],
+      "claims": [
+        "Luzerne kann als natürliches Raufutter die Magensäure puffern.",
+        "Bei Magengeschwüren empfiehlt das MSD Veterinary Manual möglichst kontinuierlichen Raufutterzugang und höchstens vier Stunden ohne Raufutter.",
+        "Für Antazida ist eine Heilung oder Vorbeugung von Magengeschwüren beim Pferd nicht nachgewiesen.",
+        "Omeprazol hemmt die Magensäuresekretion; die tierärztliche Therapie unterscheidet sich von der Pufferung durch Futter."
+      ],
+      "fresh_research_reference_date": "2026-11-29"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Was neutralisiert Magensäure beim Pferd?",
+      "topic": "Was neutralisiert die Magensäure beim Pferd?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Was neutralisiert die Magensäure beim Pferd?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids",
+        "source_title": "MSD Veterinary Manual: Feeding the Sick Horse and Other Equids",
+        "evidence_text": "Legume forage, such as alfalfa, acts as a natural acid buffer",
+        "evidence_text_sha256": "f153d865d54e16206b1121de003617efe791e7a2265bc56238544fd5a88a7a96",
+        "statement": "Luzerne kann als natürliches Raufutter die Magensäure puffern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids",
+        "source_title": "MSD Veterinary Manual: Feeding the Sick Horse and Other Equids",
+        "evidence_text": "not exceeding 4 hours without access to forage",
+        "evidence_text_sha256": "fc1bde15ca84eb5742ddbc87a502291d77fa442417b357c045c040f2db5a79d8",
+        "statement": "Bei Magengeschwüren empfiehlt das MSD Veterinary Manual möglichst kontinuierlichen Raufutterzugang und höchstens vier Stunden ohne Raufutter.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual: Gastric Ulcers in Horses",
+        "evidence_text": "Antacids have yet to be proven effective in either healing or preventing gastric ulcers.",
+        "evidence_text_sha256": "9dde7458615d6a747b3ff6704dd6a787dc5ecae37a4202bec971ab5991605301",
+        "statement": "Für Antazida ist eine Heilung oder Vorbeugung von Magengeschwüren beim Pferd nicht nachgewiesen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual: Gastric Ulcers in Horses",
+        "evidence_text": "Omeprazole is a proton pump inhibitor that blocks hydrogen ion (acid) secretion",
+        "evidence_text_sha256": "3d6f30c6ea223d256dfe1ebf52bc8f00137ebede3b2d958d1c291e047883e568",
+        "statement": "Omeprazol hemmt die Magensäuresekretion; die tierärztliche Therapie unterscheidet sich von der Pufferung durch Futter.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "Kategorie",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
+        "anchor": "Magenfutter",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Magensäure",
+      "Luzerne",
+      "Raufutter",
+      "Pufferung",
+      "Magenfutter",
+      "Magengeschwüre",
+      "Pferd"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die individuelle Futterentscheidung beziehungsweise praktische Vorgehensweise erfordert eine klare Erläuterung; eine Tabelle bietet keinen zusätzlichen belastbaren Vergleichsnutzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
