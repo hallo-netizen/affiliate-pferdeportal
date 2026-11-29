@@ -1,7 +1,7 @@
 name: HD003 1.50.819 image top alignment and turquoise buttons
 on:
   push:
-    branches: [hobbyroom/hd003-150819-image-alignment-turquoise-20261129]
+    branches: [hobbyroom/hd003-150818-image-alignment-turquoise-20261129]
     paths: [.github/workflows/hd003_150819.yml]
 permissions:
   contents: write
@@ -76,4 +76,4 @@ jobs:
           git add "$OFFICE/CANDIDATES/HOBBY_DEPOT_DESIGN_HD003_1.50.819.zip" "$OFFICE/CANDIDATES/CANDIDATE_1.50.819_STATUS.md"
           git commit -m 'Archive checked HD003 1.50.819 two design corrections'
           git push origin HEAD
-          gh release create hobby-hd003-1.50.819-image-alignment-20261129 "$FILE" --target hobbyroom/hd003-150819-image-alignment-turquoise-20261129 --title 'Hobby Depot Design 1.50.819' --notes-file "$OFFICE/CANDIDATES/CANDIDATE_1.50.819_STATUS.md" --prerelease
+          gh release create hobby-hd003-1.50.819-image-alignment-20261129 "$FILE" --target hobbyroom/hd003-150818-image-alignment-turquoise-20261129 --title 'Hobby Depot Design 1.50.819' --notes-file "$OFFICE/CANDIDATES/CANDIDATE_1.50.819_STATUS.md" --prerelease
