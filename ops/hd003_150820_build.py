@@ -50,6 +50,9 @@ S .ppar-article-product-card .ppar-article-product-media{
 S .ppar-article-product-card .ppar-article-product-media img{
  display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;
 }
+S .ppar-article-product-card .ppar-article-product-body{padding:10px!important;gap:7px!important;}
+S .ppar-article-product-card .ppar-article-product-title{display:block!important;width:100%!important;}
+S .ppar-article-product-card .ppar-article-product-meta{display:flex!important;flex-wrap:wrap!important;gap:5px!important;min-width:0!important;width:100%!important;}
 S .ppar-article-product-card :is(.ppar-article-product-title,.ppar-article-product-price,.ppar-article-product-availability,.ppar-article-product-cta,.ppar-banner-offer-button,.ppar-banner-button){
  min-width:0!important;max-width:100%!important;word-break:normal!important;overflow-wrap:break-word!important;white-space:normal!important;box-sizing:border-box!important;
 }
