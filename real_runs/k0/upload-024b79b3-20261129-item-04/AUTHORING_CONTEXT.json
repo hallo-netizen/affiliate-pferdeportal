@@ -116,8 +116,8 @@
       },
       {
         "role": "further_information",
-        "href": "/gesundheit/gesundheit-senioren/seniorenfutter/",
-        "anchor": "Fütterung im Alter",
+        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
+        "anchor": "Notfallcheckliste",
         "block": "further_information"
       }
     ],
@@ -127,9 +127,9 @@
         "active": true
       },
       {
-        "href": "/gesundheit/gesundheit-senioren/seniorenfutter/",
+        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
         "active": true,
-        "official_name": "Fütterung im Alter"
+        "official_name": "Notfallcheckliste"
       }
     ],
     "runtime_link_roles": [
@@ -149,7 +149,8 @@
       "Kolik",
       "Tierarzt",
       "Zahnprobleme",
-      "Futteraufnahme"
+      "Futteraufnahme",
+      "Notfall"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
