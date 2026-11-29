@@ -39,6 +39,7 @@ once("    if (!($first instanceof WP_Term)) { return ''; }","    if (!($first in
 once("    $out.='</aside>';\n    return $out;","    $out.=$banner.'</aside>';\n    return $out;")
 once("    $sidebar=hd003_hab_article_sidebar_v150804($post);","""    $banner='';
     $content=hd003_article_take_banner_v150816($content,$banner);
+    $content=hd003_article_single_hero_clean_v150806($content);
     $content=hd003_article_format_v150816($content);
     $sidebar=hd003_hab_article_sidebar_v150804($post,$banner);""")
 once("add_filter('the_content','hd003_hab_article_content_v150804',1200);","add_filter('the_content','hd003_hab_article_content_v150804',9600);")
@@ -78,7 +79,7 @@ function hd003_article_single_hero_clean_v150806($content) {
     $content=preg_replace_callback('~<img\b[^>]*>~is',static function($m) use($matches){return $matches($m[0])?'':$m[0];},$content);
     return $content;
 }
-'''+s[b:]
+'''+s[b:].replace("add_filter('the_content','hd003_article_single_hero_clean_v150806',9500);",'',1)
 # Remove obsolete CSS that hid every real slot. Keep original scope of article rendering.
 a=s.index("/* Last-resort guard for a later-loaded affiliate slot.")
 s=s[:a]+r'''
@@ -111,7 +112,7 @@ function hd003_article_format_v150816($html) {
     },$html);
     // Only explicit editorial Merksatz labels, never occurrences in prose.
     $html=preg_replace('~(<(?:p|h[2-6])\b[^>]*>\s*(?:<strong\b[^>]*>\s*)?Merksatz\s*:?\s*(?:</strong>\s*)?</(?:p|h[2-6])>\s*<p\b[^>]*>.*?</p>)~isu','<div class="hd-article-merksatz-v150816">$1</div>',$html,1,$count);
-    if(!$count)$html=preg_replace('~(<p\b[^>]*>\s*(?:<strong\b[^>]*>\s*)?Merksatz\s*:?\s*(?:</strong>\s*)?(?=\S).*?</p>)~isu','<div class="hd-article-merksatz-v150816">$1</div>',$html,1);
+    if(!$count)$html=preg_replace('~(<p\b[^>]*>\s*(?:<strong\b[^>]*>\s*)?Merksatz\s*(?:</strong>\s*)?:\s*(?=\S).*?</p>)~isu','<div class="hd-article-merksatz-v150816">$1</div>',$html,1);
     // Like Hab & Bewahr: mobile banner after an editorial section, or at end for a short FAQ.
     $n=0;
     $html=preg_replace_callback('~<h2\b[^>]*>~i',static function($m) use(&$n){$n++;return $n===4?'<span class="hd-mobile-banner-target-v150816" hidden></span>'.$m[0]:$m[0];},$html);
