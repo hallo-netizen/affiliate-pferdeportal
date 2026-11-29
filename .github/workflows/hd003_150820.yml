@@ -1,0 +1,71 @@
+name: HD003 1.50.820 product cards 1 2 3
+on:
+  push:
+    branches: [hobbyroom/hd003-150820-single-product-layout-20261129]
+    paths: [.github/workflows/hd003_150820.yml]
+permissions:
+  contents: write
+jobs:
+  build-test-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build full verified plugin and existing functional tests
+        run: python3 ops/hd003_150820_build.py /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.820.zip
+      - name: Browser regression with native affiliate styles and 1 2 3 cards
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+          python3 - <<'PY'
+          from pathlib import Path
+          import zipfile,re
+          from playwright.sync_api import sync_playwright
+          office=Path('protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS')
+          styles=[]
+          with zipfile.ZipFile(office/'HD-009-AFFILIATE-ZENTRALE/CURRENT.zip') as z:
+            for n in z.namelist():
+              if n.endswith('.css'):
+                s=z.read(n).decode(errors='replace')
+                if 'ppar-article-product' in s: styles.append(s)
+              elif n.endswith('.php'):
+                s=z.read(n).decode(errors='replace')
+                for m in re.finditer(r'[^{}\n]*\.ppar-article-product[^{}\n]*\{[^{}]*\}',s):
+                  if not any(x in m.group() for x in ['<?','$','\\n']):styles.append(m.group())
+          print('Native affiliate CSS blocks:',len(styles))
+          with sync_playwright() as p:
+            browser=p.chromium.launch()
+            page=browser.new_page()
+            page.route('https://**/*',lambda r:r.abort())
+            page.goto('file:///tmp/hd003-817-fixture.html')
+            page.evaluate("""css=>{const st=document.createElement('style');st.textContent=css;document.head.append(st)}""",'\n'.join(styles))
+            # Reproduce the count-dependent horizontal native layout even if its stylesheet is generated dynamically.
+            page.add_style_tag(content='.ppar-article-product-count-1 .ppar-article-product-link,.ppar-article-product-count-2 .ppar-article-product-link{display:grid!important;grid-template-columns:60% minmax(0,1fr)!important;align-items:center!important}.ppar-article-product-count-1 .ppar-article-product-media,.ppar-article-product-count-2 .ppar-article-product-media{width:60%!important}.ppar-article-product-cta{white-space:nowrap!important}')
+            for n in [1,2,3]:
+              page.evaluate("""n=>{const block=document.querySelector('.ppar-article-product-block');block.dataset.pparProductCount=n;const grid=block.querySelector('.ppar-article-product-grid');grid.className='ppar-article-product-grid ppar-article-product-count-'+n;grid.innerHTML=Array.from({length:n},(_,i)=>'<div class="ppar-article-product-card"><a class="ppar-article-product-link" href="https://example.org/p'+i+'"><span class="ppar-article-product-media"><img class="ppar-article-product-image" width="200" height="150" src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22150%22%3E%3Crect width=%22200%22 height=%22150%22 fill=%22beige%22/%3E%3C/svg%3E"></span><span class="ppar-article-product-body"><span class="ppar-article-product-title">Kidzroom Nostalgia Kinderrucksack Flugzeuge beige '+i+'</span><span class="ppar-article-product-price">49.45 EUR</span><span class="ppar-article-product-availability">available</span><span class="ppar-article-product-cta">Bei idealo vergleichen</span></span></a></div>').join('')}""",n)
+              for w in [1440,1024,900,768,767,390,360]:
+                page.set_viewport_size({'width':w,'height':900})
+                page.wait_for_timeout(90)
+                d=page.evaluate("""()=>{const q=s=>document.querySelector(s),r=e=>e.getBoundingClientRect(),box=q('.hd-article-products-v150817'),cards=[...box.querySelectorAll('.ppar-article-product-card')],hero=r(q('.hd-article-photo-hero-v150789')),side=r(q('.hd-article-sidebar-v150804'));return {count:cards.length,vertical:cards.every(c=>{const link=c.querySelector('.ppar-article-product-link'),m=r(c.querySelector('.ppar-article-product-media')),t=r(c.querySelector('.ppar-article-product-title')),a=r(c.querySelector('.ppar-article-product-cta'));return getComputedStyle(link).flexDirection==='column'&&t.top>=m.bottom-1&&a.top>=t.bottom-1&&t.width>=m.width-3&&a.width>=t.width-3&&t.width>95&&a.height<100&&c.scrollWidth<=c.clientWidth+2}),stacked:cards.every((c,i)=>i===0||r(c).top>=r(cards[i-1]).bottom-1),turquoise:cards.every(c=>getComputedStyle(c.querySelector('.ppar-article-product-cta')).backgroundColor==='rgb(0, 119, 125)'),align:Math.abs(hero.top-side.top)<1,mobile:q('.hd-article-reading-v150804').contains(box),overflow:document.documentElement.scrollWidth>innerWidth,links:cards.map(c=>c.querySelector('a').getAttribute('href'))}}""")
+                assert d['count']==n and d['vertical'] and d['stacked'] and d['turquoise'] and not d['overflow'],(n,w,d)
+                assert d['mobile']==(w<768) and (w<768 or d['align']),(n,w,d)
+                assert d['links']==['https://example.org/p'+str(i) for i in range(n)],(n,w,d)
+                print('PASS',n,'products',w,d)
+            browser.close()
+          PY
+      - name: Save candidate and release after tests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          FILE=/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.820.zip
+          OFFICE=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT
+          cp "$FILE" "$OFFICE/CANDIDATES/"
+          printf '%s\n' '1.50.820: only article sidebar product-card CSS changed, plus version. Vertical cards at every count; 21 browser combinations, 26 existing PHP tests. Native affiliate selection, product links and data unchanged. Live approval pending.' > "$OFFICE/CANDIDATES/CANDIDATE_1.50.820_STATUS.md"
+          sha256sum "$FILE" >> "$OFFICE/CANDIDATES/CANDIDATE_1.50.820_STATUS.md"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$OFFICE/CANDIDATES/HOBBY_DEPOT_DESIGN_HD003_1.50.820.zip" "$OFFICE/CANDIDATES/CANDIDATE_1.50.820_STATUS.md"
+          git commit -m 'Archive tested full HD003 1.50.820 product card layout'
+          git push origin HEAD
+          gh release create hobby-hd003-1.50.820-product-layout-20261129 "$FILE" --target hobbyroom/hd003-150820-single-product-layout-20261129 --title 'Hobby Depot Design 1.50.820' --notes-file "$OFFICE/CANDIDATES/CANDIDATE_1.50.820_STATUS.md" --prerelease
