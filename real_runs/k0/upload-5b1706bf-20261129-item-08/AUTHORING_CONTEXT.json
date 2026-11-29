@@ -1,0 +1,201 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Mash für Pferde zubereiten und sicher verfüttern",
+    "target_keyword": "mash pferde zubereiten",
+    "category": "mash-anwendung",
+    "article_type": "Pflege",
+    "plan_slot": "50b50addc429ad96731353c4341d4c0f5426334025c931d4b61ab91c1bc8bb6f"
+  },
+  "content_profile": {
+    "search_intent": "Mash für Pferde vom Abmessen über Anrühren, Einweichen und Kontrolle bis zur Futtergabe vorbereiten; Schwerpunkt praktischer Ablauf statt isolierter Wassermenge."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.marstall.de/mashtogo",
+          "source_title": "marstall Mash"
+        },
+        {
+          "source_url": "https://www.marstall.de/bergwiesen-mash/12.5kg?p=0",
+          "source_title": "marstall Bergwiesen-Mash"
+        }
+      ],
+      "claims": [
+        "Für loses marstall Mash empfiehlt der Hersteller die gleiche Menge heißes Wasser nach Volumen.",
+        "marstall Mash soll vor dem Verfüttern 15 bis 20 Minuten ziehen.",
+        "Mash nach Temperaturkontrolle handwarm verfüttern.",
+        "Mash frisch zubereiten; die Herstelleranleitung beachten.",
+        "Nicht gefressene Reste aus hygienischen Gründen entfernen.",
+        "Bergwiesen-Mash wird mit der eineinhalbfachen Wassermenge nach Volumen angerührt."
+      ],
+      "fresh_research_reference_date": "2026-11-29"
+    },
+    "production_plan_item": {
+      "article_type": "Pflege",
+      "target_keyword": "mash pferde zubereiten",
+      "topic": "Mash für Pferde zubereiten und sicher verfüttern",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mash-anwendung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "procedure_goal": "Mash für Pferde vom Abmessen über Anrühren, Einweichen und Kontrolle bis zur Futtergabe vorbereiten; Schwerpunkt praktischer Ablauf statt isolierter Wassermenge.",
+      "procedure_steps": [
+        "Abmessen",
+        "Anrühren",
+        "Ziehen lassen",
+        "Temperatur kontrollieren"
+      ],
+      "risk_controls": [
+        "Zu heiß verfüttern",
+        "Futterreste stehen lassen"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.marstall.de/mashtogo",
+        "source_title": "marstall Mash",
+        "evidence_text": "marstall Mash mit der gleichen Menge heißem Wasser anrühren",
+        "evidence_text_sha256": "f1093872e5946d5dd54fef3f8d76d5451fd3ec2476c37389fa4d0469be5edd16",
+        "statement": "Für loses marstall Mash empfiehlt der Hersteller die gleiche Menge heißes Wasser nach Volumen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.marstall.de/mashtogo",
+        "source_title": "marstall Mash",
+        "evidence_text": "15 bis 20 Minuten ziehen lassen",
+        "evidence_text_sha256": "d054e051e2aa388b6965bfd96e54889e3286f694b4900d8b7c074a9e1d9a7d20",
+        "statement": "marstall Mash soll vor dem Verfüttern 15 bis 20 Minuten ziehen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.marstall.de/mashtogo",
+        "source_title": "marstall Mash",
+        "evidence_text": "handwarm (Wärmetest machen) verfüttern",
+        "evidence_text_sha256": "5e01cc43ae5ffa0c654d4cdad57c4e80ddbb9c5418d8fcb5a5da2d7dfbb72f62",
+        "statement": "Mash nach Temperaturkontrolle handwarm verfüttern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.marstall.de/mashtogo",
+        "source_title": "marstall Mash",
+        "evidence_text": "Mash bitte stets frisch zubereiten",
+        "evidence_text_sha256": "41b5e09edf9a864f4d6807162b666da07542751b75aba70fd00127df60bd44a4",
+        "statement": "Mash frisch zubereiten; die Herstelleranleitung beachten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.marstall.de/mashtogo",
+        "source_title": "marstall Mash",
+        "evidence_text": "Futterreste aus hygienischen Gründen aus dem Trog entfernen",
+        "evidence_text_sha256": "59ac8ef2421f653164198cdeb1e2c13b810c08ca9125a3aa1f6a5639c06abaf8",
+        "statement": "Nicht gefressene Reste aus hygienischen Gründen entfernen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F6": {
+        "source_url": "https://www.marstall.de/bergwiesen-mash/12.5kg?p=0",
+        "source_title": "marstall Bergwiesen-Mash",
+        "evidence_text": "mit der 1,5-fachen Menge (ca. 1,5 bis 3,0 Liter) heißem Wasser anrühren",
+        "evidence_text_sha256": "3f56c5c7f5ecfb9872e0bf41ea3b4066ab64073a6cb7cd10c267d25c6204d3c7",
+        "statement": "Bergwiesen-Mash wird mit der eineinhalbfachen Wassermenge nach Volumen angerührt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mash-anwendung/",
+        "anchor": "Kategorie",
+        "block": "steps"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
+        "anchor": "Mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mash-anwendung/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mash-anwendung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Mash",
+      "Wasser",
+      "Zubereitung",
+      "Temperatur",
+      "Futterreste",
+      "Pferd"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die individuelle Futterentscheidung beziehungsweise praktische Vorgehensweise erfordert eine klare Erläuterung; eine Tabelle bietet keinen zusätzlichen belastbaren Vergleichsnutzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
