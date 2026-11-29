@@ -16,12 +16,16 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.gesetze-im-internet.de/got_2022/BJNR140100022.html",
-          "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte (GOT)"
+          "source_url": "https://www.check24.de/kredit/ratgeber/kredit-fuer-tierarztkosten/",
+          "source_title": "CHECK24: Tierarztkosten"
         },
         {
           "source_url": "https://uelzener.de/magazin/pferd/haeufige-fragen/was-kostet-ein-pferd-anschaffung-und-monatliche-ausgaben/",
           "source_title": "Uelzener: Was kostet ein Pferd?"
+        },
+        {
+          "source_url": "https://www.check24.de/tierkrankenversicherung/",
+          "source_title": "CHECK24: Tierkrankenversicherung"
         },
         {
           "source_url": "https://uelzener.de/jutta_janssen/produkte/pferd/Pferde-OP-Versicherung/",
@@ -29,9 +33,9 @@
         }
       ],
       "claims": [
-        "Die GOT nennt für die stationäre Unterbringung eines Pferdes ohne Behandlung und ohne Futterkosten einen einfachen Nettogebührensatz von 29,33 Euro pro Tag.",
+        "Im Kostenbeispiel für ein Pferd nennt CHECK24 für die stationäre Unterbringung pro Tag ohne Futterkosten 29,33 Euro beim einfachen, 58,66 Euro beim zweifachen und 87,99 Euro beim dreifachen Satz.",
         "Tierärztliche Leistungen werden nach GOT im regulären Gebührenrahmen vom einfachen bis zum dreifachen Satz berechnet.",
-        "Die GOT nennt für die Überwachung von Intensivpatienten ohne tierärztliche Leistungen einen einfachen Gebührensatz von 100,00 Euro pro Tag.",
+        "Bei der Beobachtung eines Pferdes in der Klinik nach einer Operation entstehen zusätzliche Kosten für Unterbringung, Pflege und Futter.",
         "Eine Uelzener Generalagentur nennt beispielhaft eine tarifliche pauschale Erstattung der Unterbringungskosten von 15 Euro je Tag für sieben Tage nach dem OP-Tag."
       ],
       "fresh_research_reference_date": "2026-11-29"
@@ -55,11 +59,11 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.gesetze-im-internet.de/got_2022/BJNR140100022.html",
-        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte (GOT)",
-        "evidence_text": "Stationäre Unterbringung pro Tag ohne Behandlung und ohne Futterkosten, Pferd, Hausequiden, Kameliden 29,33",
-        "evidence_text_sha256": "0954226057397703899d33de360c34241ee159810f698805a2c5cfa860697183",
-        "statement": "Die GOT nennt für die stationäre Unterbringung eines Pferdes ohne Behandlung und ohne Futterkosten einen einfachen Nettogebührensatz von 29,33 Euro pro Tag.",
+        "source_url": "https://www.check24.de/kredit/ratgeber/kredit-fuer-tierarztkosten/",
+        "source_title": "CHECK24: Tierarztkosten",
+        "evidence_text": "Stationäre Unterbringung pro Tag ohne Futterkosten 29,33 € 58,66 € 87,99 €",
+        "evidence_text_sha256": "32af47cdec7ebe996e0f157e66033e17ca6de8deb8bf7758ea32eaedf874e445",
+        "statement": "Im Kostenbeispiel für ein Pferd nennt CHECK24 für die stationäre Unterbringung pro Tag ohne Futterkosten 29,33 Euro beim einfachen, 58,66 Euro beim zweifachen und 87,99 Euro beim dreifachen Satz.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -77,11 +81,11 @@
         ]
       },
       "F3": {
-        "source_url": "https://www.gesetze-im-internet.de/got_2022/BJNR140100022.html",
-        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte (GOT)",
-        "evidence_text": "Überwachung von Intensivpatienten, exklusive der tierärztlichen Leistungen, pro Tag 100,00",
-        "evidence_text_sha256": "e76be8f197b2f1b49c21d54012435aff38fae6fd566a88436741e8e211c26d18",
-        "statement": "Die GOT nennt für die Überwachung von Intensivpatienten ohne tierärztliche Leistungen einen einfachen Gebührensatz von 100,00 Euro pro Tag.",
+        "source_url": "https://www.check24.de/tierkrankenversicherung/",
+        "source_title": "CHECK24: Tierkrankenversicherung",
+        "evidence_text": "kommen zusätzliche Kosten für Unterbringung, Pflege sowie Futter hinzu",
+        "evidence_text_sha256": "c1034e94d948cfc5c1b09c1d1d39328012570c63c9a7ec12f33d167552c3e36b",
+        "statement": "Bei der Beobachtung eines Pferdes in der Klinik nach einer Operation entstehen zusätzliche Kosten für Unterbringung, Pflege und Futter.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
