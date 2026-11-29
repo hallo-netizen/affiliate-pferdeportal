@@ -1,0 +1,183 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Kräutermash für Pferde nach Zusammensetzung auswählen",
+    "target_keyword": "kräuter-mash für pferde",
+    "category": "mash-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "b0b7d7170c222a68aad65a62946b0bb0bb6a942fce3ed919b3eb1862b531dceb"
+  },
+  "content_profile": {
+    "search_intent": "Kräuterhaltiges Mash für Pferde anhand seiner Kräuterzusammensetzung und Eignung auswählen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.marstall.de/bergwiesen-mash/12.5kg?p=0",
+          "source_title": "marstall Bergwiesen-Mash"
+        },
+        {
+          "source_url": "https://www.marstall.de/mashtogo",
+          "source_title": "marstall Mash"
+        }
+      ],
+      "claims": [
+        "Die Kräutermischung von Bergwiesen-Mash enthält unter anderem Brennnessel, Fenchel, Thymian und Kamille.",
+        "Der Kräuteranteil von Bergwiesen-Mash beträgt laut Zusammensetzung 2 Prozent.",
+        "Bergwiesen-Mash enthält keine zugesetzten Vitamine und Mineralstoffe.",
+        "Bergwiesen-Mash wird mit der eineinhalbfachen Wassermenge nach Volumen angerührt.",
+        "Die Zutaten von marstall Mash umfassen Gerstenflocken und Weizenkleie."
+      ],
+      "fresh_research_reference_date": "2026-11-29"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "kräuter-mash für pferde",
+      "topic": "Kräutermash für Pferde nach Zusammensetzung auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mash-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Kräuterhaltiges Mash für Pferde anhand seiner Kräuterzusammensetzung und Eignung auswählen.",
+      "decision_criteria": [
+        "Kräuter",
+        "Zusammensetzung",
+        "Zubereitung",
+        "Mineralstoffe"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.marstall.de/bergwiesen-mash/12.5kg?p=0",
+        "source_title": "marstall Bergwiesen-Mash",
+        "evidence_text": "Kräuter (Brennnessel, Eukalyptus, Koriander, Fenchelsaat, Eibischblätterkraut, Thymian, Kamille",
+        "evidence_text_sha256": "dcffd656c8bc43b756ecb46936ab335878f338618cf0c5e6a82ad5cd25d81e18",
+        "statement": "Die Kräutermischung von Bergwiesen-Mash enthält unter anderem Brennnessel, Fenchel, Thymian und Kamille.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.marstall.de/bergwiesen-mash/12.5kg?p=0",
+        "source_title": "marstall Bergwiesen-Mash",
+        "evidence_text": "(2,00 %), Calciumcarbonat, Biertreber",
+        "evidence_text_sha256": "5262be9acd7e7f229827762e783ba15bf2b20c9c60b7735348b576c7617b1512",
+        "statement": "Der Kräuteranteil von Bergwiesen-Mash beträgt laut Zusammensetzung 2 Prozent.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.marstall.de/bergwiesen-mash/12.5kg?p=0",
+        "source_title": "marstall Bergwiesen-Mash",
+        "evidence_text": "marstall Bergwiesen-Mash enthält keine zugesetzten Vitamine und Mineralstoffe",
+        "evidence_text_sha256": "09edd8a156c368cb1e2b805f3d39b6ef0156e989c7eed2713908412c57b12a99",
+        "statement": "Bergwiesen-Mash enthält keine zugesetzten Vitamine und Mineralstoffe.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.marstall.de/bergwiesen-mash/12.5kg?p=0",
+        "source_title": "marstall Bergwiesen-Mash",
+        "evidence_text": "mit der 1,5-fachen Menge (ca. 1,5 bis 3,0 Liter) heißem Wasser anrühren",
+        "evidence_text_sha256": "3f56c5c7f5ecfb9872e0bf41ea3b4066ab64073a6cb7cd10c267d25c6204d3c7",
+        "statement": "Bergwiesen-Mash wird mit der eineinhalbfachen Wassermenge nach Volumen angerührt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.marstall.de/mashtogo",
+        "source_title": "marstall Mash",
+        "evidence_text": "Gerstenflocken (50,00 %), Weizenkleie (15,00 %)",
+        "evidence_text_sha256": "50029618bb4a665e639f64cbba01ee7ef731797a691b5a31308dd2654f005540",
+        "statement": "Die Zutaten von marstall Mash umfassen Gerstenflocken und Weizenkleie.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mash-beratung/",
+        "anchor": "Kategorie",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
+        "anchor": "Mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mash-beratung/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mash-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Kräuter",
+      "Kräutermash",
+      "Mash",
+      "Zusammensetzung",
+      "Zubereitung",
+      "Pferd"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die individuelle Futterentscheidung beziehungsweise praktische Vorgehensweise erfordert eine klare Erläuterung; eine Tabelle bietet keinen zusätzlichen belastbaren Vergleichsnutzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
