@@ -122,8 +122,8 @@
       },
       {
         "role": "further_information",
-        "href": "/gesundheit/gesundheit-senioren/seniorenfutter/",
-        "anchor": "Fütterung im Alter",
+        "href": "/fuetterung/fuetterung-spezialfutter/gesundheit-senioren-seniorenfutter/",
+        "anchor": "Seniorenfutter",
         "block": "further_information"
       }
     ],
@@ -133,8 +133,9 @@
         "active": true
       },
       {
-        "href": "/gesundheit/gesundheit-senioren/seniorenfutter/",
-        "active": true
+        "href": "/fuetterung/fuetterung-spezialfutter/gesundheit-senioren-seniorenfutter/",
+        "active": true,
+        "official_name": "Seniorenfutter"
       }
     ],
     "runtime_link_roles": [
