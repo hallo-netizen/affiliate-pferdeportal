@@ -106,8 +106,8 @@
       },
       {
         "role": "further_information",
-        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
-        "anchor": "Pferdehaltung Grundlagen",
+        "href": "/gesundheit/gesundheit-senioren/",
+        "anchor": "Senioren",
         "block": "further_information"
       }
     ],
@@ -117,8 +117,9 @@
         "active": true
       },
       {
-        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
-        "active": true
+        "href": "/gesundheit/gesundheit-senioren/",
+        "active": true,
+        "official_name": "Senioren"
       }
     ],
     "runtime_link_roles": [
