@@ -30,7 +30,7 @@
       ],
       "claims": [
         "Der Hersteller nennt für ein 600-Kilogramm-Pferd bei leichter Arbeit beispielhaft 1 bis 1,5 Kilogramm Senior-Aktiv als Ergänzungsfutter zu Heu.",
-        "Für ein 550-Kilogramm-Pferd ohne oder mit leichter Arbeit nennt der Hersteller beispielhaft 2 bis 3 Kilogramm Senior-Plus zu Heu.",
+        "Senior-Plus kann trocken oder angefeuchtet gefüttert werden.",
         "Die Herstellerempfehlung für Senior-Aktiv geht von einer Raufuttermenge von mindestens 1,5 Kilogramm Heu je 100 Kilogramm Lebendgewicht täglich aus.",
         "Die Gesamtration muss genügend Vitamine und Mineralstoffe liefern."
       ],
@@ -74,9 +74,9 @@
       "F2": {
         "source_url": "https://www.marstall.de/senior-plus/",
         "source_title": "marstall Senior-Plus",
-        "evidence_text": "ca. 2,0 bis 3,0 kg",
-        "evidence_text_sha256": "22a062758c1bd77aaa96c3a05a7120a81dbfefa4cffea39dc717dab5886c1a3d",
-        "statement": "Für ein 550-Kilogramm-Pferd ohne oder mit leichter Arbeit nennt der Hersteller beispielhaft 2 bis 3 Kilogramm Senior-Plus zu Heu.",
+        "evidence_text": "Senior-Plus kann trocken oder angefeuchtet (als Mash) gefüttert werden.",
+        "evidence_text_sha256": "84df0bafe6a85b109ef23cd31d6f15e177d2c453c3b0f81ace1a6dd52f015c44",
+        "statement": "Senior-Plus kann trocken oder angefeuchtet gefüttert werden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
