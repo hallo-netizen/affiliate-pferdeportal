@@ -1,0 +1,187 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Mash für dünne Pferde zur Gewichtszunahme auswählen",
+    "target_keyword": "mash für dünne pferde",
+    "category": "mash-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "f532a83e16b7f4ff2d7f7c8b8a2af1c04594bd64464572c4ea8e03fec4343805"
+  },
+  "content_profile": {
+    "search_intent": "Mash für untergewichtige Pferde anhand der Energieversorgung und seiner Rolle in der Gesamtration auswählen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.marstall.de/mashtogo",
+          "source_title": "marstall Mash"
+        },
+        {
+          "source_url": "https://www.marstall.de/bergwiesen-mash/12.5kg?p=0",
+          "source_title": "marstall Bergwiesen-Mash"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-underweight-horse",
+          "source_title": "University of Minnesota Extension: Caring for the underweight horse"
+        }
+      ],
+      "claims": [
+        "marstall Mash deklariert 11,70 Megajoule umsetzbare Energie je Kilogramm.",
+        "Bergwiesen-Mash deklariert 10 Megajoule umsetzbare Energie je Kilogramm.",
+        "Gesundheitsprobleme können Ursachen für Untergewicht beim Pferd sein; tierärztliche Abklärung ist wichtig.",
+        "Futterumstellungen zur Gewichtszunahme sollen schrittweise erfolgen.",
+        "marstall Mash enthält keine zugesetzten Vitamine und Mineralstoffe und ist als Ergänzungsfuttermittel deklariert."
+      ],
+      "fresh_research_reference_date": "2026-11-29"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "mash für dünne pferde",
+      "topic": "Mash für dünne Pferde zur Gewichtszunahme auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mash-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Mash für untergewichtige Pferde anhand der Energieversorgung und seiner Rolle in der Gesamtration auswählen.",
+      "decision_criteria": [
+        "Energie",
+        "Gesamtration",
+        "Gesundheit",
+        "Futterumstellung"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.marstall.de/mashtogo",
+        "source_title": "marstall Mash",
+        "evidence_text": "Energie (ME) 11,70 MJ",
+        "evidence_text_sha256": "071b43c41b1b4dd0b468ce7bf4ba4828e95940e5190c57b9b794e77ea653262f",
+        "statement": "marstall Mash deklariert 11,70 Megajoule umsetzbare Energie je Kilogramm.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.marstall.de/bergwiesen-mash/12.5kg?p=0",
+        "source_title": "marstall Bergwiesen-Mash",
+        "evidence_text": "Energie (ME) 10,00 MJ",
+        "evidence_text_sha256": "defd165228471932b24c10bf517d851f849f74d76eaf2f1818870a1cd09790a6",
+        "statement": "Bergwiesen-Mash deklariert 10 Megajoule umsetzbare Energie je Kilogramm.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-underweight-horse",
+        "source_title": "University of Minnesota Extension: Caring for the underweight horse",
+        "evidence_text": "Health problems are common causes for underweight.",
+        "evidence_text_sha256": "839ca62ffb956e787fbe98312aed9239d85f1ca585f8c391ceb61fe7d5134f63",
+        "statement": "Gesundheitsprobleme können Ursachen für Untergewicht beim Pferd sein; tierärztliche Abklärung ist wichtig.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-underweight-horse",
+        "source_title": "University of Minnesota Extension: Caring for the underweight horse",
+        "evidence_text": "Make all feed changes gradually over a two-week period",
+        "evidence_text_sha256": "aaa48b27eab0adbe34f4d34036809065df08e2d7a2835aa97144df0b027bbaa9",
+        "statement": "Futterumstellungen zur Gewichtszunahme sollen schrittweise erfolgen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.marstall.de/mashtogo",
+        "source_title": "marstall Mash",
+        "evidence_text": "marstall Mash enthält keine zugesetzten Vitamine und Mineralstoffe",
+        "evidence_text_sha256": "e6129af7c2804246fb0eb5e2407ebf3bab7afe5ceb7320be6751bf23fba6add0",
+        "statement": "marstall Mash enthält keine zugesetzten Vitamine und Mineralstoffe und ist als Ergänzungsfuttermittel deklariert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mash-beratung/",
+        "anchor": "Kategorie",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
+        "anchor": "Mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mash-beratung/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mash-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Mash",
+      "Gewichtszunahme",
+      "Energie",
+      "Untergewicht",
+      "Ration",
+      "Pferd"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die individuelle Futterentscheidung beziehungsweise praktische Vorgehensweise erfordert eine klare Erläuterung; eine Tabelle bietet keinen zusätzlichen belastbaren Vergleichsnutzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
