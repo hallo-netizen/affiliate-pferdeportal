@@ -1,0 +1,182 @@
+490:         $plan['content_hash'] = $this->article_plan_content_hash($post_id);
+491:         $plan['campaign_revision'] = $this->article_plan_campaign_revision();
+492:         $context = $this->get_content_context($post_id);
+493:         $raw_content = (string) $post->post_content;
+494:         $anchor_content = $this->article_plan_prepare_anchor_content($raw_content);
+495:         $anchor = $this->article_plan_find_anchor($anchor_content);
+496: 
+497:         $assigned_banner = method_exists($this, 'assignment_selection_for_slot')
+498:             ? $this->assignment_selection_for_slot($context, 'post_inline_banner')
+499:             : array('handled'=>false);
+500:         $banner_candidates = array();
+501:         if (!empty($assigned_banner['handled'])) {
+502:             if (empty($assigned_banner['disabled']) && !empty($assigned_banner['selection'])) {
+503:                 $banner_candidates[] = $assigned_banner['selection'];
+504:             }
+505:         } else {
+506:             $banner_candidates = $this->ranked_campaigns_for_slot($context, 'post_inline_banner');
+507:         }
+508:         $selected_banner = null;
+509:         foreach ($banner_candidates as $candidate) {
+510:             $campaign=(array)($candidate['campaign'] ?? array());
+511:             if (!$this->article_plan_campaign_publicly_usable($campaign,'post_inline_banner','banner')) { continue; }
+512:             $selected_banner = $candidate;
+513:             break;
+514:         }
+515:         if (!$selected_banner && empty($assigned_banner['disabled'])) {
+516:             $selected_banner = $this->article_plan_find_mandatory_banner($post_id);
+517:         }
+518:         if (!$selected_banner) {
+519:             $plan['banner']['status'] = 'none';
+520:             $plan['banner']['reason'] = !empty($assigned_banner['disabled'])
+521:                 ? sanitize_text_field((string)($assigned_banner['reason'] ?? 'Banner manuell deaktiviert.'))
+522:                 : 'Kein technisch gültiger aktiver Banner verfügbar.';
+523:         } elseif (empty($anchor)) {
+524:             $plan['banner'] = array(
+525:                 'status' => 'pending_anchor',
+526:                 'campaign_post_id' => absint($selected_banner['campaign']['post_id'] ?? 0),
+527:                 'reason' => 'Der sichere Anker wird einmalig am vollständig gerenderten Beitrag aufgelöst.',
+528:                 'anchor' => array(),
+634:         // Identische Banner auf derselben Seite sind hart ausgeschlossen.
+635:         // Auch bei vorerst bereiten Produkten den zweiten Banner nur VORPLANEN:
+636:         // er wird erst gezeigt, falls die Produkte beim oeffentlichen Rendern
+637:         // aufgrund aktueller Source-/Health-/Veto-Gates doch ausfallen.
+638:         if (empty($assigned_banner['disabled'])
+639:             && in_array((string)($plan['banner']['status'] ?? ''),array('ready','pending_anchor'),true)) {
+640:             $first_id=absint($plan['banner']['campaign_post_id'] ?? 0);
+641:             $second_candidate=null;
+642:             foreach ($this->ranked_campaigns_for_slot($context,'post_inline_banner') as $candidate) {
+643:                 $campaign=(array)($candidate['campaign'] ?? array());
+644:                 $candidate_id=absint($campaign['post_id'] ?? 0);
+645:                 if ($candidate_id <= 0 || $candidate_id === $first_id) { continue; }
+646:                 if (!$this->article_plan_campaign_publicly_usable($campaign,'post_inline_banner','banner')) { continue; }
+647:                 $second_candidate=$candidate;
+648:                 break;
+649:             }
+650:             if (!$second_candidate) {
+651:                 $second_candidate=$this->article_plan_find_mandatory_banner($post_id,array($first_id));
+652:             }
+653:             if (is_array($second_candidate) && !empty($second_candidate['campaign'])) {
+654:                 $second_id=absint($second_candidate['campaign']['post_id'] ?? 0);
+655:                 if ($second_id > 0 && $second_id !== $first_id) {
+656:                     $plan['banner_2']=array(
+657:                         'status'=>'ready',
+658:                         'campaign_post_id'=>$second_id,
+659:                         'reason'=>sanitize_text_field((string)($second_candidate['reason'] ?? 'Unterer Ersatzbanner, weil keine Produktboxen verfuegbar sind.')),
+660:                         'anchor'=>array(),
+661:                     );
+662:                 }
+663:             }
+762:      */
+763:     private function article_plan_campaign_publicly_usable_mandatory_banner($campaign) {
+764:         if (!is_array($campaign) || sanitize_key((string)($campaign['creative_type'] ?? 'banner')) !== 'banner') { return false; }
+765:         return $this->campaign_is_complete($campaign)
+766:             && !empty($campaign['active'])
+767:             && $this->rule_is_current($campaign)
+768:             && $this->campaign_program_allows_delivery($campaign)
+769:             && $this->campaign_source_allows_delivery($campaign)
+770:             && $this->campaign_control_allows_delivery($campaign, 'post_inline_banner')
+771:             && $this->campaign_health_allows_delivery($campaign)
+772:             && $this->campaign_matches_contract_slot_rule($campaign, 'post_inline_banner');
+773:     }
+774: 
+775:     private function article_plan_find_mandatory_banner($post_id, $excluded_post_ids = array()) {
+776:         $excluded_post_ids = array_values(array_unique(array_filter(array_map('absint', (array)$excluded_post_ids))));
+777:         $context = $this->get_content_context($post_id);
+778:         $candidates = array();
+779:         foreach ($this->get_campaigns() as $campaign) {
+780:             if (!is_array($campaign)) { continue; }
+781:             $campaign_id = absint($campaign['post_id'] ?? 0);
+782:             if ($campaign_id <= 0 || in_array($campaign_id, $excluded_post_ids, true)) { continue; }
+783:             if (!$this->article_plan_campaign_publicly_usable_mandatory_banner($campaign)) { continue; }
+784:             $rank_context = $context;
+785:             $rank_context['slot_type'] = 'post_inline_banner';
+786:             $rank = $this->campaign_match_rank($campaign, $rank_context);
+787:             $candidates[] = array(
+788:                 'campaign' => $campaign,
+789:                 'specificity' => is_array($rank) ? (int)($rank['specificity'] ?? 0) : 0,
+790:                 'matches' => is_array($rank) ? (int)($rank['matches'] ?? 0) : 0,
+791:                 'priority' => (int)($campaign['priority'] ?? 0),
+792:                 'reason' => is_array($rank) ? (string)($rank['reason'] ?? 'Passender Banner.') : 'Pflicht-Fallback: technisch gültiger aktiver Banner.',
+793:             );
+794:         }
+795:         usort($candidates, function($a, $b) {
+796:             foreach (array('specificity','matches','priority') as $key) {
+797:                 if ($a[$key] !== $b[$key]) { return ($a[$key] > $b[$key]) ? -1 : 1; }
+798:             }
+799:             return strcmp((string)($a['campaign']['id'] ?? ''), (string)($b['campaign']['id'] ?? ''));
+800:         });
+801:         return $candidates ? $candidates[0] : null;
+802:     }
+847:                 'html' => (string) ($campaign['html'] ?? ''),
+848:                 'image_url' => (string) ($campaign['image_url'] ?? ''),
+849:             ), 1);
+850:         }
+851:         // V6.72.69: Ein bereits nach der globalen Pflicht-Hierarchie gewaehlter
+852:         // Banner darf beim Rendern nicht erneut an einer historischen Placement-
+853:         // Liste scheitern. Sicherheits-, Aktiv-, Health- und Slot-Geometrie-Gates
+854:         // bleiben identisch hart.
+855:         if (!$this->article_plan_campaign_publicly_usable($campaign, 'post_inline_banner', 'banner')
+856:             && !$this->article_plan_campaign_publicly_usable_mandatory_banner($campaign)) {
+857:             $campaign = $this->article_plan_find_fallback_campaign($post_id, 'post_inline_banner', 'banner', array_values(array_unique(array_merge(array($campaign_post_id),$excluded_campaign_post_ids))));
+858:             if (!$campaign) {
+859:                 $fallback = $this->article_plan_find_mandatory_banner($post_id, array_values(array_unique(array_merge(array($campaign_post_id),$excluded_campaign_post_ids))));
+860:                 $campaign = is_array($fallback) ? ($fallback['campaign'] ?? null) : null;
+861:             }
+862:             if (!$campaign) { return ''; }
+863:         }
+864:         list($group, $banner) = $this->campaign_to_group_banner($campaign);
+865:         if (!$group || !$banner) {
+866:             return '';
+867:         }
+868:         $resolved_campaign_post_id = absint($campaign['post_id'] ?? 0);
+869:         if ($resolved_campaign_post_id <= 0 || in_array($resolved_campaign_post_id,$excluded_campaign_post_ids,true)) { return ''; }
+870:         $banner['url'] = $this->build_click_tracking_url($resolved_campaign_post_id, $post_id, 'post_inline_banner');
+871:         $html = $this->render_banner($banner, $post_id, $this->get_content_context($post_id), $group, 'post_inline_banner');
+872:         if (trim((string) $html) === '') {
+873:             return '';
+874:         }
+875:         return '<div class="ppar-affiliate-slot ppar-slot-post_inline_banner ppar-article-inline-banner ppar-article-inline-banner-' . max(1,min(2,(int)$instance)) . '" data-ppar-slot="post_inline_banner">'
+876:             . '<div class="ppar-affiliate-content">' . $html . '</div>'
+877:             . $this->get_disclosure_html($post_id)
+878:             . '</div>';
+879:     }
+880: 
+881:     /**
+882:      * Render one compact product card for article-bottom recommendations.
+883:      * This deliberately does NOT reuse the generic banner renderer: article
+884:      * product cards have their own markup contract so global banner CSS can
+885:      * never turn them back into oversized ad blocks or underlined link text.
+886:      */
+887:     private function article_plan_render_product_card_markup($banner, $post_id, $context, $group, $slot_type = 'post_bottom_products') {
+888:         if (!is_array($banner) || !is_array($context) || !is_array($group)) {
+889:             return '';
+890:         }
+891:         $mode = isset($banner['mode']) ? sanitize_key((string) $banner['mode']) : 'image_link';
+892:         if ($mode === 'html') {
+1045:             while (count($cards) < min(3, max(0, (int) $preview_count))) {
+1046:                 $cards[] = '<div class="ppar-article-product-card ppar-article-product-test-surface" aria-hidden="true"></div>';
+1047:             }
+1048:         }
+1049:         if (empty($cards)) {
+1050:             return '';
+1051:         }
+1052:         $count = count($cards);
+1053:         $out = '<section class="ppar-article-product-block" data-ppar-product-count="' . $count . '">';
+1054:         if (!$admin_test) {
+1055:             $out .= $this->get_disclosure_html($post_id);
+1056:         }
+1057:         $out .= '<div class="ppar-article-section-label">Produktvorschläge</div>';
+1058:         $out .= '<div class="ppar-article-product-grid ppar-article-product-count-' . $count . '">' . implode('', $cards) . '</div></section>';
+1059:         return $out;
+1060:     }
+1061: 
+1062:     private function article_plan_apply_to_content($content, $post_id, $suppress_inline_banner = false) {
+1063:         $preview = $this->article_preview_for_post($post_id);
+1064:         if ($preview) {
+1065:             $anchor = $this->article_plan_find_anchor((string) $content);
+1066:             $banner_id = $suppress_inline_banner ? 0 : absint($preview['banner_campaign_ids'][0] ?? 0);
+1067:             if ($banner_id > 0 && !empty($anchor)) {
+1068:                 $offset = $this->article_plan_find_render_offset($content, $anchor);
+1069:                 $banner_html = $this->article_plan_render_banner_campaign($post_id, $banner_id, true);
+1070:                 if ($offset > 0 && $banner_html !== '') {

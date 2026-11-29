@@ -1,0 +1,129 @@
+1807:         $hay = strtolower($html . ' ' . wp_strip_all_tags($html));
+1808:         foreach (['data-ppar-placeholder','ppar-placeholder-slot','pftk-affiliate-slot-debug','pftk-affiliate-placeholder','affiliate-werbefläche','affiliate-werbeflaeche','noch nicht belegt','platzhalter'] as $marker) {
+1809:             if (strpos($hay, $marker) !== false) { return false; }
+1810:         }
+1811:         return stripos($html, '<a') !== false || stripos($html, '<img') !== false || stripos($html, '<iframe') !== false;
+1812:     }
+1813: 
+1814:     private static function affiliate_slot($slot) {
+1815:         if (!function_exists('shortcode_exists') || !shortcode_exists('pp_affiliate_slot')) { return ''; }
+1816:         $html = (string)do_shortcode('[pp_affiliate_slot type="' . esc_attr($slot) . '" intent="portal_context"]');
+1817:         return self::is_real_affiliate($html) ? $html : '';
+1818:     }
+1819: 
+1820:     private static function logged_in_preview() {
+1821:         return function_exists('is_user_logged_in') && is_user_logged_in();
+1822:     }
+1823: 
+1824:     private static function affiliate_preview_placeholder($kind, $slot) {
+1825:         if (!self::logged_in_preview()) { return ''; }
+1826:         $kind = $kind === 'banner' ? 'Affiliate-Banner' : 'Affiliate-Produkt';
+1827:         return '<div class="hd-affiliate-preview" data-hd-empty-slot="' . esc_attr((string)$slot) . '"><small>Nur eingeloggt sichtbar</small><strong>' . esc_html($kind) . '</strong><span>Platz aktuell nicht belegt</span></div>';
+1828:     }
+1829: 
+1830:     private static function render_products() {
+3762:             $cards.='<article class="hd-post-card">'.($img!==''?'<a class="hd-post-image" href="'.esc_url(get_permalink($post)).'"><img src="'.esc_url($img).'" alt="'.esc_attr(get_the_title($post)).'" loading="lazy"></a>':'').'<div><h3><a href="'.esc_url(get_permalink($post)).'">'.esc_html(get_the_title($post)).'</a></h3><p>'.esc_html(wp_trim_words($excerpt,18,'…')).'</p><a class="hd-post-more" href="'.esc_url(get_permalink($post)).'">Weiterlesen →</a></div></article>';
+3763:         }
+3764:         if ($cards==='') { return ''; }
+3765:         return '<section class="hd-portal-section hd-post-previews hd-leaf-posts-v150750"><header><h2>Passende Beiträge</h2></header><div class="hd-post-grid">'.$cards.'</div></section>';
+3766:     }
+3767: 
+3768:     private static function render_leaf_category_products_v150750($parts) {
+3769:         $providers = [
+3770:             'category_product_1' => 'Amazon',
+3771:             'category_product_2' => 'eBay',
+3772:             'category_product_3' => 'Idealo',
+3773:         ];
+3774:         $by_slot=[];
+3775:         foreach ((array)($parts['products'] ?? []) as $product) {
+3776:             $slot=(string)($product['slot'] ?? '');
+3777:             if ($slot!=='') { $by_slot[$slot]=$product; }
+3778:         }
+3779:         $columns='';
+3780:         foreach ($providers as $slot=>$provider) {
+3781:             if (!isset($by_slot[$slot])) { continue; }
+3782:             $html=self::inline_partner_product($by_slot[$slot]);
+3783:             if ($html==='') { continue; }
+3784:             $columns.='<div class="hd-provider-column-v150746" data-provider="'.esc_attr(strtolower($provider)).'"><h3>'.esc_html($provider).'</h3>'.$html.'</div>';
+3811:         foreach ($items as $item) {
+3812:             $cards.='<article class="hd-post-card hd-demo-post-v150746"><div><span class="hd-demo-post-kicker-v150746">Testartikel</span><h3>'.esc_html($item[0]).'</h3><p>'.esc_html($item[1]).'</p><span class="hd-post-more hd-demo-post-more-v150746">Vorschau →</span></div></article>';
+3813:         }
+3814:         return '<section class="hd-portal-section hd-post-previews hd-catlevel-posts hd-ketten-faq-posts-v150746"><header><h2>Passende Beiträge</h2></header><div class="hd-post-grid">'.$cards.'</div></section>';
+3815:     }
+3816: 
+3817:     private static function render_kettenhemd_faq_products_v150746($parts) {
+3818:         $providers = [
+3819:             'category_product_1' => 'Amazon',
+3820:             'category_product_2' => 'eBay',
+3821:             'category_product_3' => 'Idealo',
+3822:         ];
+3823:         $by_slot=[];
+3824:         foreach ((array)($parts['products'] ?? []) as $product) {
+3825:             $slot=(string)($product['slot'] ?? '');
+3826:             if ($slot!=='') { $by_slot[$slot]=$product; }
+3827:         }
+3828:         $columns='';
+3829:         foreach ($providers as $slot=>$provider) {
+3830:             if (!isset($by_slot[$slot])) { continue; }
+3831:             $html=self::inline_partner_product($by_slot[$slot]);
+3832:             if ($html==='') { continue; }
+3833:             $columns.='<div class="hd-provider-column-v150746" data-provider="'.esc_attr(strtolower($provider)).'"><h3>'.esc_html($provider).'</h3>'.$html.'</div>';
+5095:             $type=$obj->post_type==='post'?'post':'page';
+5096:             if($obj->post_type==='page'){
+5097:                 $full=self::category_intro_for_page($obj,'page',''); if($full===''){$full=self::fallback_intro(get_the_title($obj),'page');}
+5098:                 echo '<div class="hd-universal-top-v150616">'.self::render_breadcrumb().self::render_page_intro_block(get_the_title($obj),self::intro_lead($full,36),$type,'').self::render_category_intro_editorial($full).'</div>';
+5099:             } else {
+5100:                 // 1.50.789: one editorial title above a true image hero.
+5101:                 // Claim and photo are independently provided; no fixed text baked into images.
+5102:                 echo '<div class="hd-universal-top-v150616">'.self::render_breadcrumb()
+5103:                     . (function_exists('hd003_article_hero_markup_v150789') ? hd003_article_hero_markup_v150789($obj) : '')
+5104:                     . '</div>';
+5105:             }
+5106:         }
+5107:     }
+5108: 
+5109:     private static function market_top_categories_v150743() {
+5110:         if (!function_exists('taxonomy_exists') || !taxonomy_exists('hp_listing_category')) { return []; }
+5111:         $defs = [
+5112:             'Kurse & Workshops' => 'hero-masters-v150684/heimwerken.webp',
+5113:             'Trainer & Coaches' => 'hero-masters-v150684/klettern-seil.webp',
+5114:             'Vereine & Gruppen' => 'hero-masters-v150684/team-wettkampf.webp',
+5115:             'Werkstätten & Studios' => 'hero-masters-v150684/werkzeuge-geraete.webp',
+5116:             'Fachgeschäfte' => 'hero-masters-v150684/alltagsobjekte.webp',
+5117:             'Verleih' => 'hero-masters-v150684/outdoor.webp',
+5559:         if ($depth === 0) { return 'hub1'; }
+5560:         if ($depth === 1) { return 'hub2'; }
+5561:         if ($depth === 2) { return 'category'; }
+5562:         return 'leaf';
+5563:     }
+5564: 
+5565:     public static function owns_leaf_slots($owns, $term_id) { return true; }
+5566: 
+5567:     public static function affiliate_slot_matrix($candidate, $portal, $adapter_version) {
+5568:         $product = ['creative_type'=>'product','ratio_min'=>0.55,'ratio_max'=>2.00,'min_width'=>180,'min_height'=>180,'crop'=>'contain','target_types'=>['page','category']];
+5569:         $wide = ['creative_type'=>'banner','ratio_min'=>5.00,'ratio_max'=>12.00,'min_width'=>600,'min_height'=>60,'crop'=>'contain','target_types'=>['page','category'],'upscale_max'=>1.10,'min_fill'=>0.60];
+5570:         $hobby = [
+5571:             'start_after_topics' => $wide + ['target_contexts'=>['start']],
+5572:             'hub_after_cards' => $wide + ['target_contexts'=>['hub1','hub2']],
+5573:             'product_after_category_tiles' => $wide + ['target_contexts'=>['hub2','category','leaf','leaf_category']],
+5574:             'post_inline_banner' => $wide + ['target_types'=>['post'],'target_contexts'=>['classic_post']],
+5575:             'journal_banner' => $wide + ['target_contexts'=>['journal']],
+5576:             'anzeigenmarkt_top_banner' => $wide + ['target_contexts'=>['anzeigenmarkt']],
+5577:             'hub_product_1' => $product + ['target_contexts'=>['start','hub1']],
+5578:             'hub_product_2' => $product + ['target_contexts'=>['start','hub1']],
+5579:             'hub_product_3' => $product + ['target_contexts'=>['start','hub1']],
+5580:             'category_product_1' => $product + ['target_contexts'=>['hub2','category','leaf','leaf_category']],
+5581:             'category_product_2' => $product + ['target_contexts'=>['hub2','category','leaf','leaf_category']],
+5582:             'category_product_3' => $product + ['target_contexts'=>['hub2','category','leaf','leaf_category']],
+5583:             'journal_product_1' => $product + ['target_contexts'=>['journal']],
+5584:             'journal_product_2' => $product + ['target_contexts'=>['journal']],
+5585:             'journal_product_3' => $product + ['target_contexts'=>['journal']],
+5586:         ];
+5587:         return array_merge(is_array($candidate) ? $candidate : [], $hobby);
+5588:     }
+5589: 
+5590:     private static function demo_featured_attachment_v150636($post_id, $asset_rel, $label) {
+5591:         if (!function_exists('wp_upload_bits')) { return 0; }
+5592:         $src = plugin_dir_path(dirname(__FILE__)) . 'assets/hobby-depot-v150617/' . ltrim((string)$asset_rel, '/');
+5593:         if (!is_file($src) || !is_readable($src)) { return 0; }
+5594:         $bytes = file_get_contents($src); if ($bytes === false) { return 0; }

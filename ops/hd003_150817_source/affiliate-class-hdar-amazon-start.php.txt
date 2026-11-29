@@ -1,0 +1,26 @@
+142:             (string)($item['image_source'] ?? '') !== 'own_or_licensed') { return ''; }
+143:         $id = absint($item['image_id'] ?? 0);
+144:         if (!$id || !function_exists('wp_attachment_is_image') ||
+145:             !wp_attachment_is_image($id)) { return ''; }
+146:         $src = wp_get_attachment_image_url($id, 'medium_large');
+147:         return is_string($src) && $src !== '' ? $src : '';
+148:     }
+149: 
+150:     private static function product_card($match, $position, $slot = 'category_product_1') {
+151:         $items = array_values((array)($match['data']['items'] ?? array()));
+152:         $item = $items[$position-1] ?? null;
+153:         if (!is_array($item) ||
+154:             !preg_match('/^[A-Z0-9]{10}$/D',(string)($item['asin'] ?? ''))) { return ''; }
+155:         $img = self::verified_image($item);
+156:         $tag = self::tracking_id();
+157:         if ($tag === '' || $img === '') { return ''; }
+158:         $asin = $item['asin'];
+159:         $url = 'https://www.amazon.de/dp/'.rawurlencode($asin).'?tag='.rawurlencode($tag);
+160:         $title = trim((string)($item['title'] ?? ''));
+161:         if ($title === '') { return ''; }
+162:         return '<article class="ppar-affiliate-slot hdar-amazon-product hdar-amazon-photo-product" data-ppar-slot="'.esc_attr($slot).'">'
+163:             .'<a class="hdar-amazon-photo-link" href="'.esc_url($url).'" rel="sponsored nofollow noopener" target="_blank">'
+164:             .'<img src="'.esc_url($img).'" alt="'.esc_attr($title).'" loading="lazy" decoding="async">'
+165:             .'</a><h3>'.esc_html($title).'</h3>'
+166:             .'<a class="hdar-amazon-button" href="'.esc_url($url).'" rel="sponsored nofollow noopener" target="_blank">'
+167:             .'Bei Amazon ansehen</a></article>';

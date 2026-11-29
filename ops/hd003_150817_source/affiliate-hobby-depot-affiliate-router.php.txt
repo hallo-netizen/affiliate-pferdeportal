@@ -1,0 +1,636 @@
+1102:         }
+1103:         if (!$failed) {
+1104:             update_option($done_key, 'done', false);
+1105:             update_option('ppar_v672179_page_banner_target_identity_replan_result', array('repaired'=>$repaired,'checked'=>$checked,'completed_at'=>time()), false);
+1106:         }
+1107:     }
+1108: 
+1109:     public function register_shortcodes() {
+1110:         add_shortcode('pp_affiliate_slot', array($this, 'shortcode_affiliate_slot'));
+1111:         add_shortcode('affiliate_portal_slot', array($this, 'shortcode_affiliate_slot'));
+1112:         add_shortcode('pp_portal_overview', array($this, 'shortcode_portal_overview'));
+1113:         add_shortcode('affiliate_portal_overview', array($this, 'shortcode_portal_overview'));
+1114:         add_shortcode('affiliate_rechner', array($this, 'shortcode_tariff_tool'));
+1115:         add_shortcode('affiliate_textlink', array($this, 'shortcode_text_link'));
+1116:     }
+1117: 
+1118:     public function filter_the_content($content) {
+1119:         // Search/autocomplete AJAX requests are lookup traffic, not affiliate
+1120:         // rendering requests. V6.19 could make Relevanssi/live-search process
+1121:         // hundreds of campaign objects while building result snippets.
+1122:         if ((function_exists('wp_doing_ajax') && wp_doing_ajax()) || (defined('DOING_AJAX') && DOING_AJAX)) {
+1123:             return $content;
+1124:         }
+1125:         $content = $this->auto_inject_template_affiliate_slots($content);
+1126:         if ($this->article_hybrid_enabled()) {
+1127:             $content = $this->auto_inject_article_hybrid($content);
+1137:         if (!HDAR_Amazon_Start::launch_active() || !$this->is_enabled() ||
+1138:             !function_exists('is_singular') || !is_singular('post') ||
+1139:             !in_the_loop() || !is_main_query() || is_admin() || is_feed() || is_preview()) {
+1140:             return $content;
+1141:         }
+1142:         $post_id = absint(get_the_ID());
+1143:         if (!$post_id || post_password_required($post_id)) { return $content; }
+1144:         $raw = (string)get_post_field('post_content',$post_id);
+1145:         if (has_shortcode($raw,'pp_affiliate_slot') ||
+1146:             has_shortcode($raw,'affiliate_portal_slot') ||
+1147:             has_shortcode($raw,'affiliate_rechner')) { return $content; }
+1148:         if (strpos((string)$content,'ppar-affiliate-slot') !== false ||
+1149:             strpos((string)$content,'hdar-amazon-product') !== false) {
+1150:             return $content;
+1151:         }
+1152:         $banner = $this->render_affiliate_slot($post_id,'post_inline_banner','portal_context','');
+1153:         if (strpos((string)$banner,'ppar-affiliate-slot') === false) { return $content; }
+1154:         $paragraphs = substr_count(strtolower((string)$content),'</p>');
+1155:         if ($paragraphs < 1) { return $content."\n".$banner; }
+1156:         return $this->insert_after_paragraph((string)$content,$banner,min(2,$paragraphs));
+1157:     }
+1158: 
+1159:     /**
+1160:      * Liefert dem Designplugin genau eine strukturierte sechste Hub-Kachel.
+1161:      * Die Auswahl bleibt vollständig im zentralen Router: Gruppe -> Kontextmatching ->
+1162:      * Slot hub_grid_card -> Bannerpriorität. Das Designplugin pflegt keine Bannerinhalte.
+1163:      */
+1164:     public function provide_hub_grid_affiliate_data($data, $type, $design_context) {
+1165:         // The original, central Hobby banner selector remains responsible here.
+1166:         // Start-mode eligibility is checked BEFORE choosing a candidate below.
+1167: 
+1168:         $data = is_array($data) ? $data : array();
+1169:         $requested_contract = is_array($design_context) ? (string) ($design_context['contract'] ?? '') : '';
+1520:      * Affiliate-Router fuer Beitraege
+1521:      * ------------------------------------------------------------------ */
+1522: 
+1523:     public function shortcode_affiliate_slot($atts) {
+1524:         $atts = shortcode_atts(array(
+1525:             'type' => 'mid_content',
+1526:             'intent' => 'primary_product',
+1527:             'group' => '',
+1528:         ), $atts, 'pp_affiliate_slot');
+1529: 
+1530:         $slot_type = sanitize_key($atts['type']);
+1531:         $intent = sanitize_key($atts['intent']);
+1532:         $group = sanitize_key($atts['group']);
+1533:         // HD003 leaf category uses a real WP_Term, not a WordPress page.
+1534:         // Keep the taxonomy context even when there is no global post in the loop.
+1535:         if (function_exists('is_category') && is_category()) {
+1536:             $term = function_exists('get_queried_object') ? get_queried_object() : null;
+1537:             if ($term instanceof WP_Term && (string) $term->taxonomy === 'category' && !is_wp_error($term)) {
+1538:                 return $this->render_affiliate_slot_for_context(
+1539:                     'term_' . absint($term->term_id),
+1540:                     $this->get_category_archive_context($term),
+1541:                     $slot_type, $intent, $group
+1542:                 );
+1543:             }
+1544:         }
+1545:         $post_id = get_the_ID();
+1907:         if (!is_singular('post') || !in_the_loop() || !is_main_query()) {
+1908:             return $content;
+1909:         }
+1910:         $post_id = get_the_ID();
+1911:         if (!$post_id || post_password_required($post_id)) {
+1912:             return $content;
+1913:         }
+1914:         $raw_post_content = (string) get_post_field('post_content', $post_id);
+1915:         if (has_shortcode($raw_post_content, 'pp_affiliate_slot') || has_shortcode($raw_post_content, 'affiliate_portal_slot')) {
+1916:             return $content;
+1917:         }
+1918:         // KISS 6.72.204: Ein ausdrücklich im Beitrag gesetzter Tarifrechner
+1919:         // ersetzt nur den automatischen Banner mitten im Artikel. Der untere
+1920:         // Banner sowie Produktboxen bleiben unverändert. Kein zusätzlicher DB-/HTTP-Zugriff:
+1921:         // der rohe Beitragsinhalt ist an dieser Stelle bereits geladen.
+1922:         $suppress_inline_banner = has_shortcode($raw_post_content, 'affiliate_rechner');
+1923:         return $this->article_plan_apply_to_content((string) $content, (int) $post_id, $suppress_inline_banner);
+1924:     }
+1925: 
+1926:     public function auto_inject_affiliate_slots($content) {
+1927:         if (!$this->is_enabled()) {
+1928:             return $content;
+1929:         }
+1930:         if (is_admin() || is_feed() || is_preview()) {
+1931:             return $content;
+1932:         }
+1943:         if (empty($auto_slots)) {
+1944:             return $content;
+1945:         }
+1946: 
+1947:         // Bewusste Affiliate-Slots bleiben autoritativ. Ein Tarifrechner
+1948:         // unterdrueckt dagegen nur automatische Banner IM Artikel; der untere
+1949:         // Banner bleibt unveraendert erlaubt.
+1950:         $raw_post_content = (string) get_post_field('post_content', $post_id);
+1951:         if (has_shortcode($raw_post_content, 'pp_affiliate_slot') || has_shortcode($raw_post_content, 'affiliate_portal_slot')) {
+1952:             return $content;
+1953:         }
+1954:         $suppress_inline_banner = has_shortcode($raw_post_content, 'affiliate_rechner');
+1955: 
+1956:         $result = $content;
+1957: 
+1958:         if (!$suppress_inline_banner && $this->auto_slot_enabled($auto_slots, array('post_after_intro', 'top_info'))) {
+1959:             $slot_type = in_array('post_after_intro', $auto_slots, true) ? 'post_after_intro' : 'top_info';
+1960:             $slot = $this->render_affiliate_slot($post_id, $slot_type, 'soft_hint', '');
+1961:             if ($slot !== '') {
+1962:                 $result = $this->insert_after_paragraph($result, $slot, 1);
+1963:             }
+1964:         }
+1965: 
+1966:         if (!$suppress_inline_banner && $this->auto_slot_enabled($auto_slots, array('post_mid_content', 'mid_content'))) {
+1967:             $slot_type = in_array('post_mid_content', $auto_slots, true) ? 'post_mid_content' : 'mid_content';
+1968:             $slot = $this->render_affiliate_slot($post_id, $slot_type, 'primary_product', '');
+1979:             if ($slot !== '') {
+1980:                 $result .= "\n" . $slot;
+1981:             }
+1982:         }
+1983: 
+1984:         return $result;
+1985:     }
+1986: 
+1987:     public function inject_glossary_single_banner($content) {
+1988:         if (!$this->is_enabled() || is_admin() || is_feed() || is_preview()) { return $content; }
+1989:         if (!function_exists('is_singular') || !is_singular('uge_term') || !in_the_loop() || !is_main_query()) { return $content; }
+1990:         if (strpos((string) $content, 'ppar-glossary-banner-v67244') !== false) { return $content; }
+1991:         $post_id = absint(get_the_ID());
+1992:         if ($post_id <= 0 || get_post_type($post_id) !== 'uge_term' || post_password_required($post_id)) { return $content; }
+1993: 
+1994:         // Ein fachlicher Werbeplatz, zwei technische Zielslots. Desktop und Mobil
+1995:         // teilen Kontext/Ranking, aber niemals dieselbe Formatregel.
+1996:         $desktop_slot = $this->render_affiliate_slot($post_id, 'glossary_single_desktop_banner', 'portal_context', '');
+1997:         $mobile_slot = $this->render_affiliate_slot($post_id, 'glossary_single_mobile_banner', 'portal_context', '');
+1998:         if (trim((string) $desktop_slot) === '' && trim((string) $mobile_slot) === '') { return $content; }
+1999: 
+2000:         $desktop_banner = trim((string) $desktop_slot) !== ''
+2001:             ? '<div class="ppar-glossary-banner-v67244 ppar-glossary-banner-desktop-v67244" data-ppar-glossary-banner="desktop">' . $desktop_slot . '</div>'
+2002:             : '';
+2003:         $mobile_banner = trim((string) $mobile_slot) !== ''
+2004:             ? '<div class="ppar-glossary-banner-v67244 ppar-glossary-banner-mobile-v67244" data-ppar-glossary-banner="mobile">' . $mobile_slot . '</div>'
+2041:     }
+2042: 
+2043:     /**
+2044:      * V6.72.100 RESTORE – echte Design-Zielpunkte statt Loop-Position.
+2045:      * Der Banner wird erst im Footer an die bereits gerenderte, stabile
+2046:      * Designstruktur montiert. Damit bleiben Glossar-/Journal-Layouts
+2047:      * unveraendert und der Banner sitzt wieder am frueheren PASS-Punkt.
+2048:      */
+2049:     public function inject_overview_banner_footer() {
+2050:         if (!$this->is_enabled() || is_admin() || is_feed() || is_preview()) { return; }
+2051:         $term=function_exists('get_queried_object') ? get_queried_object() : null;
+2052:         if (!$term instanceof WP_Term || is_wp_error($term)) { return; }
+2053:         $slot=''; $selector=''; $context=array(); $mode='before';
+2054:         if (function_exists('is_tax') && is_tax('uge_group')) {
+2055:             $slot='glossary_overview_banner';
+2056:             $selector='.pftk-glossar-group-content-v150481';
+2057:             $context=$this->affiliate_overview_term_context($term,'uge_group','uge_group_archive');
+2058:         } elseif (function_exists('is_category') && is_category()) {
+2059:             if (sanitize_key((string)$term->slug) === 'glossar') {
+2060:                 $slot='glossary_overview_banner';
+2061:                 $selector='#pftk-glossar-liste';
+2062:                 $context=$this->get_category_archive_context($term);
+2063:             }
+2064:         }
+2065:         if ($slot === '' || $selector === '' || !$context) { return; }
+2066:         $html=$this->render_affiliate_slot_for_context('term_'.absint($term->term_id),$context,$slot,'portal_context','');
+2465:                 $id = $ids[$index-1] ?? 0;
+2466:                 $selection = $this->fixed_campaign_selection($id, $slot_type, 'Produktposition ' . $index . ' fest zugeordnet, ' . $suffix . '.');
+2467:                 if (!$selection && $this->fixed_campaign_provider_is_paused($id)) { return array('handled'=>false,'fallback_reason'=>'Fest zugeordneter Provider ist pausiert; Automatik übernimmt diese Position vorübergehend.'); }
+2468:                 return array('handled'=>true,'selection'=>$selection);
+2469:             }
+2470:         }
+2471:         return array('handled'=>false);
+2472:     }
+2473:     private function render_affiliate_slot_for_context($content_id, $context, $slot_type, $intent, $forced_group_id = '') {
+2474:         // Only Amazon and idealo may be shown in the explicitly enabled launch mode.
+2475:         $launch = $this->is_enabled() && HDAR_Amazon_Start::launch_active();
+2476:         if ($launch) {
+2477:             $own = HDAR_Amazon_Start::render_slot($context, $slot_type, $content_id);
+2478:             if ($own !== '') { return $own; }
+2479:             // Reuse the EXISTING category/parent-path and slot automation for banners
+2480:             // as well as products. Only idealo provider candidates remain public.
+2481:         }
+2482:         if ($this->is_enabled()) {
+2483:             $assigned = $this->assignment_selection_for_slot($context, $slot_type);
+2484:             if (!empty($assigned['handled']) && !empty($assigned['disabled'])) {
+2485:                 return $this->debug_comment('affiliate_assignment_disabled', $content_id, $slot_type, '', '');
+2486:             }
+2487:             $selection = !empty($assigned['handled']) ? ($assigned['selection'] ?? null) : $this->select_campaign_for_slot($context, $slot_type, $forced_group_id);
+2488:             if ($launch && $selection && !$this->hdar_launch_public_campaign_allowed($selection['campaign'] ?? null)) {
+2489:                 // Inactive partners remain hidden. HD003 rental creatives must not enter affiliate slots.
+2490:                 return '';
+2660:         return array();
+2661:     }
+2662: 
+2663:     private function hdar_ci_amazon_banner($context, $slot_type, $content_id, $register_row = null) {
+2664:         if (!HDAR_Amazon_Start::launch_active() || !$this->is_enabled()) { return ''; }
+2665:         $slot = sanitize_key((string)$slot_type);
+2666:         $square = in_array($slot, array('glossary_single_banner','glossary_single_desktop_banner','glossary_single_mobile_banner'), true);
+2667:         $wide = $this->overview_wide_banner_slot($slot) ||
+2668:             in_array($slot, array('post_inline_banner','hub_mid_banner','template_mid_banner'), true);
+2669:         if (!$square && !$wide) { return ''; }
+2670:         if (!is_array($context)) { return ''; }
+2671:         $topic = trim(sanitize_text_field((string)($context['primary_name'] ?? '')));
+2672:         if (is_array($register_row)) { $topic = trim(sanitize_text_field((string)($register_row['canonical_name'] ?? ''))); }
+2673:         // Real page titles such as Malen & Zeichnen may arrive HTML entity-encoded.
+2674:         $topic = html_entity_decode($topic, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+2675:         if ($slot === 'start_after_topics' &&
+2676:             ($topic === '' || in_array(strtolower($topic),array('hobby depot','hobbys'),true))) {
+2677:             $topic = 'Hobby-Ausrüstung';
+2678:         }
+2679:         if ($topic === '' || in_array(strtolower($topic), array('hobbyregister','glossar','hobby depot','hobbys'), true)) { return ''; }
+2680:         $amazon = $this->amazon_settings();
+2681:         $tag = trim((string)($amazon['tracking_id'] ?? ''));
+2682:         if (empty($amazon['enabled']) || !preg_match('/^[A-Za-z0-9-]+-21$/D',$tag)) { return ''; }
+2683:         $slug = sanitize_title($topic);
+2684:         $category_banner = $wide && $this->overview_wide_banner_slot($slot)
+2685:             && (string)($context['post_type'] ?? '') !== 'hobbyregister_profile';
+2826:         );
+2827:         // Keep the existing Pferdeatelier-native partner selection and relevance gates.
+2828:         $context_id='hobbyregister_'.$slug;
+2829:         $side=$this->render_affiliate_slot_for_context($context_id,$context,'glossary_single_desktop_banner','portal_context','');
+2830:         if (trim($side)==='' || preg_match('/^\s*<!--[\s\S]*-->\s*$/D',$side)===1) {
+2831:             $side=$this->hdar_ci_amazon_banner($context,'glossary_single_desktop_banner',$context_id,$row);
+2832:         }
+2833:         // One optional horizontal slot at the highest equipment/search intent in long profiles.
+2834:         $inline=$this->render_affiliate_slot_for_context($context_id,$context,'post_inline_banner','portal_context','');
+2835:         if (trim($inline)==='' || preg_match('/^\s*<!--[\s\S]*-->\s*$/D',$inline)===1) {
+2836:             $inline=$this->hdar_ci_amazon_banner($context,'post_inline_banner',$context_id,$row);
+2837:         }
+2838:         if (trim($side)==='' && trim($inline)==='') { return; }
+2839: 
+2840:         $side_id='hdar-ci-register-side-'.$slug;
+2841:         $inline_id='hdar-ci-register-inline-'.$slug;
+2842:         if (trim($side)!=='') {
+2843:             echo '<div id="'.esc_attr($side_id).'" class="hdar-ci-register-side" hidden>'.$side.'</div>';
+2844:         }
+2845:         if (trim($inline)!=='') {
+2846:             echo '<div id="'.esc_attr($inline_id).'" class="hdar-ci-register-inline" hidden>'.$inline.'</div>';
+2847:         }
+2848:         $js_side=wp_json_encode($side_id);
+2849:         $js_inline=wp_json_encode($inline_id);
+2850:         echo '<script>(function(){var sid='.$js_side.',iid='.$js_inline.';function mount(){'
+2851:             .'var root=document.querySelector("[data-hd-register-profile] .hdr-profile-grid");if(!root)return;'
+2852:             .'var aside=root.querySelector("aside"),article=root.querySelector("main .hdr-article");'
+2853:             .'var hero=root.closest("[data-hd-register-profile]").querySelector(".hdr-hero.is-profile figure img");'
+2983:         // Er bleibt vollstaendig im Kampagnen-/Quelldatensatz erhalten, wird aber
+2984:         // nicht mehr als spaeter verworfener DOM-Text ausgeliefert.
+2985:         if ($network === 'ebay'
+2986:             && $creative_type === 'product'
+2987:             && preg_match('/^(?:category|hub)_product_[123]$/', $normalized_slot_type)) {
+2988:             $description = '';
+2989:         }
+2990:         $is_glossary_single_slot = in_array($normalized_slot_type, array('glossary_single_banner','glossary_single_desktop_banner','glossary_single_mobile_banner'), true);
+2991:         $is_classic_post_slot = sanitize_key((string)$slot_type) === 'post_inline_banner';
+2992:         $uses_editorial_single_chrome = $is_glossary_single_slot || $is_classic_post_slot;
+2993:         if ($uses_editorial_single_chrome) {
+2994:             // Redaktionelle Einzeltypen verwenden denselben reduzierten Werbeblock:
+2995:             // nur Creative + portaltypischer CTA; kein Bannername, Partner-/Gueltigkeits-
+2996:             // oder sonstiger Creative-Text. Der Pflicht-Werbehinweis sitzt ausserhalb.
+2997:             $title = '';
+2998:             $description = '';
+2999:             $button = 'Mehr erfahren';
+3000:         }
+3001:         $category_product_slot = (bool) preg_match('/^category_product_[123]$/', sanitize_key((string)$slot_type));
+3002:         $category_product_wrap_attr = $category_product_slot
+3003:             ? ' data-ppar-category-product-image-frame="150" style="box-sizing:border-box!important;display:flex!important;flex:0 0 150px!important;align-items:center!important;justify-content:center!important;width:150px!important;height:150px!important;min-width:150px!important;min-height:150px!important;max-width:150px!important;max-height:150px!important;margin:0 auto!important;padding:0!important;overflow:hidden!important;background:#fff!important;line-height:0!important"'
+3004:             : '';
+3005:         $category_product_image_attr = $category_product_slot
+3006:             ? ' data-ppar-category-product-image-fit="contain" style="box-sizing:border-box!important;display:block!important;width:150px!important;height:150px!important;min-width:150px!important;min-height:150px!important;max-width:150px!important;max-height:150px!important;margin:0!important;padding:0!important;border-radius:0!important;object-fit:contain!important;object-position:center center!important"'
+3007:             : '';
+3008: 
+4356:         static $cache = array();
+4357:         $raw = (string) $slot_type;
+4358:         if (array_key_exists($raw, $cache)) { return $cache[$raw]; }
+4359:         $slot_type = sanitize_key($raw);
+4360:         if ($slot_type === 'category_product' || preg_match('/^(?:hub_product|category_product|journal_product)_[123]$/', $slot_type) || $slot_type === 'post_bottom_products') { return $cache[$raw] = 'product'; }
+4361:         if (in_array($slot_type, array(
+4362:             'start_after_topics',
+4363:             'top_info','mid_content','bottom_recommendation',
+4364:             'post_after_intro','post_mid_content','post_bottom_recommendation','post_inline_banner',
+4365:             'hub_top_cta','hub_after_cards','hub_grid_card','hub_mid_banner',
+4366:             'category_recommendation','product_after_category_tiles','produkt_recommendation',
+4367:             'template_top','template_after_intro','template_after_selected','template_mid','template_mid_banner','template_bottom',
+4368:             'journal_banner','anzeigenmarkt_top_banner','anzeigenmarkt_category_banner',
+4369:             'glossary_single_banner','glossary_single_desktop_banner','glossary_single_mobile_banner','glossary_overview_banner',
+4370:         ), true)) { return $cache[$raw] = 'banner'; }
+4371:         return $cache[$raw] = '';
+4372:     }
+4373: 
+4374:     private function category_product_slot_index($slot_type) {
+4375:         return preg_match('/^(?:hub_product|category_product|journal_product)_([123])$/', sanitize_key((string)$slot_type), $m) ? (int)$m[1] : 0;
+4376:     }
+4377: 
+4378: 
+4379:     /**
+4380:      * Resolve the active canonical eBay BUSINESS source row behind an output-object
+4381:      * product campaign. V6.18 remains untouched: pending rows may exist internally.
+4546:         if (!$this->aff039_incident_proven($this->aff039_incident_evidence())) { return false; }
+4547:         $post_id = absint($campaign['post_id'] ?? $campaign['_post_id'] ?? 0);
+4548:         if ($post_id <= 0) { return false; }
+4549:         $historical = $this->category_product_incident_historical_active_lookup();
+4550:         return isset($historical[$post_id]) && $historical[$post_id] === $network;
+4551:     }
+4552: 
+4553:         /**
+4554:      * V6.72.171: category_product_1..3 are one logical product bundle on the
+4555:      * same public page. Build the expensive slot-independent context ranking
+4556:      * once, while leaving placement, per-slot control/veto, provider strategy
+4557:      * and final slot position decisions untouched.
+4558:      */
+4559:     private function category_product_shared_rank_base($context) {
+4560:         if (!$this->ranked_campaigns_request_cache_allowed()) { return null; }
+4561:         $context = is_array($context) ? $context : array();
+4562:         if (!empty($context['exact_product_identifiers'])) { return null; }
+4563: 
+4564:         $cache_context = $context;
+4565:         unset($cache_context['slot_type'], $cache_context['banner_distribution_position']);
+4566:         $cache_key = hash('sha256', serialize($cache_context));
+4567:         if (array_key_exists($cache_key, $this->category_product_shared_rank_base_request_cache)) {
+4568:             return $this->category_product_shared_rank_base_request_cache[$cache_key];
+4569:         }
+4570:         $this->category_product_shared_rank_base_build_count++;
+4571: 
+4572:         $slot_type = 'category_product_1';
+4573:         $rank_context = $context;
+4574:         $rank_context['slot_type'] = $slot_type;
+4575:         $rank_context['_ppar_norm_primary_slug'] = $this->ranked_campaign_sanitize_key_request_cached((string) ($context['primary_slug'] ?? ''));
+4576:         $rank_context['_ppar_norm_post_type'] = $this->ranked_campaign_sanitize_key_request_cached((string) ($context['post_type'] ?? ''));
+4577:         $rank_context['_ppar_norm_ancestor_ids'] = isset($context['ancestor_ids']) && is_array($context['ancestor_ids']) ? array_map('intval', $context['ancestor_ids']) : array();
+4578:         $rank_context['_ppar_norm_slugs'] = isset($context['slugs']) && is_array($context['slugs']) ? array_map(array($this, 'ranked_campaign_sanitize_key_request_cached'), $context['slugs']) : array();
+4579:         $rank_context['_ppar_norm_term_ids'] = isset($context['term_ids']) && is_array($context['term_ids']) ? array_map('intval', $context['term_ids']) : array();
+4580:         $rank_context['_ppar_norm_direct_term_slugs'] = isset($context['direct_term_slugs']) && is_array($context['direct_term_slugs']) ? array_values(array_filter(array_map(array($this, 'ranked_campaign_sanitize_key_request_cached'), $context['direct_term_slugs']))) : array();
+4581:         $rank_context['_ppar_norm_semantic_primary_target_key'] = method_exists($this, 'automation_normalize_target_key') ? $this->automation_normalize_target_key((string) ($context['semantic_primary_target_key'] ?? '')) : '';
+4582:         $rank_context['_ppar_norm_semantic_ancestor_target_keys'] = method_exists($this, 'automation_normalize_target_key') ? array_values(array_filter(array_map(array($this, 'automation_normalize_target_key'), (array) ($context['semantic_ancestor_target_keys'] ?? array())))) : array();
+4583:         $rank_context['_ppar_norm_product_family_slug'] = $this->ranked_campaign_sanitize_key_request_cached((string) ($context['product_family_slug'] ?? ''));
+4584: 
+4585:         $posts = $this->ranked_campaign_posts_snapshot();
+4586:         $index = $this->ranked_campaign_candidate_index('placement');
+4587:         $positions = array();
+4588:         foreach (array('category_product_1','category_product_2','category_product_3','category_product','*') as $placement) {
+4589:             foreach ((array) ($index['product_by_placement'][$placement] ?? array()) as $position => $_true) {
+4590:                 $positions[(int) $position] = true;
+4591:             }
+4592:         }
+4593:         if (!$positions) {
+4594:             return $this->category_product_shared_rank_base_request_cache[$cache_key] = array();
+4595:         }
+4596:         ksort($positions, SORT_NUMERIC);
+4597: 
+4598:         $raw_records = $this->ranked_campaign_raw_records_snapshot();
+4599:         $candidates = array();
+4600:         foreach (array_keys($positions) as $position) {
+4601:             $position = (int) $position;
+4602:             if (!isset($posts[$position]) || !is_object($posts[$position])) { continue; }
+4603: 
+4604:             $record = isset($raw_records[$position]) && is_array($raw_records[$position]) ? $raw_records[$position] : array();
+4605:             $stored = isset($record['stored']) && is_array($record['stored']) ? $record['stored'] : array();
+5126:             }
+5127:             $candidates = $image_ready;
+5128:         }
+5129:         return $candidates;
+5130:     }
+5131:     /**
+5132:      * V6.72.104: Nummerierte Kategorie-Produkte duerfen nicht in einen schwaecheren
+5133:      * Themenkreis abrutschen, nur um Platz 3 zwangsweise zu fuellen. Die bereits
+5134:      * sortierte beste Relevanzstufe ist fuer category_product_1..3 bindend.
+5135:      * Gibt es darin nur zwei Produkte, bleibt Platz 3 leer statt fachfremd zu werden.
+5136:      * Hub-/Journal-/Artikel-Produkte bleiben unveraendert.
+5137:      */
+5138:     private function category_product_strict_relevance_tier_v672104($candidates, $slot_type) {
+5139:         $candidates = array_values((array) $candidates);
+5140:         if (!$candidates || !preg_match('/^category_product_[123]$/', sanitize_key((string) $slot_type))) {
+5141:             return $candidates;
+5142:         }
+5143:         $best_specificity = (int) ($candidates[0]['specificity'] ?? 0);
+5144:         if ($best_specificity >= 500 && $best_specificity < 1000) {
+5145:             return array_values(array_filter($candidates, static function($candidate) {
+5146:                 $specificity = is_array($candidate) ? (int) ($candidate['specificity'] ?? 0) : 0;
+5147:                 return $specificity >= 500 && $specificity < 1000;
+5148:             }));
+5149:         }
+5150:         return array_values(array_filter($candidates, static function($candidate) use ($best_specificity) {
+5151:             return is_array($candidate) && (int) ($candidate['specificity'] ?? 0) === $best_specificity;
+5455:         $raw = (string) $slot_type;
+5456:         if (array_key_exists($raw, $cache)) { return $cache[$raw]; }
+5457:         $slot_type = sanitize_key($raw);
+5458:         if (preg_match('/^category_product_[123]$/', $slot_type)) {
+5459:             return $cache[$raw] = array($slot_type, 'category_product');
+5460:         }
+5461:         $groups = array(
+5462:             array('top_info', 'post_after_intro'),
+5463:             array('mid_content', 'post_mid_content', 'post_inline_banner'),
+5464:             array('bottom_recommendation', 'post_bottom_recommendation', 'post_bottom_products'),
+5465:             array('hub_top_cta', 'template_top', 'template_after_intro'),
+5466:             array('hub_after_cards', 'template_after_selected', 'template_mid'),
+5467:             array('hub_grid_card'),
+5468:             array('hub_mid_banner', 'template_mid_banner'),
+5469:             array('category_recommendation', 'produkt_recommendation', 'template_bottom', 'product_after_category_tiles'),
+5470:             array('glossary_single_banner', 'glossary_single_desktop_banner', 'glossary_single_mobile_banner'),
+5471:         );
+5472:         foreach ($groups as $group) { if (in_array($slot_type, $group, true)) { return $cache[$raw] = $group; } }
+5473:         return $cache[$raw] = array($slot_type);
+5474:     }
+5475: 
+5476:     private function allowed_match_modes() {
+5477:         return array('auto', 'exact_slug', 'keyword', 'fallback');
+5478:     }
+5479: 
+5480:     private function match_mode_label($mode) {
+5576:             if (in_array($design_type, array('start', 'category'), true)) {
+5577:                 return $content . $this->debug_comment('design_auto_layout_protected', $post_id, $design_type, '', '');
+5578:             }
+5579:         }
+5580: 
+5581:         // Harte Schutzregel V0.7:
+5582:         // Wenn eine Seite bereits durch das Design-Plugin/Shortcodes gerendert wird,
+5583:         // darf der Affiliate-Router kein eigenes Hub-Layout injizieren. Die im Design
+5584:         // vorhandenen Slots rufen [pp_affiliate_slot] selbst auf.
+5585:         $raw_post_content = (string) get_post_field('post_content', $post_id);
+5586:         if ($this->content_has_design_template_shortcode($raw_post_content)) {
+5587:             return $content . $this->debug_comment('template_design_shortcode_protected', $post_id, '', '', '');
+5588:         }
+5589: 
+5590:         // Keine Dopplung, wenn bewusst einzelne Slots im Seiteninhalt stehen.
+5591:         if (has_shortcode($raw_post_content, 'pp_affiliate_slot') || has_shortcode($raw_post_content, 'affiliate_portal_slot')) {
+5592:             return $content;
+5593:         }
+5594: 
+5595:         $context = $this->get_current_template_context($post_id);
+5596:         if ($context === '') {
+5597:             return $content;
+5598:         }
+5599: 
+5600:         $enabled_contexts = $this->get_template_contexts();
+5601:         if (!in_array($context, $enabled_contexts, true)) {
+5602:             return $content;
+5603:         }
+5604: 
+5605:         $rules = $this->get_template_rules();
+5606:         $rule = isset($rules[$context]) && is_array($rules[$context]) ? $rules[$context] : array();
+5607:         if (empty($rule) || (isset($rule['active']) && empty($rule['active']))) {
+5608:             return $content;
+8379:             'journal_product_1' => 'Journal: Produktvorschlag 1',
+8380:             'journal_product_2' => 'Journal: Produktvorschlag 2',
+8381:             'journal_product_3' => 'Journal: Produktvorschlag 3',
+8382:             'hub_grid_card' => 'Hub-Raster: Partnerkachel',
+8383:             'hub_top_cta' => 'Hub: oberhalb der Kacheln',
+8384:             'hub_after_cards' => 'Hub: nach den Kacheln',
+8385:             'hub_mid_banner' => 'Hub: mittlerer Bannerblock',
+8386:             'category_recommendation' => 'Kategoriearchiv: Empfehlung',
+8387:             'post_inline_banner' => 'Einzelbeitrag-Hybrid: ein Banner im Inhalt',
+8388:             'post_bottom_products' => 'Einzelbeitrag-Hybrid: Produktvorschläge am Ende',
+8389:             'post_after_intro' => 'Beitrag: nach der Einleitung (Legacy)',
+8390:             'post_mid_content' => 'Beitrag: in der Mitte (Legacy)',
+8391:             'post_bottom_recommendation' => 'Beitrag: am Ende (Legacy)',
+8392:         );
+8393:     }
+8394: 
+8395:     private static function placeholder_defaults() {
+8396:         return array(
+8397:             'enabled' => false,
+8398:             'label' => '',
+8399:             'title' => '',
+8400:             'description' => '',
+8401:             'button_text' => '',
+8402:             'url' => '',
+8403:             'target' => '_self',
+8404:             'start_enabled' => true,
+9493:                     <input type="hidden" name="ppar_campaign[match_descendants]" value="1">
+9494:                     <p class="description">Standard: Das Plugin ermittelt aus Werbemittel- und Partnerdaten genau einen passenden Hub-1-Bereich und erfasst dessen Unterseiten. Schwache oder mehrdeutige Treffer bleiben inaktiv. Manuelle Modi sind nur Ausnahmen.</p>
+9495:                 </div>
+9496: 
+9497:                 <div class="ppar-card">
+9498:                     <h2>4. Veröffentlichung</h2>
+9499:                     <p><label><input type="checkbox" name="ppar_campaign[placements][]" value="product_after_category_tiles" <?php checked(in_array('product_after_category_tiles', (array)($campaign['placements'] ?? array()), true)); ?>> <strong>Affiliate-Banner auf Produkt-/Kategorieseiten</strong></label></p>
+9500:                     <p><label><input type="checkbox" name="ppar_campaign[placements][]" value="category_product" <?php checked(in_array('category_product', (array)($campaign['placements'] ?? array()), true)); ?>> <strong>Produktvorschläge auf Produkt-/Kategorieseiten</strong></label></p>
+9501:                     <p><label><input type="checkbox" name="ppar_campaign[placements][]" value="post_inline_banner" <?php checked(in_array('post_inline_banner', (array)($campaign['placements'] ?? array()), true)); ?>> <strong>Banner in Einzelbeiträgen</strong> <span class="description">nur für Werbemittelart „Banner“</span></label></p>
+9502:                     <p><label><input type="checkbox" name="ppar_campaign[placements][]" value="post_bottom_products" <?php checked(in_array('post_bottom_products', (array)($campaign['placements'] ?? array()), true)); ?>> <strong>Produktvorschläge am Beitragsende</strong> <span class="description">nur für Werbemittelart „Produkt“</span></label></p>
+9503:                     <div class="ppar-grid">
+9504:                         <label><span>Priorität</span><input type="number" min="0" max="1000" name="ppar_campaign[priority]" value="<?php echo esc_attr((string) ($campaign['priority'] ?? 50)); ?>"><small>Nur bei gleich spezifischer Zuordnung entscheidet die höhere Zahl.</small></label>
+9505:                         <label><span>Linkziel</span><select name="ppar_campaign[target]"><option value="_blank" <?php selected($campaign['target'], '_blank'); ?>>Neuer Tab</option><option value="_self" <?php selected($campaign['target'], '_self'); ?>>Gleiches Fenster</option></select></label>
+9506:                         <label><span>Startdatum (optional)</span><input type="date" name="ppar_campaign[start_date]" value="<?php echo esc_attr((string) ($campaign['start_date'] ?? '')); ?>"></label>
+9507:                         <label><span>Enddatum (optional)</span><input type="date" name="ppar_campaign[end_date]" value="<?php echo esc_attr((string) ($campaign['end_date'] ?? '')); ?>"></label>
+9508:                     </div>
+9509:                     <p style="margin-top:18px;"><label><input type="checkbox" name="ppar_campaign[active]" value="1" <?php checked(!empty($campaign['active'])); ?>> <strong>Kampagne aktivieren</strong></label></p>
+9510:                     <p class="description">Unvollständige Kampagnen werden automatisch inaktiv gespeichert. Ohne gültige Kampagne bleibt das 5er-Raster bestehen.</p>
+9511: 
+9512:                     <details style="margin-top:16px;"><summary>Weitere Ausgabepositionen und Importfelder</summary>
+9513:                         <div style="padding-top:12px;">
+9514:                             <?php foreach ($placements as $slot => $label) : if (in_array($slot, array('hub_grid_card','product_after_category_tiles','category_product','post_inline_banner','post_bottom_products'), true)) { continue; } ?>
+9515:                                 <p><label><input type="checkbox" name="ppar_campaign[placements][]" value="<?php echo esc_attr($slot); ?>" <?php checked(in_array($slot, (array) ($campaign['placements'] ?? array()), true)); ?>> <?php echo esc_html($label); ?></label></p>
+9516:                             <?php endforeach; ?>
+9517:                             <div class="ppar-grid">
+9518:                                 <label class="ppar-wide"><span>Zusätzliche Seiten-Slugs</span><textarea name="ppar_campaign[match_slugs]" rows="2"><?php echo esc_textarea($this->array_to_admin_list((array) ($campaign['match_slugs'] ?? array()))); ?></textarea></label>
+9519:                                 <label><span>SubID-Parameter</span><input type="text" name="ppar_campaign[subid_param]" value="<?php echo esc_attr((string) ($campaign['subid_param'] ?? '')); ?>"></label>
+9520:                                 <label><span>Erforderliches Trackingmerkmal</span><input type="text" name="ppar_campaign[required_url_fragment]" value="<?php echo esc_attr((string) ($campaign['required_url_fragment'] ?? '')); ?>" placeholder="z. B. tag=DEIN-TAG"></label>
+9521:                                 <label class="ppar-wide"><span>Erlaubte Ziel-Domains</span><textarea name="ppar_campaign[allowed_domains]" rows="2" placeholder="eine Domain pro Zeile"><?php echo esc_textarea($this->array_to_admin_list((array)($campaign['allowed_domains'] ?? array()))); ?></textarea></label>
+9522:                                 <label class="ppar-wide"><input type="checkbox" name="ppar_campaign[health_check_enabled]" value="1" <?php checked(!empty($campaign['health_check_enabled'])); ?>> Dieses Werbemittel regelmäßig im Prüfzentrum kontrollieren</label>
+9523:                             </div>
+9524:                         </div>
+9525:                     </details>
+9526:                 </div>
+9527: 
+9528:                 <div class="ppar-footer">
+9529:                     <?php submit_button('Speichern', 'primary', 'submit', false); ?>
+9530:                     <button class="button" type="submit" name="save_and_continue" value="1">Speichern und weiter bearbeiten</button>
+9531:                     <a class="button" href="<?php echo esc_url(admin_url('admin.php?page=affiliate-portal-creatives')); ?>">Abbrechen</a>
+10144:         $version_check = $this->diagnostic_version_consistency();
+10145:         $this->add_check($checks, 'Basis', 'Versionskonsistenz', !empty($version_check['ok']) ? 'PASS' : 'FAIL', (string) $version_check['details']);
+10146:         $this->add_check($checks, 'V4-Architektur', 'Zentrales Ausgabeobjekt', method_exists($this, 'output_plan_creative') && method_exists($this, 'render_output_objects_page') && self::OUTPUT_SCHEMA_VERSION === '1.3' ? 'PASS' : 'FAIL', 'Partner, Creative, Portalziel und Ausgabe werden über das V4-Ausgabeobjekt verbunden.');
+10147:         $registry = method_exists($this, 'output_portal_registry') ? $this->output_portal_registry() : array();
+10148:         $local_portal_key = method_exists($this, 'output_local_portal_key') ? $this->output_local_portal_key() : '';
+10149:         $portal_ok = $local_portal_key !== '' && is_array($registry[$local_portal_key] ?? null) && !is_wp_error($this->output_validate_portal_profile($registry[$local_portal_key]));
+10150:         $this->add_check($checks, 'V4-Architektur', 'Lokales Portalprofil', $portal_ok ? 'PASS' : 'FAIL', $portal_ok ? 'Lokales Portal ist mit Fachprofil und Ausgabetypen registriert.' : 'Lokales Portalprofil fehlt oder ist ungültig.');
+10151:         $slot_matrix = $portal_ok ? $this->output_slot_matrix($registry[$local_portal_key]) : array();
+10152:         $required_v4_slots = array('start_after_topics','hub_grid_card','hub_after_cards','product_after_category_tiles','journal_banner','anzeigenmarkt_top_banner','category_product_1','category_product_2','category_product_3','journal_product_1','journal_product_2','journal_product_3');
+10153:         $missing_v4_slots = array_diff($required_v4_slots, array_keys(is_array($slot_matrix) ? $slot_matrix : array()));
+10154:         $this->add_check($checks, 'V4-Architektur', 'Design V1.50.387 Slotmatrix', empty($missing_v4_slots) ? 'PASS' : 'FAIL', empty($missing_v4_slots) ? 'Alle zwölf realen Designslots sind registriert.' : 'Fehlende V4-Designslots: ' . implode(', ', $missing_v4_slots));
+10155:         $this->add_check($checks, 'V4-Architektur', 'Portaladaptervertrag', self::PORTAL_ADAPTER_VERSION === '1.0' ? 'PASS' : 'FAIL', 'Weitere Portale benötigen Adaptervertrag 1.0 und bleiben bei fehlenden Pflichtdaten fail-closed.');
+10156:         $ebay_settings = method_exists($this, 'ebay_settings') ? $this->ebay_settings() : array();
+10157:         $ebay_core_ok = method_exists($this, 'run_ebay_sync') && method_exists($this, 'ebay_filter_stale_posts') && method_exists($this, 'ebay_expire_stale_items');
+10158:         $this->add_check($checks, 'eBay', 'Provideradapter und Eingangsweiche', $ebay_core_ok ? 'PASS' : 'FAIL', $ebay_core_ok ? 'INDIVIDUAL/BUSINESS-Adapter, Inhaltsisolation und Löschpfad vorhanden.' : 'eBay-Kern ist unvollständig.');
+10159:         $ebay_limits_ok = absint($ebay_settings['sync_interval_hours'] ?? 0) === 3 && absint($ebay_settings['stale_hours'] ?? 0) === 6;
+10160:         $this->add_check($checks, 'eBay', 'Drei-Stunden-Abgleich und Sechs-Stunden-Grenze', $ebay_limits_ok ? 'PASS' : 'FAIL', $ebay_limits_ok ? 'Sicherheitsgrenzen sind unveränderbar aktiv.' : 'eBay-Sicherheitsgrenzen weichen ab.');
+10161:         $ebay_errors = !empty($ebay_settings['enabled']) && method_exists($this, 'ebay_configuration_errors') ? $this->ebay_configuration_errors($ebay_settings) : array();
+10162:         $this->add_check($checks, 'eBay', 'Produktionsfreigabe', empty($ebay_settings['enabled']) || empty($ebay_errors) ? 'PASS' : 'FAIL', empty($ebay_settings['enabled']) ? 'eBay-Synchronisierung ist AUS; Aktivierung erst nach Verbindungstest.' : (empty($ebay_errors) ? 'Lokale Pflichtkonfiguration vollständig.' : implode(' ', $ebay_errors)));
+10163:         $automation_settings = $this->automation_settings();
+10164:         $automation_limits_ok = in_array((string) ($automation_settings['executor'] ?? ''), array('server_cron','wp_cron'), true)
+10165:             && absint($automation_settings['batch_size'] ?? 0) >= 100
+10166:             && absint($automation_settings['batch_size'] ?? 0) <= 1000
+10167:             && absint($automation_settings['time_budget'] ?? 0) >= 10
+10168:             && absint($automation_settings['time_budget'] ?? 0) <= 25
+10169:             && absint($automation_settings['request_timeout'] ?? 0) >= 60
+10338:         if (!current_user_can('manage_options')) {
+10339:             wp_die('Keine Berechtigung.');
+10340:         }
+10341:         $enabled = $this->is_enabled();
+10342:         $settings = $this->article_hybrid_settings();
+10343:         $preview = $this->article_preview_settings();
+10344:         $banner_choices = $this->article_preview_campaign_choices('banner');
+10345:         $product_choices = $this->article_preview_campaign_choices('product');
+10346:         $normal_banner_count = $this->article_normal_placement_count('banner', 'post_inline_banner');
+10347:         $normal_product_count = $this->article_normal_placement_count('product', 'post_bottom_products');
+10348:         $posts = get_posts(array(
+10349:             'post_type' => 'post',
+10350:             'post_status' => array('publish','draft','pending','private'),
+10351:             'numberposts' => 250,
+10352:             'orderby' => 'modified',
+10353:             'order' => 'DESC',
+10354:         ));
+10355:         ?>
+10356:         <div class="wrap">
+10357:             <h1>Affiliate-Ausgabe in Einzelbeiträgen</h1>
+10358:             <?php if (isset($_GET['ppar_article_saved'])) : ?>
+10359:                 <div class="notice notice-success is-dismissible"><p>Einzelbeitrags-Einstellungen gespeichert.</p></div>
+10360:             <?php endif; ?>
+10361:             <?php if (isset($_GET['ppar_article_preview_saved'])) : ?>
+10362:                 <div class="notice notice-success is-dismissible"><p>Administrator-Test gespeichert.</p></div>
+10363:             <?php endif; ?>
+10783:                     <p class="description">Nur verwenden, wenn bewusst JSON importiert werden soll. Das Formular oben bleibt Hauptbedienung.</p>
+10784:                     <textarea name="ppar_groups_json" rows="22" class="large-text code" spellcheck="false"><?php echo esc_textarea($groups_json); ?></textarea>
+10785:                     <h3>JSON-Beispiel Affiliate</h3>
+10786:                     <pre style="background:#fff;border:1px solid #ccd0d4;padding:12px;overflow:auto;max-height:260px;"><?php echo esc_html(self::example_minimal_json()); ?></pre>
+10787:                 </details>
+10788: 
+10789:                 <h2>7. Shortcodes</h2>
+10790:                 <p><code>[affiliate_portal_slot type="post_mid_content" intent="primary_product"]</code></p>
+10791:                 <p><code>[pp_affiliate_slot type="mid_content" intent="primary_product"]</code> (Legacy kompatibel)</p>
+10792:                 <p><code>[pp_affiliate_slot type="bottom_recommendation" group="modellbau"]</code></p>
+10793:                 <p><code>[pp_portal_overview]</code> oder <code>[pp_portal_overview context="haupt_hub_ebene_1" part="full"]</code></p>
+10794: 
+10795:                 <?php submit_button('Einstellungen speichern'); ?>
+10796:             </form>
+10797:         </div>
+10798:         <?php
+10799:     }
+10800: 
+10801:     private function array_to_admin_list($value) {
+10802:         if (!is_array($value)) {
+10803:             return '';
+10804:         }
+10805:         $clean = array();
+10806:         foreach ($value as $item) {
+10807:             $item = trim((string) $item);
+10808:             if ($item !== '') {
+10809:                 $clean[] = $item;
+10826:         return array_values(array_unique($out));
+10827:     }
+10828: 
+10829:     private function build_groups_from_admin_form($posted_groups) {
+10830:         if (!is_array($posted_groups)) {
+10831:             return array();
+10832:         }
+10833: 
+10834:         $allowed_slots = array('post_inline_banner', 'post_bottom_products', 'post_after_intro', 'post_mid_content', 'post_bottom_recommendation', 'hub_top_cta', 'hub_after_cards', 'hub_grid_card', 'hub_mid_banner', 'category_recommendation', 'product_after_category_tiles', 'anzeigenmarkt_top_banner', 'anzeigenmarkt_category_banner', 'journal_banner', 'journal_product_1', 'journal_product_2', 'journal_product_3', 'top_info', 'mid_content', 'bottom_recommendation');
+10835:         $allowed_intents = array('soft_hint', 'primary_product', 'fallback');
+10836:         $out = array();
+10837:         $used_group_ids = array();
+10838: 
+10839:         foreach ($posted_groups as $group) {
+10840:             if (!is_array($group)) {
+10841:                 continue;
+10842:             }
+10843:             $id = isset($group['id']) ? sanitize_key(wp_unslash($group['id'])) : '';
+10844:             $label = isset($group['label']) ? sanitize_text_field(wp_unslash($group['label'])) : '';
+10845:             if ($id === '' && $label !== '') {
+10846:                 $id = sanitize_key($label);
+10847:             }
+10848:             if ($id === '' || isset($used_group_ids[$id])) {
+10849:                 continue;
+10850:             }
+10851:             $used_group_ids[$id] = true;

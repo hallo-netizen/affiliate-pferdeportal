@@ -1,0 +1,52 @@
+2689:      * gates still run later on the normalized matching candidates.
+2690:      */
+2691:     
+2692: 
+2693:     private function ebay_filter_ranked_product_candidates_provider_cohort($candidates) {
+2694:         $candidates = array_values((array) $candidates);
+2695:         if (!$candidates) { return array(); }
+2696: 
+2697:         // V6.72.171: category_product_1..3 often reach this expensive seller/title
+2698:         // diversity stage with the exact same ordered candidate set. Cache only
+2699:         // exact request-local input identity; any slot-specific placement/veto
+2700:         // difference creates a different key and therefore keeps old behavior.
+2701:         $cohort_cache_key = '';
+2702:         if ($this->ebay_request_local_read_cache_allowed()) {
+2703:             $fingerprint = array();
+2704:             foreach ($candidates as $candidate) {
+2705:                 $campaign = is_array($candidate) ? ($candidate['campaign'] ?? null) : null;
+2706:                 $fingerprint[] = array(
+2707:                     'post_id' => is_array($campaign) ? absint($campaign['post_id'] ?? $campaign['_post_id'] ?? 0) : 0,
+2708:                     'id' => is_array($campaign) ? (string)($campaign['id'] ?? '') : '',
+2709:                     'specificity' => is_array($candidate) ? (int)($candidate['specificity'] ?? 0) : 0,
+2710:                     'matches' => is_array($candidate) ? (int)($candidate['matches'] ?? 0) : 0,
+2711:                     'priority' => is_array($candidate) ? (int)($candidate['priority'] ?? 0) : 0,
+2712:                 );
+2713:             }
+2714:             $cohort_cache_key = hash('sha256', serialize($fingerprint));
+5858:             }
+5859:         }
+5860:         return array_values(array_unique(array_filter($keys)));
+5861:     }
+5862: 
+5863:     private function ebay_business_campaign_placements($row) {
+5864:         return $this->ebay_business_product_contract($row) ? array(
+5865:             'hub_product_1','hub_product_2','hub_product_3',
+5866:             'category_product_1','category_product_2','category_product_3',
+5867:             'journal_product_1','journal_product_2','journal_product_3',
+5868:             // The article renderer requests this exact product placement. Target
+5869:             // keys still decide whether the product belongs to the article, so
+5870:             // enabling the slot does not broaden topical delivery.
+5871:             'post_bottom_products',
+5872:         ) : array();
+5873:     }
+5874: 
+5875:     /**
+5876:      * V5.18 – Preis-/Textupdates eines bereits verifizierten BUSINESS-Produkts
+5877:      * dürfen nicht unnötig den Bildstatus auf pending zurücksetzen. Solange die
+5878:      * Bild-URL bytegleich bleibt, werden ausschließlich die bereits belegten
+5879:      * Asset-Evidenzen übernommen; ändert sich das Bild, läuft die normale harte
+5880:      * Bildprüfung erneut.
+5881:      */
+5882:     private function ebay_business_reuse_verified_asset($creative) {
+5883:         if (!is_array($creative)

@@ -1,0 +1,110 @@
+658:                             'product_after_category_tiles'=>$this->category_large_banner_rule('product_after_category_tiles'),
+659:                             'journal_banner'=>array('creative_type'=>'banner','ratio_min'=>5.00,'ratio_max'=>12.00,'min_width'=>800,'min_height'=>60,'crop'=>'contain','target_types'=>array('page'),'target_contexts'=>array('journal'),'upscale_max'=>1.10,'min_fill'=>0.90),
+660:                             'anzeigenmarkt_top_banner'=>array('creative_type'=>'banner','ratio_min'=>5.00,'ratio_max'=>12.00,'min_width'=>800,'min_height'=>60,'crop'=>'contain','target_types'=>array('page'),'target_contexts'=>array('anzeigenmarkt'),'upscale_max'=>1.10,'min_fill'=>0.90),
+661:                             'anzeigenmarkt_category_banner'=>array('creative_type'=>'banner','ratio_min'=>5.00,'ratio_max'=>12.00,'min_width'=>800,'min_height'=>60,'crop'=>'contain','target_types'=>array('hp_listing_category'),'target_contexts'=>array('hivepress_category'),'upscale_max'=>1.10,'min_fill'=>0.90),
+662:                             // Affiliate-Werbeplatzregister 2026-09-17: dieselben Regeln sind
+663:                             // Quelle fuer automatische Zuordnung UND Backendfilter.
+664:                             'glossary_single_desktop_banner'=>array('creative_type'=>'banner','ratio_min'=>0.50,'ratio_max'=>1.50,'min_width'=>310,'min_height'=>1,'crop'=>'contain','target_types'=>array('page','category','uge_term','uge_group'),'target_contexts'=>array(),'render_context'=>'glossary_single','upscale_max'=>1.10,'min_fill'=>0.60,'device'=>'desktop'),
+665:                             'glossary_single_mobile_banner'=>array('creative_type'=>'banner','ratio_min'=>2.50,'ratio_max'=>12.00,'min_width'=>300,'min_height'=>1,'crop'=>'contain','target_types'=>array('page','category','uge_term','uge_group'),'target_contexts'=>array(),'render_context'=>'glossary_single','upscale_max'=>1.10,'min_fill'=>0.60,'device'=>'mobile'),
+666:                             'post_inline_banner'=>array('creative_type'=>'banner','ratio_min'=>5.00,'ratio_max'=>12.00,'min_width'=>600,'min_height'=>60,'crop'=>'contain','target_types'=>array('post'),'target_contexts'=>array('classic_post'),'upscale_max'=>1.10,'min_fill'=>0.60),
+667:                             'glossary_overview_banner'=>array('creative_type'=>'banner','ratio_min'=>5.00,'ratio_max'=>12.00,'min_width'=>800,'min_height'=>60,'crop'=>'contain','target_types'=>array('category','uge_group','page'),'target_contexts'=>array('glossary_overview'),'upscale_max'=>1.10,'min_fill'=>0.90),
+668:                             'hub_product_1'=>array('creative_type'=>'product','ratio_min'=>0.55,'ratio_max'=>2.00,'min_width'=>180,'min_height'=>180,'crop'=>'contain','target_types'=>array('page'),'target_contexts'=>array('hub1')),
+669:                             'hub_product_2'=>array('creative_type'=>'product','ratio_min'=>0.55,'ratio_max'=>2.00,'min_width'=>180,'min_height'=>180,'crop'=>'contain','target_types'=>array('page'),'target_contexts'=>array('hub1')),
+670:                             'hub_product_3'=>array('creative_type'=>'product','ratio_min'=>0.55,'ratio_max'=>2.00,'min_width'=>180,'min_height'=>180,'crop'=>'contain','target_types'=>array('page'),'target_contexts'=>array('hub1')),
+671:                             'category_product_1'=>array('creative_type'=>'product','ratio_min'=>0.55,'ratio_max'=>2.00,'min_width'=>180,'min_height'=>180,'crop'=>'contain','target_types'=>array('page','category'),'target_contexts'=>array('hub2','category','leaf','leaf_category')),
+672:                             'category_product_2'=>array('creative_type'=>'product','ratio_min'=>0.55,'ratio_max'=>2.00,'min_width'=>180,'min_height'=>180,'crop'=>'contain','target_types'=>array('page','category'),'target_contexts'=>array('hub2','category','leaf','leaf_category')),
+673:                             'category_product_3'=>array('creative_type'=>'product','ratio_min'=>0.55,'ratio_max'=>2.00,'min_width'=>180,'min_height'=>180,'crop'=>'contain','target_types'=>array('page','category'),'target_contexts'=>array('hub2','category','leaf','leaf_category')),
+674:                             'journal_product_1'=>array('creative_type'=>'product','ratio_min'=>0.55,'ratio_max'=>2.00,'min_width'=>180,'min_height'=>180,'crop'=>'contain','target_types'=>array('page'),'target_contexts'=>array('journal')),
+675:                             'journal_product_2'=>array('creative_type'=>'product','ratio_min'=>0.55,'ratio_max'=>2.00,'min_width'=>180,'min_height'=>180,'crop'=>'contain','target_types'=>array('page'),'target_contexts'=>array('journal')),
+676:                             'journal_product_3'=>array('creative_type'=>'product','ratio_min'=>0.55,'ratio_max'=>2.00,'min_width'=>180,'min_height'=>180,'crop'=>'contain','target_types'=>array('page'),'target_contexts'=>array('journal')),
+677:                         );
+678:                     }
+679:                 }
+680:                 $filtered = apply_filters('ppar_affiliate_slot_matrix', $candidate, $active_portal, self::PORTAL_ADAPTER_VERSION);
+681:                 return is_array($filtered) ? $filtered : array();
+682:             });
+683:             return is_wp_error($matrix) || !is_array($matrix) ? array() : $matrix;
+684:         }
+685:         $callbacks = is_array($portal['callbacks'] ?? null) ? $portal['callbacks'] : array();
+686:         if (empty($callbacks['slots']) || !is_callable($callbacks['slots'])) { return array(); }
+687:         $candidate = call_user_func($callbacks['slots'], $portal, self::PORTAL_ADAPTER_VERSION);
+688:         return is_array($candidate) ? $candidate : array();
+693:      * der Backendfilter liest die technischen Regeln jedoch nur von hier und erfindet
+694:      * keine zweite Pixel-/Formatlogik.
+695:      */
+696:     public function output_werbeplatz_filter_profiles($portal) {
+697:         $matrix = $this->output_slot_matrix($portal);
+698:         $binding = array(
+699:             'kategorien'=>array('label'=>'Kategorien','slots'=>array('hub_after_cards','product_after_category_tiles')),
+700:             'glossarartikel'=>array('label'=>'Glossarartikel','slots'=>array('glossary_single_desktop_banner','glossary_single_mobile_banner')),
+701:             'klassische_einzelbeitraege'=>array('label'=>'Klassische Einzelbeiträge','slots'=>array('post_inline_banner')),
+702:             'startseite'=>array('label'=>'Startseite','slots'=>array('start_after_topics')),
+703:             'glossar_uebersichten'=>array('label'=>'Glossar-Übersichten','slots'=>array('glossary_overview_banner')),
+704:         );
+705:         $profiles = array();
+706:         foreach ($binding as $key => $definition) {
+707:             $rules = array();
+708:             foreach ((array) $definition['slots'] as $slot_id) {
+709:                 if (!empty($matrix[$slot_id]) && is_array($matrix[$slot_id])) {
+710:                     $rules[$slot_id] = $matrix[$slot_id];
+711:                 }
+712:             }
+713:             // Fail closed: ein sichtbarer Werbeplatz existiert nur, wenn seine
+714:             // echte Slotregel in derselben produktiven Matrix vorhanden ist.
+715:             if ($rules) {
+716:                 $profiles[$key] = array('label'=>$definition['label'],'rules'=>$rules);
+717:             }
+718:         }
+2102:                 return new WP_Error('control_fixed_slot_invalid', 'Fest vorgegebener Designslot passt nicht zu Zielkontext oder realem Bildformat.');
+2103:             }
+2104:             return array('slot_id'=>$fixed_slot_id,'rule'=>$matches[$fixed_slot_id]);
+2105:         }
+2106:         if (!$matches) {
+2107:             return new WP_Error('output_no_design_slot', 'Kein realer Designslot passt zu Zielkontext und Bildformat.');
+2108:         }
+2109:         $priority = $creative_type === 'product'
+2110:             ? array('hub_product_1','category_product_1','journal_product_1','hub_product_2','category_product_2','journal_product_2','hub_product_3','category_product_3','journal_product_3')
+2111:             : array('start_after_topics','product_after_category_tiles','glossary_single_desktop_banner','glossary_single_mobile_banner','post_inline_banner','glossary_overview_banner','journal_banner','anzeigenmarkt_top_banner','anzeigenmarkt_category_banner','hub_after_cards','hub_grid_card');
+2112: 
+2113:         // V6.72.175: Das gewaehlte Portalziel bestimmt zuerst seinen realen
+2114:         // Werbeplatzkontext. Ein explizit passender Hub-/Kategorie-/Journal-Slot
+2115:         // muss vor einem kontextlosen semantischen Fallback gewinnen. Die
+2116:         // bestehende Prioritaet innerhalb derselben Kontextstufe bleibt erhalten.
+2117:         if ($target_context !== '') {
+2118:             foreach ($priority as $slot_id) {
+2119:                 if (!isset($matches[$slot_id])) { continue; }
+2120:                 $contexts = array_map('sanitize_key', (array) ($matches[$slot_id]['target_contexts'] ?? array()));
+2121:                 if ($contexts && in_array($target_context, $contexts, true)) {
+2122:                     return array('slot_id'=>$slot_id,'rule'=>$matches[$slot_id]);
+2123:                 }
+2124:             }
+2125:         }
+2126:         foreach ($priority as $slot_id) { if (isset($matches[$slot_id])) { return array('slot_id'=>$slot_id,'rule'=>$matches[$slot_id]); } }
+2127:         $slot_id = array_key_first($matches);
+2128:         return array('slot_id'=>$slot_id,'rule'=>$matches[$slot_id]);
+2705:         if (sanitize_key((string) ($row['creative_type'] ?? 'banner')) !== 'banner'
+2706:             || sanitize_key((string) ($classification['status'] ?? '')) !== 'ready') {
+2707:             return false;
+2708:         }
+2709:         $slot_id = sanitize_key((string) ($slot['slot_id'] ?? ''));
+2710:         $rule = is_array($slot['rule'] ?? null) ? $slot['rule'] : array();
+2711:         $automatic_slots = array(
+2712:             'hub_after_cards','product_after_category_tiles','start_after_topics',
+2713:             'glossary_single_desktop_banner','glossary_single_mobile_banner','post_inline_banner',
+2714:             'glossary_overview_banner','journal_banner','anzeigenmarkt_top_banner','anzeigenmarkt_category_banner',
+2715:         );
+2716:         if ($slot_id === '' || !in_array($slot_id, $automatic_slots, true) || !$rule) { return false; }
+2717:         $target = is_array($classification['target'] ?? null) ? $classification['target'] : array();
+2718:         $target_type = sanitize_key((string) ($target['type'] ?? ''));
+2719:         $target_context = sanitize_key((string) ($target['context'] ?? ''));
+2720:         $rule_target_types = array_map('sanitize_key', (array) ($rule['target_types'] ?? array()));
+2721:         $rule_target_contexts = array_map('sanitize_key', (array) ($rule['target_contexts'] ?? array()));
+2722:         if (!in_array($target_type, $rule_target_types, true)
+2723:             || ($rule_target_contexts && !in_array($target_context, $rule_target_contexts, true))
+2724:             || absint($target['id'] ?? 0) <= 0) {
+2725:             return false;
+2726:         }
+2727:         if (sanitize_key((string) ($row['source_status'] ?? 'active')) !== 'active'
+2728:             || sanitize_key((string) ($row['availability_state'] ?? 'active')) !== 'active'
+2729:             || !$this->output_row_matches_slot_rule($row, $rule, 'banner')) {
+2730:             return false;
