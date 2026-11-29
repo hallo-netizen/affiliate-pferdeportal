@@ -1,0 +1,170 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Seniorenfutter für Pferde zur gesunden Gewichtszunahme auswählen",
+    "target_keyword": "pferdefutter senior zunehmen",
+    "category": "gesundheit-senioren-seniorenfutter-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "25a3a8e7b39eb6c298df124c1fff2d37069ae025edddf71e4e072f9987a9cbe2"
+  },
+  "content_profile": {
+    "search_intent": "Seniorenfutter für Pferde auswählen, die gezielt und gesund an Gewicht zunehmen müssen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+          "source_title": "University of Minnesota Extension: Caring for your senior horse"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-underweight-horse",
+          "source_title": "University of Minnesota Extension: Caring for the underweight horse"
+        }
+      ],
+      "claims": [
+        "Bei sonst gesunden älteren Pferden mit Gewichtsverlust kann eine Seniorration zusammen mit Heu oder Weide den Körperzustand verbessern.",
+        "Bei stark eingeschränktem Kauvermögen können geeignete Seniorpellets die Versorgung erleichtern.",
+        "Fett kann die Energiedichte der Ration erhöhen.",
+        "Die Gesamtration muss genügend Vitamine und Mineralstoffe liefern."
+      ],
+      "fresh_research_reference_date": "2026-11-29"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferdefutter senior zunehmen",
+      "topic": "Seniorenfutter für Pferde zur gesunden Gewichtszunahme auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "gesundheit-senioren-seniorenfutter-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Seniorenfutter für Pferde auswählen, die gezielt und gesund an Gewicht zunehmen müssen.",
+      "decision_criteria": [
+        "Körperzustand",
+        "Kauvermögen",
+        "Energie",
+        "Gesamtration"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+        "source_title": "University of Minnesota Extension: Caring for your senior horse",
+        "evidence_text": "A senior diet with hay or pasture can improve a senior horse’s body condition",
+        "evidence_text_sha256": "ce092b950eea2e2d110a121a8e5271e544de6fcf5a96b2d667de00a487859392",
+        "statement": "Bei sonst gesunden älteren Pferden mit Gewichtsverlust kann eine Seniorration zusammen mit Heu oder Weide den Körperzustand verbessern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+        "source_title": "University of Minnesota Extension: Caring for your senior horse",
+        "evidence_text": "particularly if its teeth are too worn to effectively chew hay.",
+        "evidence_text_sha256": "0bb6df096223ac6f2431efc68ba66e190f71ebb465c3e4a5aebc6d9013c0eff0",
+        "statement": "Bei stark eingeschränktem Kauvermögen können geeignete Seniorpellets die Versorgung erleichtern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-underweight-horse",
+        "source_title": "University of Minnesota Extension: Caring for the underweight horse",
+        "evidence_text": "Using fat to increase the energy in a ration",
+        "evidence_text_sha256": "e1a14872ac0ee6c82498f39ce26cb3f44686fab990cd07436042eefd46e207db",
+        "statement": "Fett kann die Energiedichte der Ration erhöhen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+        "source_title": "University of Minnesota Extension: Caring for your senior horse",
+        "evidence_text": "enough vitamins and minerals",
+        "evidence_text_sha256": "df51fe4bbe95d8f356a31b041e961cfb74161787f5fd123edf2431f9a18a7bca",
+        "statement": "Die Gesamtration muss genügend Vitamine und Mineralstoffe liefern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/gesundheit-senioren-seniorenfutter-beratung/",
+        "anchor": "Beratung Seniorenfutter",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/gesundheit/gesundheit-senioren/seniorenfutter/",
+        "anchor": "Fütterung im Alter",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/gesundheit-senioren-seniorenfutter-beratung/",
+        "active": true
+      },
+      {
+        "href": "/gesundheit/gesundheit-senioren/seniorenfutter/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "gesundheit-senioren-seniorenfutter-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Seniorenfutter",
+      "Gewicht",
+      "Gewichtszunahme",
+      "Energie",
+      "Ration",
+      "Pferd",
+      "Körperzustand"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die nötige Gewichtszunahme ist individuell; eine Tabelle könnte die erforderliche gesundheitliche Abklärung nicht ersetzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
