@@ -20,8 +20,8 @@
           "source_title": "MSD Veterinary Manual: Description and Physical Characteristics of Horses"
         },
         {
-          "source_url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union",
-          "source_title": "Wikipedia: Europäische Union"
+          "source_url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Mortality_and_life_expectancy_statistics",
+          "source_title": "Eurostat: Mortality and life expectancy statistics"
         },
         {
           "source_url": "https://profiles-vetmed.umn.edu/article/30-new-20-equine-nutrition-golden-years",
@@ -30,7 +30,7 @@
       ],
       "claims": [
         "Pferde erreichen laut MSD im Durchschnitt 25 bis 30 Lebensjahre.",
-        "Die Tabelle der Lebenserwartung für Deutschland nennt 81,1 Jahre im Durchschnitt.",
+        "Die Lebenserwartung bei Geburt betrug in der EU 2024 81,5 Jahre.",
         "Die geriatriche Lebensphase beginnt bei Pferden typischerweise um 20 Jahre."
       ],
       "fresh_research_reference_date": "2026-11-29"
@@ -65,11 +65,11 @@
         ]
       },
       "F2": {
-        "source_url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union",
-        "source_title": "Wikipedia: Europäische Union",
-        "evidence_text": "Deutschland 81,1 78,7 83,5",
-        "evidence_text_sha256": "4911524561713673c254611bf2c72d6c0cc2a70c531c727d5eea9192fc3ff7a4",
-        "statement": "Die Tabelle der Lebenserwartung für Deutschland nennt 81,1 Jahre im Durchschnitt.",
+        "source_url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Mortality_and_life_expectancy_statistics",
+        "source_title": "Eurostat: Mortality and life expectancy statistics",
+        "evidence_text": "In 2024, life expectancy at birth in the EU was 81.5 years",
+        "evidence_text_sha256": "5ac17c30aa1fa1cbf5dccf7d124ec7a159a39312a7793ed0fdd71fb18e598902",
+        "statement": "Die Lebenserwartung bei Geburt betrug in der EU 2024 81,5 Jahre.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
