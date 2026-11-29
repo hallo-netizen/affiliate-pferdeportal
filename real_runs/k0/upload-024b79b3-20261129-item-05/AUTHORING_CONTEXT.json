@@ -1,0 +1,174 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Günstiges Seniorenfutter für Pferde nach Tageskosten auswählen",
+    "target_keyword": "senior pferdefutter günstig",
+    "category": "gesundheit-senioren-seniorenfutter-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "6208b3d01feecb3bad32c02903f478fb101d7d5cb4575a012c91f20afedc0f5f"
+  },
+  "content_profile": {
+    "search_intent": "Günstiges Seniorenfutter für Pferde anhand der Kosten je bedarfsgerechter Tagesration auswählen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.marstall.de/senior-aktiv",
+          "source_title": "marstall Senior-Aktiv"
+        },
+        {
+          "source_url": "https://www.marstall.de/senior-plus/",
+          "source_title": "marstall Senior-Plus"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+          "source_title": "University of Minnesota Extension: Caring for your senior horse"
+        }
+      ],
+      "claims": [
+        "Der Hersteller nennt für ein 600-Kilogramm-Pferd bei leichter Arbeit beispielhaft 1 bis 1,5 Kilogramm Senior-Aktiv als Ergänzungsfutter zu Heu.",
+        "Für ein 550-Kilogramm-Pferd ohne oder mit leichter Arbeit nennt der Hersteller beispielhaft 2 bis 3 Kilogramm Senior-Plus zu Heu.",
+        "Die Herstellerempfehlung für Senior-Aktiv geht von einer Raufuttermenge von mindestens 1,5 Kilogramm Heu je 100 Kilogramm Lebendgewicht täglich aus.",
+        "Die Gesamtration muss genügend Vitamine und Mineralstoffe liefern."
+      ],
+      "fresh_research_reference_date": "2026-11-29"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "senior pferdefutter günstig",
+      "topic": "Günstiges Seniorenfutter für Pferde nach Tageskosten auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "gesundheit-senioren-seniorenfutter-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Günstiges Seniorenfutter für Pferde anhand der Kosten je bedarfsgerechter Tagesration auswählen.",
+      "decision_criteria": [
+        "Preis je Kilogramm",
+        "Tagesration",
+        "Raufutter",
+        "Nährstoffbedarf"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.marstall.de/senior-aktiv",
+        "source_title": "marstall Senior-Aktiv",
+        "evidence_text": "~1,00 bis 1,50 kg",
+        "evidence_text_sha256": "bade13c60f90c713bbf8a28f1b395a87f3fc4e12992b22e352c98f4f3556dc9b",
+        "statement": "Der Hersteller nennt für ein 600-Kilogramm-Pferd bei leichter Arbeit beispielhaft 1 bis 1,5 Kilogramm Senior-Aktiv als Ergänzungsfutter zu Heu.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.marstall.de/senior-plus/",
+        "source_title": "marstall Senior-Plus",
+        "evidence_text": "ca. 2,0 bis 3,0 kg",
+        "evidence_text_sha256": "22a062758c1bd77aaa96c3a05a7120a81dbfefa4cffea39dc717dab5886c1a3d",
+        "statement": "Für ein 550-Kilogramm-Pferd ohne oder mit leichter Arbeit nennt der Hersteller beispielhaft 2 bis 3 Kilogramm Senior-Plus zu Heu.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.marstall.de/senior-aktiv",
+        "source_title": "marstall Senior-Aktiv",
+        "evidence_text": "mind. 1,5 kg/100 kg Lebendgewicht (LG) und Tag",
+        "evidence_text_sha256": "de96a503a7c416aac0d65b5a44b0ffa1f5076ac0a065c48200ad0feb2df1bd17",
+        "statement": "Die Herstellerempfehlung für Senior-Aktiv geht von einer Raufuttermenge von mindestens 1,5 Kilogramm Heu je 100 Kilogramm Lebendgewicht täglich aus.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+        "source_title": "University of Minnesota Extension: Caring for your senior horse",
+        "evidence_text": "enough vitamins and minerals",
+        "evidence_text_sha256": "df51fe4bbe95d8f356a31b041e961cfb74161787f5fd123edf2431f9a18a7bca",
+        "statement": "Die Gesamtration muss genügend Vitamine und Mineralstoffe liefern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/gesundheit-senioren-seniorenfutter-beratung/",
+        "anchor": "Beratung Seniorenfutter",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/gesundheit-senioren-seniorenfutter/",
+        "anchor": "Seniorenfutter",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/gesundheit-senioren-seniorenfutter-beratung/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/gesundheit-senioren-seniorenfutter/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "gesundheit-senioren-seniorenfutter-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Seniorenfutter",
+      "Tageskosten",
+      "Futter",
+      "Preis",
+      "Ration",
+      "Pferd",
+      "Heu"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Eine allgemeingültige Preistabelle ohne konkrete aktuelle vergleichbare Tagesrationen wäre irreführend; ein nachvollziehbares Rechenbeispiel reicht."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
