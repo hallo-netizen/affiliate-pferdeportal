@@ -138,8 +138,8 @@
       },
       {
         "role": "further_information",
-        "href": "/wissen/wissen-versicherungen-und-recht/pferde-op-versicherung/",
-        "anchor": "Pferde-OP-Versicherung",
+        "href": "/category/pferde-op-versicherung-tarife-und-kosten/",
+        "anchor": "Tarife & Kosten Pferde-OP-Versicherung",
         "block": "further_information"
       }
     ],
@@ -149,8 +149,9 @@
         "active": true
       },
       {
-        "href": "/wissen/wissen-versicherungen-und-recht/pferde-op-versicherung/",
-        "active": true
+        "href": "/category/pferde-op-versicherung-tarife-und-kosten/",
+        "active": true,
+        "official_name": "Tarife & Kosten Pferde-OP-Versicherung"
       }
     ],
     "runtime_link_roles": [
