@@ -13,6 +13,10 @@
   "return_to": "AUTHORING_CONTEXT.json",
   "issues": [
     {
+      "fact_id": "F1",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    },
+    {
       "fact_id": "F2",
       "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
     },
@@ -21,11 +25,11 @@
       "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
     },
     {
-      "fact_id": "F5",
+      "fact_id": "F4",
       "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
     },
     {
-      "fact_id": "F6",
+      "fact_id": "F5",
       "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
     }
   ],
