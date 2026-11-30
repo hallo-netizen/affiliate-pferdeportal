@@ -16,22 +16,19 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.equiva.com/albrecht-wlan-ueberwachungskamera-sc-100-1064669",
-          "source_title": "EQUIVA: Albrecht WLAN-Überwachungskamera SC 100"
+          "source_url": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras",
+          "source_title": "FTC: How To Secure Your Home Security Cameras"
         },
         {
-          "source_url": "https://eur-lex.europa.eu/legal-content/DE/ALL/?tid=311829614&uri=celex%3A32016R0679",
-          "source_title": "Datenschutz-Grundverordnung Artikel 5"
-        },
-        {
-          "source_url": "https://www.gesetze-im-internet.de/bdsg_2018/__4.html",
-          "source_title": "Bundesdatenschutzgesetz § 4"
+          "source_url": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en",
+          "source_title": "European Commission: Principles of personal data processing under the GDPR"
         }
       ],
       "claims": [
-        "Beim Modell Albrecht SC 100 nennt der Anbieter bis zu 100 Meter Reichweite und zehn Meter Nachtsicht.",
-        "Personenbezogene Daten sind auf das erforderliche Maß zu begrenzen.",
-        "Bei Zuordnung von Daten aus Videoüberwachung öffentlich zugänglicher Räume zu einer Person gelten Informationspflichten."
+        "Bei einer vernetzten Kamera empfiehlt sich die Verschlüsselung von Kontodaten, Livebildern und gespeicherten Videos.",
+        "Das WLAN sollte durch WPA3 oder WPA2 verschlüsselt sein.",
+        "Im Anwendungsbereich der DSGVO dürfen nur die für den jeweiligen Zweck notwendigen personenbezogenen Daten verarbeitet werden.",
+        "Personenbezogene Daten dürfen im Anwendungsbereich der DSGVO nicht länger als für ihren Zweck erforderlich gespeichert werden."
       ],
       "fresh_research_reference_date": "2026-11-30"
     },
@@ -60,33 +57,44 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.equiva.com/albrecht-wlan-ueberwachungskamera-sc-100-1064669",
-        "source_title": "EQUIVA: Albrecht WLAN-Überwachungskamera SC 100",
-        "evidence_text": "Reichweite von bis zu 100 Metern und 10 m Nachtsicht",
-        "evidence_text_sha256": "655c01cb41c1491ca73f78c49e906a0142b375af0f05601c754c9ead9991511d",
-        "statement": "Beim Modell Albrecht SC 100 nennt der Anbieter bis zu 100 Meter Reichweite und zehn Meter Nachtsicht.",
+        "source_url": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras",
+        "source_title": "FTC: How To Secure Your Home Security Cameras",
+        "evidence_text": "look for a camera that encrypts, or scrambles, your account information, livestreams, and archived videos",
+        "evidence_text_sha256": "f509d3dffdc5fa597b980650280bcb869df3e8908f2efbc616419dd072b53ded",
+        "statement": "Bei einer vernetzten Kamera empfiehlt sich die Verschlüsselung von Kontodaten, Livebildern und gespeicherten Videos.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://eur-lex.europa.eu/legal-content/DE/ALL/?tid=311829614&uri=celex%3A32016R0679",
-        "source_title": "Datenschutz-Grundverordnung Artikel 5",
-        "evidence_text": "auf das für die Zwecke der Verarbeitung notwendige Maß beschränkt",
-        "evidence_text_sha256": "6188b02ffadc8e4bd7ad95a16ac6c66101ea7d84be814def3e7cd659a27f7eb2",
-        "statement": "Personenbezogene Daten sind auf das erforderliche Maß zu begrenzen.",
+        "source_url": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras",
+        "source_title": "FTC: How To Secure Your Home Security Cameras",
+        "evidence_text": "checking that your wireless network is encrypted with WPA3 or WPA2",
+        "evidence_text_sha256": "43e7edfbef2dc9d47f936e9d112d090678be87db15f7496f4d4e79dca100793c",
+        "statement": "Das WLAN sollte durch WPA3 oder WPA2 verschlüsselt sein.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://www.gesetze-im-internet.de/bdsg_2018/__4.html",
-        "source_title": "Bundesdatenschutzgesetz § 4",
-        "evidence_text": "so besteht die Pflicht zur Information der betroffenen Person",
-        "evidence_text_sha256": "3d018fe901814701f3e8a316170d8224106ef54fd7bc6db8b918493a4d36a77e",
-        "statement": "Bei Zuordnung von Daten aus Videoüberwachung öffentlich zugänglicher Räume zu einer Person gelten Informationspflichten.",
+        "source_url": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en",
+        "source_title": "European Commission: Principles of personal data processing under the GDPR",
+        "evidence_text": "must collect and process only the personal data that is necessary to fulfil that purpose",
+        "evidence_text_sha256": "05ff97d424a6b8c54b44ac6332b8137f004437f04143cc18705086ca9ec1abc3",
+        "statement": "Im Anwendungsbereich der DSGVO dürfen nur die für den jeweiligen Zweck notwendigen personenbezogenen Daten verarbeitet werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en",
+        "source_title": "European Commission: Principles of personal data processing under the GDPR",
+        "evidence_text": "personal data is stored for no longer than necessary for the purposes for which it was collected",
+        "evidence_text_sha256": "e6b3b3168aa33ecb384d5385c714751c92553e44c08d05e0906ff3c5602c328e",
+        "statement": "Personenbezogene Daten dürfen im Anwendungsbereich der DSGVO nicht länger als für ihren Zweck erforderlich gespeichert werden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
@@ -96,12 +104,14 @@
     "required_fact_ids": [
       "F1",
       "F2",
-      "F3"
+      "F3",
+      "F4"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
-      "F3"
+      "F3",
+      "F4"
     ],
     "bound_links": [
       {
