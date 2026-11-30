@@ -16,17 +16,13 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras",
-          "source_title": "FTC: How To Secure Your Home Security Cameras"
-        },
-        {
           "source_url": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en",
           "source_title": "European Commission: Principles of personal data processing under the GDPR"
         }
       ],
       "claims": [
-        "Bei einer vernetzten Kamera empfiehlt sich die Verschlüsselung von Kontodaten, Livebildern und gespeicherten Videos.",
-        "Das WLAN sollte durch WPA3 oder WPA2 verschlüsselt sein.",
+        "Bei der Verarbeitung personenbezogener Daten sind geeignete technische und organisatorische Maßnahmen zur Datensicherheit erforderlich.",
+        "Personenbezogene Daten dürfen im Anwendungsbereich der DSGVO nur für einen bestimmten Zweck erhoben und verarbeitet werden.",
         "Im Anwendungsbereich der DSGVO dürfen nur die für den jeweiligen Zweck notwendigen personenbezogenen Daten verarbeitet werden.",
         "Personenbezogene Daten dürfen im Anwendungsbereich der DSGVO nicht länger als für ihren Zweck erforderlich gespeichert werden."
       ],
@@ -57,22 +53,22 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras",
-        "source_title": "FTC: How To Secure Your Home Security Cameras",
-        "evidence_text": "look for a camera that encrypts, or scrambles, your account information, livestreams, and archived videos",
-        "evidence_text_sha256": "f509d3dffdc5fa597b980650280bcb869df3e8908f2efbc616419dd072b53ded",
-        "statement": "Bei einer vernetzten Kamera empfiehlt sich die Verschlüsselung von Kontodaten, Livebildern und gespeicherten Videos.",
+        "source_url": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en",
+        "source_title": "European Commission: Principles of personal data processing under the GDPR",
+        "evidence_text": "appropriate technical and organisational measures to ensure the security of the personal data",
+        "evidence_text_sha256": "043884e209eaf73346a88db250c4baea3d7b1cbe8fa9a54e2f5258a01d26f66b",
+        "statement": "Bei der Verarbeitung personenbezogener Daten sind geeignete technische und organisatorische Maßnahmen zur Datensicherheit erforderlich.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras",
-        "source_title": "FTC: How To Secure Your Home Security Cameras",
-        "evidence_text": "checking that your wireless network is encrypted with WPA3 or WPA2",
-        "evidence_text_sha256": "43e7edfbef2dc9d47f936e9d112d090678be87db15f7496f4d4e79dca100793c",
-        "statement": "Das WLAN sollte durch WPA3 oder WPA2 verschlüsselt sein.",
+        "source_url": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en",
+        "source_title": "European Commission: Principles of personal data processing under the GDPR",
+        "evidence_text": "may collect and otherwise process personal data only for a specific purpose",
+        "evidence_text_sha256": "ea93291f69de2e456a2af2ff4b5b86fd4ad29a6da95a02792ee0c720a6c10b08",
+        "statement": "Personenbezogene Daten dürfen im Anwendungsbereich der DSGVO nur für einen bestimmten Zweck erhoben und verarbeitet werden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
