@@ -1,0 +1,204 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Die Unterschiede zwischen Regendecken und anderen Pferdedecken",
+    "target_keyword": "pferdedecken regendecken",
+    "category": "pferdedecken-regendecken-vergleich",
+    "article_type": "Vergleich",
+    "plan_slot": "01ab679702118b5c490ab270791b451e7a9da71917aff3ce7c16d09b0c771dac"
+  },
+  "content_profile": {
+    "search_intent": "Deckenarten – Grundlagen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.equiva.com/ratgeber/pferdeausruestung/pferdedecken",
+          "source_title": "EQUIVA: Welche Pferdedecke braucht mein Pferd?"
+        },
+        {
+          "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare: Rugging horses"
+        }
+      ],
+      "claims": [
+        "Regendecken sind üblicherweise ungefüttert oder leicht gefüttert.",
+        "Einfache Stalldecken sind für drinnen bestimmt, nicht als Regenschutz.",
+        "Abschwitzdecken unterstützen das Trocknen des Pferdes nach dem Reiten.",
+        "Bei allen Decken muss die Passform zum Pferd passen."
+      ],
+      "fresh_research_reference_date": "2026-11-30"
+    },
+    "production_plan_item": {
+      "article_type": "Vergleich",
+      "target_keyword": "pferdedecken regendecken",
+      "topic": "Die Unterschiede zwischen Regendecken und anderen Pferdedecken",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdedecken-regendecken-vergleich",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "comparison_targets": [
+        "Regendecke",
+        "Stalldecke",
+        "Abschwitzdecke"
+      ],
+      "comparison_criteria": [
+        "Wetterschutz",
+        "Wärmeleistung",
+        "Einsatzort"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.equiva.com/ratgeber/pferdeausruestung/pferdedecken",
+        "source_title": "EQUIVA: Welche Pferdedecke braucht mein Pferd?",
+        "evidence_text": "gar nicht oder nur leicht, meist mit Fleece, gefüttert",
+        "evidence_text_sha256": "c305cf740314835006af225111d46ed6963232fd983ac74a133b2c6ea4346fbb",
+        "statement": "Regendecken sind üblicherweise ungefüttert oder leicht gefüttert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.equiva.com/ratgeber/pferdeausruestung/pferdedecken",
+        "source_title": "EQUIVA: Welche Pferdedecke braucht mein Pferd?",
+        "evidence_text": "Da Stalldecken nicht wasserdicht sind",
+        "evidence_text_sha256": "663a6f82267276e2e00e8c3c187cda5aae5544f26f8c8491ffd996a061fe3baa",
+        "statement": "Einfache Stalldecken sind für drinnen bestimmt, nicht als Regenschutz.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.equiva.com/ratgeber/pferdeausruestung/pferdedecken",
+        "source_title": "EQUIVA: Welche Pferdedecke braucht mein Pferd?",
+        "evidence_text": "das Pferd nach dem Reiten oder bei nassem Fell schneller zu trocknen",
+        "evidence_text_sha256": "f5e7758f025e111f223128d654a18de2d8b3eda4df2d0e7d25e10c6ab333a33f",
+        "statement": "Abschwitzdecken unterstützen das Trocknen des Pferdes nach dem Reiten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F4": {
+        "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare: Rugging horses",
+        "evidence_text": "appropriate size, fit and weight",
+        "evidence_text_sha256": "f0db63298563c40079593e24e83c7d95f745d2c7152afc469aa1d1e62f0d405e",
+        "statement": "Bei allen Decken muss die Passform zum Pferd passen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdedecken-regendecken-vergleich/",
+        "anchor": "Vergleich Regendecken",
+        "block": "options"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdedecken-regendecken-beratung/",
+        "anchor": "Beratung Regendecken",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdedecken-regendecken-vergleich/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdedecken-regendecken-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdedecken-regendecken-vergleich",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Regendecke",
+      "Pferdedecken",
+      "Stalldecke",
+      "Abschwitzdecke"
+    ],
+    "comparison_source_bindings": [
+      {
+        "source_label": "Regendecke",
+        "nearest_option_heading": "Regendecke",
+        "source_url": "https://www.equiva.com/ratgeber/pferdeausruestung/pferdedecken",
+        "source_fact_id": "F1"
+      },
+      {
+        "source_label": "Stalldecke",
+        "nearest_option_heading": "Stalldecke",
+        "source_url": "https://www.equiva.com/ratgeber/pferdeausruestung/pferdedecken",
+        "source_fact_id": "F2"
+      },
+      {
+        "source_label": "Abschwitzdecke",
+        "nearest_option_heading": "Abschwitzdecke",
+        "source_url": "https://www.equiva.com/ratgeber/pferdeausruestung/pferdedecken",
+        "source_fact_id": "F3"
+      }
+    ],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "INCLUDE_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die drei Deckenarten dienen verschiedenen Zwecken; die Tabelle zeigt Einsatzort und Funktion nebeneinander.",
+      "reader_question": "pferdedecken regendecken",
+      "reader_benefit": "Die verschiedenen Einsatzbereiche und die jeweiligen Grenzen werden direkt sichtbar.",
+      "why_not_prose": "Drei unterschiedliche Deckenarten lassen sich nach demselben Maßstab leichter gegenüberstellen.",
+      "comparison_axes": [
+        "Wetterschutz",
+        "Wärmeleistung",
+        "Einsatzort"
+      ],
+      "source_fact_ids": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "semantic_rule_results": {
+      "table.value_required_if_present": "PASS"
+    },
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
