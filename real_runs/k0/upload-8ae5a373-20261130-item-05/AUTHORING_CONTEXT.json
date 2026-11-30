@@ -1,0 +1,168 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Regendecken für nasse Pferde nach Fellzustand auswählen",
+    "target_keyword": "Welche Regendecke auf nasses Pferd?",
+    "category": "pferdedecken-regendecken-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "5867352c613d9e37bb1c6159698fe4250bf32c1c8e9797247a5881b1bb5f8b04"
+  },
+  "content_profile": {
+    "search_intent": "Welche Regendecke eignet sich für ein bereits nasses Pferd abhängig vom Zustand des Fells und der konkreten Nässe?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension: Caring for your horse in the winter"
+        },
+        {
+          "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare: Rugging horses"
+        }
+      ],
+      "claims": [
+        "Nasses oder verschmutztes Fell kann schlechter isolieren und Wärmeverluste erhöhen.",
+        "Die Pferdedecke muss trocken bleiben.",
+        "Die Decke sollte täglich zur Kontrolle abgenommen werden.",
+        "Größe, Sitz und Füllgewicht müssen zum einzelnen Pferd passen."
+      ],
+      "fresh_research_reference_date": "2026-11-30"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "Welche Regendecke auf nasses Pferd?",
+      "topic": "Regendecken für nasse Pferde nach Fellzustand auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdedecken-regendecken-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Regendecken für nasse Pferde nach Fellzustand auswählen",
+      "decision_criteria": [
+        "Fellzustand",
+        "Wetterschutz",
+        "Füllgewicht",
+        "Passform"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Caring for your horse in the winter",
+        "evidence_text": "Wet or muddy hair can reduce its insulating value and increase heat loss.",
+        "evidence_text_sha256": "4a63ec5941ff1852ae6c3a2af36d1b0fff9df79134b2a73c85bdbca3c5f7624b",
+        "statement": "Nasses oder verschmutztes Fell kann schlechter isolieren und Wärmeverluste erhöhen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Caring for your horse in the winter",
+        "evidence_text": "Make sure the blanket stays dry.",
+        "evidence_text_sha256": "130cfe66607cac5184d443f4cc5d93bac4f5c98089e0925cadf3a3ea28c69715",
+        "statement": "Die Pferdedecke muss trocken bleiben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Caring for your horse in the winter",
+        "evidence_text": "Remove the blanket daily",
+        "evidence_text_sha256": "872d2255adfd862840337070c6811fefededea87f2183bb4a606849c8877e624",
+        "statement": "Die Decke sollte täglich zur Kontrolle abgenommen werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare: Rugging horses",
+        "evidence_text": "appropriate size, fit and weight",
+        "evidence_text_sha256": "f0db63298563c40079593e24e83c7d95f745d2c7152afc469aa1d1e62f0d405e",
+        "statement": "Größe, Sitz und Füllgewicht müssen zum einzelnen Pferd passen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdedecken-regendecken-beratung/",
+        "anchor": "pferdedecken-regendecken-beratung",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdedecken-regendecken-faq/",
+        "anchor": "pferdedecken-regendecken-faq",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdedecken-regendecken-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdedecken-regendecken-faq/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdedecken-regendecken-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Regendecke",
+      "Pferd",
+      "Fell",
+      "Nässe",
+      "Füllgewicht"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die praktische Antwort wird in aufeinander aufbauenden Absätzen und einer Checkliste gegeben; eine Tabelle würde die Aussagen nur wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
