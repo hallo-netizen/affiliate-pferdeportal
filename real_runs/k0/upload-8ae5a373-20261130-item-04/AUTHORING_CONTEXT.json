@@ -1,0 +1,158 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Was sind Minerallecksteine für Pferde?",
+    "target_keyword": "minerallecksteine für pferde",
+    "category": "minerallecksteine-faq",
+    "article_type": "FAQ",
+    "plan_slot": "c52d4d8db762bfac4ad055932d5bee7297480b850dd3a7bad9a4d091ade2a5b9"
+  },
+  "content_profile": {
+    "search_intent": "Grundlagen: Was sind Minerallecksteine für Pferde, welche Bestandteile und Formen gibt es und wozu dienen sie?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+          "source_title": "University of Minnesota Extension: Providing your horse vitamins and minerals"
+        }
+      ],
+      "claims": [
+        "Spurenelementhaltiges Salz ist als Block oder lose erhältlich.",
+        "Der Gehalt an Spurenelementen unterscheidet sich zwischen Mischungen.",
+        "Bei frei verfügbaren Mineralmischungen ist die individuell aufgenommene Menge schwer messbar.",
+        "Vollständige Mineralfutter enthalten Mengen- und Spurenelemente."
+      ],
+      "fresh_research_reference_date": "2026-11-30"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "minerallecksteine für pferde",
+      "topic": "Was sind Minerallecksteine für Pferde?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "minerallecksteine-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "minerallecksteine für pferde"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+        "source_title": "University of Minnesota Extension: Providing your horse vitamins and minerals",
+        "evidence_text": "Trace mineral salt can either be in block or loose form.",
+        "evidence_text_sha256": "8575b333b7b8615d392a0f16eaf2533459647e135d1378854dfbbfb8ea9b8180",
+        "statement": "Spurenelementhaltiges Salz ist als Block oder lose erhältlich.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+        "source_title": "University of Minnesota Extension: Providing your horse vitamins and minerals",
+        "evidence_text": "Trace mineral content varies greatly with different mixes.",
+        "evidence_text_sha256": "b47167fc0fe0a9720e18177ca564596a8324cc2c4c8cdea506673e2c6f76b7a8",
+        "statement": "Der Gehalt an Spurenelementen unterscheidet sich zwischen Mischungen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+        "source_title": "University of Minnesota Extension: Providing your horse vitamins and minerals",
+        "evidence_text": "Each horse will eat a different amount and it’s hard to measure how much each horse receives.",
+        "evidence_text_sha256": "683d5b23aa7632658a7decec526a3aed446e50784781bc51c241c46dc5b7a18a",
+        "statement": "Bei frei verfügbaren Mineralmischungen ist die individuell aufgenommene Menge schwer messbar.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+        "source_title": "University of Minnesota Extension: Providing your horse vitamins and minerals",
+        "evidence_text": "Commercial complete mineral supplements contain major and trace minerals.",
+        "evidence_text_sha256": "81bbd433b4b46e63b53316ef879bc6213985511e6e032bc9dfd2a0f959338bf6",
+        "statement": "Vollständige Mineralfutter enthalten Mengen- und Spurenelemente.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/minerallecksteine-faq/",
+        "anchor": "minerallecksteine-faq",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/minerallecksteine-beratung/",
+        "anchor": "minerallecksteine-beratung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/minerallecksteine-faq/",
+        "active": true
+      },
+      {
+        "href": "/category/minerallecksteine-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "minerallecksteine-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Mineralleckstein",
+      "Pferde",
+      "Spurenelemente",
+      "Mineralstoffe",
+      "Block"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die praktische Antwort wird in aufeinander aufbauenden Absätzen und einer Checkliste gegeben; eine Tabelle würde die Aussagen nur wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
