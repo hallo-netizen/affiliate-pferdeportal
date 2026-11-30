@@ -16,21 +16,17 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.equiva.com/pferd/pferdedecken",
-          "source_title": "EQUIVA: Pferdedecken"
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension: Caring for your horse in the winter"
         },
         {
           "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
           "source_title": "World Horse Welfare: Rugging horses"
-        },
-        {
-          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
-          "source_title": "University of Minnesota Extension: Caring for your horse in the winter"
         }
       ],
       "claims": [
-        "Größen und Passformen können zwischen Herstellern variieren.",
-        "Ein abnehmbares Halsteil ist eine flexible Ausstattungsoption.",
+        "Schlecht sitzende Decken können Wunden und Scheuerstellen an den Gurten verursachen.",
+        "Die Decke sollte täglich zur Kontrolle abgenommen werden.",
         "Größe, Sitz und Gewicht müssen dem individuellen Bedarf entsprechen.",
         "Die Decke soll trocken bleiben."
       ],
@@ -61,22 +57,22 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.equiva.com/pferd/pferdedecken",
-        "source_title": "EQUIVA: Pferdedecken",
-        "evidence_text": "Da Größen und Passformen je nach Hersteller unterschiedlich ausfallen können",
-        "evidence_text_sha256": "dd508f361378e998e547b3a2a0944bde3fad06948bb8488de81a03a24d1b8270",
-        "statement": "Größen und Passformen können zwischen Herstellern variieren.",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Caring for your horse in the winter",
+        "evidence_text": "Poorly fitted blankets can cause sores and rub marks along the straps.",
+        "evidence_text_sha256": "e8643c0922c7874e12b39e32c3ea6d0c412446c062b7aa4ca84e7166b36eb6c0",
+        "statement": "Schlecht sitzende Decken können Wunden und Scheuerstellen an den Gurten verursachen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://www.equiva.com/pferd/pferdedecken",
-        "source_title": "EQUIVA: Pferdedecken",
-        "evidence_text": "Pferdedecken mit abnehmbarem Halsteil",
-        "evidence_text_sha256": "a772f36b01433daa87977d5017df0ca4a02060159242bf86ad0fca4da5317f83",
-        "statement": "Ein abnehmbares Halsteil ist eine flexible Ausstattungsoption.",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Caring for your horse in the winter",
+        "evidence_text": "Remove the blanket daily",
+        "evidence_text_sha256": "872d2255adfd862840337070c6811fefededea87f2183bb4a606849c8877e624",
+        "statement": "Die Decke sollte täglich zur Kontrolle abgenommen werden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
