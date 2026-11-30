@@ -55,7 +55,8 @@
         "Material",
         "Oberfläche",
         "Motiv",
-        "Standfestigkeit"
+        "Standfestigkeit",
+        "Pferderassen und Körperform"
       ]
     },
     "research_claims": {
@@ -112,8 +113,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/pferdewissen-grundlagen/",
-        "anchor": "Pferdewissen & Grundlagen",
+        "href": "/category/pferderassen-pferdetypen/",
+        "anchor": "Pferderassen & Pferdetypen",
         "block": "further_information"
       }
     ],
@@ -123,7 +124,7 @@
         "active": true
       },
       {
-        "href": "/category/pferdewissen-grundlagen/",
+        "href": "/category/pferderassen-pferdetypen/",
         "active": true
       }
     ],
@@ -141,7 +142,8 @@
       "Bronze",
       "Pferdefigur",
       "Pferd",
-      "Dekoration"
+      "Dekoration",
+      "Pferderassen"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
