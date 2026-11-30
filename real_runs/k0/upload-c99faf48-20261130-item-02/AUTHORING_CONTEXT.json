@@ -16,22 +16,18 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.gesetze-im-internet.de/pangv_2022/__6.html",
-          "source_title": "Preisangabenverordnung § 6"
+          "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare: Rugging horses"
         },
         {
           "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
           "source_title": "University of Minnesota Extension: Caring for your horse in the winter"
-        },
-        {
-          "source_url": "https://www.equiva.com/pferd/pferdedecken",
-          "source_title": "EQUIVA: Pferdedecken"
         }
       ],
       "claims": [
-        "Beim Onlinekauf sind zusätzlich anfallende, im Voraus berechenbare Versandkosten anzugeben.",
+        "Größe, Sitz und Füllgewicht müssen zum einzelnen Pferd passen.",
         "Schlecht sitzende Pferdedecken können Scheuerstellen verursachen.",
-        "Für den Einsatz im Freien sind wetterfestes und atmungsaktives Material wichtige Auswahlmerkmale."
+        "Die Pferdedecke muss trocken bleiben."
       ],
       "fresh_research_reference_date": "2026-11-30"
     },
@@ -60,11 +56,11 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.gesetze-im-internet.de/pangv_2022/__6.html",
-        "source_title": "Preisangabenverordnung § 6",
-        "evidence_text": "Fracht-, Liefer- oder Versandkosten",
-        "evidence_text_sha256": "a1a7d7a071304dd532c54ff4d1d02cc5a7bb386069d06db3a3b7c45b08989b5c",
-        "statement": "Beim Onlinekauf sind zusätzlich anfallende, im Voraus berechenbare Versandkosten anzugeben.",
+        "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare: Rugging horses",
+        "evidence_text": "appropriate size, fit and weight",
+        "evidence_text_sha256": "f0db63298563c40079593e24e83c7d95f745d2c7152afc469aa1d1e62f0d405e",
+        "statement": "Größe, Sitz und Füllgewicht müssen zum einzelnen Pferd passen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
@@ -82,11 +78,11 @@
         ]
       },
       "F3": {
-        "source_url": "https://www.equiva.com/pferd/pferdedecken",
-        "source_title": "EQUIVA: Pferdedecken",
-        "evidence_text": "wetterfestes und atmungsaktives Material",
-        "evidence_text_sha256": "57bd3a846fb404878fea061784ff3ea96e5498e7c0f899ff91d962e051f93208",
-        "statement": "Für den Einsatz im Freien sind wetterfestes und atmungsaktives Material wichtige Auswahlmerkmale.",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Caring for your horse in the winter",
+        "evidence_text": "Make sure the blanket stays dry.",
+        "evidence_text_sha256": "130cfe66607cac5184d443f4cc5d93bac4f5c98089e0925cadf3a3ea28c69715",
+        "statement": "Die Pferdedecke muss trocken bleiben.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
