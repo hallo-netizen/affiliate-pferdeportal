@@ -16,14 +16,19 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.horseware.com/en-eu/size-guide",
-          "source_title": "Horseware Rug Size Guide"
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension: Caring for your horse in the winter"
+        },
+        {
+          "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare: Rugging horses"
         }
       ],
       "claims": [
-        "Ponys gleicher Widerristhöhe können sich in Körperform und Maßen unterscheiden.",
-        "Horseware bietet einen Ponyschnitt mit kürzerem Deckenkörper für Bewegungsfreiheit an.",
-        "Die passende Deckengröße ist wichtig, um Scheuern und Verrutschen zu vermeiden."
+        "Schlecht sitzende Decken können Wunden und Scheuerstellen an den Gurten verursachen.",
+        "Die Decke sollte täglich zur Kontrolle abgenommen werden.",
+        "Die Pferdedecke muss trocken bleiben.",
+        "Größe, Sitz und Füllgewicht müssen zum einzelnen Pferd passen."
       ],
       "fresh_research_reference_date": "2026-11-30"
     },
@@ -52,33 +57,44 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.horseware.com/en-eu/size-guide",
-        "source_title": "Horseware Rug Size Guide",
-        "evidence_text": "horses of the same height at the wither come in a variety of shapes and sizes",
-        "evidence_text_sha256": "a614f8c1fa0468545341afc52316923f091f1341065ec828764c1d26b20ebf9f",
-        "statement": "Ponys gleicher Widerristhöhe können sich in Körperform und Maßen unterscheiden.",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Caring for your horse in the winter",
+        "evidence_text": "Poorly fitted blankets can cause sores and rub marks along the straps.",
+        "evidence_text_sha256": "e8643c0922c7874e12b39e32c3ea6d0c412446c062b7aa4ca84e7166b36eb6c0",
+        "statement": "Schlecht sitzende Decken können Wunden und Scheuerstellen an den Gurten verursachen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://www.horseware.com/en-eu/size-guide",
-        "source_title": "Horseware Rug Size Guide",
-        "evidence_text": "10% shorter body to avoid restriction of movement and optimum fit.",
-        "evidence_text_sha256": "2ff5d21b1a6d79f7891c055d5e78b7603ed74f955da04a779046d65e8355fec4",
-        "statement": "Horseware bietet einen Ponyschnitt mit kürzerem Deckenkörper für Bewegungsfreiheit an.",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Caring for your horse in the winter",
+        "evidence_text": "Remove the blanket daily",
+        "evidence_text_sha256": "872d2255adfd862840337070c6811fefededea87f2183bb4a606849c8877e624",
+        "statement": "Die Decke sollte täglich zur Kontrolle abgenommen werden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://www.horseware.com/en-eu/size-guide",
-        "source_title": "Horseware Rug Size Guide",
-        "evidence_text": "to prevent rubbing and rug slippage",
-        "evidence_text_sha256": "2475c0ed1e4df82145511a26033627e5eee1c20ba07cde5333bb06e9e6ae4e1d",
-        "statement": "Die passende Deckengröße ist wichtig, um Scheuern und Verrutschen zu vermeiden.",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Caring for your horse in the winter",
+        "evidence_text": "Make sure the blanket stays dry.",
+        "evidence_text_sha256": "130cfe66607cac5184d443f4cc5d93bac4f5c98089e0925cadf3a3ea28c69715",
+        "statement": "Die Pferdedecke muss trocken bleiben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare: Rugging horses",
+        "evidence_text": "appropriate size, fit and weight",
+        "evidence_text_sha256": "f0db63298563c40079593e24e83c7d95f745d2c7152afc469aa1d1e62f0d405e",
+        "statement": "Größe, Sitz und Füllgewicht müssen zum einzelnen Pferd passen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
@@ -88,12 +104,14 @@
     "required_fact_ids": [
       "F1",
       "F2",
-      "F3"
+      "F3",
+      "F4"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
-      "F3"
+      "F3",
+      "F4"
     ],
     "bound_links": [
       {
