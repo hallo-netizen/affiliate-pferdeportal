@@ -9,7 +9,9 @@
     "exception_code": "LINEAR_SEQUENCE",
     "rationale": "Die praktische Antwort wird in aufeinander aufbauenden Absätzen und einer Checkliste gegeben; eine Tabelle würde die Aussagen nur wiederholen."
   },
-  "lt_authoritative_terms": [],
-  "revision_count": 3,
+  "lt_authoritative_terms": [
+    "Longe"
+  ],
+  "revision_count": 4,
   "publish_allowed": false
 }
