@@ -16,8 +16,8 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.gesetze-im-internet.de/viehverkv_2007/BJNR127400007.html",
-          "source_title": "Viehverkehrsverordnung"
+          "source_url": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99110066007000",
+          "source_title": "Bundesportal: Zulassung als Transportunternehmen für Tiertransporte beantragen"
         },
         {
           "source_url": "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99110065007000/herausgeber/by-105447/region/09",
@@ -25,9 +25,9 @@
         }
       ],
       "claims": [
-        "Gewerbliche Pferdetransportunternehmen im Anwendungsbereich des § 13 ViehVerkV benötigen eine behördliche Zulassung.",
-        "Die zuständige Behörde führt die zugelassenen Transportunternehmen in einem Register mit Registriernummer.",
-        "Viehtransportfahrzeuge müssen im Anwendungsbereich leicht zu reinigen und zu desinfizieren sein.",
+        "Transportunternehmen für Tiertransporte benötigen im Anwendungsbereich der Vorschriften eine Zulassung der zuständigen Behörde.",
+        "Zur Beförderung zählt der gesamte Transportvorgang vom Versandort bis zum Bestimmungsort.",
+        "Verladen, Entladen und gegebenenfalls Unterbringung an Zwischenstationen gehören zum Transportvorgang.",
         "Für lange Tierbeförderungen im Zusammenhang mit einer wirtschaftlichen Tätigkeit benötigen die eingesetzten Transportmittel nach den einschlägigen Vorgaben eine Zulassung."
       ],
       "fresh_research_reference_date": "2026-11-30"
@@ -57,33 +57,33 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.gesetze-im-internet.de/viehverkv_2007/BJNR127400007.html",
-        "source_title": "Viehverkehrsverordnung § 13",
-        "evidence_text": "bedarf der Zulassung durch die zuständige Behörde",
-        "evidence_text_sha256": "49cdc4b81cafab0f37f01f7340c2d17f3f61a743c8de8849d6bbbd4d2a38caad",
-        "statement": "Gewerbliche Pferdetransportunternehmen im Anwendungsbereich des § 13 ViehVerkV benötigen eine behördliche Zulassung.",
+        "source_url": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99110066007000",
+        "source_title": "Bundesportal: Zulassung als Transportunternehmen für Tiertransporte beantragen",
+        "evidence_text": "benötigen Sie eine Zulassung der zuständigen Behörde",
+        "evidence_text_sha256": "20f65fcaa89d397a1787221bcad2b1bd8227169b767d2cfa96ea3d5b8c11b75b",
+        "statement": "Transportunternehmen für Tiertransporte benötigen im Anwendungsbereich der Vorschriften eine Zulassung der zuständigen Behörde.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://www.gesetze-im-internet.de/viehverkv_2007/BJNR127400007.html",
-        "source_title": "Viehverkehrsverordnung § 15",
-        "evidence_text": "unter Erteilung einer zwölfstelligen Registriernummer in einem Register",
-        "evidence_text_sha256": "212c31740662380756c130cd8feed77fd5ea05e47bb1736d957f23f940c7ba26",
-        "statement": "Die zuständige Behörde führt die zugelassenen Transportunternehmen in einem Register mit Registriernummer.",
+        "source_url": "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99110065007000/herausgeber/by-105447/region/09",
+        "source_title": "Bundesportal: Tiertransport; Beantragung der Zulassung von Straßentransportmitteln",
+        "evidence_text": "Zu einer Beförderung zählt der gesamte Transportvorgang vom Versand- zum Bestimmungsort",
+        "evidence_text_sha256": "f5c4ea1e4527dce34c010f805750a61aa92b7f652bc136de29df490e1cfff8c6",
+        "statement": "Zur Beförderung zählt der gesamte Transportvorgang vom Versandort bis zum Bestimmungsort.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://www.gesetze-im-internet.de/viehverkv_2007/BJNR127400007.html",
-        "source_title": "Viehverkehrsverordnung § 1",
-        "evidence_text": "leicht zu reinigen und zu desinfizieren sein",
-        "evidence_text_sha256": "4e16b3546bfa8b33e7db28331140e74a08c0d2330122679b5639141b748e4770",
-        "statement": "Viehtransportfahrzeuge müssen im Anwendungsbereich leicht zu reinigen und zu desinfizieren sein.",
+        "source_url": "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99110065007000/herausgeber/by-105447/region/09",
+        "source_title": "Bundesportal: Tiertransport; Beantragung der Zulassung von Straßentransportmitteln",
+        "evidence_text": "einschließlich des Verladens, Entladens und ggf. Unterbringens an Zwischenstationen",
+        "evidence_text_sha256": "657ff66d1c22e3d3bd1de7e0663022a1e473a8219c3e05e9e0b87f71b64c1116",
+        "statement": "Verladen, Entladen und gegebenenfalls Unterbringung an Zwischenstationen gehören zum Transportvorgang.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
