@@ -58,6 +58,32 @@ jobs:
           for k,v in checks.items(): print(('PASS ' if v else 'FAIL ')+k)
           if not all(checks.values()): raise SystemExit(1)
           print(f'SCHEDULER_KISS_ASSERTIONS={len(checks)} FAIL=0')
+          # Exercise the actual embedded response parser, not a second implementation.
+          import json, subprocess, tempfile, textwrap
+          start=s.index('parsed=$(python3 - "$body"')
+          code=textwrap.dedent(s[start:].split('\n',1)[1].split('\n          PY\n',1)[0])
+          base={'status':'busy','contract':'external_tick_v2','server_time':10000,'reason':'public_freshness_waiting','availability_next_due_at':11800}
+          cases=[
+              ({},'waiting_until_due'),
+              ({'availability_next_due_at':11799},'busy'),
+              ({'availability_next_due_at':None},'busy'),
+              ({'availability_next_due_at':'11800'},'busy'),
+              ({'reason':'availability_tick'},'busy'),
+              ({'status':'advanced'},'advanced'),
+              ({'status':'retryable_error'},'retryable_error'),
+              ({'status':'idle','reason':'availability_tick','run_status':'running'},'active_idle'),
+              ({'status':'completed'},'completed'),
+              ({'status':'throttled'},'throttled'),
+              ({'contract':'wrong'},''),
+          ]
+          for changes,expected in cases:
+              with tempfile.NamedTemporaryFile() as body:
+                  body.write(json.dumps(dict(base,**changes)).encode());body.flush()
+                  result=subprocess.check_output([sys.executable,'-c',code,body.name],text=True).strip()
+                  assert result==(f'{expected} 10000' if expected else ''),(changes,result)
+          assert "waiting_until_due)\n                    echo " in s
+          assert re.search(r'waiting_until_due\)\s+echo [^\n]+\s+exit 0',s)
+          print(f'WAITING_PARSER_CASES={len(cases)} FAIL=0')
           PY
 
   heartbeat:
@@ -103,6 +129,11 @@ jobs:
               # Availability may yield "idle" even while the canonical research run stays active.
               if s=='idle' and d.get('reason')=='availability_tick' and d.get('run_status') in ('running','paused'):
                   s='active_idle'
+              # Only the server knows whether a freshness pass is waiting.
+              # Leave at least two nominal safety-schedule intervals before it is due.
+              due=d.get('availability_next_due_at')
+              if s=='busy' and d.get('reason')=='public_freshness_waiting' and type(due) is int and due>=t+1800:
+                  s='waiting_until_due'
               print(f"{s} {t}")
           except Exception:
               pass
@@ -124,6 +155,10 @@ jobs:
                 consecutive_failures=0
                 echo "heartbeat $n status=$status server_time=$server_time"
                 case "$status" in
+                  waiting_until_due)
+                    echo 'No work due for at least 30 minutes; release runner until safety schedule'
+                    exit 0
+                    ;;
                   idle|completed|failed|disabled)
                     echo "terminal heartbeat status=$status; no successor runner required"
                     exit 0
