@@ -1,0 +1,30 @@
+{
+  "contract": "K0_RESEARCH_RETURN_V1",
+  "status": "REPAIR_REQUIRED",
+  "owner": "SAME_RESEARCH_OWNER",
+  "identity": {
+    "title": "Eine Pferdefigur aus Bronze als Geschenk oder Dekoration auswählen",
+    "target_keyword": "bronzefigur pferd",
+    "category": "reiterleben-community",
+    "article_type": "Beratung",
+    "plan_slot": "283d73d4288c0e38935a7884cb4c2bb0fa5122fabef22184240ed76f13a1bc83"
+  },
+  "run_instance_id": "run:cb10382f17e4e601b395babf",
+  "return_to": "AUTHORING_CONTEXT.json",
+  "issues": [
+    {
+      "fact_id": "F1",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    },
+    {
+      "fact_id": "F2",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    },
+    {
+      "fact_id": "F3",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    }
+  ],
+  "next_action": "RESEARCH_AGAIN_OR_PROVE_ORIGINAL_SOURCE_AND_RESUBMIT_SAME_RUN",
+  "publish_allowed": false
+}
