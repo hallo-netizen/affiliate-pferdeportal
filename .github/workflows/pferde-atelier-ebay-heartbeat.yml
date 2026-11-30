@@ -60,7 +60,7 @@ jobs:
           print(f'SCHEDULER_KISS_ASSERTIONS={len(checks)} FAIL=0')
           # Exercise the actual embedded response parser, not a second implementation.
           import json, subprocess, tempfile, textwrap
-          start=s.index('parsed=$(python3 - "$body"')
+          start=s.rindex('parsed=$(python3 - "$body"')
           code=textwrap.dedent(s[start:].split('\n',1)[1].split('\n          PY\n',1)[0])
           base={'status':'busy','contract':'external_tick_v2','server_time':10000,'reason':'public_freshness_waiting','availability_next_due_at':11800}
           cases=[
