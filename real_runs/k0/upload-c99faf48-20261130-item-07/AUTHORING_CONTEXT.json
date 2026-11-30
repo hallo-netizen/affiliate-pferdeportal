@@ -1,0 +1,153 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Magnetfeld-Gamaschen für Pferde und was über ihre Wirkung bekannt ist",
+    "target_keyword": "magnetfeld gamasche pferd",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "Beratung",
+    "plan_slot": "55f48160ae3aca0ca51d80491859f2b87b421f232011c456f0f88fa6baa158f3"
+  },
+  "content_profile": {
+    "search_intent": "Produktberatung mit Evidenzeinordnung"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/10997160/",
+          "source_title": "Steyn et al.: Effect of a static magnetic field on blood flow to the metacarpus in horses"
+        },
+        {
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/36611674/",
+          "source_title": "Systematic Review: Electrotherapy in Sport and Companion Animals"
+        }
+      ],
+      "claims": [
+        "Die kontrollierte Studie zu statischen Magnetbandagen untersuchte sechs gesunde erwachsene Pferde.",
+        "Die Studie fand keine Steigerung der Durchblutung unter der Magnetbandage bei der untersuchten Anwendung.",
+        "Eine systematische Übersichtsarbeit kam zu dem Schluss, dass die vorhandenen Belege für klinische Wirkungen elektrotherapeutischer Verfahren nicht ausreichen."
+      ],
+      "fresh_research_reference_date": "2026-11-30"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "magnetfeld gamasche pferd",
+      "topic": "Magnetfeld-Gamaschen für Pferde und was über ihre Wirkung bekannt ist",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Magnetfeld-Gamaschen für Pferde und was über ihre Wirkung bekannt ist",
+      "decision_criteria": [
+        "Art des Magnetfelds",
+        "Studienlage",
+        "Beschwerden",
+        "Tierärztliche Abklärung"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/10997160/",
+        "source_title": "Steyn et al.: Effect of a static magnetic field on blood flow to the metacarpus in horses",
+        "evidence_text": "6 healthy adult horses.",
+        "evidence_text_sha256": "60ed85f49e80a541395ee9e56a149eb133499dc17aa68afebc64354ef3fe444d",
+        "statement": "Die kontrollierte Studie zu statischen Magnetbandagen untersuchte sechs gesunde erwachsene Pferde.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/10997160/",
+        "source_title": "Steyn et al.: Effect of a static magnetic field on blood flow to the metacarpus in horses",
+        "evidence_text": "does not increase blood flow to the portion of the metacarpus underneath the wrap.",
+        "evidence_text_sha256": "d317c407a89e518ca621a5ad78304eea9a06515075603295e01f5c9d6af0ec11",
+        "statement": "Die Studie fand keine Steigerung der Durchblutung unter der Magnetbandage bei der untersuchten Anwendung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/36611674/",
+        "source_title": "Systematic Review: Electrotherapy in Sport and Companion Animals",
+        "evidence_text": "The current scientific evidence is not sufficient to support the clinical effects",
+        "evidence_text_sha256": "ece5e85bfda32de29abec333be910e5dd88a221bcc00df4f57553cb7fc1f8e64",
+        "statement": "Eine systematische Übersichtsarbeit kam zu dem Schluss, dass die vorhandenen Belege für klinische Wirkungen elektrotherapeutischer Verfahren nicht ausreichen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "Pferdegesundheit verstehen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/magnetfelddecken-beratung/",
+        "anchor": "Beratung Magnetfelddecken",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/category/magnetfelddecken-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Magnetfeld",
+      "Gamaschen",
+      "Pferd",
+      "Wirkung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Ein tabellarischer Produktvergleich wäre mangels vergleichbarer klinischer Studien zu konkreten Gamaschen nicht aussagekräftig."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
