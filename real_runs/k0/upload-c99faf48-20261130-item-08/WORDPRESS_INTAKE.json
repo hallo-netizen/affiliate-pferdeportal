@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Eine Pferdefigur aus Bronze als Geschenk oder Dekoration auswählen",
+      "target_keyword": "bronzefigur pferd",
+      "category": "reiterleben-community",
+      "article_type": "Beratung",
+      "plan_slot": "283d73d4288c0e38935a7884cb4c2bb0fa5122fabef22184240ed76f13a1bc83"
+    }
+  ],
+  "batch_sha256": "d2b861a6277e6706d57d5e5a172fa79e32e9c168fd7489994b315586eb2112ac"
+}

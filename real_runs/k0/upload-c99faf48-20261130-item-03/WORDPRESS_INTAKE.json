@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Regendecken für Pferde im Sale kaufen und Fehlkäufe vermeiden",
+      "target_keyword": "regendecken sale",
+      "category": "pferdedecken-regendecken-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "ca1a8cabbb306986602b3632769e7a2e777f2fe0f164305b1ce5db2962749ec8"
+    }
+  ],
+  "batch_sha256": "c5a07405d9aa5e2ccc85ac320aa9003f912b2a2b46924520acea6560d08ecde6"
+}

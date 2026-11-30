@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Regendecken von Krämer nach Passform und Ausstattung auswählen",
+      "target_keyword": "regendecken krämer",
+      "category": "pferdedecken-regendecken-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "bc5a0bbaa07f6a7f056712bff64f8b94f6ba107f792c49ff654db74944aaef7c"
+    }
+  ],
+  "batch_sha256": "653381af345043764ffb51564c97fc8b57b4024c3710f62cfea6594fd282588d"
+}

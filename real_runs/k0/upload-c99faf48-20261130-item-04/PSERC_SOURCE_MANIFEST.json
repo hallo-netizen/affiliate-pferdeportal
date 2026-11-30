@@ -1,0 +1,209 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 10,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Regendecken für Ponys mit der richtigen Größe und Passform finden",
+        "target_keyword": "regendecken für ponys",
+        "category": "pferdedecken-regendecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "72e9185092f92ae70e92d35bf74b287b7fcccc06e80e6f042ca4b4a118aa9174"
+      },
+      {
+        "title": "Günstige Regendecken für Pferde und worauf es beim Kauf ankommt",
+        "target_keyword": "günstige regendecken für pferde",
+        "category": "pferdedecken-regendecken-kosten",
+        "article_type": "Beratung",
+        "plan_slot": "ea7c04fe6b864eab9e8e28f06dc1f669261690b21d1d417fe2ec7021f40794a9"
+      },
+      {
+        "title": "Regendecken für Pferde im Sale kaufen und Fehlkäufe vermeiden",
+        "target_keyword": "regendecken sale",
+        "category": "pferdedecken-regendecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "ca1a8cabbb306986602b3632769e7a2e777f2fe0f164305b1ce5db2962749ec8"
+      },
+      {
+        "title": "Regendecken von Krämer nach Passform und Ausstattung auswählen",
+        "target_keyword": "regendecken krämer",
+        "category": "pferdedecken-regendecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "bc5a0bbaa07f6a7f056712bff64f8b94f6ba107f792c49ff654db74944aaef7c"
+      },
+      {
+        "title": "Die Unterschiede zwischen Regendecken und anderen Pferdedecken",
+        "target_keyword": "pferdedecken regendecken",
+        "category": "pferdedecken-regendecken-vergleich",
+        "article_type": "Vergleich",
+        "plan_slot": "01ab679702118b5c490ab270791b451e7a9da71917aff3ce7c16d09b0c771dac"
+      },
+      {
+        "title": "Gut sitzende Regendecken für Shetlandponys finden",
+        "target_keyword": "shetty regendecken",
+        "category": "pferdedecken-regendecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "cd476b707b9507003e60aae6b50f6099d704ea57c7684fa3a7d733598c6b8f62"
+      },
+      {
+        "title": "Magnetfeld-Gamaschen für Pferde und was über ihre Wirkung bekannt ist",
+        "target_keyword": "magnetfeld gamasche pferd",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "Beratung",
+        "plan_slot": "55f48160ae3aca0ca51d80491859f2b87b421f232011c456f0f88fa6baa158f3"
+      },
+      {
+        "title": "Eine Pferdefigur aus Bronze als Geschenk oder Dekoration auswählen",
+        "target_keyword": "bronzefigur pferd",
+        "category": "reiterleben-community",
+        "article_type": "Beratung",
+        "plan_slot": "283d73d4288c0e38935a7884cb4c2bb0fa5122fabef22184240ed76f13a1bc83"
+      },
+      {
+        "title": "Eine passende Überwachungskamera für den Pferdestall finden",
+        "target_keyword": "überwachungskamera pferd",
+        "category": "kameras-im-stall-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "5f08afd3f7f71505080e8e2658b209db0deec11320292785cd0a99145f1ef1ad"
+      },
+      {
+        "title": "Ein zuverlässiges Transportunternehmen für Pferde finden",
+        "target_keyword": "transportunternehmen pferd",
+        "category": "reiterleben-community",
+        "article_type": "Beratung",
+        "plan_slot": "eb3fbdafb145631f51f11d5e124eba7e4815c61f3425970e9d7d5262a0abfd96"
+      }
+    ],
+    "batch_sha256": "c99faf48470d3ea6d6229a60ff9d25645be174ec742384afa5c1291a86e45a67"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Regendecken für Ponys mit der richtigen Größe und Passform finden",
+        "target_keyword": "regendecken für ponys",
+        "category": "pferdedecken-regendecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "72e9185092f92ae70e92d35bf74b287b7fcccc06e80e6f042ca4b4a118aa9174"
+      },
+      "order_id": "TXE-e6fa2250726875caf2e6a172ea53097f",
+      "article_id": "article:860947fd8b97c8b7eaea0f5f",
+      "search_intent": "Kaufberatung – Pony"
+    },
+    {
+      "metadata_binding": {
+        "title": "Günstige Regendecken für Pferde und worauf es beim Kauf ankommt",
+        "target_keyword": "günstige regendecken für pferde",
+        "category": "pferdedecken-regendecken-kosten",
+        "article_type": "Beratung",
+        "plan_slot": "ea7c04fe6b864eab9e8e28f06dc1f669261690b21d1d417fe2ec7021f40794a9"
+      },
+      "order_id": "TXE-54277c6cb276e4a5a594aba877c902ca",
+      "article_id": "article:251cc8afd506d12f0965703f",
+      "search_intent": "Preisberatung"
+    },
+    {
+      "metadata_binding": {
+        "title": "Regendecken für Pferde im Sale kaufen und Fehlkäufe vermeiden",
+        "target_keyword": "regendecken sale",
+        "category": "pferdedecken-regendecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "ca1a8cabbb306986602b3632769e7a2e777f2fe0f164305b1ce5db2962749ec8"
+      },
+      "order_id": "TXE-0091fc3b2e51a268c8e828197b5080ee",
+      "article_id": "article:ebc072d457358be90a7c193b",
+      "search_intent": "Schnäppchenkauf – Beratung"
+    },
+    {
+      "metadata_binding": {
+        "title": "Regendecken von Krämer nach Passform und Ausstattung auswählen",
+        "target_keyword": "regendecken krämer",
+        "category": "pferdedecken-regendecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "bc5a0bbaa07f6a7f056712bff64f8b94f6ba107f792c49ff654db74944aaef7c"
+      },
+      "order_id": "TXE-04815d422e85c7978184cd5d32c333b1",
+      "article_id": "article:4025f3f92d30c5a92a4aa2f8",
+      "search_intent": "Händlerberatung"
+    },
+    {
+      "metadata_binding": {
+        "title": "Die Unterschiede zwischen Regendecken und anderen Pferdedecken",
+        "target_keyword": "pferdedecken regendecken",
+        "category": "pferdedecken-regendecken-vergleich",
+        "article_type": "Vergleich",
+        "plan_slot": "01ab679702118b5c490ab270791b451e7a9da71917aff3ce7c16d09b0c771dac"
+      },
+      "order_id": "TXE-7a74152fcab3cc03f70b56c1f78533c1",
+      "article_id": "article:57b34e25c4dccb3b357cb3c5",
+      "search_intent": "Deckenarten – Grundlagen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Gut sitzende Regendecken für Shetlandponys finden",
+        "target_keyword": "shetty regendecken",
+        "category": "pferdedecken-regendecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "cd476b707b9507003e60aae6b50f6099d704ea57c7684fa3a7d733598c6b8f62"
+      },
+      "order_id": "TXE-b3d7b308a7e670328b8b15b897e9eccd",
+      "article_id": "article:9598c5d4d1dd2af9fa6dd023",
+      "search_intent": "Kaufberatung – Shetlandpony"
+    },
+    {
+      "metadata_binding": {
+        "title": "Magnetfeld-Gamaschen für Pferde und was über ihre Wirkung bekannt ist",
+        "target_keyword": "magnetfeld gamasche pferd",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "Beratung",
+        "plan_slot": "55f48160ae3aca0ca51d80491859f2b87b421f232011c456f0f88fa6baa158f3"
+      },
+      "order_id": "TXE-b6ca80b435fd5a799c294ef3feac08ce",
+      "article_id": "article:19e4fd41c38f98ee230d6df2",
+      "search_intent": "Produktberatung mit Evidenzeinordnung"
+    },
+    {
+      "metadata_binding": {
+        "title": "Eine Pferdefigur aus Bronze als Geschenk oder Dekoration auswählen",
+        "target_keyword": "bronzefigur pferd",
+        "category": "reiterleben-community",
+        "article_type": "Beratung",
+        "plan_slot": "283d73d4288c0e38935a7884cb4c2bb0fa5122fabef22184240ed76f13a1bc83"
+      },
+      "order_id": "TXE-d7f6dceeba1f7a9cd934812d6bbbbc89",
+      "article_id": "article:a08488dc351dd34cf7a7c498",
+      "search_intent": "Geschenk- und Dekorationsberatung"
+    },
+    {
+      "metadata_binding": {
+        "title": "Eine passende Überwachungskamera für den Pferdestall finden",
+        "target_keyword": "überwachungskamera pferd",
+        "category": "kameras-im-stall-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "5f08afd3f7f71505080e8e2658b209db0deec11320292785cd0a99145f1ef1ad"
+      },
+      "order_id": "TXE-d363eaea4b7d64e2708e1c620e3ca7ee",
+      "article_id": "article:d3969642741c8fee2c759ade",
+      "search_intent": "Kaufberatung – Stallüberwachung"
+    },
+    {
+      "metadata_binding": {
+        "title": "Ein zuverlässiges Transportunternehmen für Pferde finden",
+        "target_keyword": "transportunternehmen pferd",
+        "category": "reiterleben-community",
+        "article_type": "Beratung",
+        "plan_slot": "eb3fbdafb145631f51f11d5e124eba7e4815c61f3425970e9d7d5262a0abfd96"
+      },
+      "order_id": "TXE-ac5278f304b063611ccd1a0c7aa5079d",
+      "article_id": "article:7af8477d9a662ff0370c32b9",
+      "search_intent": "Dienstleisterauswahl – Transport"
+    }
+  ],
+  "manifest_sha256": "8a6f12f5c2203ad06b38dfe1130e1fbe0eeeb66f24e9eb5118c82b41b43d1227"
+}

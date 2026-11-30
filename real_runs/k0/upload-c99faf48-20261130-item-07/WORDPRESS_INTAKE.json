@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Magnetfeld-Gamaschen für Pferde und was über ihre Wirkung bekannt ist",
+      "target_keyword": "magnetfeld gamasche pferd",
+      "category": "pferdegesundheit-verstehen",
+      "article_type": "Beratung",
+      "plan_slot": "55f48160ae3aca0ca51d80491859f2b87b421f232011c456f0f88fa6baa158f3"
+    }
+  ],
+  "batch_sha256": "542ebd2811bb55349079fcae9ea8a3ad9a00a28b70634eef108c71c17a0879c0"
+}

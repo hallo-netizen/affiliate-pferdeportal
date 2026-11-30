@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Ein zuverlässiges Transportunternehmen für Pferde finden",
+      "target_keyword": "transportunternehmen pferd",
+      "category": "reiterleben-community",
+      "article_type": "Beratung",
+      "plan_slot": "eb3fbdafb145631f51f11d5e124eba7e4815c61f3425970e9d7d5262a0abfd96"
+    }
+  ],
+  "batch_sha256": "cd11243624bd73ef6ef63b66b75345a1ad72e7e3a8dddb2ca3b65cdb6fd8ddfe"
+}

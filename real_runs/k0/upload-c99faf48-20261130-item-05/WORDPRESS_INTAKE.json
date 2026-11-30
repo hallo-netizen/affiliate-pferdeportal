@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Die Unterschiede zwischen Regendecken und anderen Pferdedecken",
+      "target_keyword": "pferdedecken regendecken",
+      "category": "pferdedecken-regendecken-vergleich",
+      "article_type": "Vergleich",
+      "plan_slot": "01ab679702118b5c490ab270791b451e7a9da71917aff3ce7c16d09b0c771dac"
+    }
+  ],
+  "batch_sha256": "5517c3f77f80e1cf69dc831c61ad4af4b0087f0752ac317682549319c4ebc34f"
+}

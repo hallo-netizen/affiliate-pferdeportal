@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Eine passende Überwachungskamera für den Pferdestall finden",
+      "target_keyword": "überwachungskamera pferd",
+      "category": "kameras-im-stall-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "5f08afd3f7f71505080e8e2658b209db0deec11320292785cd0a99145f1ef1ad"
+    }
+  ],
+  "batch_sha256": "1f06669c437f497ee45d5c08927311d314eba13d1c335d8835abcfa54ee4c87a"
+}

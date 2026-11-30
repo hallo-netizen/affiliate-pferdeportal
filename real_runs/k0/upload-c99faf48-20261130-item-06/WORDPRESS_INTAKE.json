@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Gut sitzende Regendecken für Shetlandponys finden",
+      "target_keyword": "shetty regendecken",
+      "category": "pferdedecken-regendecken-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "cd476b707b9507003e60aae6b50f6099d704ea57c7684fa3a7d733598c6b8f62"
+    }
+  ],
+  "batch_sha256": "83b176ea0bfde5dee79ea8b0c3131adcd866e663deea08ae29a300719c192beb"
+}
