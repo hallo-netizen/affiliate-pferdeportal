@@ -1,0 +1,167 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Gut sitzende Regendecken für Shetlandponys finden",
+    "target_keyword": "shetty regendecken",
+    "category": "pferdedecken-regendecken-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "cd476b707b9507003e60aae6b50f6099d704ea57c7684fa3a7d733598c6b8f62"
+  },
+  "content_profile": {
+    "search_intent": "Kaufberatung – Shetlandpony"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.waldhausen.com/comfort-shetty-regendecke-100g/800431/",
+          "source_title": "Waldhausen: COMFORT Shetty-Regendecke, 100g"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension: Caring for your horse in the winter"
+        }
+      ],
+      "claims": [
+        "Die Waldhausen COMFORT Shetty-Regendecke wird in den angegebenen Größen 70, 80 und 90 cm angeboten.",
+        "Das konkrete Modell hat eine Thermofüllung von 100 g pro Quadratmeter.",
+        "Das Modell besitzt einen mehrfach verstellbaren Brustverschluss.",
+        "Unpassende Decken können Wunden und Scheuerstellen verursachen."
+      ],
+      "fresh_research_reference_date": "2026-11-30"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "shetty regendecken",
+      "topic": "Gut sitzende Regendecken für Shetlandponys finden",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdedecken-regendecken-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Gut sitzende Regendecken für Shetlandponys finden",
+      "decision_criteria": [
+        "Kleine Deckengröße",
+        "Brustverschluss",
+        "Füllung",
+        "Bewegungsfreiheit"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.waldhausen.com/comfort-shetty-regendecke-100g/800431/",
+        "source_title": "Waldhausen: COMFORT Shetty-Regendecke, 100g",
+        "evidence_text": "70 cm  80 cm  90 cm",
+        "evidence_text_sha256": "e1ffd079510d49f33d69d794386a8c77bfba53844915cff1769d699fbda09201",
+        "statement": "Die Waldhausen COMFORT Shetty-Regendecke wird in den angegebenen Größen 70, 80 und 90 cm angeboten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.waldhausen.com/comfort-shetty-regendecke-100g/800431/",
+        "source_title": "Waldhausen: COMFORT Shetty-Regendecke, 100g",
+        "evidence_text": "100 g/m² Thermofüllung",
+        "evidence_text_sha256": "c9d65cd6db92a3f4d14200ae862ce36c8bad58d555271a36d7a64e821dcd4d86",
+        "statement": "Das konkrete Modell hat eine Thermofüllung von 100 g pro Quadratmeter.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.waldhausen.com/comfort-shetty-regendecke-100g/800431/",
+        "source_title": "Waldhausen: COMFORT Shetty-Regendecke, 100g",
+        "evidence_text": "mehrfach verstellbarer Frontverschnallung",
+        "evidence_text_sha256": "4ebe51338fbdfe4589dfecb46744ef74179f7555d425fab24a0e232c0cd9637d",
+        "statement": "Das Modell besitzt einen mehrfach verstellbaren Brustverschluss.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Caring for your horse in the winter",
+        "evidence_text": "Poorly fitted blankets can cause sores and rub marks along the straps.",
+        "evidence_text_sha256": "e8643c0922c7874e12b39e32c3ea6d0c412446c062b7aa4ca84e7166b36eb6c0",
+        "statement": "Unpassende Decken können Wunden und Scheuerstellen verursachen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdedecken-regendecken-beratung/",
+        "anchor": "Beratung Regendecken",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdedecken-regendecken-faq/",
+        "anchor": "FAQ Regendecken",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdedecken-regendecken-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdedecken-regendecken-faq/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdedecken-regendecken-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Shetlandpony",
+      "Shetty",
+      "Regendecke",
+      "Passform"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Auswahl für ein einzelnes Shetty richtet sich nach der tatsächlichen Anprobe; ein Vergleich mehrerer Produkte liegt nicht vor."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
