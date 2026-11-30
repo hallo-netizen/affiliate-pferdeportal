@@ -16,8 +16,16 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.equiva.com/ratgeber/pferdeausruestung/pferdedecken",
-          "source_title": "EQUIVA: Welche Pferdedecke braucht mein Pferd?"
+          "source_url": "https://www.waldhausen.com/essential-regendecke/8034801-115/",
+          "source_title": "Waldhausen: ESSENTIAL Regendecke"
+        },
+        {
+          "source_url": "https://www.waldhausen.com/comfort-stalldecke-300-g/8016305-155/",
+          "source_title": "Waldhausen: COMFORT Stalldecke"
+        },
+        {
+          "source_url": "https://www.waldhausen.com/pferde/pferdedecken/abschwitzdecken/",
+          "source_title": "Waldhausen: Abschwitzdecken für Pferde"
         },
         {
           "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
@@ -25,9 +33,9 @@
         }
       ],
       "claims": [
-        "Regendecken sind üblicherweise ungefüttert oder leicht gefüttert.",
-        "Einfache Stalldecken sind für drinnen bestimmt, nicht als Regenschutz.",
-        "Abschwitzdecken unterstützen das Trocknen des Pferdes nach dem Reiten.",
+        "Die ESSENTIAL Regendecke ist ein Beispiel für eine wasserdichte Regendecke aus leichtem Polyester.",
+        "Die COMFORT Stalldecke besitzt eine Thermofüllung von 300 g pro Quadratmeter.",
+        "Abschwitzdecken aus Fleece leiten Feuchtigkeit vom Fell an die Außenseite der Decke.",
         "Bei allen Decken muss die Passform zum Pferd passen."
       ],
       "fresh_research_reference_date": "2026-11-30"
@@ -60,33 +68,33 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.equiva.com/ratgeber/pferdeausruestung/pferdedecken",
-        "source_title": "EQUIVA: Welche Pferdedecke braucht mein Pferd?",
-        "evidence_text": "gar nicht oder nur leicht, meist mit Fleece, gefüttert",
-        "evidence_text_sha256": "c305cf740314835006af225111d46ed6963232fd983ac74a133b2c6ea4346fbb",
-        "statement": "Regendecken sind üblicherweise ungefüttert oder leicht gefüttert.",
+        "source_url": "https://www.waldhausen.com/essential-regendecke/8034801-115/",
+        "source_title": "Waldhausen: ESSENTIAL Regendecke",
+        "evidence_text": "Die Essential Regendecke besteht aus wasserdichtem, leichtem 420-Denier-Polyester",
+        "evidence_text_sha256": "46b932c351e4ad83372bfa37172d08d4bf8a661eb4b58bd7219e1bb404f2b328",
+        "statement": "Die ESSENTIAL Regendecke ist ein Beispiel für eine wasserdichte Regendecke aus leichtem Polyester.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Vergleich"
         ]
       },
       "F2": {
-        "source_url": "https://www.equiva.com/ratgeber/pferdeausruestung/pferdedecken",
-        "source_title": "EQUIVA: Welche Pferdedecke braucht mein Pferd?",
-        "evidence_text": "Da Stalldecken nicht wasserdicht sind",
-        "evidence_text_sha256": "663a6f82267276e2e00e8c3c187cda5aae5544f26f8c8491ffd996a061fe3baa",
-        "statement": "Einfache Stalldecken sind für drinnen bestimmt, nicht als Regenschutz.",
+        "source_url": "https://www.waldhausen.com/comfort-stalldecke-300-g/8016305-155/",
+        "source_title": "Waldhausen: COMFORT Stalldecke",
+        "evidence_text": "Komfortable Stalldecke mit 300 g/m² Thermofüllung",
+        "evidence_text_sha256": "5f7b595f2eca946edcc3aa7cf549583ce84e32031f4ef537bebf4765dc03305a",
+        "statement": "Die COMFORT Stalldecke besitzt eine Thermofüllung von 300 g pro Quadratmeter.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Vergleich"
         ]
       },
       "F3": {
-        "source_url": "https://www.equiva.com/ratgeber/pferdeausruestung/pferdedecken",
-        "source_title": "EQUIVA: Welche Pferdedecke braucht mein Pferd?",
-        "evidence_text": "das Pferd nach dem Reiten oder bei nassem Fell schneller zu trocknen",
-        "evidence_text_sha256": "f5e7758f025e111f223128d654a18de2d8b3eda4df2d0e7d25e10c6ab333a33f",
-        "statement": "Abschwitzdecken unterstützen das Trocknen des Pferdes nach dem Reiten.",
+        "source_url": "https://www.waldhausen.com/pferde/pferdedecken/abschwitzdecken/",
+        "source_title": "Waldhausen: Abschwitzdecken für Pferde",
+        "evidence_text": "dass die Feuchtigkeit aus dem Fell des Pferdes an die Außenseite der Decke transportiert wird",
+        "evidence_text_sha256": "6209b1dacc9964d94f701680ffb3ce8843ae9ee907d472bd16a0fb1fcc41898e",
+        "statement": "Abschwitzdecken aus Fleece leiten Feuchtigkeit vom Fell an die Außenseite der Decke.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Vergleich"
@@ -160,19 +168,19 @@
       {
         "source_label": "Regendecke",
         "nearest_option_heading": "Regendecke",
-        "source_url": "https://www.equiva.com/ratgeber/pferdeausruestung/pferdedecken",
+        "source_url": "https://www.waldhausen.com/essential-regendecke/8034801-115/",
         "source_fact_id": "F1"
       },
       {
         "source_label": "Stalldecke",
         "nearest_option_heading": "Stalldecke",
-        "source_url": "https://www.equiva.com/ratgeber/pferdeausruestung/pferdedecken",
+        "source_url": "https://www.waldhausen.com/comfort-stalldecke-300-g/8016305-155/",
         "source_fact_id": "F2"
       },
       {
         "source_label": "Abschwitzdecke",
         "nearest_option_heading": "Abschwitzdecke",
-        "source_url": "https://www.equiva.com/ratgeber/pferdeausruestung/pferdedecken",
+        "source_url": "https://www.waldhausen.com/pferde/pferdedecken/abschwitzdecken/",
         "source_fact_id": "F3"
       }
     ],
