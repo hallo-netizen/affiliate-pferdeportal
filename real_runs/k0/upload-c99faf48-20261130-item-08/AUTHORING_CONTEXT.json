@@ -56,7 +56,7 @@
         "Oberfläche",
         "Motiv",
         "Standfestigkeit",
-        "Pferderassen und Körperform"
+        "Reitweisen und Bewegungsmotiv"
       ]
     },
     "research_claims": {
@@ -113,8 +113,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/pferderassen-pferdetypen/",
-        "anchor": "Pferderassen & Pferdetypen",
+        "href": "/category/ausbildung-reitweisen/",
+        "anchor": "Ausbildung & Reitweisen",
         "block": "further_information"
       }
     ],
@@ -124,7 +124,7 @@
         "active": true
       },
       {
-        "href": "/category/pferderassen-pferdetypen/",
+        "href": "/category/ausbildung-reitweisen/",
         "active": true
       }
     ],
@@ -143,7 +143,7 @@
       "Pferdefigur",
       "Pferd",
       "Dekoration",
-      "Pferderassen"
+      "Reitweisen"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
