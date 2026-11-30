@@ -120,8 +120,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/minerallecksteine-faq/",
-        "anchor": "FAQ Minerallecksteine",
+        "href": "/fuetterung/fuetterung-mineral-und-ergaenzer/salzlecksteine/",
+        "anchor": "Salzlecksteine",
         "block": "further_information"
       }
     ],
@@ -131,7 +131,7 @@
         "active": true
       },
       {
-        "href": "/category/minerallecksteine-faq/",
+        "href": "/fuetterung/fuetterung-mineral-und-ergaenzer/salzlecksteine/",
         "active": true
       }
     ],
