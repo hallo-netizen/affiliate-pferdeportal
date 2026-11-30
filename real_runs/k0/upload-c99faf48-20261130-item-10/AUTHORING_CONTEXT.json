@@ -1,0 +1,157 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Ein zuverlässiges Transportunternehmen für Pferde finden",
+    "target_keyword": "transportunternehmen pferd",
+    "category": "reiterleben-community",
+    "article_type": "Beratung",
+    "plan_slot": "eb3fbdafb145631f51f11d5e124eba7e4815c61f3425970e9d7d5262a0abfd96"
+  },
+  "content_profile": {
+    "search_intent": "Dienstleisterauswahl – Transport"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.gesetze-im-internet.de/viehverkv_2007/__13.html",
+          "source_title": "Viehverkehrsverordnung § 13"
+        },
+        {
+          "source_url": "https://www.gesetze-im-internet.de/viehverkv_2007/__15.html",
+          "source_title": "Viehverkehrsverordnung § 15"
+        },
+        {
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32005R0001",
+          "source_title": "Verordnung (EG) Nr. 1/2005 über den Schutz von Tieren beim Transport"
+        }
+      ],
+      "claims": [
+        "Gewerbliche Pferdetransportunternehmen im Anwendungsbereich des § 13 ViehVerkV benötigen eine behördliche Zulassung.",
+        "Die zuständige Behörde führt die zugelassenen Transportunternehmen in einem Register mit Registriernummer.",
+        "Die EU-Tiertransportverordnung verlangt im Anwendungsbereich die Transportfähigkeit für die geplante Beförderung."
+      ],
+      "fresh_research_reference_date": "2026-11-30"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "transportunternehmen pferd",
+      "topic": "Ein zuverlässiges Transportunternehmen für Pferde finden",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "reiterleben-community",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Ein zuverlässiges Transportunternehmen für Pferde finden",
+      "decision_criteria": [
+        "Zulassung",
+        "Transportfähigkeit",
+        "Fahrzeug",
+        "Routenplanung"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.gesetze-im-internet.de/viehverkv_2007/__13.html",
+        "source_title": "Viehverkehrsverordnung § 13",
+        "evidence_text": "bedarf der Zulassung durch die zuständige Behörde",
+        "evidence_text_sha256": "49cdc4b81cafab0f37f01f7340c2d17f3f61a743c8de8849d6bbbd4d2a38caad",
+        "statement": "Gewerbliche Pferdetransportunternehmen im Anwendungsbereich des § 13 ViehVerkV benötigen eine behördliche Zulassung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.gesetze-im-internet.de/viehverkv_2007/__15.html",
+        "source_title": "Viehverkehrsverordnung § 15",
+        "evidence_text": "unter Erteilung einer zwölfstelligen Registriernummer in einem Register",
+        "evidence_text_sha256": "212c31740662380756c130cd8feed77fd5ea05e47bb1736d957f23f940c7ba26",
+        "statement": "Die zuständige Behörde führt die zugelassenen Transportunternehmen in einem Register mit Registriernummer.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32005R0001",
+        "source_title": "Verordnung (EG) Nr. 1/2005 über den Schutz von Tieren beim Transport",
+        "evidence_text": "Tiere dürfen nur transportiert werden, wenn sie im Hinblick auf die geplante Beförderung transportfähig sind",
+        "evidence_text_sha256": "b0b9a8f7a07a11618da4f9a68d20a3be683eb9039abfc26dffe1292c56479323",
+        "statement": "Die EU-Tiertransportverordnung verlangt im Anwendungsbereich die Transportfähigkeit für die geplante Beförderung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/reiterleben-community/",
+        "anchor": "Reiterleben & Miteinander",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/transportrecht-pferde-beratung/",
+        "anchor": "Beratung Transportrecht Pferde",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/reiterleben-community/",
+        "active": true
+      },
+      {
+        "href": "/category/transportrecht-pferde-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "reiterleben-community",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferd",
+      "Transportunternehmen",
+      "Pferdetransport",
+      "Transport"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die individuelle Transportstrecke und das Pferd bestimmen die Wahl des Unternehmens; ein pauschaler Anbietervergleich wäre nicht belegt."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
