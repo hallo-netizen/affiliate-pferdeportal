@@ -1,0 +1,28 @@
+{
+  "contract": "K0_RESEARCH_RETURN_V1",
+  "status": "REPAIR_REQUIRED",
+  "owner": "SAME_RESEARCH_OWNER",
+  "identity": {
+    "title": "Wie reitet man ohne Steigbügel?",
+    "target_keyword": "Wie reitet man ohne Steigbügel?",
+    "category": "ausbildung-reitweisen",
+    "article_type": "FAQ",
+    "plan_slot": "7a745951c5825ebfd98681d8d6104ecf663d49409b5abaf0925fd2ad98e9adc4"
+  },
+  "run_instance_id": "run:2058b58d16a153c208617920",
+  "return_to": "AUTHORING_CONTEXT.json",
+  "issues": [
+    {
+      "fact_id": "F1",
+      "reason": "RESEARCH_SOURCE_NOT_APPROVED_OFFICIAL",
+      "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-1/stage-1-ride-syllabus/"
+    },
+    {
+      "fact_id": "F4",
+      "reason": "RESEARCH_SOURCE_NOT_APPROVED_OFFICIAL",
+      "source_url": "https://www.bhs.org.uk/go-riding-and-learn/stable-mates/rider-fitness/"
+    }
+  ],
+  "next_action": "RESEARCH_AGAIN_OR_PROVE_ORIGINAL_SOURCE_AND_RESUBMIT_SAME_RUN",
+  "publish_allowed": false
+}
