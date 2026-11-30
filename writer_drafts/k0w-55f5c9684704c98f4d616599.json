@@ -9,7 +9,11 @@
     "exception_code": "",
     "rationale": "Die Auswahl für ein einzelnes Shetty richtet sich nach der tatsächlichen Anprobe; ein Vergleich mehrerer Produkte liegt nicht vor."
   },
-  "lt_authoritative_terms": [],
-  "revision_count": 3,
+  "lt_authoritative_terms": [
+    "Shetty",
+    "COMFORT",
+    "Shetty-Regendecke"
+  ],
+  "revision_count": 4,
   "publish_allowed": false
 }
