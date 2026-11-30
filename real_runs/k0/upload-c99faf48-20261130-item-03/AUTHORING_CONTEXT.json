@@ -112,8 +112,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/pferdedecken-regendecken-kosten/",
-        "anchor": "Kosten Regendecken",
+        "href": "/category/pferdedecken-regendecken-faq/",
+        "anchor": "FAQ Regendecken",
         "block": "further_information"
       }
     ],
@@ -123,7 +123,8 @@
         "active": true
       },
       {
-        "href": "/category/pferdedecken-regendecken-kosten/",
+        "href": "/category/pferdedecken-regendecken-faq/",
+        "official_name": "FAQ Regendecken",
         "active": true
       }
     ],
