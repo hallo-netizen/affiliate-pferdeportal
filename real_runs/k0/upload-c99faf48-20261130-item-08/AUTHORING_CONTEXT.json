@@ -1,0 +1,149 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Eine Pferdefigur aus Bronze als Geschenk oder Dekoration auswählen",
+    "target_keyword": "bronzefigur pferd",
+    "category": "reiterleben-community",
+    "article_type": "Beratung",
+    "plan_slot": "283d73d4288c0e38935a7884cb4c2bb0fa5122fabef22184240ed76f13a1bc83"
+  },
+  "content_profile": {
+    "search_intent": "Geschenk- und Dekorationsberatung"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://de.wikipedia.org/wiki/Bronzeplastik",
+          "source_title": "Wikipedia: Bronzeplastik"
+        }
+      ],
+      "claims": [
+        "Bronze wird hier als Kupfer-Zinn-Legierung beschrieben.",
+        "Bronzeplastiken können unterschiedliche Oberflächenpatinierungen aufweisen.",
+        "Bronzeplastiken lassen sich mit unterschiedlichen Gussverfahren herstellen."
+      ],
+      "fresh_research_reference_date": "2026-11-30"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "bronzefigur pferd",
+      "topic": "Eine Pferdefigur aus Bronze als Geschenk oder Dekoration auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "reiterleben-community",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Eine Pferdefigur aus Bronze als Geschenk oder Dekoration auswählen",
+      "decision_criteria": [
+        "Material",
+        "Oberfläche",
+        "Motiv",
+        "Standfestigkeit"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://de.wikipedia.org/wiki/Bronzeplastik",
+        "source_title": "Wikipedia: Bronzeplastik",
+        "evidence_text": "Legierung aus Kupfer und Zinn",
+        "evidence_text_sha256": "455a9db5e29108096280306c1937375234ee666885e265d258d1b94ace96df34",
+        "statement": "Bronze wird hier als Kupfer-Zinn-Legierung beschrieben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://de.wikipedia.org/wiki/Bronzeplastik",
+        "source_title": "Wikipedia: Bronzeplastik",
+        "evidence_text": "mit verschiedenen Patina versehen werden kann",
+        "evidence_text_sha256": "0cff331c373cd06e253e70f2308380f04c2b32987043f44fb95e96f2de033214",
+        "statement": "Bronzeplastiken können unterschiedliche Oberflächenpatinierungen aufweisen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://de.wikipedia.org/wiki/Bronzeplastik",
+        "source_title": "Wikipedia: Bronzeplastik",
+        "evidence_text": "das Wachsausschmelzverfahren und das Sandform- oder Sandgussverfahren",
+        "evidence_text_sha256": "c70946f7f337227bdb65652b9d2d23872402e090b736f6af9d9301cbc7be320a",
+        "statement": "Bronzeplastiken lassen sich mit unterschiedlichen Gussverfahren herstellen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/reiterleben-community/",
+        "anchor": "Reiterleben & Miteinander",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdewissen-grundlagen/",
+        "anchor": "Pferdewissen & Grundlagen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/reiterleben-community/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdewissen-grundlagen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "reiterleben-community",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Bronze",
+      "Pferdefigur",
+      "Pferd",
+      "Dekoration"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Wahl einer dekorativen Pferdefigur ist individuell; ein Vergleich ohne konkrete Objekte würde keine belastbare Entscheidung erleichtern."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
