@@ -18,17 +18,14 @@
         {
           "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
           "source_title": "University of Minnesota Extension: Caring for your horse in the winter"
-        },
-        {
-          "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
-          "source_title": "World Horse Welfare: Rugging horses"
         }
       ],
       "claims": [
         "Nasses oder verschmutztes Fell kann schlechter isolieren und Wärmeverluste erhöhen.",
         "Die Pferdedecke muss trocken bleiben.",
         "Die Decke sollte täglich zur Kontrolle abgenommen werden.",
-        "Größe, Sitz und Füllgewicht müssen zum einzelnen Pferd passen."
+        "Vor dem Auflegen einer gewöhnlichen Pferdedecke sollte das Pferd trocken sein.",
+        "Schlecht sitzende Decken können Scheuerstellen verursachen."
       ],
       "fresh_research_reference_date": "2026-11-30"
     },
@@ -90,11 +87,22 @@
         ]
       },
       "F4": {
-        "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
-        "source_title": "World Horse Welfare: Rugging horses",
-        "evidence_text": "appropriate size, fit and weight",
-        "evidence_text_sha256": "f0db63298563c40079593e24e83c7d95f745d2c7152afc469aa1d1e62f0d405e",
-        "statement": "Größe, Sitz und Füllgewicht müssen zum einzelnen Pferd passen.",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Caring for your horse in the winter",
+        "evidence_text": "Wait until the horse is dry before blanketing.",
+        "evidence_text_sha256": "38efed041cfa2a85a496907688f5b0b85d715e4c69f4bd935d0f79e862dfc6fe",
+        "statement": "Vor dem Auflegen einer gewöhnlichen Pferdedecke sollte das Pferd trocken sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Caring for your horse in the winter",
+        "evidence_text": "Poorly fitted blankets can cause sores and rub marks along the straps.",
+        "evidence_text_sha256": "e8643c0922c7874e12b39e32c3ea6d0c412446c062b7aa4ca84e7166b36eb6c0",
+        "statement": "Schlecht sitzende Decken können Scheuerstellen verursachen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
@@ -105,13 +113,15 @@
       "F1",
       "F2",
       "F3",
-      "F4"
+      "F4",
+      "F5"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
       "F3",
-      "F4"
+      "F4",
+      "F5"
     ],
     "bound_links": [
       {
@@ -158,7 +168,7 @@
     "table_decision": {
       "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
       "decision": "OMIT_NO_ADDED_VALUE",
-      "exception_code": "",
+      "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
       "rationale": "Die praktische Antwort wird in aufeinander aufbauenden Absätzen und einer Checkliste gegeben; eine Tabelle würde die Aussagen nur wiederholen."
     },
     "semantic_rule_results": {},
