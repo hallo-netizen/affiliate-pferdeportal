@@ -1,0 +1,114 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 5,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Wie reitet man ohne Steigbügel?",
+        "target_keyword": "Wie reitet man ohne Steigbügel?",
+        "category": "ausbildung-reitweisen",
+        "article_type": "FAQ",
+        "plan_slot": "7a745951c5825ebfd98681d8d6104ecf663d49409b5abaf0925fd2ad98e9adc4"
+      },
+      {
+        "title": "Mineralleckstein oder Salzleckstein für Pferde nach Bedarf auswählen",
+        "target_keyword": "Ist ein Mineral- oder Salzleckstein für Pferde besser?",
+        "category": "minerallecksteine-vergleich",
+        "article_type": "Vergleich",
+        "plan_slot": "0e1a7447287da4fc7498008f5dae298ab013ac2e95e57551cb572a81a27cae43"
+      },
+      {
+        "title": "Ist ein Salzleckstein gut oder schlecht für Pferde?",
+        "target_keyword": "Ist ein Salzleckstein gut oder schlecht für Pferde?",
+        "category": "salzlecksteine-faq",
+        "article_type": "FAQ",
+        "plan_slot": "12e2951681d857bd94d1ff3d9a8d91c4442832d2332c0ae4c4f005cea303160d"
+      },
+      {
+        "title": "Was sind Minerallecksteine für Pferde?",
+        "target_keyword": "minerallecksteine für pferde",
+        "category": "minerallecksteine-faq",
+        "article_type": "FAQ",
+        "plan_slot": "c52d4d8db762bfac4ad055932d5bee7297480b850dd3a7bad9a4d091ade2a5b9"
+      },
+      {
+        "title": "Regendecken für nasse Pferde nach Fellzustand auswählen",
+        "target_keyword": "Welche Regendecke auf nasses Pferd?",
+        "category": "pferdedecken-regendecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "5867352c613d9e37bb1c6159698fe4250bf32c1c8e9797247a5881b1bb5f8b04"
+      }
+    ],
+    "batch_sha256": "8ae5a3733f30aa5b60ea7f42dfa3bd57c82c9221bafacd106ec34091df9263c0"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Wie reitet man ohne Steigbügel?",
+        "target_keyword": "Wie reitet man ohne Steigbügel?",
+        "category": "ausbildung-reitweisen",
+        "article_type": "FAQ",
+        "plan_slot": "7a745951c5825ebfd98681d8d6104ecf663d49409b5abaf0925fd2ad98e9adc4"
+      },
+      "order_id": "TXE-062702c9dcd02fe9097db95b95c56099",
+      "article_id": "article:b33e2c8dbe8d3ad01257a2ac",
+      "search_intent": "Wie lernt man praktisch ohne Steigbügel zu reiten, mit Sitz, Balance, geeigneten Übungen und sicheren Lernschritten?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Mineralleckstein oder Salzleckstein für Pferde nach Bedarf auswählen",
+        "target_keyword": "Ist ein Mineral- oder Salzleckstein für Pferde besser?",
+        "category": "minerallecksteine-vergleich",
+        "article_type": "Vergleich",
+        "plan_slot": "0e1a7447287da4fc7498008f5dae298ab013ac2e95e57551cb572a81a27cae43"
+      },
+      "order_id": "TXE-2fbb3d593e8078fe215b0d06f6187a7d",
+      "article_id": "article:5635d4359921c03a6759c715",
+      "search_intent": "Welcher der beiden Lecksteintypen ist bei welchem Pferd und welcher Fütterung die bessere Wahl?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Ist ein Salzleckstein gut oder schlecht für Pferde?",
+        "target_keyword": "Ist ein Salzleckstein gut oder schlecht für Pferde?",
+        "category": "salzlecksteine-faq",
+        "article_type": "FAQ",
+        "plan_slot": "12e2951681d857bd94d1ff3d9a8d91c4442832d2332c0ae4c4f005cea303160d"
+      },
+      "order_id": "TXE-1658656c94539bbed79121800a76b9a6",
+      "article_id": "article:e17e1a95f67d7af9f7cb1b9a",
+      "search_intent": "Nutzen und mögliche Nachteile eines Salzlecksteins für Pferde im gewöhnlichen Fütterungsalltag ausgewogen beurteilen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was sind Minerallecksteine für Pferde?",
+        "target_keyword": "minerallecksteine für pferde",
+        "category": "minerallecksteine-faq",
+        "article_type": "FAQ",
+        "plan_slot": "c52d4d8db762bfac4ad055932d5bee7297480b850dd3a7bad9a4d091ade2a5b9"
+      },
+      "order_id": "TXE-d6657bc7bc9b6bbed1cbfafdbdf248eb",
+      "article_id": "article:f7f10e86fedb1b5d81ed3cf6",
+      "search_intent": "Grundlagen: Was sind Minerallecksteine für Pferde, welche Bestandteile und Formen gibt es und wozu dienen sie?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Regendecken für nasse Pferde nach Fellzustand auswählen",
+        "target_keyword": "Welche Regendecke auf nasses Pferd?",
+        "category": "pferdedecken-regendecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "5867352c613d9e37bb1c6159698fe4250bf32c1c8e9797247a5881b1bb5f8b04"
+      },
+      "order_id": "TXE-53bed10259b4444da53b039e06149d45",
+      "article_id": "article:7b4240d1064102f228f9cd08",
+      "search_intent": "Welche Regendecke eignet sich für ein bereits nasses Pferd abhängig vom Zustand des Fells und der konkreten Nässe?"
+    }
+  ],
+  "manifest_sha256": "5d35114b99e7a3a1c1f22e8e093bcdbacaa2799f157906c0b306c82ee85ca911"
+}

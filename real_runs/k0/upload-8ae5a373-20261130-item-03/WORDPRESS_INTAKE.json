@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Ist ein Salzleckstein gut oder schlecht für Pferde?",
+      "target_keyword": "Ist ein Salzleckstein gut oder schlecht für Pferde?",
+      "category": "salzlecksteine-faq",
+      "article_type": "FAQ",
+      "plan_slot": "12e2951681d857bd94d1ff3d9a8d91c4442832d2332c0ae4c4f005cea303160d"
+    }
+  ],
+  "batch_sha256": "1a11eb50f3e2cd1c8002cc42a70fad74637dde9f800068134540a9ff2f553c70"
+}

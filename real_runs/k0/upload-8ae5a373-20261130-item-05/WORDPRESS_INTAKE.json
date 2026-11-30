@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Regendecken für nasse Pferde nach Fellzustand auswählen",
+      "target_keyword": "Welche Regendecke auf nasses Pferd?",
+      "category": "pferdedecken-regendecken-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "5867352c613d9e37bb1c6159698fe4250bf32c1c8e9797247a5881b1bb5f8b04"
+    }
+  ],
+  "batch_sha256": "a1909eb0e72caba0c41e4bf45c2698bba134a1db60262c8c559d7383296aa966"
+}

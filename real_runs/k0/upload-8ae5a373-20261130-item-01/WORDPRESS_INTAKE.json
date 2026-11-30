@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie reitet man ohne Steigbügel?",
+      "target_keyword": "Wie reitet man ohne Steigbügel?",
+      "category": "ausbildung-reitweisen",
+      "article_type": "FAQ",
+      "plan_slot": "7a745951c5825ebfd98681d8d6104ecf663d49409b5abaf0925fd2ad98e9adc4"
+    }
+  ],
+  "batch_sha256": "3887e124ed67cfac49076bdab5e68a075fa8e0449b20e79a62664513d5bb4008"
+}

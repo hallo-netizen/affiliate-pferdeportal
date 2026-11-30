@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Mineralleckstein oder Salzleckstein für Pferde nach Bedarf auswählen",
+      "target_keyword": "Ist ein Mineral- oder Salzleckstein für Pferde besser?",
+      "category": "minerallecksteine-vergleich",
+      "article_type": "Vergleich",
+      "plan_slot": "0e1a7447287da4fc7498008f5dae298ab013ac2e95e57551cb572a81a27cae43"
+    }
+  ],
+  "batch_sha256": "6d1f67352623790f94caa3626a7d7fc3b1fae65606286401c2ddd39f67394b99"
+}

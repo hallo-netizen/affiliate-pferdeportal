@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Was sind Minerallecksteine für Pferde?",
+      "target_keyword": "minerallecksteine für pferde",
+      "category": "minerallecksteine-faq",
+      "article_type": "FAQ",
+      "plan_slot": "c52d4d8db762bfac4ad055932d5bee7297480b850dd3a7bad9a4d091ade2a5b9"
+    }
+  ],
+  "batch_sha256": "e8eaebc1240a0096bd2d3e599de070d50f15a3a935b14bec9a1589806514b22d"
+}
