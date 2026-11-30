@@ -1,0 +1,171 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Regendecken von Krämer nach Passform und Ausstattung auswählen",
+    "target_keyword": "regendecken krämer",
+    "category": "pferdedecken-regendecken-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "bc5a0bbaa07f6a7f056712bff64f8b94f6ba107f792c49ff654db74944aaef7c"
+  },
+  "content_profile": {
+    "search_intent": "Händlerberatung"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.equiva.com/pferd/pferdedecken",
+          "source_title": "EQUIVA: Pferdedecken"
+        },
+        {
+          "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare: Rugging horses"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension: Caring for your horse in the winter"
+        }
+      ],
+      "claims": [
+        "Größen und Passformen können zwischen Herstellern variieren.",
+        "Ein abnehmbares Halsteil ist eine flexible Ausstattungsoption.",
+        "Größe, Sitz und Gewicht müssen dem individuellen Bedarf entsprechen.",
+        "Die Decke soll trocken bleiben."
+      ],
+      "fresh_research_reference_date": "2026-11-30"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "regendecken krämer",
+      "topic": "Regendecken von Krämer nach Passform und Ausstattung auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdedecken-regendecken-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Regendecken von Krämer nach Passform und Ausstattung auswählen",
+      "decision_criteria": [
+        "Deckenschnitt",
+        "Wasserschutz",
+        "Füllung",
+        "Verschlüsse"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.equiva.com/pferd/pferdedecken",
+        "source_title": "EQUIVA: Pferdedecken",
+        "evidence_text": "Da Größen und Passformen je nach Hersteller unterschiedlich ausfallen können",
+        "evidence_text_sha256": "dd508f361378e998e547b3a2a0944bde3fad06948bb8488de81a03a24d1b8270",
+        "statement": "Größen und Passformen können zwischen Herstellern variieren.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.equiva.com/pferd/pferdedecken",
+        "source_title": "EQUIVA: Pferdedecken",
+        "evidence_text": "Pferdedecken mit abnehmbarem Halsteil",
+        "evidence_text_sha256": "a772f36b01433daa87977d5017df0ca4a02060159242bf86ad0fca4da5317f83",
+        "statement": "Ein abnehmbares Halsteil ist eine flexible Ausstattungsoption.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare: Rugging horses",
+        "evidence_text": "appropriate size, fit and weight",
+        "evidence_text_sha256": "f0db63298563c40079593e24e83c7d95f745d2c7152afc469aa1d1e62f0d405e",
+        "statement": "Größe, Sitz und Gewicht müssen dem individuellen Bedarf entsprechen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Caring for your horse in the winter",
+        "evidence_text": "Make sure the blanket stays dry.",
+        "evidence_text_sha256": "130cfe66607cac5184d443f4cc5d93bac4f5c98089e0925cadf3a3ea28c69715",
+        "statement": "Die Decke soll trocken bleiben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdedecken-regendecken-beratung/",
+        "anchor": "Beratung Regendecken",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdedecken-regendecken-vergleich/",
+        "anchor": "Vergleich Regendecken",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdedecken-regendecken-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdedecken-regendecken-vergleich/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdedecken-regendecken-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Krämer",
+      "Regendecken",
+      "Passform",
+      "Ausstattung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Krämer-Auswahl muss nach den Merkmalen des einzelnen Angebots beurteilt werden; ohne gebundene konkrete Modelle wäre eine Tabelle kein Mehrwert."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
