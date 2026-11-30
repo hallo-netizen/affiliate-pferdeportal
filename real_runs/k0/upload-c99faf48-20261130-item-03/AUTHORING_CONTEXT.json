@@ -16,11 +16,11 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.gesetze-im-internet.de/pangv_2022/__11.html",
+          "source_url": "https://www.gesetze-im-internet.de/pangv_2022/BJNR492110021.html",
           "source_title": "Preisangabenverordnung § 11"
         },
         {
-          "source_url": "https://www.gesetze-im-internet.de/bgb/__312g.html",
+          "source_url": "https://www.gesetze-im-internet.de/bgb/BJNR001950896.html",
           "source_title": "Bürgerliches Gesetzbuch § 312g"
         },
         {
@@ -60,7 +60,7 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.gesetze-im-internet.de/pangv_2022/__11.html",
+        "source_url": "https://www.gesetze-im-internet.de/pangv_2022/BJNR492110021.html",
         "source_title": "Preisangabenverordnung § 11",
         "evidence_text": "den niedrigsten Gesamtpreis anzugeben",
         "evidence_text_sha256": "49f53ff192da24fc03a0bd1952ce19715d07bb414192c3c878906610911d5762",
@@ -71,7 +71,7 @@
         ]
       },
       "F2": {
-        "source_url": "https://www.gesetze-im-internet.de/bgb/__312g.html",
+        "source_url": "https://www.gesetze-im-internet.de/bgb/BJNR001950896.html",
         "source_title": "Bürgerliches Gesetzbuch § 312g",
         "evidence_text": "bei Fernabsatzverträgen ein Widerrufsrecht",
         "evidence_text_sha256": "a069565f8822244df092b99938c2f6aba19ecda9c22f732976a56e63f16b60f6",
