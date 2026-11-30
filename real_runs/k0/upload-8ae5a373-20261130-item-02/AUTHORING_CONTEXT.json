@@ -1,0 +1,195 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Mineralleckstein oder Salzleckstein für Pferde nach Bedarf auswählen",
+    "target_keyword": "Ist ein Mineral- oder Salzleckstein für Pferde besser?",
+    "category": "minerallecksteine-vergleich",
+    "article_type": "Vergleich",
+    "plan_slot": "0e1a7447287da4fc7498008f5dae298ab013ac2e95e57551cb572a81a27cae43"
+  },
+  "content_profile": {
+    "search_intent": "Welcher der beiden Lecksteintypen ist bei welchem Pferd und welcher Fütterung die bessere Wahl?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+          "source_title": "University of Minnesota Extension: Providing your horse vitamins and minerals"
+        }
+      ],
+      "claims": [
+        "Salz kann den Bedarf an Natrium und Chlorid decken.",
+        "Der Gehalt an Spurenelementen unterscheidet sich zwischen Mischungen.",
+        "Bei frei verfügbaren Mineralmischungen ist die individuell aufgenommene Menge schwer messbar.",
+        "Bei abgestimmter Mineralstofffütterung kann ein weißer Salzleckstein ohne Spurenelementzusätze angeboten werden."
+      ],
+      "fresh_research_reference_date": "2026-11-30"
+    },
+    "production_plan_item": {
+      "article_type": "Vergleich",
+      "target_keyword": "Ist ein Mineral- oder Salzleckstein für Pferde besser?",
+      "topic": "Mineralleckstein oder Salzleckstein für Pferde nach Bedarf auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "minerallecksteine-vergleich",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "comparison_targets": [
+        "Salzleckstein",
+        "Mineralleckstein"
+      ],
+      "comparison_criteria": [
+        "Zusammensetzung",
+        "Versorgungsziel",
+        "Mengensteuerung"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+        "source_title": "University of Minnesota Extension: Providing your horse vitamins and minerals",
+        "evidence_text": "You can meet your horse’s Na and Cl needs through salt.",
+        "evidence_text_sha256": "ca14b0f70f8708905c586e02ec73b468851590dff3e931c6eeb38085154bd052",
+        "statement": "Salz kann den Bedarf an Natrium und Chlorid decken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+        "source_title": "University of Minnesota Extension: Providing your horse vitamins and minerals",
+        "evidence_text": "Trace mineral content varies greatly with different mixes.",
+        "evidence_text_sha256": "b47167fc0fe0a9720e18177ca564596a8324cc2c4c8cdea506673e2c6f76b7a8",
+        "statement": "Der Gehalt an Spurenelementen unterscheidet sich zwischen Mischungen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+        "source_title": "University of Minnesota Extension: Providing your horse vitamins and minerals",
+        "evidence_text": "Each horse will eat a different amount and it’s hard to measure how much each horse receives.",
+        "evidence_text_sha256": "683d5b23aa7632658a7decec526a3aed446e50784781bc51c241c46dc5b7a18a",
+        "statement": "Bei frei verfügbaren Mineralmischungen ist die individuell aufgenommene Menge schwer messbar.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+        "source_title": "University of Minnesota Extension: Providing your horse vitamins and minerals",
+        "evidence_text": "Allow horses access to a white salt block that doesn’t contain trace minerals.",
+        "evidence_text_sha256": "7cb33f67fa6af1cbe4d8d325ed30e09129ac09cdc46e220b9ca46d6560203e4c",
+        "statement": "Bei abgestimmter Mineralstofffütterung kann ein weißer Salzleckstein ohne Spurenelementzusätze angeboten werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/minerallecksteine-vergleich/",
+        "anchor": "minerallecksteine-vergleich",
+        "block": "options"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/minerallecksteine-faq/",
+        "anchor": "minerallecksteine-faq",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/minerallecksteine-vergleich/",
+        "active": true
+      },
+      {
+        "href": "/category/minerallecksteine-faq/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "minerallecksteine-vergleich",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Mineralleckstein",
+      "Salzleckstein",
+      "Pferd",
+      "Fütterung",
+      "Spurenelemente"
+    ],
+    "comparison_source_bindings": [
+      {
+        "source_label": "Salzleckstein",
+        "nearest_option_heading": "Salzleckstein",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+        "source_fact_id": "F1"
+      },
+      {
+        "source_label": "Mineralleckstein",
+        "nearest_option_heading": "Mineralleckstein",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+        "source_fact_id": "F2"
+      }
+    ],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "INCLUDE_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Zwei Lecksteintypen nach Zusammensetzung und Versorgungsziel direkt gegenüberstellen.",
+      "reader_question": "Ist ein Mineral- oder Salzleckstein für Pferde besser?",
+      "reader_benefit": "Die Entscheidung nach vorhandener Fütterung wird direkt nachvollziehbar.",
+      "why_not_prose": "Die beiden Typen lassen sich nach denselben Kriterien unmittelbar gegenüberstellen.",
+      "comparison_axes": [
+        "Zusammensetzung",
+        "Versorgungsziel",
+        "Mengensteuerung"
+      ],
+      "source_fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ]
+    },
+    "semantic_rule_results": {
+      "table.value_required_if_present": "PASS"
+    },
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
