@@ -1,0 +1,157 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Günstige Regendecken für Pferde und worauf es beim Kauf ankommt",
+    "target_keyword": "günstige regendecken für pferde",
+    "category": "pferdedecken-regendecken-kosten",
+    "article_type": "Beratung",
+    "plan_slot": "ea7c04fe6b864eab9e8e28f06dc1f669261690b21d1d417fe2ec7021f40794a9"
+  },
+  "content_profile": {
+    "search_intent": "Preisberatung"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.gesetze-im-internet.de/pangv_2022/__6.html",
+          "source_title": "Preisangabenverordnung § 6"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension: Caring for your horse in the winter"
+        },
+        {
+          "source_url": "https://www.equiva.com/pferd/pferdedecken",
+          "source_title": "EQUIVA: Pferdedecken"
+        }
+      ],
+      "claims": [
+        "Beim Onlinekauf sind zusätzlich anfallende, im Voraus berechenbare Versandkosten anzugeben.",
+        "Schlecht sitzende Pferdedecken können Scheuerstellen verursachen.",
+        "Für den Einsatz im Freien sind wetterfestes und atmungsaktives Material wichtige Auswahlmerkmale."
+      ],
+      "fresh_research_reference_date": "2026-11-30"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "günstige regendecken für pferde",
+      "topic": "Günstige Regendecken für Pferde und worauf es beim Kauf ankommt",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdedecken-regendecken-kosten",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Günstige Regendecken für Pferde und worauf es beim Kauf ankommt",
+      "decision_criteria": [
+        "Gesamtpreis",
+        "Versandkosten",
+        "Passform",
+        "Wetterschutz"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.gesetze-im-internet.de/pangv_2022/__6.html",
+        "source_title": "Preisangabenverordnung § 6",
+        "evidence_text": "Fracht-, Liefer- oder Versandkosten",
+        "evidence_text_sha256": "a1a7d7a071304dd532c54ff4d1d02cc5a7bb386069d06db3a3b7c45b08989b5c",
+        "statement": "Beim Onlinekauf sind zusätzlich anfallende, im Voraus berechenbare Versandkosten anzugeben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Caring for your horse in the winter",
+        "evidence_text": "Poorly fitted blankets can cause sores and rub marks along the straps.",
+        "evidence_text_sha256": "e8643c0922c7874e12b39e32c3ea6d0c412446c062b7aa4ca84e7166b36eb6c0",
+        "statement": "Schlecht sitzende Pferdedecken können Scheuerstellen verursachen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.equiva.com/pferd/pferdedecken",
+        "source_title": "EQUIVA: Pferdedecken",
+        "evidence_text": "wetterfestes und atmungsaktives Material",
+        "evidence_text_sha256": "57bd3a846fb404878fea061784ff3ea96e5498e7c0f899ff91d962e051f93208",
+        "statement": "Für den Einsatz im Freien sind wetterfestes und atmungsaktives Material wichtige Auswahlmerkmale.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdedecken-regendecken-kosten/",
+        "anchor": "Kosten Regendecken",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdedecken-regendecken-beratung/",
+        "anchor": "Beratung Regendecken",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdedecken-regendecken-kosten/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdedecken-regendecken-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdedecken-regendecken-kosten",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Regendecken",
+      "Preis",
+      "Kosten",
+      "Pferd"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Ein konkreter Preisvergleich wäre ohne identische Modelle, Größen und aktuelle Gesamtpreise irreführend."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
