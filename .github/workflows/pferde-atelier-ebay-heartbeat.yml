@@ -9,7 +9,7 @@ on:
 
 permissions:
   contents: read
-  actions: write
+  actions: read
 
 concurrency:
   group: pferde-atelier-ebay-heartbeat
@@ -50,8 +50,8 @@ jobs:
               'bom_safe_json': "decode('utf-8-sig')" in s,
               'cache_buster_and_no_store': '?heartbeat=${GITHUB_RUN_ID}' in s and "--header 'Cache-Control: no-store'" in s,
               'stale_response_guard': 'last_server_time' in s and 'stale heartbeat response' in s,
-              'self_dispatch': '/actions/workflows/pferde-atelier-ebay-heartbeat.yml/dispatches' in s,
-              'self_dispatch_ref_main': '\"ref\":\"main\"' in s,
+              'no_self_dispatch': '/dispatches' not in s.split('  heartbeat:\n',1)[1] and 'GH_TOKEN' not in s.split('  heartbeat:\n',1)[1],
+              'no_actions_write': 'actions: write' not in s.split('jobs:',1)[0],
               'no_overlap': 'cancel-in-progress: false' in s,
               'heartbeat_not_on_pr': "if: github.event_name != 'pull_request'" in s,
           }
@@ -93,8 +93,6 @@ jobs:
     steps:
       - name: Keep the active canonical eBay run moving
         shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           set -u
           URL='https://pferde-atelier.de/wp-json/affiliate-zentrale/v1/ebay/tick'
@@ -183,21 +181,5 @@ jobs:
           done
 
           if [ "$active_seen" -eq 1 ]; then
-            dispatch_url="https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/pferde-atelier-ebay-heartbeat.yml/dispatches"
-            for attempt in 1 2 3; do
-              dispatch_code=$(curl --silent --show-error --output "dispatch-$attempt.json" --write-out '%{http_code}' --request POST --max-time 30 \
-                --header 'Accept: application/vnd.github+json' \
-                --header "Authorization: Bearer ${GH_TOKEN}" \
-                --header 'X-GitHub-Api-Version: 2022-11-28' \
-                --data '{"ref":"main"}' \
-                "$dispatch_url" || true)
-              if [ "$dispatch_code" = '204' ]; then
-                echo 'successor heartbeat runner dispatched'
-                exit 0
-              fi
-              echo "successor dispatch attempt $attempt failed http=${dispatch_code:-none}"
-              sleep 10
-            done
-            echo 'successor dispatch failed after three attempts; safety schedule remains available'
-            exit 1
+            echo 'Work may remain; next scheduled or manual start resumes the existing state.'
           fi
