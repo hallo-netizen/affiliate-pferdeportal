@@ -1,0 +1,163 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie reitet man ohne Steigbügel?",
+    "target_keyword": "Wie reitet man ohne Steigbügel?",
+    "category": "ausbildung-reitweisen",
+    "article_type": "FAQ",
+    "plan_slot": "7a745951c5825ebfd98681d8d6104ecf663d49409b5abaf0925fd2ad98e9adc4"
+  },
+  "content_profile": {
+    "search_intent": "Wie lernt man praktisch ohne Steigbügel zu reiten, mit Sitz, Balance, geeigneten Übungen und sicheren Lernschritten?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-1/stage-1-ride-syllabus/",
+          "source_title": "British Horse Society: Stage 1 Ride Syllabus"
+        },
+        {
+          "source_url": "https://www.bhs.org.uk/go-riding-and-learn/stable-mates/rider-fitness/",
+          "source_title": "British Horse Society: Rider fitness"
+        }
+      ],
+      "claims": [
+        "Reiten ohne Steigbügel im Schritt und Trab gehört zur Schulung des ausbalancierten Sitzes.",
+        "Das Überkreuzen der Steigbügel gehört zu den Übungen.",
+        "Ein ausbalancierter Sitz soll das Pferd nicht einschränken.",
+        "Ein ausbalancierter Reiter sitzt mittig im Sattel und verteilt sein Gewicht gleichmäßig."
+      ],
+      "fresh_research_reference_date": "2026-11-30"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wie reitet man ohne Steigbügel?",
+      "topic": "Wie reitet man ohne Steigbügel?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "ausbildung-reitweisen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wie reitet man ohne Steigbügel?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-1/stage-1-ride-syllabus/",
+        "source_title": "British Horse Society: Stage 1 Ride Syllabus",
+        "evidence_text": "Maintain a balanced position in walk and trot without stirrups",
+        "evidence_text_sha256": "2dfe815e16cec510c4e29ae50990b7c949357aceb8ac51352e840c174dfaed45",
+        "statement": "Reiten ohne Steigbügel im Schritt und Trab gehört zur Schulung des ausbalancierten Sitzes.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-1/stage-1-ride-syllabus/",
+        "source_title": "British Horse Society: Stage 1 Ride Syllabus",
+        "evidence_text": "Crossing over stirrups",
+        "evidence_text_sha256": "c152acf8333542fbe9853598652cd9ee7b61bcc766e9e2439089acc2285347cd",
+        "statement": "Das Überkreuzen der Steigbügel gehört zu den Übungen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-1/stage-1-ride-syllabus/",
+        "source_title": "British Horse Society: Stage 1 Ride Syllabus",
+        "evidence_text": "Non-restrictive to horse",
+        "evidence_text_sha256": "7cb7173c0b0605aae920a6cac1aac16b0136da72523bf4c3ea13e92300e21d31",
+        "statement": "Ein ausbalancierter Sitz soll das Pferd nicht einschränken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.bhs.org.uk/go-riding-and-learn/stable-mates/rider-fitness/",
+        "source_title": "British Horse Society: Rider fitness",
+        "evidence_text": "A balanced rider will sit centrally in the saddle distributing their weight evenly across their horses back",
+        "evidence_text_sha256": "4f93d337b083b787b219800a03f9dcb54b0d6c09a1871c24eea63da81b4f470b",
+        "statement": "Ein ausbalancierter Reiter sitzt mittig im Sattel und verteilt sein Gewicht gleichmäßig.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/ausbildung-reitweisen/",
+        "anchor": "ausbildung-reitweisen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/steigbuegel-faq/",
+        "anchor": "steigbuegel-faq",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/ausbildung-reitweisen/",
+        "active": true
+      },
+      {
+        "href": "/category/steigbuegel-faq/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "ausbildung-reitweisen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Steigbügel",
+      "Reiten",
+      "Sitz",
+      "Balance",
+      "Schritt",
+      "Trab"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die praktische Antwort wird in aufeinander aufbauenden Absätzen und einer Checkliste gegeben; eine Tabelle würde die Aussagen nur wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
