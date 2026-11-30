@@ -108,8 +108,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/magnetfelddecken-beratung/",
-        "anchor": "Beratung Magnetfelddecken",
+        "href": "/gesundheit/gesundheit-regeneration/magnetfelddecken/",
+        "anchor": "Magnetfelddecken",
         "block": "further_information"
       }
     ],
@@ -119,7 +119,8 @@
         "active": true
       },
       {
-        "href": "/category/magnetfelddecken-beratung/",
+        "href": "/gesundheit/gesundheit-regeneration/magnetfelddecken/",
+        "official_name": "Magnetfelddecken",
         "active": true
       }
     ],
