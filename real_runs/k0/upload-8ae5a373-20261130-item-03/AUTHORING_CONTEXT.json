@@ -1,0 +1,166 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Ist ein Salzleckstein gut oder schlecht für Pferde?",
+    "target_keyword": "Ist ein Salzleckstein gut oder schlecht für Pferde?",
+    "category": "salzlecksteine-faq",
+    "article_type": "FAQ",
+    "plan_slot": "12e2951681d857bd94d1ff3d9a8d91c4442832d2332c0ae4c4f005cea303160d"
+  },
+  "content_profile": {
+    "search_intent": "Nutzen und mögliche Nachteile eines Salzlecksteins für Pferde im gewöhnlichen Fütterungsalltag ausgewogen beurteilen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+          "source_title": "University of Minnesota Extension: Providing your horse vitamins and minerals"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-during-hot-weather",
+          "source_title": "University of Minnesota Extension: Caring for horses in hot weather"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/encouraging-your-horse-to-drink",
+          "source_title": "University of Minnesota Extension: Encouraging your horse to drink"
+        }
+      ],
+      "claims": [
+        "Salz kann den Bedarf an Natrium und Chlorid decken.",
+        "Freier Zugang zu Salz unterstützt das Trinken.",
+        "Bei Hitze kann loses Salz gegenüber einem Salzleckstein bevorzugt werden.",
+        "Pferde benötigen freien Zugang zu frischem sauberem Wasser."
+      ],
+      "fresh_research_reference_date": "2026-11-30"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Ist ein Salzleckstein gut oder schlecht für Pferde?",
+      "topic": "Ist ein Salzleckstein gut oder schlecht für Pferde?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "salzlecksteine-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Ist ein Salzleckstein gut oder schlecht für Pferde?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+        "source_title": "University of Minnesota Extension: Providing your horse vitamins and minerals",
+        "evidence_text": "You can meet your horse’s Na and Cl needs through salt.",
+        "evidence_text_sha256": "ca14b0f70f8708905c586e02ec73b468851590dff3e931c6eeb38085154bd052",
+        "statement": "Salz kann den Bedarf an Natrium und Chlorid decken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-during-hot-weather",
+        "source_title": "University of Minnesota Extension: Caring for horses in hot weather",
+        "evidence_text": "Provide free access to salt to promote drinking.",
+        "evidence_text_sha256": "a75ee41d7edee3c180ca9aedeea66f7c563d6b23655cdd459af5608435ba8413",
+        "statement": "Freier Zugang zu Salz unterstützt das Trinken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-during-hot-weather",
+        "source_title": "University of Minnesota Extension: Caring for horses in hot weather",
+        "evidence_text": "Loose salt is preferred over a salt block.",
+        "evidence_text_sha256": "f3db5f0b0919e6070033f50ac33e10449122e50a42dd7942114deb9d9fd41c64",
+        "statement": "Bei Hitze kann loses Salz gegenüber einem Salzleckstein bevorzugt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/encouraging-your-horse-to-drink",
+        "source_title": "University of Minnesota Extension: Encouraging your horse to drink",
+        "evidence_text": "Always make sure your horse has free access to fresh, clean water.",
+        "evidence_text_sha256": "7c4bb8be6e941082c576b001b857782bea7ee23ed40021e6ea510c3eecbe6f58",
+        "statement": "Pferde benötigen freien Zugang zu frischem sauberem Wasser.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/salzlecksteine-faq/",
+        "anchor": "salzlecksteine-faq",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/salzlecksteine-beratung/",
+        "anchor": "salzlecksteine-beratung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/salzlecksteine-faq/",
+        "active": true
+      },
+      {
+        "href": "/category/salzlecksteine-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "salzlecksteine-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Salzleckstein",
+      "Pferd",
+      "Salz",
+      "Wasser",
+      "Trinken"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die praktische Antwort wird in aufeinander aufbauenden Absätzen und einer Checkliste gegeben; eine Tabelle würde die Aussagen nur wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
