@@ -16,14 +16,22 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://de.wikipedia.org/wiki/Bronzeplastik",
-          "source_title": "Wikipedia: Bronzeplastik"
+          "source_url": "https://www.nps.gov/wori/learn/historyculture/first-wave-statue-exhibit.htm",
+          "source_title": "National Park Service: First Wave Statue Exhibit"
+        },
+        {
+          "source_url": "https://www.nps.gov/vick/learn/management/bronzemetal.htm",
+          "source_title": "National Park Service: Bronze and Metal Preservation"
+        },
+        {
+          "source_url": "https://home.nps.gov/articles/000/cemetery-preservation-course-materials-and-monuments.htm",
+          "source_title": "National Park Service: Materials and Monuments"
         }
       ],
       "claims": [
-        "Bronze wird hier als Kupfer-Zinn-Legierung beschrieben.",
-        "Bronzeplastiken können unterschiedliche Oberflächenpatinierungen aufweisen.",
-        "Bronzeplastiken lassen sich mit unterschiedlichen Gussverfahren herstellen."
+        "Bronze ist eine Legierung aus Kupfer und Zinn, die zum Gießen von Figuren verwendet wird.",
+        "Unbehandelte Bronzeoberflächen können durch Oxidation eine grüne Patina entwickeln.",
+        "Beim Bronzeguss wird flüssige Bronze in eine Form gegossen."
       ],
       "fresh_research_reference_date": "2026-11-30"
     },
@@ -52,33 +60,33 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://de.wikipedia.org/wiki/Bronzeplastik",
-        "source_title": "Wikipedia: Bronzeplastik",
-        "evidence_text": "Legierung aus Kupfer und Zinn",
-        "evidence_text_sha256": "455a9db5e29108096280306c1937375234ee666885e265d258d1b94ace96df34",
-        "statement": "Bronze wird hier als Kupfer-Zinn-Legierung beschrieben.",
+        "source_url": "https://www.nps.gov/wori/learn/historyculture/first-wave-statue-exhibit.htm",
+        "source_title": "National Park Service: First Wave Statue Exhibit",
+        "evidence_text": "the figures were cast in bronze, an alloy of copper and tin",
+        "evidence_text_sha256": "6bbb755581ac23de82cd6e47833c5e374691a5a9fb6a5f984bde05591ebf8eff",
+        "statement": "Bronze ist eine Legierung aus Kupfer und Zinn, die zum Gießen von Figuren verwendet wird.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://de.wikipedia.org/wiki/Bronzeplastik",
-        "source_title": "Wikipedia: Bronzeplastik",
-        "evidence_text": "mit verschiedenen Patina versehen werden kann",
-        "evidence_text_sha256": "0cff331c373cd06e253e70f2308380f04c2b32987043f44fb95e96f2de033214",
-        "statement": "Bronzeplastiken können unterschiedliche Oberflächenpatinierungen aufweisen.",
+        "source_url": "https://www.nps.gov/vick/learn/management/bronzemetal.htm",
+        "source_title": "National Park Service: Bronze and Metal Preservation",
+        "evidence_text": "Untreated surfaces become covered with a dull green patina",
+        "evidence_text_sha256": "4947954659d301de5483fb4149a88bfe514bb1a2ab11431193e87b3319e53b5a",
+        "statement": "Unbehandelte Bronzeoberflächen können durch Oxidation eine grüne Patina entwickeln.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://de.wikipedia.org/wiki/Bronzeplastik",
-        "source_title": "Wikipedia: Bronzeplastik",
-        "evidence_text": "das Wachsausschmelzverfahren und das Sandform- oder Sandgussverfahren",
-        "evidence_text_sha256": "c70946f7f337227bdb65652b9d2d23872402e090b736f6af9d9301cbc7be320a",
-        "statement": "Bronzeplastiken lassen sich mit unterschiedlichen Gussverfahren herstellen.",
+        "source_url": "https://home.nps.gov/articles/000/cemetery-preservation-course-materials-and-monuments.htm",
+        "source_title": "National Park Service: Materials and Monuments",
+        "evidence_text": "Historic bronze cemetery markers were created by casting processes that involves pouring liquid bronze into a mold",
+        "evidence_text_sha256": "10e3aed7942843ea2e5e89a42bc400b819e5a4e68ed7c9892e03ccae5c4ba7f9",
+        "statement": "Beim Bronzeguss wird flüssige Bronze in eine Form gegossen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
