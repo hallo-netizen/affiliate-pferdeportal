@@ -1,0 +1,157 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Regendecken für Pferde im Sale kaufen und Fehlkäufe vermeiden",
+    "target_keyword": "regendecken sale",
+    "category": "pferdedecken-regendecken-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "ca1a8cabbb306986602b3632769e7a2e777f2fe0f164305b1ce5db2962749ec8"
+  },
+  "content_profile": {
+    "search_intent": "Schnäppchenkauf – Beratung"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.gesetze-im-internet.de/pangv_2022/__11.html",
+          "source_title": "Preisangabenverordnung § 11"
+        },
+        {
+          "source_url": "https://www.gesetze-im-internet.de/bgb/__312g.html",
+          "source_title": "Bürgerliches Gesetzbuch § 312g"
+        },
+        {
+          "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare: Rugging horses"
+        }
+      ],
+      "claims": [
+        "Bei bekanntgegebenen Preisermäßigungen für Waren ist grundsätzlich der niedrigste Gesamtpreis der vorausgehenden 30 Tage anzugeben.",
+        "Bei Fernabsatzverträgen besteht grundsätzlich ein gesetzliches Widerrufsrecht, vorbehaltlich der Ausnahmen.",
+        "Die Deckengröße, Passform und das Gewicht müssen zum Pferd passen."
+      ],
+      "fresh_research_reference_date": "2026-11-30"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "regendecken sale",
+      "topic": "Regendecken für Pferde im Sale kaufen und Fehlkäufe vermeiden",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdedecken-regendecken-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Regendecken für Pferde im Sale kaufen und Fehlkäufe vermeiden",
+      "decision_criteria": [
+        "Preisvergleich",
+        "Rückgaberecht",
+        "Deckengröße",
+        "Wärmebedarf"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.gesetze-im-internet.de/pangv_2022/__11.html",
+        "source_title": "Preisangabenverordnung § 11",
+        "evidence_text": "den niedrigsten Gesamtpreis anzugeben",
+        "evidence_text_sha256": "49f53ff192da24fc03a0bd1952ce19715d07bb414192c3c878906610911d5762",
+        "statement": "Bei bekanntgegebenen Preisermäßigungen für Waren ist grundsätzlich der niedrigste Gesamtpreis der vorausgehenden 30 Tage anzugeben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.gesetze-im-internet.de/bgb/__312g.html",
+        "source_title": "Bürgerliches Gesetzbuch § 312g",
+        "evidence_text": "bei Fernabsatzverträgen ein Widerrufsrecht",
+        "evidence_text_sha256": "a069565f8822244df092b99938c2f6aba19ecda9c22f732976a56e63f16b60f6",
+        "statement": "Bei Fernabsatzverträgen besteht grundsätzlich ein gesetzliches Widerrufsrecht, vorbehaltlich der Ausnahmen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://int.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare: Rugging horses",
+        "evidence_text": "appropriate size, fit and weight",
+        "evidence_text_sha256": "f0db63298563c40079593e24e83c7d95f745d2c7152afc469aa1d1e62f0d405e",
+        "statement": "Die Deckengröße, Passform und das Gewicht müssen zum Pferd passen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdedecken-regendecken-beratung/",
+        "anchor": "Beratung Regendecken",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdedecken-regendecken-kosten/",
+        "anchor": "Kosten Regendecken",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdedecken-regendecken-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdedecken-regendecken-kosten/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdedecken-regendecken-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Sale",
+      "Regendecken",
+      "Pferd",
+      "Angebote"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Entscheidung über ein Sonderangebot hängt von der konkreten Größe, dem Bedarf und den Rückgabebedingungen ab."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
