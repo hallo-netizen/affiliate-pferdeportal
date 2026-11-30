@@ -112,8 +112,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/kameras-im-stall-vergleich/",
-        "anchor": "Vergleich Kameras im Stall",
+        "href": "/category/kameras-im-stall-faq/",
+        "anchor": "FAQ Kameras im Stall",
         "block": "further_information"
       }
     ],
@@ -123,7 +123,8 @@
         "active": true
       },
       {
-        "href": "/category/kameras-im-stall-vergleich/",
+        "href": "/category/kameras-im-stall-faq/",
+        "official_name": "FAQ Kameras im Stall",
         "active": true
       }
     ],
