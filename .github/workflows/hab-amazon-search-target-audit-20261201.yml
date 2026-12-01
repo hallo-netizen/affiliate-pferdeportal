@@ -1,0 +1,37 @@
+name: HAB Amazon original read-only search source
+on:
+  push:
+    branches: [hab-amazon-search-target-audit-20261201]
+    paths: [.github/workflows/hab-amazon-search-target-audit-20261201.yml]
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE
+      - name: Read exact archive; no provider requests
+        run: |
+          python3 - <<'PY'
+          from zipfile import ZipFile
+          from pathlib import Path
+          import hashlib,re
+          p=Path('protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE/CURRENT.zip')
+          print('ORIGINAL SHA',hashlib.sha256(p.read_bytes()).hexdigest())
+          with ZipFile(p) as z:
+              for n in z.namelist():
+                  if n.endswith('trait-ppar-hb-amazon.php'):
+                      print('AMAZON_SOURCE_BEGIN')
+                      print(z.read(n).decode())
+                      print('AMAZON_SOURCE_END')
+                  if n.endswith('class-ppar-hab-bewahr-bridge.php'):
+                      s=z.read(n).decode()
+                      for name in ['verified_nodes','ancestors','nearest_page','area']:
+                          m=re.search(r'(?:public|private|protected)\s+(?:static\s+)?function\s+'+name+r'\s*\(',s)
+                          if m:
+                              end=s.find('\n    }',m.end())
+                              print('METHOD',name,s[m.start():end+6])
+          PY
