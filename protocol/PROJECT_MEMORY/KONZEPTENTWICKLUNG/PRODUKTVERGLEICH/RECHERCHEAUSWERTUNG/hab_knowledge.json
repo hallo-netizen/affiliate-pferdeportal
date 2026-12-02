@@ -1,0 +1,178 @@
+{
+  "knowledge": {
+    "group": "Akku-Außenüberwachungskameras",
+    "checked_on": "2026-12-02",
+    "scope": "Hersteller-Spezifikationsstände; keine Händleridentität, keine Testmessung; Suchvolumen gehört zur Modellfamilie, nicht Hardware- oder Paketvariante. Tapo C425 Revision und Reolink 4/5-MP-Varianten bei konkretem Angebot zwingend auflösen.",
+    "products": [
+      {
+        "id": "tapo_c425_spec_current",
+        "name": "Tapo C425 (Hersteller-Spezifikationsstand 4 MP)",
+        "group": "Akku-Außenüberwachungskameras",
+        "identity_state": "MANUFACTURER_VARIANT_DOCUMENTED",
+        "demand_signal": "model_tapo",
+        "offer_state": "NOT_VERIFIED",
+        "sources": {
+          "manufacturer": "https://www.tp-link.com/de/home-networking/cloud-camera/tapo-c425/",
+          "v1": "https://www.tp-link.com/de/home-networking/cloud-camera/tapo-c425/%28eu%29%20v1/"
+        },
+        "facts": {
+          "solar_bundle": {
+            "value": "optional",
+            "source": "manufacturer"
+          },
+          "local_storage": {
+            "value": "microSD",
+            "source": "manufacturer"
+          },
+          "local_without_subscription": {
+            "value": true,
+            "source": "manufacturer"
+          },
+          "wifi": {
+            "value": "2.4 GHz",
+            "source": "manufacturer"
+          },
+          "resolution": {
+            "value": "2560 × 1440",
+            "source": "manufacturer"
+          },
+          "battery_claim": {
+            "value": "10000 mAh; keine vergleichbare reale Laufzeitmessung",
+            "source": "manufacturer"
+          }
+        }
+      },
+      {
+        "id": "reolink_argus3pro_5mp",
+        "name": "Reolink Argus 3 Pro (5 MP)",
+        "group": "Akku-Außenüberwachungskameras",
+        "identity_state": "MANUFACTURER_VARIANT_DOCUMENTED",
+        "demand_signal": "model_reolink",
+        "offer_state": "NOT_VERIFIED",
+        "sources": {
+          "manufacturer": "https://reolink.com/de/product/argus-3-pro/",
+          "panel": "https://reolink.com/product/argus-3-pro/",
+          "older_version": "https://reolink.com/de/product/argus-3-pro/accessories/"
+        },
+        "facts": {
+          "solar_bundle": {
+            "value": "optional",
+            "source": "panel"
+          },
+          "local_storage": {
+            "value": "microSD",
+            "source": "manufacturer"
+          },
+          "local_without_subscription": {
+            "value": true,
+            "source": "manufacturer"
+          },
+          "wifi": {
+            "value": "2.4/5 GHz",
+            "source": "manufacturer"
+          },
+          "resolution": {
+            "value": "2880 × 1620",
+            "source": "manufacturer"
+          },
+          "battery_claim": {
+            "value": "6000 mAh; keine vergleichbare reale Laufzeitmessung",
+            "source": "manufacturer"
+          }
+        }
+      },
+      {
+        "id": "eufy_s340_t81703w1",
+        "name": "eufy SoloCam S340 (T81703W1)",
+        "group": "Akku-Außenüberwachungskameras",
+        "identity_state": "MANUFACTURER_VARIANT_DOCUMENTED",
+        "demand_signal": "model_eufy",
+        "offer_state": "NOT_VERIFIED",
+        "sources": {
+          "manufacturer": "https://de.eufy.com/products/t81703w1"
+        },
+        "facts": {
+          "solar_bundle": {
+            "value": "included",
+            "source": "manufacturer"
+          },
+          "local_storage": {
+            "value": "internal",
+            "source": "manufacturer"
+          },
+          "local_without_subscription": {
+            "value": true,
+            "source": "manufacturer"
+          },
+          "wifi": {
+            "value": "2.4 GHz",
+            "source": "manufacturer"
+          },
+          "resolution": {
+            "value": "2880 × 1620 + 2304 × 1296",
+            "source": "manufacturer"
+          },
+          "battery_claim": {
+            "value": "Hersteller: bis 3 Monate bei 300 Sekunden Aufnahme pro Tag; keine vergleichbare reale Laufzeitmessung",
+            "source": "manufacturer"
+          }
+        }
+      }
+    ]
+  },
+  "criteria": [
+    {
+      "fact": "solar_bundle",
+      "signal": "solar",
+      "preferences": [
+        {
+          "condition": "Solarpanel soll beim Einzelkamerapaket bereits enthalten sein",
+          "equals": "included"
+        },
+        {
+          "condition": "Solarpanel soll bei Bedarf separat ergänzt werden",
+          "equals": "optional"
+        }
+      ]
+    },
+    {
+      "fact": "local_without_subscription",
+      "signal": "no_subscription",
+      "preferences": [
+        {
+          "condition": "Lokale Aufzeichnung ohne verpflichtendes Cloud-Abo",
+          "equals": true
+        }
+      ]
+    },
+    {
+      "fact": "local_storage",
+      "signal": "recording",
+      "preferences": [
+        {
+          "condition": "Wechselbare Speicherkarte für lokale Aufnahmen gewünscht (konkrete Ausgestaltung; nur allgemeiner Aufzeichnungsbedarf gemessen)",
+          "equals": "microSD"
+        },
+        {
+          "condition": "Interner Speicher ohne separate Speicherkarte gewünscht (konkrete Ausgestaltung; nur allgemeiner Aufzeichnungsbedarf gemessen)",
+          "equals": "internal"
+        }
+      ]
+    },
+    {
+      "fact": "wifi",
+      "signal": "wifi",
+      "preferences": []
+    },
+    {
+      "fact": "resolution",
+      "signal": "recording",
+      "preferences": []
+    },
+    {
+      "fact": "battery_claim",
+      "signal": "battery_life",
+      "preferences": []
+    }
+  ]
+}
