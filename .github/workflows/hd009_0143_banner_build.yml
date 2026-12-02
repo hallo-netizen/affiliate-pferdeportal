@@ -99,3 +99,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create hobby-hd009-0.1.43-amazon-banner-20261202 /tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.43.zip -R "${{ github.repository }}" --target "${{ github.sha }}" --title 'Hobby Depot Affiliate-Zentrale 0.1.43' --notes 'One full replacement; exact mapped article search targets, independent banner rendering, request-local normalization reuse. Original product tests rerun. Unresolved target mappings withheld, private WordPress settings and live confirmation outstanding.' --prerelease
+
+# Re-run after mobile banner sizing correction.
