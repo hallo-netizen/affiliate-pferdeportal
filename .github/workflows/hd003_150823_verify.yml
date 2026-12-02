@@ -1,0 +1,109 @@
+name: HD003 1.50.823 independent release regression
+on:
+  push:
+    branches: [hobbyroom/hd003-150822-post-card-readability-20261202]
+    paths: [.github/workflows/hd003_150823_verify.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Fetch released original and exact published update
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd003-1.50.821-white-product-list-20261129 -R "${{ github.repository }}" -p HOBBY_DEPOT_DESIGN_HD003_1.50.821.zip -D /tmp
+          gh release download hobby-hd003-1.50.823-post-card-readability-20261202 -R "${{ github.repository }}" -p HOBBY_DEPOT_DESIGN_HD003_1.50.823.zip -D /tmp/published
+          gh api "repos/${{ github.repository }}/contents/ops/hd003_150822_build.py?ref=${{ github.ref_name }}" --jq .content | base64 -d > /tmp/hd003_150822_build.py
+          gh api "repos/${{ github.repository }}/contents/ops/hd003_150817_source/test.php?ref=${{ github.ref_name }}" --jq .content | base64 -d > /tmp/hd003-817-test.php
+      - name: Compare and test exact released package
+        run: |
+          echo 'da18a5d7269853fdea51d9ac72a6ab9f48a591f4de5ed42892d9d2bfd626d56e  /tmp/published/HOBBY_DEPOT_DESIGN_HD003_1.50.823.zip' | sha256sum -c
+          python3 /tmp/hd003_150822_build.py
+          cmp /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.823.zip /tmp/published/HOBBY_DEPOT_DESIGN_HD003_1.50.823.zip
+          sed 's@/tmp/hd003_150817/@/tmp/hd003_150823/@g' /tmp/hd003-817-test.php >/tmp/hd003-823-test.php
+          php /tmp/hd003-823-test.php
+      - name: Confirm multi-column alignment with real CTA classes
+        run: |
+          python3 -m pip install playwright -q
+          python3 -m playwright install chromium
+          python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from pathlib import Path
+          import json
+          old=Path('/tmp/hd003-card-original.css').read_text()
+          new=Path('/tmp/hd003-card-new.css').read_text()
+          mag=json.loads(Path('/tmp/hd003-card-classes.json').read_text())
+          texts=['Airbrush Tattoos mit Schablonen selbst gestalten','Airbrushpistolen für Modellbau und Malerei auswählen','Airbrush als Hobby für Einsteiger','Muss man Airbrushfarben verdünnen?']
+          excerpts=['Airbrush Tattoo lässt sich mithilfe einer Schablone auf die Haut auftragen.','Airbrushpistolen für Modellbau und Malerei unterscheiden sich bei Düse, Bedienung und Farbzufuhr. Für fein bemalte Modellbauteile sind andere Eigenschaften wichtig.','Airbrush als Hobby verbindet Zeichnen, Sprühtechnik und Materialkunde.','Nein, man muss Farben für die Sprühtechnik nicht grundsätzlich verdünnen.']
+          with sync_playwright() as p:
+            b=p.chromium.launch()
+            page=b.new_page()
+            cases=0
+            for card,copy,section in [('hd-post-card','','hd-catlevel-posts'),('hd-post-card','','hd-post-previews-hub2'),('hd-post-card','','hd-leaf-posts-v150750'),('hd-post-card','','hd-ketten-faq-posts-v150746'),('hd-post-card','','hd-post-previews')]+[(c,'hd-mag-post-copy-v150719','hd-mag-feed') for c in mag]:
+              for w,cols in [(1440,4),(1024,4),(768,2),(390,1),(320,1)]:
+                page.set_viewport_size({'width':w,'height':1000})
+                items=''.join(f'<article class="{card}"><a class="hd-post-image" href="/post-{i}"><img width="320" height="180" src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22320%22 height=%22180%22/%3E"></a><div class="{copy}"><h3><a href="/post-{i}">{t}</a></h3><p>{e}</p><a class="{'hd-mag-read-v150719' if copy else 'hd-post-more'}" href="/post-{i}">Weiterlesen →</a></div></article>' for i,(t,e) in enumerate(zip(texts,excerpts)))
+                page.set_content(f'<style>body{{margin:16px}} .hd-post-grid{{display:grid;grid-template-columns:repeat({cols},minmax(0,1fr));gap:12px}} article{{border:1px solid #ddd}} article>div{{padding:12px}} article img{{width:100%;height:auto;display:block}} h3{{margin:0}} p{{margin:8px 0}} {old}</style><body class="pftk-design-profile-hobby-depot"><div class="hd-content-v150616"><section class="{section}"><div class="hd-post-grid">{items}</div></section></div><div class="ppar-article-product-card"><p>Product control</p></div></body>')
+                page.locator('.hd-post-grid').evaluate('(e,n)=>{e.style.setProperty("display","grid","important");e.style.setProperty("grid-template-columns",`repeat(${n},minmax(0,1fr))`,"important")}',cols)
+                before=page.locator('.ppar-article-product-card p').evaluate('(e)=>getComputedStyle(e).fontSize')
+                page.add_style_tag(content=new)
+                data=page.locator('.hd-post-grid article').evaluate_all('''els=>els.map(e=>{let t=e.querySelector('h3'),p=e.querySelector('p'),a=e.querySelector('div>a:last-child'),r=e.getBoundingClientRect();return {top:r.top,bottom:r.bottom,cta:a.getBoundingClientRect().bottom,font:getComputedStyle(p).fontSize,title:getComputedStyle(t).fontSize,overflow:e.scrollWidth>e.clientWidth+2,href:a.getAttribute('href')}})''')
+                assert sum(abs(d['top']-data[0]['top'])<1 for d in data)==cols,(section,w,data)
+                for i,d in enumerate(data):
+                  assert float(d['font'][:-2])>=14 and float(d['title'][:-2])>=18 and not d['overflow'] and d['href']==f'/post-{i}',(card,w,d)
+                  for other in data:
+                    if abs(d['top']-other['top'])<1:assert abs(d['cta']-other['cta'])<1,(card,w,data)
+                assert page.locator('.ppar-article-product-card p').evaluate('(e)=>getComputedStyle(e).fontSize')==before
+                assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(card,w)
+                print('BROWSER_PASS',section,card,w,data)
+                cases+=1
+            b.close()
+          print('BROWSER_CASES_PASS',cases)
+          PY
+      - name: Fetch exact affiliate baseline from design office
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/hd003-affiliate
+          gh api -H 'Accept: application/vnd.github.raw+json' 'repos/${{ github.repository }}/contents/protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE/CURRENT.zip?ref=59b2d7fcee84aaefe8a9a34c82b0195b1fd7c90c' > /tmp/hd003-affiliate/CURRENT.zip
+      - name: Repeat existing 21 product card browser tests
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import zipfile,re
+          from playwright.sync_api import sync_playwright
+          office=Path('/tmp/hd003-affiliate')
+          styles=[]
+          with zipfile.ZipFile(office/'CURRENT.zip') as z:
+            for n in z.namelist():
+              if n.endswith('.css'):
+                s=z.read(n).decode(errors='replace')
+                if 'ppar-article-product' in s: styles.append(s)
+              elif n.endswith('.php'):
+                s=z.read(n).decode(errors='replace')
+                for m in re.finditer(r'[^{}\n]*\.ppar-article-product[^{}\n]*\{[^{}]*\}',s):
+                  if not any(x in m.group() for x in ['<?','$','\\n']):styles.append(m.group())
+          print('Native affiliate CSS blocks:',len(styles))
+          with sync_playwright() as p:
+            browser=p.chromium.launch()
+            page=browser.new_page()
+            page.route('https://**/*',lambda r:r.abort())
+            page.goto('file:///tmp/hd003-817-fixture.html')
+            page.evaluate("""css=>{const st=document.createElement('style');st.textContent=css;document.head.append(st)}""",'\n'.join(styles))
+            # Reproduce the count-dependent horizontal native layout even if its stylesheet is generated dynamically.
+            page.add_style_tag(content='.ppar-article-product-count-1 .ppar-article-product-link,.ppar-article-product-count-2 .ppar-article-product-link{display:grid!important;grid-template-columns:60% minmax(0,1fr)!important;align-items:center!important}.ppar-article-product-count-1 .ppar-article-product-media,.ppar-article-product-count-2 .ppar-article-product-media{width:60%!important}.ppar-article-product-cta{white-space:nowrap!important}')
+            for n in [1,2,3]:
+              page.evaluate("""n=>{const block=document.querySelector('.ppar-article-product-block');block.dataset.pparProductCount=n;const grid=block.querySelector('.ppar-article-product-grid');grid.className='ppar-article-product-grid ppar-article-product-count-'+n;grid.innerHTML=Array.from({length:n},(_,i)=>'<div class="ppar-article-product-card"><a class="ppar-article-product-link" href="https://example.org/p'+i+'"><span class="ppar-article-product-media"><img class="ppar-article-product-image" width="200" height="150" src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22150%22%3E%3Crect width=%22200%22 height=%22150%22 fill=%22beige%22/%3E%3C/svg%3E"></span><span class="ppar-article-product-body"><span class="ppar-article-product-title">Kidzroom Nostalgia Kinderrucksack Flugzeuge beige '+i+'</span><span class="ppar-article-product-price">49.45 EUR</span><span class="ppar-article-product-availability">available</span><span class="ppar-article-product-cta">Bei idealo vergleichen</span></span></a></div>').join('')}""",n)
+              for w in [1440,1024,900,768,767,390,360]:
+                page.set_viewport_size({'width':w,'height':900})
+                page.wait_for_timeout(90)
+                d=page.evaluate("""()=>{const q=s=>document.querySelector(s),r=e=>e.getBoundingClientRect(),box=q('.hd-article-products-v150817'),cards=[...box.querySelectorAll('.ppar-article-product-card')],hero=r(q('.hd-article-photo-hero-v150789')),side=r(q('.hd-article-sidebar-v150804'));return {boxWidth:box.clientWidth,white:[box,...cards,...cards.map(c=>c.querySelector('.ppar-article-product-media'))].every(e=>getComputedStyle(e).backgroundColor==='rgb(255, 255, 255)'),noFrames:[box,...cards].every(e=>getComputedStyle(e).borderTopWidth==='0px'&&getComputedStyle(e).borderLeftWidth==='0px'),headingGap:r(cards[0]).top-r(box.querySelector('h2')).bottom,geometry:cards.map(c=>{const l=c.querySelector('.ppar-article-product-link'),m=r(c.querySelector('.ppar-article-product-media')),t=r(c.querySelector('.ppar-article-product-title')),a=r(c.querySelector('.ppar-article-product-cta'));return {display:getComputedStyle(l).display,flex:getComputedStyle(l).flexDirection,mw:m.width,tw:t.width,aw:a.width,mb:m.bottom,tt:t.top,tb:t.bottom,at:a.top,ah:a.height,sw:c.scrollWidth,cw:c.clientWidth}}),count:cards.length,vertical:cards.every(c=>{const link=c.querySelector('.ppar-article-product-link'),m=r(c.querySelector('.ppar-article-product-media')),t=r(c.querySelector('.ppar-article-product-title')),a=r(c.querySelector('.ppar-article-product-cta'));return (box.clientWidth>=260?(getComputedStyle(link).display==='grid'&&t.left>=m.right-1):(getComputedStyle(link).flexDirection==='column'&&t.top>=m.bottom-1&&t.width>=m.width-24))&&a.top>=t.bottom-1&&a.width>=t.width-3&&t.width>95&&a.height<100&&c.scrollWidth<=c.clientWidth+2}),stacked:cards.every((c,i)=>i===0||r(c).top>=r(cards[i-1]).bottom-1),turquoise:cards.every(c=>getComputedStyle(c.querySelector('.ppar-article-product-cta')).backgroundColor==='rgb(0, 119, 125)'),align:Math.abs(hero.top-side.top)<1,mobile:q('.hd-article-reading-v150804').contains(box),overflow:document.documentElement.scrollWidth>innerWidth,links:cards.map(c=>c.querySelector('a').getAttribute('href'))}}""")
+                assert d['count']==n and d['vertical'] and d['stacked'] and d['turquoise'] and d['white'] and d['noFrames'] and d['headingGap']<45 and not d['overflow'],(n,w,d)
+                assert d['mobile']==(w<768) and (w<768 or d['align']),(n,w,d)
+                assert d['links']==['https://example.org/p'+str(i) for i in range(n)],(n,w,d)
+                print('PASS',n,'products',w,d)
+            browser.close()
+          PY
