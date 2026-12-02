@@ -104,8 +104,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/stuetzraeder-sicherheit/",
-        "anchor": "Sicherheit Stützräder",
+        "href": "/transport/transport-zugfahrzeug/stuetzraeder/",
+        "anchor": "Stützräder",
         "block": "further_information"
       }
     ],
@@ -115,7 +115,7 @@
         "active": true
       },
       {
-        "href": "/category/stuetzraeder-sicherheit/",
+        "href": "/transport/transport-zugfahrzeug/stuetzraeder/",
         "active": true
       }
     ],
