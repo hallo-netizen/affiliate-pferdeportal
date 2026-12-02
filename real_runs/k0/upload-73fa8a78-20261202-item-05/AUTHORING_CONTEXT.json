@@ -1,0 +1,150 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Woran erkenne ich eine Kolik beim Pferd und was muss ich tun?",
+    "target_keyword": "kolik pferd",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "d0c35cf75e694fcfd20ad6fcf285a5e74e897d12ffcdacb32e566f7f9c02f8ad"
+  },
+  "content_profile": {
+    "search_intent": "Notfallwissen – Kolik"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/en/horse-owners/digestive-disorders-of-horses/colic-in-horses",
+          "source_title": "MSD Veterinary Manual: Colic in Horses"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/introduction-to-digestive-disorders-of-horses",
+          "source_title": "MSD Veterinary Manual: Introduction to digestive disorders"
+        }
+      ],
+      "claims": [
+        "Wiederholtes Scharren kann auf Bauchschmerzen hindeuten.",
+        "Fressunlust ist ein mögliches Kolikzeichen.",
+        "Nicht alle Anzeichen müssen gleichzeitig auftreten.",
+        "Bei Kolikverdacht ist eine rasche tierärztliche Untersuchung notwendig."
+      ],
+      "fresh_research_reference_date": "2026-12-02"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "kolik pferd",
+      "topic": "Woran erkenne ich eine Kolik beim Pferd und was muss ich tun?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Woran erkenne ich eine Kolik beim Pferd und was muss ich tun?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/en/horse-owners/digestive-disorders-of-horses/colic-in-horses",
+        "source_title": "MSD Veterinary Manual: Colic in Horses",
+        "evidence_text": "pawing repeatedly with a front foot",
+        "evidence_text_sha256": "7aa463c541e3c31e1dc28e2b92857527a10ca4c9b68f1980679f0461ee618959",
+        "statement": "Wiederholtes Scharren kann auf Bauchschmerzen hindeuten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.msdvetmanual.com/en/horse-owners/digestive-disorders-of-horses/colic-in-horses",
+        "source_title": "MSD Veterinary Manual: Colic in Horses",
+        "evidence_text": "loss of appetite",
+        "evidence_text_sha256": "7272a827243acc032e3cc3a3fd1a1eb3d9cef8167120e73750e33d06121598d9",
+        "statement": "Fressunlust ist ein mögliches Kolikzeichen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/en/horse-owners/digestive-disorders-of-horses/colic-in-horses",
+        "source_title": "MSD Veterinary Manual: Colic in Horses",
+        "evidence_text": "It is uncommon for a horse with colic to exhibit all of these signs",
+        "evidence_text_sha256": "7aa37e7cc62e602901acbf1858ff0b2235032882d1501c3bf90cf249efc1665f",
+        "statement": "Nicht alle Anzeichen müssen gleichzeitig auftreten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/introduction-to-digestive-disorders-of-horses",
+        "source_title": "MSD Veterinary Manual: Introduction to digestive disorders",
+        "evidence_text": "prompt veterinary attention is necessary",
+        "evidence_text_sha256": "bd264fbfa2ca86b385655a5a4031a3f00364446de1d00f25a4f02eaf665fc3c2",
+        "statement": "Bei Kolikverdacht ist eine rasche tierärztliche Untersuchung notwendig.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "Pferdegesundheit verstehen",
+        "block": "details"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Kolik",
+      "Bauchschmerzen",
+      "Tierarzt",
+      "Warnzeichen"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Eine kurze, klare Notfallantwort ist wichtiger als eine Tabelle mit vermeintlichen Schweregraden."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
