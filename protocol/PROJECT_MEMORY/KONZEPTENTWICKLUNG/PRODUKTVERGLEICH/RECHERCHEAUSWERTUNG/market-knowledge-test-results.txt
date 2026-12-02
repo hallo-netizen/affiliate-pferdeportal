@@ -1,0 +1,7 @@
+PASS 1 six product knowledge records, one per known candidate
+PASS 2 family-only candidates stay unresolved, old pilot comparison preserved
+PASS 3 top demand not a substitute for identity evidence
+PASS 4 no guessed affiliate identifiers
+PASS 5 no premature comparison publication
+PASS 6 deterministic same comparison owner
+TOTAL 6 PASS

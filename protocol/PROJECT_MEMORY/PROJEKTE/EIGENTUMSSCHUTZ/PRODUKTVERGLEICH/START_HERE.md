@@ -30,3 +30,6 @@ Nutzer hat installiert und echten Bericht geliefert. [Originalbericht](Recherche
 
 ## Aktueller Folgestand 0.3.0 – 02.12.2026
 0.3.0 in /Eigentumsschutz/Plugins/Produktvergleich/ gespeichert, ersetzt 0.2.1 ohne Deinstallation. [Quellstand, Manifest und Tests](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/RECHERCHEPILOT_0.3.0/). 135 lokale Prüfbehauptungen bestanden. Nächster Schritt im Hauptmenü Produktvergleich: Weitere Modellkandidaten, einmalige Kostenfreigabe (geschätzt 0,01248 USD), Modellnachfrage ergänzen, Ergänzungsbericht herunterladen. Alte Recherche nicht erneut starten. Keine anderen Plugins verändert. Kein Live-PASS oder produktive Artikelerstellung. Zielvertrag bleibt bindend.
+
+## Live-Markterweiterung 0.3.0 abgeschlossen – 02.12.2026
+[Original-Ergänzungsbericht](Ergaenzungsbericht_0.3.0_LIVE_2026-12-02.json) erhalten: zusätzliche Kosten 0,01236 USD, gesamt 0,04272 USD, sechs von sieben Modellfamilien gemessen. [Gemeinsamer Rechercheauswerter, Wissen und Tests](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/RECHERCHEAUSWERTUNG/) erweitert, 113 lokale Prüfbehauptungen. Keine neue ZIP, keine neue Recherche. Größere Entwicklungsbündel statt Kleinstupdates. Zielvertrag bindend, keine produktive Artikel-/Linkfreigabe.

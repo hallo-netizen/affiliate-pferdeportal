@@ -2,7 +2,7 @@
   "knowledge": {
     "group": "Akku-Außenüberwachungskameras",
     "checked_on": "2026-12-02",
-    "scope": "Hersteller-Spezifikationsstände; keine Händleridentität, keine Testmessung; Suchvolumen gehört zur Modellfamilie, nicht Hardware- oder Paketvariante. Tapo C425 Revision und Reolink 4/5-MP-Varianten bei konkretem Angebot zwingend auflösen.",
+    "scope": "Hersteller-Spezifikationsstände; keine Händleridentität, keine Testmessung; Suchvolumen gehört zur Modellfamilie, nicht Hardware- oder Paketvariante. Tapo C425 Revision und Reolink 4/5-MP-Varianten bei konkretem Angebot zwingend auflösen. Drei weitere Hersteller-Modellfamilien als Kandidaten ergänzt; keine neue genaue Handelsidentität, keine Aufnahme in einen freigegebenen Vergleich allein aus dem Suchvolumen.",
     "products": [
       {
         "id": "tapo_c425_spec_current",
@@ -168,6 +168,136 @@
             "reason": "Mehrere Händler nennen diesen Code; weiterer Händler nennt abweichenden EAN bei gleicher SKU. Paket/Region noch auflösen."
           }
         ]
+      },
+      {
+        "id": "reolink_argus4pro_family",
+        "name": "Reolink Argus 4 Pro",
+        "group": "Akku-Außenüberwachungskameras",
+        "identity_state": "MODEL_FAMILY_DOCUMENTED",
+        "demand_signal": "model_reolink_argus4pro",
+        "offer_state": "NOT_VERIFIED",
+        "sources": {
+          "manufacturer": "https://reolink.com/de/product/argus-4-pro/"
+        },
+        "facts": {
+          "local_storage": {
+            "value": "microSD",
+            "source": "manufacturer"
+          },
+          "local_without_subscription": {
+            "value": true,
+            "source": "manufacturer"
+          },
+          "wifi": {
+            "value": "2.4/5 GHz",
+            "source": "manufacturer"
+          },
+          "resolution": {
+            "value": "5120 × 1440",
+            "source": "manufacturer"
+          },
+          "horizontal_fov_deg": {
+            "value": 180,
+            "source": "manufacturer"
+          },
+          "solar_compatibility": {
+            "value": "Reolink Solarpanel 2 (6 W)",
+            "source": "manufacturer"
+          }
+        },
+        "market_evidence": {
+          "state": "UNKNOWN",
+          "note": "Herstellerspezifikationen belegt; konkreter Lieferumfang des Handelspakets, EAN und Handelsstatus noch nicht eindeutig. Widerspruch der Herstellerseite zur Beleuchtung (Beschreibung ohne Spotlight vs. Spezifikation mit Spotlight); Nachtvergleich offen."
+        },
+        "trade_evidence": []
+      },
+      {
+        "id": "tapo_c410_family",
+        "name": "Tapo C410",
+        "group": "Akku-Außenüberwachungskameras",
+        "identity_state": "MODEL_FAMILY_DOCUMENTED",
+        "demand_signal": "model_tapo_c410",
+        "offer_state": "NOT_VERIFIED",
+        "sources": {
+          "manufacturer": "https://www.tp-link.com/de/home-networking/cloud-camera/tapo-c410/"
+        },
+        "facts": {
+          "solar_bundle": {
+            "value": "optional",
+            "source": "manufacturer"
+          },
+          "local_storage": {
+            "value": "microSD",
+            "source": "manufacturer"
+          },
+          "local_without_subscription": {
+            "value": true,
+            "source": "manufacturer"
+          },
+          "wifi": {
+            "value": "2.4 GHz",
+            "source": "manufacturer"
+          },
+          "resolution": {
+            "value": "2304 × 1296",
+            "source": "manufacturer"
+          },
+          "horizontal_fov_deg": {
+            "value": 111,
+            "source": "manufacturer"
+          },
+          "recording_mode": {
+            "value": "motion_clips",
+            "source": "manufacturer"
+          }
+        },
+        "market_evidence": {
+          "state": "UNKNOWN",
+          "note": "Hersteller nennt Einzelkamera sowie Mehrfachpakete. Noch keine verbindliche Handelsvariantenidentität und kein bestätigter aktueller Handelsstatus des gewählten Pakets."
+        },
+        "trade_evidence": []
+      },
+      {
+        "id": "eufy_solocam_s220_family",
+        "name": "eufy SoloCam S220",
+        "group": "Akku-Außenüberwachungskameras",
+        "identity_state": "MODEL_FAMILY_DOCUMENTED",
+        "demand_signal": "model_eufy_s220",
+        "offer_state": "NOT_VERIFIED",
+        "sources": {
+          "manufacturer": "https://www.eufy.com/eu-en/products/t8134321"
+        },
+        "facts": {
+          "solar_bundle": {
+            "value": "included",
+            "source": "manufacturer"
+          },
+          "local_storage": {
+            "value": "internal",
+            "source": "manufacturer"
+          },
+          "local_without_subscription": {
+            "value": true,
+            "source": "manufacturer"
+          },
+          "wifi": {
+            "value": "2.4 GHz",
+            "source": "manufacturer"
+          },
+          "resolution": {
+            "value": "2K",
+            "source": "manufacturer"
+          },
+          "solar_panel_w": {
+            "value": 0.9,
+            "source": "manufacturer"
+          }
+        },
+        "market_evidence": {
+          "state": "UNKNOWN",
+          "note": "EU-Herstellerseite T8134321; Abgrenzung zum andersartigen eufyCam S220 wichtig. Exakte Handelskennung und aktueller deutscher Angebotsstatus offen."
+        },
+        "trade_evidence": []
       }
     ]
   },

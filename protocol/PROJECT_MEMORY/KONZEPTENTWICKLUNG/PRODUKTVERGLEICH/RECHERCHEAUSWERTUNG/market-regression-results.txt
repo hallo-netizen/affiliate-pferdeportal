@@ -1,0 +1,33 @@
+PASS 1 frontend no hooks or IO
+PASS 2 no consent no purchase
+PASS 3 other portal blocked
+PASS 4 ZUGANG_NICHT_LESBAR
+PASS 5 no credentials no purchase
+PASS 6 ORIGINAL_FEHLT
+PASS 7 missing original no purchase
+PASS 8 PLAN_NICHT_PASSEND
+PASS 9 different original no purchase
+PASS 10 actual old input with synthetic new results completed
+PASS 11 exact four new model phrases only
+PASS 12 same restricted provider client
+PASS 13 old real report byte identical, one supplementary row
+PASS 14 measured zero distinct from positive
+PASS 15 actual old plus simulated cost reconciled
+PASS 16 bounded new state only
+PASS 17 repeat unchanged, no new purchase or decision
+PASS 18 missing result unknown
+PASS 19 unrequested old phrase not evaluated
+PASS 20 invalid response never reordered
+PASS 21 provider price deviation blocks evaluation/retry
+PASS 22 failed response reserved: timeout
+PASS 23 no retry or original changes: timeout
+PASS 24 failed response reserved: invalid
+PASS 25 no retry or original changes: invalid
+PASS 26 failed response reserved: oversize
+PASS 27 no retry or original changes: oversize
+PASS 28 atomic duplicate reservation no purchase
+PASS 29 SPEICHER_RESERVIERUNG_FEHLER
+PASS 30 failed reservation no purchase
+PASS 31 SPEICHER_AKTUALISIERUNG_FEHLER
+PASS 32 failed result save cannot repurchase
+TOTAL 32 PASS

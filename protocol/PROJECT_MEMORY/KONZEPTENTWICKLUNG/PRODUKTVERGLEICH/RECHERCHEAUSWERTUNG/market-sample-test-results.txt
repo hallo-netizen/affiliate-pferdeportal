@@ -1,0 +1,18 @@
+PASS 1 56 actual distinct observations
+PASS 2 actual combined cost
+PASS 3 seven candidates six measured
+PASS 4 tied highest observations
+PASS 5 remaining relative ranks
+PASS 6 unreturned is unranked
+PASS 7 relative to measured max, not market share
+PASS 8 different trends despite equal average volume
+PASS 9 last three available months
+PASS 10 repeat exact result
+PASS 11 all four attempted terms not reordered
+PASS 12 inconsistent cost rejected
+PASS 13 wrong original rejected
+PASS 14 duplicate month no trend
+PASS 15 missing trend retains known volume
+PASS 16 measured zero ranked separately from unknown
+PASS 17 original-only output stays unchanged in shape
+TOTAL 17 PASS
