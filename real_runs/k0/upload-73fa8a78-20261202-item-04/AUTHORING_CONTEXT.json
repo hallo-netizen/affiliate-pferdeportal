@@ -122,8 +122,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/wassertroege-fuer-weiden-faq/",
-        "anchor": "FAQ Wassertröge für Weiden",
+        "href": "/fuetterung/fuetterung-frostschutz/frostschutz-fuer-weidetraenken/",
+        "anchor": "Frostschutz für Weidetränken",
         "block": "further_information"
       }
     ],
@@ -133,7 +133,7 @@
         "active": true
       },
       {
-        "href": "/category/wassertroege-fuer-weiden-faq/",
+        "href": "/fuetterung/fuetterung-frostschutz/frostschutz-fuer-weidetraenken/",
         "active": true
       }
     ],
@@ -151,7 +151,9 @@
       "Wassertrog",
       "Weide",
       "Reinigung",
-      "Pferd"
+      "Pferd",
+      "Frostschutz",
+      "Weidetränken"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
