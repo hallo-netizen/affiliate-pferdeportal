@@ -16,7 +16,7 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.weijer.nl/cms/pdf/Brochure%20Sirius%20Paardentrailers%202024_v5-Weijer_logo_verkleind.pdf",
+          "source_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-c4a8b5b9-209b-4b92-af21-812f8708abdb/94700e4b-51f3-4f15-a329-5d6db694a499.pdf",
           "source_title": "Sirius: Pferdeanhänger-Katalog 2024"
         }
       ],
@@ -53,7 +53,7 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.weijer.nl/cms/pdf/Brochure%20Sirius%20Paardentrailers%202024_v5-Weijer_logo_verkleind.pdf",
+        "source_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-c4a8b5b9-209b-4b92-af21-812f8708abdb/94700e4b-51f3-4f15-a329-5d6db694a499.pdf",
         "source_title": "Sirius: Pferdeanhänger-Katalog 2024",
         "evidence_text": "The full aluminium trailer",
         "evidence_text_sha256": "e3d174145bb1e368d36d0b41b72a7035806922b86f573404d1d059f9f651c494",
@@ -64,7 +64,7 @@
         ]
       },
       "F2": {
-        "source_url": "https://www.weijer.nl/cms/pdf/Brochure%20Sirius%20Paardentrailers%202024_v5-Weijer_logo_verkleind.pdf",
+        "source_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-c4a8b5b9-209b-4b92-af21-812f8708abdb/94700e4b-51f3-4f15-a329-5d6db694a499.pdf",
         "source_title": "Sirius: Pferdeanhänger-Katalog 2024",
         "evidence_text": "possibility to unload the horses to the front",
         "evidence_text_sha256": "861d0f68660aa4e466481c4f0acaabb7c46eef1209f19f49ac9223858c8b9690",
@@ -75,7 +75,7 @@
         ]
       },
       "F3": {
-        "source_url": "https://www.weijer.nl/cms/pdf/Brochure%20Sirius%20Paardentrailers%202024_v5-Weijer_logo_verkleind.pdf",
+        "source_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-c4a8b5b9-209b-4b92-af21-812f8708abdb/94700e4b-51f3-4f15-a329-5d6db694a499.pdf",
         "source_title": "Sirius: Pferdeanhänger-Katalog 2024",
         "evidence_text": "smaller horses (side walls 152.5 cm)",
         "evidence_text_sha256": "c8ba4f468017bf30daf82f65e0215c9ad218dc1a9bbfb7d3a1961e5c8c48a794",
