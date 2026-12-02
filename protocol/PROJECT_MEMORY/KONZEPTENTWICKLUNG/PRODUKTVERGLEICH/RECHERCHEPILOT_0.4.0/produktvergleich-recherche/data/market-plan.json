@@ -1,0 +1,26 @@
+{
+    "status": "PLANNED_NOT_DISPATCHED",
+    "context": {
+        "portal": "hab_und_bewahr",
+        "group": "Akku-Außenüberwachungskameras",
+        "location": "Germany",
+        "language": "German"
+    },
+    "keywords": [
+        "tapo c410",
+        "reolink argus 4 pro",
+        "eufy solocam s220",
+        "arlo essential outdoor 2 generation"
+    ],
+    "already_observed_or_attempted": [],
+    "deferred": [],
+    "estimated_max_micros": 12480,
+    "report_sha256": "c123525ed661fd71e380427cb6b62ad3180c04c5c9daf855c6fb9384651875b5",
+    "sources": {
+        "tapo c410": "https://www.tp-link.com/de/home-networking/cloud-camera/tapo-c410/",
+        "reolink argus 4 pro": "https://reolink.com/de/product/argus-4-pro/",
+        "eufy solocam s220": "https://de.eufy.com/blogs/security-camera/solar-wireless-security-cameras",
+        "arlo essential outdoor 2 generation": "https://www.arlo.com/de_de/support/faq/device-features/arlo-essential-outdoor-camera-2nd-generation-faq"
+    },
+    "checked_on": "2026-12-02"
+}

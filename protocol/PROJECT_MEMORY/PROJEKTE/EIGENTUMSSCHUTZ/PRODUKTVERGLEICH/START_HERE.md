@@ -33,3 +33,6 @@ Nutzer hat installiert und echten Bericht geliefert. [Originalbericht](Recherche
 
 ## Live-Markterweiterung 0.3.0 abgeschlossen – 02.12.2026
 [Original-Ergänzungsbericht](Ergaenzungsbericht_0.3.0_LIVE_2026-12-02.json) erhalten: zusätzliche Kosten 0,01236 USD, gesamt 0,04272 USD, sechs von sieben Modellfamilien gemessen. [Gemeinsamer Rechercheauswerter, Wissen und Tests](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/RECHERCHEAUSWERTUNG/) erweitert, 113 lokale Prüfbehauptungen. Keine neue ZIP, keine neue Recherche. Größere Entwicklungsbündel statt Kleinstupdates. Zielvertrag bindend, keine produktive Artikel-/Linkfreigabe.
+
+## Gebündeltes Mehrgruppen-Testupdate 0.4.0 – 02.12.2026
+Vier Gruppen, drei neue in einem gemeinsamen Abruf, 22 neue Begriffe (geschätzt 0,01464 USD), 241 lokale Prüfungen. Alte Berichte bleiben erhalten. [Quellen, Manifest und Tests](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/RECHERCHEPILOT_0.4.0/). 0.4.0 einmalig aktualisieren, Hauptmenü Produktvergleich > Weitere Produktgruppen > Produktgruppen gemeinsam recherchieren > Gruppenbericht herunterladen. Kein neuer Abruf bisher; keine Produktivfreigabe. Zielvertrag unverändert. Keine anderen Plugins verändert.

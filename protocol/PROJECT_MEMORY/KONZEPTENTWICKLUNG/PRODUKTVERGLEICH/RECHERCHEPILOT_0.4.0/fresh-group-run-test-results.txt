@@ -1,0 +1,49 @@
+PASS 1 frontend no hooks or IO
+PASS 2 no consent no purchase
+PASS 3 other portal blocked
+PASS 4 ZUGANG_NICHT_LESBAR
+PASS 5 no credentials no purchase
+PASS 6 VORHANDENE_RECHERCHE_FEHLT
+PASS 7 missing supplement no purchase
+PASS 8 GRUPPENPLAN_NICHT_PASSEND
+PASS 9 different original no purchase
+PASS 10 GRUPPENPLAN_NICHT_PASSEND
+PASS 11 different supplement no purchase
+PASS 12 actual old input with synthetic new group results completed
+PASS 13 one request for all 22 new unique terms
+PASS 14 no original observed or attempted term reordered
+PASS 15 same restricted provider client
+PASS 16 two old real reports byte identical, one supplementary row
+PASS 17 same identity and comparison owner across three groups
+PASS 18 official package identifier accepted, not affiliate offer
+PASS 19 old real plus simulated cost reconciled once
+PASS 20 bounded new state only
+PASS 21 no publication
+PASS 22 repeat unchanged, no new purchase or decision
+PASS 23 missing result unknown
+PASS 24 empty provider response no fabricated demand
+PASS 25 bad response not evaluated: foreign
+PASS 26 invalid response never reordered: foreign
+PASS 27 bad response not evaluated: duplicate
+PASS 28 invalid response never reordered: duplicate
+PASS 29 provider price deviation blocks evaluation/retry
+PASS 30 failed response reserved: timeout
+PASS 31 no retry or original changes: timeout
+PASS 32 failed response reserved: invalid
+PASS 33 no retry or original changes: invalid
+PASS 34 failed response reserved: oversize
+PASS 35 no retry or original changes: oversize
+PASS 36 atomic duplicate reservation no purchase
+PASS 37 SPEICHER_RESERVIERUNG_FEHLER
+PASS 38 failed reservation no purchase
+PASS 39 SPEICHER_AKTUALISIERUNG_FEHLER
+PASS 40 failed result save cannot repurchase
+PASS 41 100 repeats: no growing rows, no new writes after first purchase
+LOCAL_NEW_RECEIPT_BYTES 20565
+PASS 42 one paid admin form for all new groups, older paid forms hidden
+PASS 43 admin preview has no network or writes
+PASS 44 finished admin page exposes export, not another purchase
+PASS 45 one group fault isolated
+PASS 46 other groups complete with no second order
+PASS 47 fixture sources restored
+TOTAL 47 PASS

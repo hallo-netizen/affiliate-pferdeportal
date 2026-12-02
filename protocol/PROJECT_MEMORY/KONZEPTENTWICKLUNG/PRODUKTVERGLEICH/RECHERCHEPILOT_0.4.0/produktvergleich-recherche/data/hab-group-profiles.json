@@ -1,0 +1,183 @@
+{
+  "Eigenständige Rauchwarnmelder": {
+    "portal": "hab_und_bewahr",
+    "location": "Germany",
+    "language": "German",
+    "group": "Eigenständige Rauchwarnmelder",
+    "signals": {
+      "model_ei650": {
+        "type": "model",
+        "scope": "model_family",
+        "terms": [
+          "ei electronics ei650"
+        ]
+      },
+      "model_abus150": {
+        "type": "model",
+        "scope": "model_family",
+        "terms": [
+          "abus rwm150"
+        ]
+      },
+      "model_genius": {
+        "type": "model",
+        "scope": "model_family",
+        "terms": [
+          "hekatron genius plus"
+        ]
+      },
+      "comparison": {
+        "type": "comparison",
+        "scope": "standalone_smoke",
+        "terms": [
+          "rauchmelder 10 jahre batterie vergleich"
+        ]
+      },
+      "battery": {
+        "type": "need",
+        "scope": "standalone_smoke",
+        "terms": [
+          "rauchmelder 10 jahre batterie"
+        ]
+      },
+      "night": {
+        "type": "need",
+        "scope": "standalone_smoke",
+        "terms": [
+          "rauchmelder ohne led blinken"
+        ]
+      },
+      "size": {
+        "type": "need",
+        "scope": "standalone_smoke",
+        "terms": [
+          "rauchmelder flach"
+        ]
+      },
+      "maintenance": {
+        "type": "need",
+        "scope": "standalone_smoke",
+        "terms": [
+          "rauchmelder mit app auslesen"
+        ]
+      }
+    },
+    "scope_note": "Vorab eingegrenzte Produktgruppe. Modell-/Bedarfssuchbegriffe sind noch ungemessen; keine Kategoriezuordnung und kein finales Fachurteil."
+  },
+  "Vernetzte Wasserleckmelder": {
+    "portal": "hab_und_bewahr",
+    "location": "Germany",
+    "language": "German",
+    "group": "Vernetzte Wasserleckmelder",
+    "signals": {
+      "model_t300": {
+        "type": "model",
+        "scope": "model_family",
+        "terms": [
+          "tapo t300"
+        ]
+      },
+      "model_swd2": {
+        "type": "model",
+        "scope": "model_family",
+        "terms": [
+          "hmip swd 2"
+        ]
+      },
+      "model_aqara_water": {
+        "type": "model",
+        "scope": "model_family",
+        "terms": [
+          "aqara wassersensor"
+        ]
+      },
+      "comparison": {
+        "type": "comparison",
+        "scope": "connected_water_leak",
+        "terms": [
+          "wassermelder smart home vergleich"
+        ]
+      },
+      "app": {
+        "type": "need",
+        "scope": "connected_water_leak",
+        "terms": [
+          "wassermelder mit app"
+        ]
+      },
+      "local_alarm": {
+        "type": "need",
+        "scope": "connected_water_leak",
+        "terms": [
+          "wassermelder mit sirene"
+        ]
+      },
+      "protection": {
+        "type": "need",
+        "scope": "connected_water_leak",
+        "terms": [
+          "wassermelder ip67"
+        ]
+      },
+      "battery": {
+        "type": "need",
+        "scope": "connected_water_leak",
+        "terms": [
+          "wassermelder batteriebetrieben"
+        ]
+      }
+    },
+    "scope_note": "Vorab eingegrenzte Produktgruppe. Modell-/Bedarfssuchbegriffe sind noch ungemessen; keine Kategoriezuordnung und kein finales Fachurteil."
+  },
+  "Mechanische Paketempfangsboxen": {
+    "portal": "hab_und_bewahr",
+    "location": "Germany",
+    "language": "German",
+    "group": "Mechanische Paketempfangsboxen",
+    "signals": {
+      "model_eboxx": {
+        "type": "model",
+        "scope": "model_family",
+        "terms": [
+          "burg wächter eboxx e 634"
+        ]
+      },
+      "model_biohort": {
+        "type": "model",
+        "scope": "model_family",
+        "terms": [
+          "biohort paket box"
+        ]
+      },
+      "comparison": {
+        "type": "comparison",
+        "scope": "home_parcel_reception",
+        "terms": [
+          "paketbox für zuhause vergleich"
+        ]
+      },
+      "mechanical": {
+        "type": "need",
+        "scope": "home_parcel_reception",
+        "terms": [
+          "paketbox ohne strom"
+        ]
+      },
+      "size": {
+        "type": "need",
+        "scope": "home_parcel_reception",
+        "terms": [
+          "paketbox für große pakete"
+        ]
+      },
+      "weather": {
+        "type": "need",
+        "scope": "home_parcel_reception",
+        "terms": [
+          "paketbox wetterfest"
+        ]
+      }
+    },
+    "scope_note": "Vorab eingegrenzte Produktgruppe. Modell-/Bedarfssuchbegriffe sind noch ungemessen; keine Kategoriezuordnung und kein finales Fachurteil."
+  }
+}

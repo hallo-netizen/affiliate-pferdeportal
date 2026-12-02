@@ -1,0 +1,100 @@
+{
+  "contract": "PV_GROUP_PLAN_BINDING_V1",
+  "original_sha256": "c123525ed661fd71e380427cb6b62ad3180c04c5c9daf855c6fb9384651875b5",
+  "supplement_sha256": "d91650f23d6d12f9ec1efb3c462ca2d0ddf95c0954c9dbc6c90445c6d11301a7",
+  "plan": {
+    "contract": "PV_GROUP_BATCH_PLAN_V1",
+    "status": "PLANNED_NOT_DISPATCHED",
+    "context": {
+      "portal": "hab_und_bewahr",
+      "location": "Germany",
+      "language": "German"
+    },
+    "groups": {
+      "Eigenständige Rauchwarnmelder": {
+        "keywords": [
+          "ei electronics ei650",
+          "abus rwm150",
+          "hekatron genius plus",
+          "rauchmelder 10 jahre batterie vergleich",
+          "rauchmelder 10 jahre batterie",
+          "rauchmelder ohne led blinken",
+          "rauchmelder flach",
+          "rauchmelder mit app auslesen"
+        ],
+        "profile_sha256": "18344a9e96c0a36a629afd4ad50281bd76d5ba013bd461a2351ec9c04c65d493"
+      },
+      "Vernetzte Wasserleckmelder": {
+        "keywords": [
+          "tapo t300",
+          "hmip swd 2",
+          "aqara wassersensor",
+          "wassermelder smart home vergleich",
+          "wassermelder mit app",
+          "wassermelder mit sirene",
+          "wassermelder ip67",
+          "wassermelder batteriebetrieben"
+        ],
+        "profile_sha256": "c579b51fcd3010cb2df6d70962627f5ca639f3bd22fd0b9714cf98f913f058f6"
+      },
+      "Mechanische Paketempfangsboxen": {
+        "keywords": [
+          "burg wächter eboxx e 634",
+          "biohort paket box",
+          "paketbox für zuhause vergleich",
+          "paketbox ohne strom",
+          "paketbox für große pakete",
+          "paketbox wetterfest"
+        ],
+        "profile_sha256": "95590b014489a2b11a089979a4af9110681a7bb1e47ece7e66a2e6de12c0cc4f"
+      }
+    },
+    "reused": {
+      "Akku-Außenüberwachungskameras": [
+        "tapo c425",
+        "reolink argus 3 pro",
+        "eufy solocam s340",
+        "tapo c425 vs reolink argus 3 pro",
+        "reolink argus 3 pro vs eufy solocam s340",
+        "akku überwachungskamera außen vergleich",
+        "akku überwachungskamera außen ohne abo",
+        "akku überwachungskamera außen mit solar",
+        "akku überwachungskamera außen mit lokaler speicherung",
+        "akku überwachungskamera außen nachts",
+        "akku überwachungskamera außen lange akkulaufzeit",
+        "akku überwachungskamera außen kaufen",
+        "tapo c410",
+        "reolink argus 4 pro",
+        "eufy solocam s220",
+        "arlo essential outdoor 2 generation"
+      ]
+    },
+    "deferred": [],
+    "keywords": [
+      "ei electronics ei650",
+      "abus rwm150",
+      "hekatron genius plus",
+      "rauchmelder 10 jahre batterie vergleich",
+      "rauchmelder 10 jahre batterie",
+      "rauchmelder ohne led blinken",
+      "rauchmelder flach",
+      "rauchmelder mit app auslesen",
+      "tapo t300",
+      "hmip swd 2",
+      "aqara wassersensor",
+      "wassermelder smart home vergleich",
+      "wassermelder mit app",
+      "wassermelder mit sirene",
+      "wassermelder ip67",
+      "wassermelder batteriebetrieben",
+      "burg wächter eboxx e 634",
+      "biohort paket box",
+      "paketbox für zuhause vergleich",
+      "paketbox ohne strom",
+      "paketbox für große pakete",
+      "paketbox wetterfest"
+    ],
+    "estimated_max_micros": 14640
+  },
+  "knowledge_sha256": "7925dfc61d18856a1c13afed6edc5ee4f90eb48d5a838fbdc5edc6a20cc0d62e"
+}

@@ -1,0 +1,59 @@
+{
+  "version": "0.4.0",
+  "kind": "BOUNDED_LIVE_RESEARCH_TEST_CANDIDATE_NOT_PRODUCTION_RELEASE",
+  "zip": "Hab-und-Bewahr_Produktvergleich_Recherchepilot_0.4.0.zip",
+  "size_bytes": 30568,
+  "sha256": "a1825c0cc884be7896d4d829d74368f3f96e3c8c193548328a3e5a8f2cba7c21",
+  "previous": "0.3.0",
+  "existing_report_sha256": "c123525ed661fd71e380427cb6b62ad3180c04c5c9daf855c6fb9384651875b5",
+  "existing_supplement_sha256": "d91650f23d6d12f9ec1efb3c462ca2d0ddf95c0954c9dbc6c90445c6d11301a7",
+  "groups": [
+    "Akku-Außenüberwachungskameras (existing data)",
+    "Eigenständige Rauchwarnmelder",
+    "Vernetzte Wasserleckmelder",
+    "Mechanische Paketempfangsboxen"
+  ],
+  "new_groups": 3,
+  "new_model_families": 8,
+  "new_keywords": 22,
+  "requests": 1,
+  "estimated_usd": 0.01464,
+  "approved": false,
+  "actual_new_cost_usd": 0,
+  "storage_extra_max_bytes": 65536,
+  "local_fixture_storage_bytes": 20565,
+  "tests": {
+    "total": 241,
+    "new": 83,
+    "regression": 158,
+    "per_suite": {
+      "group-test-results.txt": 36,
+      "fresh-group-run-test-results.txt": 47,
+      "test-regression.txt": 25,
+      "phrase-test-regression.txt": 21,
+      "plan-test-regression.txt": 12,
+      "market-sample-regression.txt": 17,
+      "market-knowledge-regression.txt": 6,
+      "fresh-pilot-results.txt": 25,
+      "fresh-menu-results.txt": 6,
+      "fresh-market-results.txt": 32,
+      "fresh-inspection-results.txt": 14
+    },
+    "live": false
+  },
+  "package_files": {
+    "produktvergleich-recherche/comparison.php": "bbed0940861c2610556f01c043524f87df473484042c160debed9d6e54d1d898",
+    "produktvergleich-recherche/data/analysis-summary.json": "db8766d69d28e36678157b2323c0e3f2f6bf977678837719abd253551ab98864",
+    "produktvergleich-recherche/data/group-plan.json": "66867b59bcf04b7b2bd543666dee9acd66ab6264e32424ef7df1859b52864c54",
+    "produktvergleich-recherche/data/hab-group-knowledge.json": "7925dfc61d18856a1c13afed6edc5ee4f90eb48d5a838fbdc5edc6a20cc0d62e",
+    "produktvergleich-recherche/data/hab-group-profiles.json": "8f7bc76b921305426243f935fa54ec48b5726167dd81e1dd6eec263ae10e0a36",
+    "produktvergleich-recherche/data/market-candidates.json": "4897e2a66e4f81af5a14b4631a9b7bf77293ab28f9acba90f19eb7bf9899de6f",
+    "produktvergleich-recherche/data/market-plan.json": "55d468f69114b182e652109df67f51ecd4303843de37ab2f29a765d9901f095a",
+    "produktvergleich-recherche/data/market-profile.json": "955bf9e48a62ea403c142c372412f60f098fe7ddf4823f1566b8b1df5fc92e34",
+    "produktvergleich-recherche/demand.php": "1f941ddc8b2c3dc17fccdd7bd249d9615b6b5acd99d5a3e2fcd1a46ac7b6fdd2",
+    "produktvergleich-recherche/identity.php": "299e951041e20190d3ffbe6f1389ca47ba9138aa12dcdf2094e5a18ce8908354",
+    "produktvergleich-recherche/inspection.php": "6567481f67c17d2b363377fbe011d983134a31614a25f21194fa3a18753ee4c3",
+    "produktvergleich-recherche/produktvergleich-recherche.php": "575716fbe8aae938c58ff2761e5efe5182dd582750e2cdf045747ce7913515e7"
+  },
+  "source_context": "New-group model/need profiles manually source-grounded, no live metrics for these 3 groups. Existing camera data reused. No new type/offer/full integration claimed. No other plugins modified."
+}

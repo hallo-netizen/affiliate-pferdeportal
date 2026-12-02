@@ -52,11 +52,15 @@ final class PV_Demand_Evidence {
         return ['status'=>$batch?'PLANNED_NOT_DISPATCHED':($remaining?'BUDGET_INSUFFICIENT':'NOTHING_TO_FETCH'),'context'=>$context,'keywords'=>$batch,'already_observed_or_attempted'=>array_keys($reused),'deferred'=>$remaining,'estimated_max_micros'=>$batch?$taskMicros+count($batch)*$itemMicros:0];
     }
     public static function evaluate(array $report,array $profile,?array $supplement=null): array {
-        if (($report['contract']??null)!=='PV_RESEARCH_PILOT_V1'||($report['status']??null)!=='ERLEDIGT') self::fail('RESEARCH_NOT_COMPLETE');
+        return self::evaluateInternal($report,$profile,$supplement,false);
+    }
+    private static function evaluateInternal(array $report,array $profile,?array $supplement,bool $partition): array {
+        if (($report['contract']??null)!==($partition?'PV_GROUP_BATCH_PARTITION_V1':'PV_RESEARCH_PILOT_V1')||($report['status']??null)!=='ERLEDIGT') self::fail('RESEARCH_NOT_COMPLETE');
         foreach(['portal','group','location','language'] as $k) if (!is_string($profile[$k]??null)||($report[$k]??null)!==$profile[$k]) self::fail('CONTEXT_MISMATCH');
         $requests=$report['requests']??null;
         if(!is_array($requests)||count($requests)<1||count($requests)>2)self::fail('REQUEST_LIMIT');
         $baseCost=$report['actual_cost_usd']??null;
+        if($partition&&($supplement!==null||count($requests)!==1||($requests[0]['source']??null)!=='keyword_overview'))self::fail('PARTITION_INVALID');
         if($supplement!==null){
             if(($supplement['contract']??null)!=='PV_MARKET_SUPPLEMENT_V1'||($supplement['status']??null)!=='ERLEDIGT'||!hash_equals(hash('sha256',json_encode($report,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)),(string)($supplement['report_sha256']??'')))self::fail('SUPPLEMENT_CONTEXT');
             $extra=$supplement['request']??null;
@@ -69,13 +73,12 @@ final class PV_Demand_Evidence {
             if(!in_array($source,['keyword_ideas','keyword_overview'],true)||(isset($seenSources[$source])&&!($supplement!==null&&$idx===count($requests)-1&&$source==='keyword_overview'))||($req['status']??null)!=='ERHALTEN')self::fail('REQUEST_INVALID');
             $seenSources[$source]=true;
             if(($req['params']['location_name']??null)!==$report['location']||($req['params']['language_name']??null)!==$report['language'])self::fail('REQUEST_CONTEXT_MISMATCH');
-            if(!is_numeric($req['cost_usd']??null)||!is_finite((float)$req['cost_usd'])||(float)$req['cost_usd']<0)self::fail('COST_INVALID');
-            $cost+=(float)$req['cost_usd'];
-            $rows=$req['rows']??null;$limit=$source==='keyword_ideas'?50:12;
+            if(!$partition){if(!is_numeric($req['cost_usd']??null)||!is_finite((float)$req['cost_usd'])||(float)$req['cost_usd']<0)self::fail('COST_INVALID');$cost+=(float)$req['cost_usd'];}
+            $rows=$req['rows']??null;$limit=$source==='keyword_ideas'?50:($partition?60:12);
             if(!is_array($rows)||count($rows)>$limit)self::fail('ROW_LIMIT');
             if($source==='keyword_overview'){
                 $terms=$req['params']['keywords']??null;
-                if(!is_array($terms)||count($terms)>12)self::fail('REQUEST_LIMIT');
+                if(!is_array($terms)||count($terms)>($partition?60:12))self::fail('REQUEST_LIMIT');
                 foreach($terms as $term){if(!is_string($term))self::fail('KEYWORD_INVALID');$k=self::key($term);if($supplement!==null&&$idx===count($requests)-1&&(isset($requested[$k])||isset($records[$k])))self::fail('SUPPLEMENT_REORDERS_TERM');$requested[$k]=true;}
             }
             foreach($rows as $row){
@@ -85,11 +88,11 @@ final class PV_Demand_Evidence {
                 $v=$row['search_volume']??null;
                 if($v!==null&&(!is_numeric($v)||!is_finite((float)$v)||(float)$v<0))self::fail('VOLUME_INVALID');
                 // References, not a second copy of full monthly histories or a new editorial decision.
-                if($supplement!==null)$monthly[$key][]=$row['monthly_searches']??null;
+                if($supplement!==null||$partition)$monthly[$key][]=$row['monthly_searches']??null;
                 $records[$key][]=['volume'=>$v===null?null:(float)$v,'intent'=>$row['intent']??null,'metrics_updated'=>$row['metrics_updated']??null,'source'=>$source];$count++;
             }
         }
-        if(!is_numeric($baseCost)||abs((float)$baseCost-$cost)>0.0000001)self::fail('COST_MISMATCH');
+        if(!$partition&&(!is_numeric($baseCost)||abs((float)$baseCost-$cost)>0.0000001))self::fail('COST_MISMATCH');
         $owner=[];$signals=[];
         [$definitions,$ambiguous]=self::extendProfile($profile,array_keys($records));
         foreach($definitions as $id=>$s){
@@ -108,13 +111,74 @@ final class PV_Demand_Evidence {
             // Max is a conservative signal across potentially overlapping queries, not a summed market volume.
             $signals[$id]=['type'=>$s['type'],'scope'=>$s['scope']??'unresolved','max_observed_volume'=>$conflict||!$values?null:max($values),'terms'=>$terms];
         }
-        $result=['contract'=>'PV_DEMAND_EVIDENCE_V1','portal'=>$report['portal'],'group'=>$report['group'],'location'=>$report['location'],'language'=>$report['language'],'report_completed_utc'=>$report['completed_utc']??null,'rows'=>$count,'unique_terms'=>count($records),'cost_usd'=>$cost,'signals'=>$signals,'unassigned_terms'=>array_values(array_diff(array_keys($records),array_keys($owner))),'unreturned_requested_terms'=>array_values(array_diff(array_keys($requested),array_keys($records))),'ambiguous_terms'=>$ambiguous];
+        $result=['contract'=>'PV_DEMAND_EVIDENCE_V1','portal'=>$report['portal'],'group'=>$report['group'],'location'=>$report['location'],'language'=>$report['language'],'report_completed_utc'=>$report['completed_utc']??null,'rows'=>$count,'unique_terms'=>count($records),'cost_usd'=>$partition?null:$cost,'signals'=>$signals,'unassigned_terms'=>array_values(array_diff(array_keys($records),array_keys($owner))),'unreturned_requested_terms'=>array_values(array_diff(array_keys($requested),array_keys($records))),'ambiguous_terms'=>$ambiguous];
         if($supplement!==null){
             // Same research owner; descriptive sample evidence, never a selection or market-share claim.
             if(array_key_exists('total_cost_usd',$supplement)&&(!is_numeric($supplement['total_cost_usd'])||abs((float)$supplement['total_cost_usd']-$cost)>0.0000001))self::fail('SUPPLEMENT_COST_MISMATCH');
             $result['market_sample']=self::marketSample($signals,$monthly);
         }
+        if($partition){$result['cost_scope']='SHARED_BATCH_NOT_ALLOCATED';$result['market_sample']=self::marketSample($signals,$monthly);}
         return $result;
+    }
+    /** One bounded Overview batch for distinct new groups of one portal and locale.
+     * Existing completed group evidence is reused, never silently refreshed here.
+     * No dispatch, persistence or second selection rule. Prices and budget are supplied by caller.
+     */
+    public static function planGroupBatch(array $groups,array $context,int $limit,int $budgetMicros,int $taskMicros,int $itemMicros): array {
+        if(count($groups)<1||count($groups)>12||$limit<1||$limit>60||$budgetMicros<0||$budgetMicros>10000000||$taskMicros<1||$taskMicros>10000000||$itemMicros<1||$itemMicros>1000000)self::fail('GROUP_BATCH_LIMIT');
+        foreach(['portal','location','language'] as $k)if(!is_string($context[$k]??null)||trim($context[$k])==='')self::fail('CONTEXT_MISMATCH');
+        $capacity=$budgetMicros<$taskMicros?0:min($limit,intdiv($budgetMicros-$taskMicros,$itemMicros));
+        $keywords=[];$chosen=[];$deferred=[];$reused=[];$owners=[];$seen=[];
+        foreach($groups as $g){
+            $p=$g['profile']??null;if(!is_array($p))self::fail('PROFILE_INVALID');
+            foreach(['portal','location','language'] as $k)if(($p[$k]??null)!==$context[$k])self::fail('CONTEXT_MISMATCH');
+            $name=$p['group']??null;if(!is_string($name)||trim($name)===''||isset($seen[$name]))self::fail('GROUP_INVALID');$seen[$name]=true;
+            $terms=$g['terms']??null;if(!is_array($terms)||!$terms||count($terms)>60)self::fail('GROUP_TERMS_INVALID');
+            $ctx=$context+['group'=>$name];$ctx['group']=$name;
+            $e=$g['evidence']??null;
+            if($e!==null&&!is_array($e))self::fail('EVIDENCE_INVALID');
+            // No stale/cross-context evidence silently reused. Caller must establish validity and provenance.
+            if($e!==null&&($g['evidence_valid']??false)!==true)self::fail('EVIDENCE_VALIDITY_REQUIRED');
+            // Check that every requested phrase has one explicit owner in the group profile.
+            if(!is_array($p['signals']??null)||count($p['signals'])>80)self::fail('PROFILE_LIMIT');
+            $owned=[];foreach($p['signals'] as $signal){foreach($signal['terms']??[] as $t){if(!is_string($t)||isset($owned[self::key($t)]))self::fail('DUPLICATE_OWNERSHIP');$owned[self::key($t)]=true;}}
+            foreach($terms as $term){if(!is_string($term)||!isset($owned[self::key($term)]))self::fail('UNBOUND_GROUP_TERM');$k=self::key($term);if(isset($owners[$k])&&$owners[$k]!==$name)self::fail('CROSS_GROUP_TERM');$owners[$k]=$name;}
+            $empty=['contract'=>'PV_DEMAND_EVIDENCE_V1']+$ctx;
+            $plan=self::planOverview($e??$empty,$ctx,$terms,60,10000000,1,1);
+            if(!$plan['keywords']){$reused[$name]=$plan['already_observed_or_attempted'];continue;}
+            // This first-group batch never overwrites or partly refreshes an existing group. A future
+            // bounded refresh must merge with the existing receipt rather than discard its evidence.
+            if($e!==null){$deferred[$name]=['reason'=>'EXISTING_GROUP_REFRESH_NOT_IN_THIS_BATCH','keywords'=>$plan['keywords']];continue;}
+            if(count($keywords)+count($plan['keywords'])>$capacity){$deferred[$name]=['reason'=>'BUDGET_OR_BATCH_CAP','keywords'=>$plan['keywords']];continue;}
+            $chosen[$name]=['keywords'=>$plan['keywords'],'profile_sha256'=>hash('sha256',json_encode($p,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR))];
+            array_push($keywords,...$plan['keywords']);
+        }
+        return ['contract'=>'PV_GROUP_BATCH_PLAN_V1','status'=>$keywords?'PLANNED_NOT_DISPATCHED':($deferred?'DEFERRED':'NOTHING_TO_FETCH'),'context'=>$context,'groups'=>$chosen,'reused'=>$reused,'deferred'=>$deferred,'keywords'=>$keywords,'estimated_max_micros'=>$keywords?$taskMicros+count($keywords)*$itemMicros:0];
+    }
+    /** Accept one receipt for the approved plan, partition only by its explicit keyword bindings.
+     * Shared cost is recorded exactly once. No fabricated per-group billing or publication.
+     */
+    public static function evaluateGroupBatch(array $plan,array $profiles,array $receipt): array {
+        if(($plan['contract']??null)!=='PV_GROUP_BATCH_PLAN_V1'||($plan['status']??null)!=='PLANNED_NOT_DISPATCHED'||!is_array($plan['keywords']??null)||!$plan['keywords']||count($plan['keywords'])>60||!is_int($plan['estimated_max_micros']??null)||$plan['estimated_max_micros']<=0)self::fail('GROUP_PLAN_INVALID');
+        if(($receipt['contract']??null)!=='PV_GROUP_BATCH_RECEIPT_V1'||($receipt['status']??null)!=='ERLEDIGT'||!hash_equals(hash('sha256',json_encode($plan,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR)),(string)($receipt['plan_sha256']??'')))self::fail('GROUP_RECEIPT_CONTEXT');
+        $r=$receipt['request']??null;$ctx=$plan['context']??[];
+        if(!is_array($r)||($r['source']??null)!=='keyword_overview'||($r['status']??null)!=='ERHALTEN'||($r['params']['location_name']??null)!==($ctx['location']??null)||($r['params']['language_name']??null)!==($ctx['language']??null)||($r['params']['keywords']??null)!==$plan['keywords']||($r['params']['include_serp_info']??null)!==false||($r['params']['include_clickstream_data']??null)!==false)self::fail('GROUP_RECEIPT_REQUEST');
+        $cost=$r['cost_usd']??null;if(!is_numeric($cost)||!is_finite((float)$cost)||$cost<0||round($cost*1000000)>$plan['estimated_max_micros'])self::fail('GROUP_RECEIPT_COST');
+        $rows=$r['rows']??null;if(!is_array($rows)||count($rows)>count($plan['keywords']))self::fail('ROW_LIMIT');
+        $byTerm=[];foreach($rows as $row){if(!is_array($row)||!is_string($row['keyword']??null))self::fail('ROW_INVALID');$k=self::key($row['keyword']);if(!in_array($k,$plan['keywords'],true)||isset($byTerm[$k]))self::fail('GROUP_RECEIPT_TERM');$byTerm[$k]=$row;}
+        if(!is_array($plan['groups']??null)||count($plan['groups'])<1||count($plan['groups'])>12)self::fail('GROUP_PLAN_INVALID');
+        $results=[];$seen=[];
+        foreach($plan['groups'] as $name=>$g){
+            $p=$profiles[$name]??null;if(!is_array($p)||($p['group']??null)!==$name||!hash_equals((string)($g['profile_sha256']??''),hash('sha256',json_encode($p,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR))))self::fail('GROUP_PROFILE_CHANGED');
+            foreach(['portal','location','language'] as $k)if(($p[$k]??null)!==($ctx[$k]??null))self::fail('CONTEXT_MISMATCH');
+            $terms=$g['keywords']??[];if(!$terms)self::fail('GROUP_PLAN_INVALID');$part=[];
+            foreach($terms as $k){if(!in_array($k,$plan['keywords'],true)||isset($seen[$k]))self::fail('GROUP_PLAN_INVALID');$seen[$k]=true;if(isset($byTerm[$k]))$part[]=$byTerm[$k];}
+            $sub=['source'=>'keyword_overview','status'=>'ERHALTEN','params'=>['location_name'=>$ctx['location'],'language_name'=>$ctx['language'],'keywords'=>$terms],'rows'=>$part];
+            $report=['contract'=>'PV_GROUP_BATCH_PARTITION_V1','status'=>'ERLEDIGT','portal'=>$ctx['portal'],'location'=>$ctx['location'],'language'=>$ctx['language'],'group'=>$name,'requests'=>[$sub],'completed_utc'=>$receipt['completed_utc']??null];
+            $results[$name]=self::evaluateInternal($report,$p,null,true);
+        }
+        if(count($seen)!==count($plan['keywords']))self::fail('GROUP_PLAN_INVALID');
+        return ['contract'=>'PV_GROUP_BATCH_EVIDENCE_V1','cost_usd'=>(float)$cost,'groups'=>$results,'reused'=>$plan['reused'],'deferred'=>$plan['deferred'],'publish_allowed'=>false];
     }
     private static function trend($rows): ?array {
         if(!is_array($rows)||count($rows)<6||count($rows)>12)return null;

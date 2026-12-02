@@ -1,0 +1,7 @@
+<?php
+define('ABSPATH',__DIR__);$GLOBALS['hooks']=[];$GLOBALS['menus']=[];
+function is_admin(){return true;}function add_action($n,$cb){$GLOBALS['hooks'][$n]=$cb;}function add_menu_page(...$args){$GLOBALS['menus'][]=$args;}function add_management_page(...$args){throw new RuntimeException('Unexpected Tools menu');}
+function current_user_can($c){return $c==='manage_options';}function check_admin_referer($a){if($a!=='pv_research_run')throw new Exception('nonce');}function home_url(){return 'https://hab-und-bewahr.de';}function wp_parse_url($u,$p){return parse_url($u,$p);}function admin_url($p){return 'https://hab-und-bewahr.de/wp-admin/'.$p;}function wp_die(...$args){throw new Exception('Unexpected wp_die');}function wp_safe_redirect($u){if($u!=='https://hab-und-bewahr.de/wp-admin/admin.php?page=pv-research-pilot')throw new Exception('Bad redirect');echo "PASS redirect to main menu\n";}
+require $argv[1];
+function ok($b,$s){if(!$b)throw new RuntimeException('FAIL '.$s);echo "PASS $s\n";}
+($GLOBALS['hooks']['admin_menu'])();$m=$GLOBALS['menus'];ok(count($m)===1,'one top-level menu');ok($m[0][1]==='Produktvergleich'&&$m[0][2]==='manage_options','label and permission');ok($m[0][3]==='pv-research-pilot'&&$m[0][4]===[PV_Research_Pilot::class,'page'],'same slug and page callback');ok(PV_Research_Pilot::KEY==='pv_research_pilot_hab_v1','same stored research key');ok(count($GLOBALS['hooks'])===8,'same admin actions');$_SERVER['REQUEST_METHOD']='POST';$_POST=[];PV_Research_Pilot::handle();
