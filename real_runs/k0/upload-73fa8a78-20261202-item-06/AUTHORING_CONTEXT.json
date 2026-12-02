@@ -140,8 +140,8 @@
       },
       {
         "role": "further_information",
-        "href": "/transport/transport-anhaengerpflege/checklisten-fuer-pferdeanhaenger/",
-        "anchor": "Checklisten für Pferdeanhänger",
+        "href": "/transport/transport-verladen/verladestangen/",
+        "anchor": "Verladestangen",
         "block": "further_information"
       }
     ],
@@ -151,7 +151,7 @@
         "active": true
       },
       {
-        "href": "/transport/transport-anhaengerpflege/checklisten-fuer-pferdeanhaenger/",
+        "href": "/transport/transport-verladen/verladestangen/",
         "active": true
       }
     ],
@@ -170,7 +170,11 @@
       "Heckklappe",
       "Ausschubkraft",
       "Anschlüsse",
-      "Pferdeanhänger"
+      "Pferdeanhänger",
+      "Rampe",
+      "Halterungen",
+      "Verriegelung",
+      "Verladen"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
