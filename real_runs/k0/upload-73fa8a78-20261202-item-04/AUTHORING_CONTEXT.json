@@ -1,0 +1,156 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Einen sicheren Wassertrog für Pferde selber bauen",
+    "target_keyword": "wassertröge selber bauen",
+    "category": "wassertroege-fuer-weiden-installation",
+    "article_type": "Beratung",
+    "plan_slot": "681c7df99638b6dc2cbd7c1cbadb2bc228823f26ee86aca675b11ed130ef4805"
+  },
+  "content_profile": {
+    "search_intent": "Anleitung – Pferdetränke"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-on-a-budget",
+          "source_title": "University of Minnesota Extension: Caring for horses on a budget"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/cleaning-animal-water-tanks",
+          "source_title": "University of Minnesota Extension: Cleaning your horse's water tank"
+        }
+      ],
+      "claims": [
+        "Tränken sollen frei von scharfen Kanten, Nägeln und Rost sein.",
+        "Pferde sollen stets Zugang zu Wasser guter Qualität haben.",
+        "Die Reinigung beginnt mit dem Entleeren des Trogs.",
+        "Schmutz, Mist, Futterreste und Algen können das Wasser verunreinigen."
+      ],
+      "fresh_research_reference_date": "2026-12-02"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "wassertröge selber bauen",
+      "topic": "Einen sicheren Wassertrog für Pferde selber bauen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "wassertroege-fuer-weiden-installation",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Einen sicheren Wassertrog für Pferde selber bauen",
+      "decision_criteria": [
+        "Material",
+        "Kanten",
+        "Standfestigkeit",
+        "Reinigbarkeit"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-on-a-budget",
+        "source_title": "University of Minnesota Extension: Caring for horses on a budget",
+        "evidence_text": "free of sharp edges, nails or rust",
+        "evidence_text_sha256": "6ccd70f8e1c35cff79f760227920472bf0eaec634a3068a467bf1792535b3d6e",
+        "statement": "Tränken sollen frei von scharfen Kanten, Nägeln und Rost sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/cleaning-animal-water-tanks",
+        "source_title": "University of Minnesota Extension: Cleaning your horse's water tank",
+        "evidence_text": "Horses should always have access to good quality water",
+        "evidence_text_sha256": "81809f697f15146349b917e86ef7b707b66d588f8a093f3b58534129c80074dc",
+        "statement": "Pferde sollen stets Zugang zu Wasser guter Qualität haben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/cleaning-animal-water-tanks",
+        "source_title": "University of Minnesota Extension: Cleaning your horse's water tank",
+        "evidence_text": "Empty the tank",
+        "evidence_text_sha256": "a19ad8433e9126143456fd5a34e56033ad865bd9bb113c451f7a77262b4bfb4f",
+        "statement": "Die Reinigung beginnt mit dem Entleeren des Trogs.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/cleaning-animal-water-tanks",
+        "source_title": "University of Minnesota Extension: Cleaning your horse's water tank",
+        "evidence_text": "Dirt, manure, feed droppings and algae",
+        "evidence_text_sha256": "7be45db3ea0e3788166f55ae308ff1f9df573420186ce14e73e0fec7f7ca0336",
+        "statement": "Schmutz, Mist, Futterreste und Algen können das Wasser verunreinigen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/wassertroege-fuer-weiden-installation/",
+        "anchor": "Installation Wassertröge für Weiden",
+        "block": "criteria"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/wassertroege-fuer-weiden-installation/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "wassertroege-fuer-weiden-installation",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Wassertrog",
+      "Weide",
+      "Reinigung",
+      "Pferd"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die sichere Konstruktion hängt von der konkreten Aufstellung ab; eine Liste von Prüfkriterien ist zweckmäßiger."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
