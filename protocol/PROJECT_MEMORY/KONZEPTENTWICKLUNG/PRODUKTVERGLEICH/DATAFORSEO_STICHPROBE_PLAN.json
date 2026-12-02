@@ -1,0 +1,87 @@
+{
+  "status": "VORBEREITET_NICHT_AUSGEFUEHRT",
+  "authority": "ZIELVERTRAG_V1.1.md",
+  "purpose": "Begrenzte echte Nachfragestichprobe, kein Produktionslauf, keine Typ- oder Pluginänderung",
+  "scope": {
+    "location_name": "Germany",
+    "language_name": "German",
+    "include_clickstream_data": false
+  },
+  "budget": {
+    "approval": "OPEN",
+    "proposed_max_usd": 0.2,
+    "estimated_max_usd": 0.1164,
+    "pricing_basis": {
+      "per_task_usd": 0.012,
+      "per_item_usd": 0.00012,
+      "max_tasks": 7,
+      "max_items": 270
+    },
+    "source": "https://dataforseo.com/pricing/dataforseo-labs/dataforseo-google-api",
+    "condition": "Kein Abruf ohne Budgetfreigabe und sichere vorhandene Zugangsmöglichkeit; vorhandene gültige kontextgleiche Ergebnisse zuerst verwenden."
+  },
+  "initial_requests": [
+    {
+      "portal": "pferdeatelier",
+      "group": "Regendecken",
+      "payload": [
+        {
+          "keywords": [
+            "regendecke pferd 0g",
+            "regendecke pferd vergleich",
+            "regendecke pferd kaufen"
+          ],
+          "location_name": "Germany",
+          "language_name": "German",
+          "include_clickstream_data": false,
+          "include_serp_info": true,
+          "limit": 50
+        }
+      ]
+    },
+    {
+      "portal": "hobby_depot",
+      "group": "Airbrush-Kompressoren",
+      "payload": [
+        {
+          "keywords": [
+            "airbrush kompressor",
+            "airbrush kompressor vergleich",
+            "airbrush kompressor kaufen"
+          ],
+          "location_name": "Germany",
+          "language_name": "German",
+          "include_clickstream_data": false,
+          "include_serp_info": true,
+          "limit": 50
+        }
+      ]
+    },
+    {
+      "portal": "hab_und_bewahr",
+      "group": "Außen-Überwachungskameras",
+      "payload": [
+        {
+          "keywords": [
+            "überwachungskamera außen",
+            "überwachungskamera außen vergleich",
+            "überwachungskamera außen kaufen"
+          ],
+          "location_name": "Germany",
+          "language_name": "German",
+          "include_clickstream_data": false,
+          "include_serp_info": true,
+          "limit": 50
+        }
+      ]
+    }
+  ],
+  "initial_endpoint": "/v3/dataforseo_labs/google/keyword_ideas/live",
+  "continuation": "Nur fehlende Evidenz: bis zu ein gezielter keyword_suggestions-Aufruf pro Gruppe mit max. 20 Ergebnissen für einen aus den Daten und Herstellerquelle bestätigten Modellbegriff; keine allgemeine Hersteller-/Markensuche. Anschließend höchstens eine gemeinsame keyword_overview-Abfrage für maximal 60 fehlende konkrete Begriffe über alle Gruppen; bereits im Discovery-Ergebnis vorhandene gültige Metriken nicht erneut abrufen. Keine automatische Wiederholung bei unklarem Auftragsstatus. Ausgangsgruppen anhand aktueller Portalstruktur bestätigen, bevor bezahlter Abruf erfolgt.",
+  "output": "Je exaktem Begriff Suchvolumen, Trend, Intent, SERP-Signale, Kontext/Datum/Quelle; nicht vorhandene Werte als unbekannt. Keine doppelten Suchvolumina summieren. Keine Rohdaten dauerhaft duplizieren. Keine fachliche Endauswahl durch Suchrecherche.",
+  "references": [
+    "https://docs.dataforseo.com/v3/dataforseo_labs/google/keyword_ideas/live/",
+    "https://docs.dataforseo.com/v3/dataforseo_labs/google/keyword_overview/live/",
+    "https://docs.dataforseo.com/v3/dataforseo_labs/google/keyword_suggestions/live/"
+  ]
+}
