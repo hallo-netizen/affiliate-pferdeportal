@@ -1,0 +1,33 @@
+<?php
+/** Single comparison owner; uses already assigned search signals and product facts. No I/O. */
+final class PV_Comparison {
+    public static function draft(array $demand,array $knowledge,array $criteria): array {
+        if(($demand['contract']??null)!=='PV_DEMAND_EVIDENCE_V1'||($knowledge['group']??null)!==($demand['group']??null))throw new InvalidArgumentException('GROUP_MISMATCH');
+        $products=[];$review=[];$families=[];
+        foreach($knowledge['products']??[] as $p){
+            $id=$p['id']??null;if(!is_string($id)||$id===''||isset($products[$id])||isset($review[$id]))throw new InvalidArgumentException('PRODUCT_ID_INVALID');
+            $signal=$demand['signals'][$p['demand_signal']??'']??[];$v=$signal['max_observed_volume']??null;
+            if(($p['group']??null)!==$knowledge['group']||($p['identity_state']??null)!=='MANUFACTURER_VARIANT_DOCUMENTED'||($signal['type']??null)!=='model'||!is_numeric($v)||$v<=0||empty($p['sources'])){$review[$id]='IDENTITY_SCOPE_OR_DEMAND_UNRESOLVED';continue;}
+            if(isset($families[$p['demand_signal']]))throw new InvalidArgumentException('DUPLICATE_MODEL_FAMILY');
+            $families[$p['demand_signal']]=true;
+            $products[$id]=['name'=>$p['name'],'demand_signal'=>$p['demand_signal'],'model_family_volume'=>$v,'facts'=>$p['facts'],'sources'=>$p['sources'],'offer_state'=>$p['offer_state']??'NOT_VERIFIED'];
+        }
+        if(count($products)<2||count($products)>5)return ['status'=>'REVIEW_GROUP_SIZE','products'=>$products,'unresolved'=>$review,'recommendations'=>[],'publish_allowed'=>false];
+        $out=[];$table=[];$seen=[];
+        foreach($criteria as $c){
+            $key=$c['fact']??null;if(!is_string($key)||isset($seen[$key]))throw new InvalidArgumentException('CRITERION_DUPLICATE_OR_INVALID');$seen[$key]=true;
+            $signal=$demand['signals'][$c['signal']??'']??[];$value=$signal['max_observed_volume']??null;
+            $cells=[];$incomplete=false;foreach($products as $id=>$p){$f=$p['facts'][$key]??null;if(!is_array($f)||!isset($f['value'],$f['source'])||!isset($p['sources'][$f['source']])){$cells[$id]=null;$incomplete=true;}else{$cells[$id]=$f;}}
+            $table[$key]=['signal'=>$c['signal'],'observed_volume'=>$value,'product_ids'=>array_keys($cells),'missing_product_ids'=>array_keys(array_filter($cells,static fn($f)=>$f===null))];
+            // Preference conditions are stated explicitly, not a global score or a new interpretation of demand.
+            if(!is_numeric($value)||$value<=0||!in_array($signal['type']??null,['need','context'],true)||$incomplete)continue;
+            foreach($c['preferences']??[] as $pref){
+                $matching=[];foreach($cells as $id=>$f)if($f['value']===$pref['equals'])$matching[]=$id;
+                if(!$matching)continue;
+                $out[]=['condition'=>$pref['condition'],'criterion'=>$key,'demand_signal'=>$c['signal'],'demand_scope'=>$signal['scope'],'model_ids'=>$matching,'distinguishes'=>count($matching)<count($products),'reason_fact'=>$pref['equals']];
+            }
+        }
+        // Sample-positive is not proof of relative market strength, live links or completed editorial integration.
+        return ['contract'=>'PV_COMPARISON_DRAFT_V1','status'=>'PILOT_DOSSIER_NOT_RELEASED','group'=>$knowledge['group'],'products'=>$products,'unresolved'=>$review,'criteria'=>$table,'recommendations'=>$out,'publish_allowed'=>false];
+    }
+}
