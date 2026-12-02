@@ -119,16 +119,27 @@
         "href": "/category/alltags-pferde-haltungsformen/",
         "anchor": "Alltag & Pferdehaltungsformen",
         "block": "steps"
+      },
+      {
+        "role": "further_information",
+        "href": "/stall/stall-mist-und-entsorgung/mistlagerung/",
+        "anchor": "Mistlagerung",
+        "block": "further_information"
       }
     ],
     "link_registry": [
       {
         "href": "/category/alltags-pferde-haltungsformen/",
         "active": true
+      },
+      {
+        "href": "/stall/stall-mist-und-entsorgung/mistlagerung/",
+        "active": true
       }
     ],
     "runtime_link_roles": [
-      "parent_category"
+      "parent_category",
+      "further_information"
     ],
     "wordpress_category": {
       "id": 0,
@@ -140,7 +151,8 @@
       "Einstreu",
       "Kompost",
       "Feuchtigkeit",
-      "Rotte"
+      "Rotte",
+      "Mistlagerung"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
