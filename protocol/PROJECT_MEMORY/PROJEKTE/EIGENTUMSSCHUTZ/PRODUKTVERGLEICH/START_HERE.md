@@ -1,0 +1,20 @@
+# Hab & Bewahr – Produktvergleichsbüro
+Stand: 02.12.2026
+Status: Recherchepilot 0.1.0 lokal geprüft, Live-Recherche noch offen.
+
+## Verbindlicher Einstieg
+Das Büro ist die projektbezogene Ablage für Hab & Bewahr. Es schafft keine zweite Entscheidungsinstanz. Entwicklung und Zielvertrag gelten gemeinsam für alle drei Portale. Ausschließlich folgende zentrale Originaldokumente gelten:
+- [Zielvertrag V1.1](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/ZIELVERTRAG_V1.1.md)
+- [Vollständiges Arbeitsprotokoll](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/ARBEITSPROTOKOLL.md)
+- [Quellcode und Testprogramm 0.1.0](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/RECHERCHEPILOT_0.1.0/)
+- [Archiv-/Beitragsart-Prüfprogramm](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/PRUEFUNG_ARCHIV_BEITRAGSART.php)
+- [Ursprünglicher Stichprobenplan (Planungsstand, kein ausgeführter Abruf)](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/DATAFORSEO_STICHPROBE_PLAN.json)
+
+## Pluginablage
+Dateibibliothek: /Eigentumsschutz/Plugins/Produktvergleich/Hab-und-Bewahr_Produktvergleich_Recherchepilot_0.1.0.zip
+Dateigröße: 5117 Bytes. SHA256: f40665493841a4dc7809c4fedd104cbf2f1b2665a4da13de86b1ad27d020d17b
+Versionsstand unverändert, keine Neuinstallation oder neue Softwarefreigabe. Quellcode und Testcode zusätzlich in /Eigentumsschutz/Produktvergleichsbüro. Gemeinsame ursprüngliche Ablage bleibt erhalten.
+
+## Prüfnachweis und aktueller Auftrag
+Laut zentralem Entwicklungsprotokoll 25/25 lokale simulierte Tests bestanden. ZIP-Prüfsumme beim Ablegen erneut verifiziert. Keine Live-Abnahme, kein tatsächlich ausgelöster DataForSEO-Aufruf. Installation allein kostet nichts. Keine Cron- oder GitHub-Aktion, keine Änderungen fremder Plugins. Maximal zwei geplante Abfragen, 64 KiB eigener Datenspeicher, voraussichtliche Kosten 0,03144 USD bei dokumentiertem Preis; Kostenfreigabe im WordPress-Backend erforderlich.
+Nutzer installiert bei Hab & Bewahr; Werkzeuge > Produktvergleich > Recherche starten > Ergebnis herunterladen und im Chat bereitstellen. Fehler/Teilstand ebenfalls exportieren; nicht erneut kostenpflichtig bestellen. Nächster Entwicklungsblock: tatsächliche Nachfrage auswerten, Auswahlfilter kalibrieren, Anschluss der eigenen Beitragsart klären ohne Umbau fremder Plugins. Keine Fortsetzung auf fiktiven Daten.
