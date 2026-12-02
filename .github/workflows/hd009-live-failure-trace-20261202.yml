@@ -1,0 +1,40 @@
+name: HD009 0.1.43 read-only failed live acceptance trace
+on:
+  push:
+    branches: [hobbyroom/hd009-banner-transfer-audit-20261202]
+    paths: [.github/workflows/hd009-live-failure-trace-20261202.yml]
+permissions:
+  contents: read
+jobs:
+  trace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Fetch exact installed candidate and rollback
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd009-0.1.43-amazon-banner-20261202 -R "${{ github.repository }}" -p HOBBY_DEPOT_AFFILIATE_HD009_0.1.43.zip -D /tmp
+          gh release download hobby-hd009-0.1.41-install-20261115 -R "${{ github.repository }}" -p HOBBY_DEPOT_AFFILIATE_HD009_0.1.41.zip -D /tmp
+      - name: Trace real context and gate functions and product HTML
+        run: |
+          python3 - <<'PY'
+          import zipfile,re,hashlib,difflib
+          from pathlib import Path
+          with zipfile.ZipFile('/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.43.zip') as z,zipfile.ZipFile('/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.41.zip') as a:
+            assert hashlib.sha256(Path('/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.43.zip').read_bytes()).hexdigest()=='bcbb5fb257411fa18f3c9ac059d977d3ad7144c546439fe00e8dd682f51e232e'
+            for n in z.namelist():
+              if not n.endswith(('.php','.css')):continue
+              s=z.read(n).decode()
+              if n in a.namelist() and a.read(n)!=z.read(n):
+                print('CHANGED',n)
+              lines=s.splitlines()
+              for i,l in enumerate(lines):
+                if re.search(r'function\s+(get_content_context|hdar_ci_search_target_v0143|amazon_settings_defaults|amazon_settings|hdar_ci_article_empty_banner|shortcode_affiliate_slot|hdar_ci_amazon_diagnosis_v0143|hdar_ci_amazon_banner|article_plan_apply_to_content|article_plan_render_products|provider_channel_pause_gate)\s*\(',l):
+                  print('BEGIN',n,i+1)
+                  for j in range(i,min(i+350,len(lines))):
+                    if j>i and re.match(r'^    (?:(?:public|private|protected|static)\s+)*function\s+\w+\s*\(',lines[j]):break
+                    print(j+1,lines[j][:600])
+                if re.search(r'const\s+PAGE\s*=|add_filter\(.the_content|add_submenu_page.*Amazon|ppar-article-product-card|ppar-product-card',l) and ('class-hdar-amazon-start.php' in n or n.endswith('hobby-depot-affiliate-router.php') or 'article-plans' in n):
+                  print('MARKUP_OR_HOOK',n,i+1,l[:450])
+          PY
