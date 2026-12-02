@@ -1,0 +1,79 @@
+name: HD003 1.50.824 independent article banner request
+on:
+  push:
+    branches: [hobbyroom/hd003-150822-post-card-readability-20261202]
+    paths: [.github/workflows/hd003_150824_banner.yml]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch accepted original and regression suite
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd003-1.50.823-post-card-readability-20261202 -R "${{ github.repository }}" -p HOBBY_DEPOT_DESIGN_HD003_1.50.823.zip -D /tmp
+          gh api "repos/${{ github.repository }}/contents/ops/hd003_150817_source/test.php?ref=${{ github.ref_name }}" --jq .content | base64 -d > /tmp/oldtest.php
+      - name: Patch the existing article banner mount and run original regression
+        run: |
+          python3 - <<'PY'
+          import zipfile,hashlib,subprocess
+          from pathlib import Path
+          a=Path('/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.823.zip')
+          b=Path('/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.824.zip')
+          assert hashlib.sha256(a.read_bytes()).hexdigest()=='da18a5d7269853fdea51d9ac72a6ab9f48a591f4de5ed42892d9d2bfd626d56e'
+          root='affiliate-portal-template-kit/'
+          article=root+'includes/hobby-depot-article-hero-v150789.php'
+          main=root+'pferde-template-kit.php'
+          with zipfile.ZipFile(a) as z:
+            infos=z.infolist();data={i.filename:z.read(i) for i in infos};comment=z.comment
+          s=data[article].decode()
+          old="""    if($products===''&&!$native_products)$products=hd003_article_existing_slot_v150817('post_bottom_products');
+              if($banner===''&&!$native_banners){
+                  $slot=hd003_article_existing_slot_v150817('post_inline_banner');
+                  if($slot!=='')$banner='<div class="hd-article-affiliate-v150816">'.$slot.'</div>';
+              }"""
+          # YAML removes ten spaces from all lines; reconstruct indentation explicitly.
+          old="    if($products===''&&!$native_products)$products=hd003_article_existing_slot_v150817('post_bottom_products');\n    if($banner===''&&!$native_banners){\n        $slot=hd003_article_existing_slot_v150817('post_inline_banner');\n        if($slot!=='')$banner='<div class=\"hd-article-affiliate-v150816\">'.$slot.'</div>';\n    }"
+          new="    // Independently request a valid article banner, even if a native slot was empty or a placeholder.\n    // Existing Affiliate-Zentrale remains the sole authority, including explicit suppressions.\n    if($banner===''){\n        $slot=hd003_article_existing_slot_v150817('post_inline_banner');\n        if($slot!=='')$banner='<div class=\"hd-article-affiliate-v150816\">'.$slot.'</div>';\n    }\n    if($products===''&&!$native_products)$products=hd003_article_existing_slot_v150817('post_bottom_products');"
+          assert s.count(old)==1
+          data[article]=s.replace(old,new,1).encode()
+          h=data[main].decode();assert '1.50.823' in h
+          data[main]=h.replace('1.50.823','1.50.824').encode()
+          with zipfile.ZipFile(b,'w') as z:
+            for i in infos:z.writestr(i,data[i.filename])
+            z.comment=comment
+          with zipfile.ZipFile(a) as x,zipfile.ZipFile(b) as y:
+            assert y.testzip() is None and x.namelist()==y.namelist()
+            assert {n for n in x.namelist() if x.read(n)!=y.read(n)}=={article,main}
+            y.extractall('/tmp/hd003_150824')
+            for n in y.namelist():
+              if n.endswith('.php'):subprocess.run(['php','-l','/tmp/hd003_150824/'+n],check=True)
+          print('COMPLETE_PACKAGE',len(infos),'only article mount and version changed')
+          t=Path('/tmp/oldtest.php').read_text().replace('/tmp/hd003_150817/','/tmp/hd003_150824/').replace("['post_bottom_products','post_inline_banner']","['post_inline_banner','post_bottom_products']")
+          # Test actual production function, not a standalone substitute.
+          extra="""
+          $slots=['post_inline_banner'=>$banner,'post_bottom_products'=>$prod];$sc=[];
+          $placeholder='<div data-ppar-slot="post_inline_banner" data-ppar-placeholder="1"><a href="https://example.org">Placeholder</a></div>';
+          $h=hd003_hab_article_content_v150804($body.$prod.$placeholder);
+          check($sc===['post_inline_banner']&&str_contains($h,$banner)&&str_contains($h,$prod)&&!str_contains($h,'Placeholder'),'native empty banner cannot suppress independent real banner with existing products');
+          check(substr_count($h,'data-ppar-slot="post_inline_banner"')===1,'exactly one real banner, unchanged link');
+          check(strpos($h,'hd-article-related-v150817')<strpos($h,'hd-article-affiliate-v150816'),'Hab and Bewahr desktop order preserved');
+          $slots=['post_inline_banner'=>$banner];$sc=[];
+          $h=hd003_hab_article_content_v150804($body);
+          check($sc===['post_inline_banner','post_bottom_products']&&str_contains($h,$banner),'banner independent of product availability');
+          $slots=[];$sc=[];
+          $h=hd003_hab_article_content_v150804($body.$prod.$placeholder);
+          check($sc===['post_inline_banner']&&!str_contains($h,'hd-article-affiliate-v150816')&&!str_contains($h,'Placeholder'),'explicitly unavailable affiliate slot never fabricated');
+          """
+          t=t.replace('ob_start();hd003_article_hero_style_v150789();',extra+'\nob_start();hd003_article_hero_style_v150789();')
+          Path('/tmp/test824.php').write_text(t)
+          PY
+          php /tmp/test824.php
+      - name: Publish tested complete update
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create hobby-hd003-1.50.824-banner-20261202 /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.824.zip -R "${{ github.repository }}" --target "${{ github.sha }}" --title 'Hobby Depot Design 1.50.824' --notes 'Independent article banner request via original affiliate slot. Hab sidebar and mobile order preserved, no invented links. Live confirmation pending.' --prerelease
