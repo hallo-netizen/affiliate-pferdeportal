@@ -23,3 +23,7 @@
 4. Einmal Funktionsprüfung mit den echten Portaldaten, erst danach eine **neue** eigene installierbare Version bauen.
 
 **Nicht angetastet:** K0, Pferdeatelier-Plugin in Produktion, WordPress-Daten, Redaktionsplan/Testartikel. Der Redaktionsplan wird nach Vorlage des aktuellen Exports gesondert bearbeitet.
+
+## Fachliche Kategoriezuordnung – 02.12.2026
+
+Verbindliches Fehlerprotokoll, Korrektur und offene Bestandsprüfung: [KATEGORIE_INHALTSFREIGABE_UND_BESTANDSPRUEFUNG_20261202.md](KATEGORIE_INHALTSFREIGABE_UND_BESTANDSPRUEFUNG_20261202.md). Bestehende Produktionsautorität unverändert.

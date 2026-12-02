@@ -29,3 +29,7 @@ Historische Recherche:
 
 Die aktuelle Wahrheit selbst liegt nicht in diesem Campus-Dokument, sondern ausschließlich in:
 `konzept0-portal-neutral-20261002:K0_CURRENT_STATE.json`.
+
+## Fachliche Kategoriezuordnung – 02.12.2026
+
+Verbindliches Fehlerprotokoll, Korrektur und offene Bestandsprüfung: [KATEGORIE_INHALTSFREIGABE_UND_BESTANDSPRUEFUNG_20261202.md](KATEGORIE_INHALTSFREIGABE_UND_BESTANDSPRUEFUNG_20261202.md). Bestehende Produktionsautorität unverändert.
