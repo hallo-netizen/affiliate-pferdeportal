@@ -1,0 +1,147 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie zeigen Pferde Trauer nach einem Verlust?",
+    "target_keyword": "Wie zeigen Pferde Trauer?",
+    "category": "pferde-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "01611f44db8f9b4845d5310f4969cae184687703244b085389574e6f2757977a"
+  },
+  "content_profile": {
+    "search_intent": "An welchen Verhaltensänderungen lässt sich mögliche Trauer eines Pferdes nach einem Verlust erkennen, ohne menschliche Gefühle ungeprüft zu übertragen?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/euthanasia/friends-at-the-end/",
+          "source_title": "British Horse Society: Friends at the end"
+        }
+      ],
+      "claims": [
+        "Die BHS nennt Rufen, Rückzug und Anzeichen von Unruhe als mögliche Reaktionen auf den Verlust eines vertrauten Pferdes.",
+        "Die BHS empfiehlt, vertraute Tagesabläufe beizubehalten.",
+        "Bei Eignung empfiehlt die BHS, neue Sozialpartner schrittweise einzuführen."
+      ],
+      "fresh_research_reference_date": "2026-12-02"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wie zeigen Pferde Trauer?",
+      "topic": "Wie zeigen Pferde Trauer nach einem Verlust?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wie zeigen Pferde Trauer nach einem Verlust?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/euthanasia/friends-at-the-end/",
+        "source_title": "British Horse Society: Friends at the end",
+        "evidence_text": "calling for their friend, being withdrawn, or showing signs of anxiety",
+        "evidence_text_sha256": "78b9c8bf09c47c224cfd454799acb97ac06c14a371021d8182c4caee0e35538c",
+        "statement": "Die BHS nennt Rufen, Rückzug und Anzeichen von Unruhe als mögliche Reaktionen auf den Verlust eines vertrauten Pferdes.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/euthanasia/friends-at-the-end/",
+        "source_title": "British Horse Society: Friends at the end",
+        "evidence_text": "Keeping to a regular routine",
+        "evidence_text_sha256": "9c27d93a730358e91590e9b5ac016faa5714169ae7a435cb03b8039fc45f9615",
+        "statement": "Die BHS empfiehlt, vertraute Tagesabläufe beizubehalten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/euthanasia/friends-at-the-end/",
+        "source_title": "British Horse Society: Friends at the end",
+        "evidence_text": "introducing new social companions gradually (if appropriate)",
+        "evidence_text_sha256": "a47dfe1183f5d4688e459a0fe15b9a1ee370faff9f0f6dc9f135a9ca66b1ba0f",
+        "statement": "Bei Eignung empfiehlt die BHS, neue Sozialpartner schrittweise einzuführen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-verstehen/",
+        "anchor": "Pferde verstehen",
+        "block": "details"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-vorlagen-und-planung/stallwechsel-checkliste/",
+        "anchor": "Stallwechsel-Checkliste",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/wissen/wissen-vorlagen-und-planung/stallwechsel-checkliste/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Trauer",
+      "Verlust",
+      "Verhalten",
+      "Herde",
+      "Sozialkontakt",
+      "Routine",
+      "Stallwechsel",
+      "Fressverhalten"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die aufeinander bezogenen Kriterien und notwendigen Einschränkungen werden im Fließtext erläutert; eine Tabelle würde die Entscheidung hier nicht besser unterstützen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
