@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: k0-canonical-writer
+  group: k0-canonical-writer-${{ github.sha }}
   cancel-in-progress: false
 
 jobs:
