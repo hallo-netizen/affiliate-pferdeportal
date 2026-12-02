@@ -1,0 +1,40 @@
+name: HD009 exact post banner delivery root audit
+on:
+  push:
+    branches: [hobbyroom/hd009-banner-transfer-audit-20261202]
+    paths: [.github/workflows/hd009-banner-delivery-root-audit.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE/CURRENT.zip
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - name: Trace every actual gate in the archived affiliate package
+        run: |
+          python3 - <<'PY'
+          import zipfile,re,hashlib
+          from pathlib import Path
+          p=Path('protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE/CURRENT.zip')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='175322f2a3f26e5640066d0c96e51bfbc8ef9a61ba09339ee8767c943e08f948'
+          with zipfile.ZipFile(p) as z:
+            for n in z.namelist():
+              if not n.endswith('.php'):continue
+              s=z.read(n).decode(errors='replace');lines=s.splitlines()
+              if n.endswith('hobby-depot-affiliate-router.php'):
+                for i,l in enumerate(lines,1):
+                  if 1545<=i<=1567 or 2473<=i<=2569 or 2583<=i<=2661:print('MAIN',i,l)
+              for i,l in enumerate(lines,1):
+                if re.search(r'function\s+(launch_active|render_slot|amazon_settings|render_affiliate_slot|get_content_context|hdar_launch_public_campaign_allowed|is_enabled|article_plan_apply_to_content)\s*\(',l):
+                  print('FUNCTION',n,i)
+                  for j in range(i-1,min(i+95,len(lines))):
+                    if j>i and re.match(r'^\s*(?:(?:public|private|protected|static)\s+)*function\s+\w+\s*\(',lines[j]):break
+                    print(j+1,lines[j][:800])
+                if re.search(r'function\s+.*(?:settings|launch)|add_(?:sub)?menu_page|hdar_ci_article_empty_banner',l) and ('amazon' in n.lower() or 'hdar_ci_article_empty_banner' in l):print('SETTINGS',n,i,l[:600])
+          PY
