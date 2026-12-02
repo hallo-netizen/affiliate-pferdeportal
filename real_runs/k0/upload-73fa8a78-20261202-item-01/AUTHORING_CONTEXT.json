@@ -123,16 +123,27 @@
         "href": "/category/alltags-pferde-haltungsformen/",
         "anchor": "Alltag & Pferdehaltungsformen",
         "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/stall/stall-stallklima/stallbeleuchtung/",
+        "anchor": "Stallbeleuchtung",
+        "block": "further_information"
       }
     ],
     "link_registry": [
       {
         "href": "/category/alltags-pferde-haltungsformen/",
         "active": true
+      },
+      {
+        "href": "/stall/stall-stallklima/stallbeleuchtung/",
+        "active": true
       }
     ],
     "runtime_link_roles": [
-      "parent_category"
+      "parent_category",
+      "further_information"
     ],
     "wordpress_category": {
       "id": 0,
@@ -144,7 +155,9 @@
       "Solarium",
       "Eigenbau",
       "Stall",
-      "Sicherheit"
+      "Sicherheit",
+      "Montage",
+      "Elektrik"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
