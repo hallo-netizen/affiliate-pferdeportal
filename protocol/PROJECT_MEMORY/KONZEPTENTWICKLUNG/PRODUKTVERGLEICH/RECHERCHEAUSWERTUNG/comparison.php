@@ -1,16 +1,20 @@
 <?php
 /** Single comparison owner; uses already assigned search signals and product facts. No I/O. */
 final class PV_Comparison {
-    public static function draft(array $demand,array $knowledge,array $criteria): array {
+    public static function draft(array $demand,array $knowledge,array $criteria, array $identity): array {
         if(($demand['contract']??null)!=='PV_DEMAND_EVIDENCE_V1'||($knowledge['group']??null)!==($demand['group']??null))throw new InvalidArgumentException('GROUP_MISMATCH');
+        if(($identity['contract']??null)!=='PV_PRODUCT_IDENTITY_V1')throw new InvalidArgumentException('IDENTITY_REQUIRED');
         $products=[];$review=[];$families=[];
         foreach($knowledge['products']??[] as $p){
             $id=$p['id']??null;if(!is_string($id)||$id===''||isset($products[$id])||isset($review[$id]))throw new InvalidArgumentException('PRODUCT_ID_INVALID');
+            if(!isset($identity['products'][$id]))throw new InvalidArgumentException('IDENTITY_MISSING');
+            $resolved=$identity['products'][$id];
+            if(($resolved['market_state']??'UNKNOWN')==='DISCONTINUED'){$review[$id]='PRODUCT_DISCONTINUED';continue;}
             $signal=$demand['signals'][$p['demand_signal']??'']??[];$v=$signal['max_observed_volume']??null;
             if(($p['group']??null)!==$knowledge['group']||($p['identity_state']??null)!=='MANUFACTURER_VARIANT_DOCUMENTED'||($signal['type']??null)!=='model'||!is_numeric($v)||$v<=0||empty($p['sources'])){$review[$id]='IDENTITY_SCOPE_OR_DEMAND_UNRESOLVED';continue;}
             if(isset($families[$p['demand_signal']]))throw new InvalidArgumentException('DUPLICATE_MODEL_FAMILY');
             $families[$p['demand_signal']]=true;
-            $products[$id]=['name'=>$p['name'],'demand_signal'=>$p['demand_signal'],'model_family_volume'=>$v,'facts'=>$p['facts'],'sources'=>$p['sources'],'offer_state'=>$p['offer_state']??'NOT_VERIFIED'];
+            $products[$id]=['name'=>$p['name'],'demand_signal'=>$p['demand_signal'],'model_family_volume'=>$v,'facts'=>$p['facts'],'sources'=>$p['sources'],'offer_state'=>$p['offer_state']??'NOT_VERIFIED','market_state'=>$resolved['market_state'],'trade_identity_state'=>$resolved['identity_state']];
         }
         if(count($products)<2||count($products)>5)return ['status'=>'REVIEW_GROUP_SIZE','products'=>$products,'unresolved'=>$review,'recommendations'=>[],'publish_allowed'=>false];
         $out=[];$table=[];$seen=[];

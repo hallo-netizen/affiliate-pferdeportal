@@ -35,9 +35,14 @@
             },
             "sources": {
                 "manufacturer": "https://www.tp-link.com/de/home-networking/cloud-camera/tapo-c425/",
-                "v1": "https://www.tp-link.com/de/home-networking/cloud-camera/tapo-c425/%28eu%29%20v1/"
+                "v1": "https://www.tp-link.com/de/home-networking/cloud-camera/tapo-c425/%28eu%29%20v1/",
+                "hardware_v1": "https://www.tp-link.com/de/support/download/tapo-c425/v1/",
+                "hardware_v2": "https://www.tp-link.com/de/support/download/tapo-c425/v2/",
+                "merchant_candidate": "https://www.proshop.de/Smart-Home/TP-Link-Tapo-C425-Smart-Wire-Free-Security-Camera-White/3255294"
             },
-            "offer_state": "NOT_VERIFIED"
+            "offer_state": "NOT_VERIFIED",
+            "market_state": "UNKNOWN",
+            "trade_identity_state": "UNRESOLVED"
         },
         "reolink_argus3pro_5mp": {
             "name": "Reolink Argus 3 Pro (5 MP)",
@@ -74,7 +79,9 @@
                 "panel": "https://reolink.com/product/argus-3-pro/",
                 "older_version": "https://reolink.com/de/product/argus-3-pro/accessories/"
             },
-            "offer_state": "NOT_VERIFIED"
+            "offer_state": "NOT_VERIFIED",
+            "market_state": "UNKNOWN",
+            "trade_identity_state": "UNRESOLVED"
         },
         "eufy_s340_t81703w1": {
             "name": "eufy SoloCam S340 (T81703W1)",
@@ -107,9 +114,15 @@
                 }
             },
             "sources": {
-                "manufacturer": "https://de.eufy.com/products/t81703w1"
+                "manufacturer": "https://de.eufy.com/products/t81703w1",
+                "manufacturer_sku": "https://de.eufy.com/blogs/security-camera/eufy-solocam-s340-vs-eufycam-s4-vs-eufy-e30",
+                "merchant_candidate": "https://memoryworld.de/shop/artdetail.php?artnr=18767",
+                "merchant_candidate_2": "https://www.netzwerkartikel.de/eufy/netzwerk/netzwerkkameras-alnr-t81703w1.html",
+                "other_merchant_code": "https://sec.europ-computer.com/brand/1114-eufy"
             },
-            "offer_state": "NOT_VERIFIED"
+            "offer_state": "NOT_VERIFIED",
+            "market_state": "UNKNOWN",
+            "trade_identity_state": "UNRESOLVED"
         }
     },
     "unresolved": [],

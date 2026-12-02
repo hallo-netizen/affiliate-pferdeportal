@@ -1,0 +1,23 @@
+{
+    "contract": "PV_AFFILIATE_REQUIREMENTS_V1",
+    "status": "PREVIEW_ONLY_NOT_BOUND",
+    "requirements": [
+        {
+            "subject_id": "tapo_c425_spec_current",
+            "identifiers": [],
+            "position": 1
+        },
+        {
+            "subject_id": "reolink_argus3pro_5mp",
+            "identifiers": [],
+            "position": 2
+        },
+        {
+            "subject_id": "eufy_s340_t81703w1",
+            "identifiers": [],
+            "position": 3
+        }
+    ],
+    "resolved_identity_count": 0,
+    "publish_allowed": false
+}

@@ -1,0 +1,4 @@
+PASS original exact branch caps five requested products at three (synthetic dependencies)
+PASS original exact branch empty identifiers: no substitute search
+PASS empty overall list triggers normal generic selection
+TOTAL 3 PASS

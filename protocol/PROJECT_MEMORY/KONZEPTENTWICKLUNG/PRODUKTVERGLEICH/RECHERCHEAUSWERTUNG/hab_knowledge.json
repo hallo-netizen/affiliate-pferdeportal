@@ -13,7 +13,10 @@
         "offer_state": "NOT_VERIFIED",
         "sources": {
           "manufacturer": "https://www.tp-link.com/de/home-networking/cloud-camera/tapo-c425/",
-          "v1": "https://www.tp-link.com/de/home-networking/cloud-camera/tapo-c425/%28eu%29%20v1/"
+          "v1": "https://www.tp-link.com/de/home-networking/cloud-camera/tapo-c425/%28eu%29%20v1/",
+          "hardware_v1": "https://www.tp-link.com/de/support/download/tapo-c425/v1/",
+          "hardware_v2": "https://www.tp-link.com/de/support/download/tapo-c425/v2/",
+          "merchant_candidate": "https://www.proshop.de/Smart-Home/TP-Link-Tapo-C425-Smart-Wire-Free-Security-Camera-White/3255294"
         },
         "facts": {
           "solar_bundle": {
@@ -40,6 +43,21 @@
             "value": "10000 mAh; keine vergleichbare reale Laufzeitmessung",
             "source": "manufacturer"
           }
+        },
+        "trade_evidence": [
+          {
+            "type": "EAN",
+            "value": "4895252500899",
+            "status": "CANDIDATE",
+            "source": "merchant_candidate",
+            "source_kind": "MERCHANT",
+            "checked_on": "2026-12-02",
+            "reason": "Händler nennt V1.6; Herstellerseite umfasst mehrere Revisionen und die konkrete Revision ist nicht verbindlich dem Dossier zugeordnet."
+          }
+        ],
+        "market_evidence": {
+          "state": "UNKNOWN",
+          "note": "Herstellerseite und Support für unterschiedliche Hardwarestände vorhanden; kein eindeutiger aktueller Handelsstatus des gewählten Pakets."
         }
       },
       {
@@ -79,7 +97,12 @@
             "value": "6000 mAh; keine vergleichbare reale Laufzeitmessung",
             "source": "manufacturer"
           }
-        }
+        },
+        "market_evidence": {
+          "state": "UNKNOWN",
+          "note": "Deutsche 5-MP-Produktseite und ältere 4-MP-Zubehörseite; eindeutiger Handelsstatus und Packungskennung noch nicht belegt."
+        },
+        "trade_evidence": []
       },
       {
         "id": "eufy_s340_t81703w1",
@@ -89,7 +112,11 @@
         "demand_signal": "model_eufy",
         "offer_state": "NOT_VERIFIED",
         "sources": {
-          "manufacturer": "https://de.eufy.com/products/t81703w1"
+          "manufacturer": "https://de.eufy.com/products/t81703w1",
+          "manufacturer_sku": "https://de.eufy.com/blogs/security-camera/eufy-solocam-s340-vs-eufycam-s4-vs-eufy-e30",
+          "merchant_candidate": "https://memoryworld.de/shop/artdetail.php?artnr=18767",
+          "merchant_candidate_2": "https://www.netzwerkartikel.de/eufy/netzwerk/netzwerkkameras-alnr-t81703w1.html",
+          "other_merchant_code": "https://sec.europ-computer.com/brand/1114-eufy"
         },
         "facts": {
           "solar_bundle": {
@@ -116,7 +143,31 @@
             "value": "Hersteller: bis 3 Monate bei 300 Sekunden Aufnahme pro Tag; keine vergleichbare reale Laufzeitmessung",
             "source": "manufacturer"
           }
-        }
+        },
+        "market_evidence": {
+          "state": "UNKNOWN",
+          "note": "Hersteller-Produktseite vorhanden, aber aktueller Handelsstatus des exakt identifizierten Pakets nicht ausreichend belegt."
+        },
+        "trade_evidence": [
+          {
+            "type": "MANUFACTURER_SKU",
+            "value": "T81703W1",
+            "status": "CANDIDATE",
+            "source": "manufacturer_sku",
+            "source_kind": "MANUFACTURER",
+            "checked_on": "2026-12-02",
+            "reason": "Hersteller-Shop-SKU belegt, nicht als weltweit eindeutiger Handelscode im vorhandenen Affiliate-Matcher abgesichert."
+          },
+          {
+            "type": "EAN",
+            "value": "0194644146160",
+            "status": "CANDIDATE",
+            "source": "merchant_candidate",
+            "source_kind": "MERCHANT",
+            "checked_on": "2026-12-02",
+            "reason": "Mehrere Händler nennen diesen Code; weiterer Händler nennt abweichenden EAN bei gleicher SKU. Paket/Region noch auflösen."
+          }
+        ]
       }
     ]
   },

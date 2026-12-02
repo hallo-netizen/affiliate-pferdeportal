@@ -1,0 +1,33 @@
+{
+  "status": "LOKAL_GEPRUEFT_KEINE_PRODUKTIVFREIGABE",
+  "version": "0.2.0",
+  "files": {
+    "identity.php": "299e951041e20190d3ffbe6f1389ca47ba9138aa12dcdf2094e5a18ce8908354",
+    "identity-test.php": "430cea1ac155c8905e704a45a96fb50f5a2c5dd6db405d4ee2c8a078329306e8",
+    "demand.php": "965b5a26c7fd2712734be8d1df63ced7756a9064ac66961fd8ca3a8a6428dcf3",
+    "comparison.php": "bbed0940861c2610556f01c043524f87df473484042c160debed9d6e54d1d898",
+    "hab_profile.json": "951ee21c011e63037747482f2e1ba2434ea60ed0fe6eb80ea96934fbca27b03a",
+    "hab_knowledge.json": "61bc51b97f80e94adc46573737e05745c988d297449e076fdf0495fcdd2262aa",
+    "test.php": "73a1daa4e94cb97bc02e7f39f327f5a32d12a2610343b1f6f8aa8d5299d3b3fd",
+    "comparison-test.php": "e0b230a2c8fcb77dcdedc7ec041481d0b5d618b2ebf77d7ac388057f6564ded0",
+    "hab_demand_result.json": "523e718f36b7fe100a33c32695abf9480010bcfd6628e257945aa6df8c9ca08f",
+    "hab_comparison_draft.json": "ac22936e366e9b842352f7f02104b0dcb7a53bc1c41467846b677e136aeb094f",
+    "hab_identity_result.json": "6acc71cb79dd7eb30bcd51eb43e2fabdd76b9d1b355b47899ac391ca255af4aa",
+    "hab_affiliate_handoff.json": "a1ab45a0cb286c4d540d21c7ddaa4e358e8c94b2eeb49828c1805012cf480c2b",
+    "affiliate-original-test.php": "cc24692b24898d5728f8be64f974c4e2b223774bcc4d250449e33216ee0b2233",
+    "inspection-test.php": "93cc995d1931ba4431cf6af9f1cb32186a87e7e6a18065040ef9b33f62a89085",
+    "pilot-regression-test.php": "36b1e1c5fa0ef06b19be80d78b74e2f8ab7339ed5746f4ce07ff1b02bdb2acff",
+    "tests/comparison-result.txt": "771b64e7c55e0c29b3e80ff3c5b6877b94c2a622801d014e8fe6fecca8c2c47f",
+    "tests/inspection-result.txt": "03b4c2892d4c95997556aecc87f4549a30dd1fda9362aa8a384ad905f4434aa8",
+    "tests/fresh-pilot-regression-result.txt": "78b90da01f3a9678d360bc754c0647a0509aab511b0cc26417571b3c5a02e718",
+    "tests/identity-result.txt": "b212e2ffd60a2f38ae5ce1267d26a279c14b7917169ee349d076e251e57cbd5d",
+    "tests/fresh-inspection-result.txt": "03b4c2892d4c95997556aecc87f4549a30dd1fda9362aa8a384ad905f4434aa8",
+    "tests/pilot-regression-result.txt": "78b90da01f3a9678d360bc754c0647a0509aab511b0cc26417571b3c5a02e718",
+    "tests/demand-result.txt": "9164cfc3343e02b86297cd46a51369e4f5dd4ff9f759cd16b78a00bc54266ebd",
+    "tests/affiliate-original-result.txt": "89f111bf4d8d7e6fd556f29940c7a8526a2ad6a04dfee10e36083387166652e7",
+    "produktvergleich-recherche/produktvergleich-recherche.php": "cc0122349edfe95870057863e2606c4d375d8db1b719b2b155b07ad2c6cd6bf3",
+    "produktvergleich-recherche/inspection.php": "ead1b7f41000524eec6ca5c33daa3c5bca5c09436472e46e1f6dca61e16ff086",
+    "produktvergleich-recherche/data/analysis-summary.json": "db8766d69d28e36678157b2323c0e3f2f6bf977678837719abd253551ab98864"
+  },
+  "plugin_zip_sha256": "4f9b9127f8d8b24aa8de541425c0e580eb8ebdf756603344a53adcaba40c09d8"
+}

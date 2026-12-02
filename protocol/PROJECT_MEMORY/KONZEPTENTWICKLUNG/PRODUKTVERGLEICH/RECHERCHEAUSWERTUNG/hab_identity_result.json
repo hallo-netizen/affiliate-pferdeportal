@@ -1,0 +1,53 @@
+{
+    "contract": "PV_PRODUCT_IDENTITY_V1",
+    "checked_on": "2026-12-02",
+    "products": {
+        "tapo_c425_spec_current": {
+            "market_state": "UNKNOWN",
+            "market_evidence": {
+                "state": "UNKNOWN",
+                "note": "Herstellerseite und Support für unterschiedliche Hardwarestände vorhanden; kein eindeutiger aktueller Handelsstatus des gewählten Pakets."
+            },
+            "candidate_identifiers": [
+                {
+                    "type": "EAN",
+                    "value": "4895252500899",
+                    "reason": "Händler nennt V1.6; Herstellerseite umfasst mehrere Revisionen und die konkrete Revision ist nicht verbindlich dem Dossier zugeordnet."
+                }
+            ],
+            "identifiers": [],
+            "identity_state": "UNRESOLVED"
+        },
+        "reolink_argus3pro_5mp": {
+            "market_state": "UNKNOWN",
+            "market_evidence": {
+                "state": "UNKNOWN",
+                "note": "Deutsche 5-MP-Produktseite und ältere 4-MP-Zubehörseite; eindeutiger Handelsstatus und Packungskennung noch nicht belegt."
+            },
+            "candidate_identifiers": [],
+            "identifiers": [],
+            "identity_state": "UNRESOLVED"
+        },
+        "eufy_s340_t81703w1": {
+            "market_state": "UNKNOWN",
+            "market_evidence": {
+                "state": "UNKNOWN",
+                "note": "Hersteller-Produktseite vorhanden, aber aktueller Handelsstatus des exakt identifizierten Pakets nicht ausreichend belegt."
+            },
+            "candidate_identifiers": [
+                {
+                    "type": "MANUFACTURER_SKU",
+                    "value": "T81703W1",
+                    "reason": "Hersteller-Shop-SKU belegt, nicht als weltweit eindeutiger Handelscode im vorhandenen Affiliate-Matcher abgesichert."
+                },
+                {
+                    "type": "EAN",
+                    "value": "0194644146160",
+                    "reason": "Mehrere Händler nennen diesen Code; weiterer Händler nennt abweichenden EAN bei gleicher SKU. Paket/Region noch auflösen."
+                }
+            ],
+            "identifiers": [],
+            "identity_state": "UNRESOLVED"
+        }
+    }
+}
