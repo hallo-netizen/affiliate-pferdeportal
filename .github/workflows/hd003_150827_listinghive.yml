@@ -1,0 +1,64 @@
+name: HD003 1.50.827 real ListingHive positive and negative checks
+on:
+  push:
+    branches: [hobbyroom/hd003-150822-post-card-readability-20261202]
+    paths: [.github/workflows/hd003_150827_listinghive.yml]
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Fetch exact last accepted design and rejected version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd003-1.50.824-banner-20261202 -R "$GITHUB_REPOSITORY" -D /tmp
+          gh release download hobby-hd003-1.50.826-native-navigation-20261202 -R "$GITHUB_REPOSITORY" -D /tmp
+          for n in ops/hd003_150827_listinghive_build.py ops/hd003_150827_listinghive_qa.php ops/hd003_150827_listinghive_seed.php ops/hd003_150827_listinghive_browser.py ops/hd003_150817_source/test.php; do
+            gh api "repos/$GITHUB_REPOSITORY/contents/$n?ref=$GITHUB_SHA" --jq .content | base64 -d > "/tmp/$(basename "$n")"
+          done
+          mv /tmp/test.php /tmp/hd-test.php
+      - name: Build exact theme correction and original function regression
+        run: |
+          python3 /tmp/hd003_150827_listinghive_build.py
+          php /tmp/hd-test.php
+      - name: Install isolated WordPress and official ListingHive theme
+        run: |
+          set -euo pipefail
+          sudo systemctl start mysql
+          mysql -uroot -proot -e "CREATE DATABASE hdqa CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci; CREATE USER 'hdqa'@'localhost' IDENTIFIED BY 'hdqa_local_only'; GRANT ALL PRIVILEGES ON hdqa.* TO 'hdqa'@'localhost';"
+          curl -fsSL --retry 2 --max-time 60 https://wordpress.org/wordpress-6.8.3.tar.gz -o /tmp/wp.tar.gz
+          mkdir -p /tmp/hd-wp
+          tar -xzf /tmp/wp.tar.gz --strip-components=1 -C /tmp/hd-wp
+          curl -fsSL --retry 2 --max-time 60 https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar -o /tmp/wp-cli.phar
+          wpq(){ php /tmp/wp-cli.phar --path=/tmp/hd-wp "$@"; }
+          wpq config create --dbname=hdqa --dbuser=hdqa --dbpass=hdqa_local_only --dbhost=localhost --skip-check
+          wpq config set DISABLE_WP_CRON true --raw
+          wpq config set WP_HTTP_BLOCK_EXTERNAL true --raw
+          wpq core install --url=http://localhost --title="Hobby Depot isolated QA" --admin_user=qaadmin --admin_password='LocalFixturePasswordOnly123!' --admin_email=qa@example.invalid --skip-email
+          wpq eval-file /tmp/hd003_150827_listinghive_seed.php
+          for v in 1.2.6 1.2.13; do
+            curl -fsSL --retry 2 --max-time 45 "https://downloads.wordpress.org/theme/listinghive.$v.zip" -o "/tmp/listinghive-$v.zip"
+            wpq theme install "/tmp/listinghive-$v.zip" --force --activate
+            for d in 826 827; do
+              HD_QA_VERSION="$d" HD_QA_THEME="$v" wpq eval-file /tmp/hd003_150827_listinghive_qa.php
+            done
+          done
+      - name: Browser proof from actual theme markup positive and negative checks
+        run: |
+          python3 -m pip install playwright -q
+          python3 -m playwright install chromium
+          python3 /tmp/hd003_150827_listinghive_browser.py
+      - name: Save actual before-after screenshots and test evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: HD003-150827-ListingHive-Vorher-Nachher-Pruefung
+          path: /tmp/nav-proof/
+          retention-days: 7
+      - name: Publish only after original theme positive and negative proof
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create hobby-hd003-1.50.827-listinghive-navigation-20261202 /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.827.zip -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title 'Hobby Depot Design 1.50.827' --notes 'Exact ListingHive post-navbar selector, base last live-confirmed 1.50.824. Reproduced 1.50.826 failure on original ListingHive 1.2.6 and 1.2.13. 30 positive/negative browser combinations; preserved related, pagination, tags and other links. Live confirmation outstanding.' --prerelease
