@@ -68,6 +68,23 @@
         "beste überwachungskamera außen kabellos ohne abo",
         "akku überwachungskamera außen ohne abo",
         "überwachungskamera solar testsieger ohne abo"
+      ],
+      "rules": [
+        {
+          "all": [
+            "überwachungskamera",
+            "außen",
+            "ohne abo"
+          ],
+          "allow": [
+            "beste",
+            "kabellos",
+            "akku",
+            "vergleich",
+            "test",
+            "kaufen"
+          ]
+        }
       ]
     },
     "solar": {
@@ -77,6 +94,26 @@
         "überwachungskamera außen solar",
         "überwachungskamera solar testsieger",
         "akku überwachungskamera außen mit solar"
+      ],
+      "rules": [
+        {
+          "all": [
+            "überwachungskamera",
+            "außen",
+            "solar"
+          ],
+          "allow": [
+            "mit",
+            "für",
+            "beste",
+            "vergleich",
+            "test",
+            "kabellos",
+            "akku",
+            "solarpanel",
+            "kaufen"
+          ]
+        }
       ]
     },
     "battery": {
@@ -182,6 +219,21 @@
         "überwachungskamera innen",
         "innen überwachungskamera",
         "indoor kamera"
+      ],
+      "rules": [
+        {
+          "all": [
+            "überwachungskamera",
+            "innen"
+          ],
+          "allow": [
+            "für",
+            "beste",
+            "test",
+            "vergleich",
+            "kaufen"
+          ]
+        }
       ]
     },
     "dashcam": {

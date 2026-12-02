@@ -1,0 +1,17 @@
+PASS live report preserves source and reports no external requests/writes
+PASS live installed version 0.2.1 (report schema version 0.2.0)
+PASS live text capability file exactly matches original
+PASS new type absent from identical original capability file
+PASS live exact requirements method identical
+PASS live exact match method identical
+PASS live chooser NOT established; do not infer fallback or maximum
+PASS requirements keeps empty subject instead of inventing identity
+PASS requirements uses requested post ID
+PASS matching GTIN accepted by original matcher
+PASS different GTIN rejected
+PASS title alone not enough
+PASS empty identifiers not matched
+PASS empty campaign not matched
+PASS known helper normalizes MPN; no real code verified
+TOTAL 8 PASS (isolated original methods, helper environment simulated)
+TOTAL 7 PASS (live report and source equality checks)

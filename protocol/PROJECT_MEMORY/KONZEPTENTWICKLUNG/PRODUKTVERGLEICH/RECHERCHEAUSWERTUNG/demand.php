@@ -5,6 +5,52 @@ final class PV_Demand_Evidence {
         return strtolower(strtr(trim(preg_replace('/\s+/u',' ',$s)??''),['Ä'=>'ä','Ö'=>'ö','Ü'=>'ü','ẞ'=>'ß']));
     }
     private static function fail(string $reason): void { throw new InvalidArgumentException($reason); }
+    // Controlled phrase rules extend ONLY unassigned terms. Existing exact ownership wins.
+    // These are group-profile data, not a second decision maker or an AI relevance claim.
+    private static function tokens(string $s): string {
+        return ' '.trim(preg_replace('/[^\p{L}\p{N}]+/u',' ',self::key($s))??'').' ';
+    }
+    private static function matches(string $term,array $rule): bool {
+        $hay=self::tokens($term);
+        foreach($rule['all'] as $phrase)if(!str_contains($hay,self::tokens($phrase)))return false;
+        // Unknown modifiers (including an unknown brand, product variant or negation) stay unresolved.
+        $vocabulary=[];foreach(array_merge($rule['all'],$rule['allow']??[]) as $phrase)foreach(explode(' ',trim(self::tokens($phrase))) as $word)$vocabulary[$word]=true;
+        foreach(explode(' ',trim($hay)) as $word)if(!isset($vocabulary[$word]))return false;
+        return true;
+    }
+    private static function extendProfile(array $profile,array $terms): array {
+        $signals=$profile['signals']??[];
+        if(!is_array($signals)||count($signals)>80||count($terms)>62)self::fail('PROFILE_LIMIT');
+        $owned=[];$rules=[];$total=0;
+        foreach($signals as $id=>$s){
+            foreach($s['terms']??[] as $t){if(!is_string($t)||strlen($t)>250)self::fail('KEYWORD_INVALID');$owned[self::key($t)]=true;}
+            foreach($s['rules']??[] as $rule){
+                if(++$total>80||!is_array($rule)||!in_array($s['type']??null,['need','context','other'],true)||!is_array($rule['all']??null)||count($rule['all'])<2||count($rule['all'])>8||!is_array($rule['allow']??[])||count($rule['allow']??[])>24)self::fail('RULE_INVALID');
+                foreach(array_merge($rule['all'],$rule['allow']??[]) as $phrase)if(!is_string($phrase)||strlen($phrase)>80||self::tokens($phrase)==='  ')self::fail('RULE_INVALID');
+                $rules[$id][]=$rule;
+            }
+        }
+        $ambiguous=[];
+        foreach($terms as $term){
+            if(isset($owned[$term]))continue;
+            $hits=[];foreach($rules as $id=>$list)foreach($list as $rule)if(self::matches($term,$rule)){$hits[$id]=true;break;}
+            if(count($hits)===1){$id=array_key_first($hits);$signals[$id]['terms'][]=$term;}
+            elseif(count($hits)>1)$ambiguous[$term]=array_keys($hits);
+        }
+        return [$signals,$ambiguous];
+    }
+    /** Prepare at most one bounded batch from already evaluated evidence; no I/O or dispatch. */
+    public static function planOverview(array $evidence,array $context,array $terms,int $limit,int $budgetMicros,int $taskMicros,int $itemMicros): array {
+        if(($evidence['contract']??null)!=='PV_DEMAND_EVIDENCE_V1')self::fail('EVIDENCE_INVALID');
+        foreach(['portal','group','location','language'] as $k)if(!is_string($context[$k]??null)||($evidence[$k]??null)!==$context[$k])self::fail('CONTEXT_MISMATCH');
+        if($limit<1||$limit>60||$budgetMicros<0||$taskMicros<=0||$itemMicros<=0||count($terms)>120)self::fail('PLAN_LIMIT_INVALID');
+        $known=[];foreach($evidence['signals']??[] as $signal)foreach($signal['terms']??[] as $row)if(($row['state']??null)!=='NOT_MEASURED')$known[$row['keyword']]=true;
+        foreach(array_merge($evidence['unassigned_terms']??[],$evidence['unreturned_requested_terms']??[]) as $term)$known[$term]=true;
+        $pending=[];$reused=[];foreach($terms as $term){if(!is_string($term))self::fail('KEYWORD_INVALID');$key=self::key($term);if($key===''||preg_match('/[\x00-\x1f\x7f]/',$key)||preg_match_all('/./us',$key)>80||count(explode(' ',$key))>10)self::fail('KEYWORD_INVALID');if(isset($known[$key])){$reused[$key]=true;continue;}$pending[$key]=true;}
+        $capacity=$budgetMicros<$taskMicros?0:min($limit,intdiv($budgetMicros-$taskMicros,$itemMicros));
+        $batch=array_slice(array_keys($pending),0,$capacity);$remaining=array_slice(array_keys($pending),$capacity);
+        return ['status'=>$batch?'PLANNED_NOT_DISPATCHED':($remaining?'BUDGET_INSUFFICIENT':'NOTHING_TO_FETCH'),'context'=>$context,'keywords'=>$batch,'already_observed_or_attempted'=>array_keys($reused),'deferred'=>$remaining,'estimated_max_micros'=>$batch?$taskMicros+count($batch)*$itemMicros:0];
+    }
     public static function evaluate(array $report,array $profile): array {
         if (($report['contract']??null)!=='PV_RESEARCH_PILOT_V1'||($report['status']??null)!=='ERLEDIGT') self::fail('RESEARCH_NOT_COMPLETE');
         foreach(['portal','group','location','language'] as $k) if (!is_string($profile[$k]??null)||($report[$k]??null)!==$profile[$k]) self::fail('CONTEXT_MISMATCH');
@@ -37,7 +83,8 @@ final class PV_Demand_Evidence {
         }
         if(!is_numeric($report['actual_cost_usd']??null)||abs((float)$report['actual_cost_usd']-$cost)>0.0000001)self::fail('COST_MISMATCH');
         $owner=[];$signals=[];
-        foreach(($profile['signals']??[]) as $id=>$s){
+        [$definitions,$ambiguous]=self::extendProfile($profile,array_keys($records));
+        foreach($definitions as $id=>$s){
             if(!is_string($id)||!in_array($s['type']??null,['model','comparison','need','context','other'],true)||!is_array($s['terms']??null)||!$s['terms'])self::fail('SIGNAL_INVALID');
             $terms=[];$values=[];$conflict=false;
             foreach($s['terms'] as $term){
@@ -53,6 +100,6 @@ final class PV_Demand_Evidence {
             // Max is a conservative signal across potentially overlapping queries, not a summed market volume.
             $signals[$id]=['type'=>$s['type'],'scope'=>$s['scope']??'unresolved','max_observed_volume'=>$conflict||!$values?null:max($values),'terms'=>$terms];
         }
-        return ['contract'=>'PV_DEMAND_EVIDENCE_V1','portal'=>$report['portal'],'group'=>$report['group'],'location'=>$report['location'],'language'=>$report['language'],'report_completed_utc'=>$report['completed_utc']??null,'rows'=>$count,'unique_terms'=>count($records),'cost_usd'=>$cost,'signals'=>$signals,'unassigned_terms'=>array_values(array_diff(array_keys($records),array_keys($owner))),'unreturned_requested_terms'=>array_values(array_diff(array_keys($requested),array_keys($records)))];
+        return ['contract'=>'PV_DEMAND_EVIDENCE_V1','portal'=>$report['portal'],'group'=>$report['group'],'location'=>$report['location'],'language'=>$report['language'],'report_completed_utc'=>$report['completed_utc']??null,'rows'=>$count,'unique_terms'=>count($records),'cost_usd'=>$cost,'signals'=>$signals,'unassigned_terms'=>array_values(array_diff(array_keys($records),array_keys($owner))),'unreturned_requested_terms'=>array_values(array_diff(array_keys($requested),array_keys($records))),'ambiguous_terms'=>$ambiguous];
     }
 }
