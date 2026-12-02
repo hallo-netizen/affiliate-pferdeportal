@@ -1,0 +1,33 @@
+name: HD009 exact product markup and native route audit
+on:
+  push:
+    branches: [hobbyroom/hd009-banner-transfer-audit-20261202]
+    paths: [.github/workflows/hd009-0144-actual-product-trace.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Fetch exact current
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download hobby-hd009-0.1.43-amazon-banner-20261202 -R "$GITHUB_REPOSITORY" -D /tmp
+      - name: Inspect exact methods and source identities
+        run: |
+          python3 - <<'PY'
+          import zipfile,re,json
+          with zipfile.ZipFile('/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.43.zip') as z:
+            for n in z.namelist():
+              if not n.endswith(('.php','.css')):continue
+              s=z.read(n).decode();lines=s.splitlines()
+              for i,l in enumerate(lines):
+                if re.search(r'function\s+(?:auto_inject_article_hybrid|article_hybrid_enabled|article_plan_render_product_card_markup|render_banner|enqueue_frontend|enqueue_assets|hdar_ci_amazon_banner|campaign_control_base_allows_delivery|provider_definition|provider_control_snapshot|auto_inject_affiliate_slots)\(',l):
+                  print('BEGIN',n,i+1,l)
+                  for j in range(i+1,min(i+220,len(lines))):
+                    if re.match(r'^    (?:(?:public|private|protected|static)\s+)*function\s+\w+\s*\(',lines[j]):break
+                    print(j+1,lines[j][:800])
+                if re.search(r'HDAR_Amazon_Start::bootstrap|wp_enqueue_style.*hdar-amazon-start|hdar_launch_public_campaign_allowed|hobby.?depot-21|hobby.?depot_21|function.*admin_menu|add_menu_page\(',l):print('HOOK',n,i+1,l[:500])
+                if n.endswith('frontend.css') and re.search(r'\.ppar-(?:product-card|product-image|product-button|product-content|article-product-link|article-product-count-1)',l):print('CSS',i+1,l[:500])
+          PY
