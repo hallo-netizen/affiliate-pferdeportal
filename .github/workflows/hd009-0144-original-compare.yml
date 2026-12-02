@@ -1,0 +1,55 @@
+name: HD009 original working banner and card comparison
+on:
+  push:
+    branches: [hobbyroom/hd009-banner-transfer-audit-20261202]
+    paths: [.github/workflows/hd009-0144-original-compare.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Fetch originals
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd009-0.1.43-amazon-banner-20261202 -R "$GITHUB_REPOSITORY" -D /tmp
+          gh release download hab-affiliate-rc44-hub2-target-and-banner-only-20261114 -R "$GITHUB_REPOSITORY" -D /tmp
+          gh release download hobby-hd003-1.50.824-banner-20261202 -R "$GITHUB_REPOSITORY" -D /tmp
+      - name: Compare original gates and single card mount
+        run: |
+          python3 - <<'PY'
+          import zipfile,re,glob
+          def methods(s,pattern):
+            lines=s.splitlines()
+            for i,l in enumerate(lines):
+              if re.search(pattern,l):
+                print('BEGIN',i+1,l)
+                for j in range(i+1,min(i+180,len(lines))):
+                  if re.match(r'^\s*(?:(?:private|public|protected|static)\s+)*function\s+\w+\s*\(',lines[j]):break
+                  print(j+1,lines[j][:1200])
+          with zipfile.ZipFile(glob.glob('/tmp/HAB*RC44*.zip')[0]) as z:
+            for n in z.namelist():
+              if not n.endswith('.php'):continue
+              s=z.read(n).decode()
+              if 'hb_amazon_ready' in s or 'hb_amazon_house_banner' in s:
+                print('HAB',n)
+                methods(s,r'function\s+(?:hb_amazon_ready|hb_amazon_settings|hb_amazon_tag|hb_amazon_article_fallback|hb_amazon_house_banner|hb_amazon_render_settings)\(')
+                for i,l in enumerate(s.splitlines(),1):
+                  if re.search(r'hb_amazon_article_fallback\(|hb_amazon_house_banner\(|HB_AMAZON.*OPTION|function.*render_affiliate_slot',l):print('HAB_CALL',i,l[:800])
+          with zipfile.ZipFile('/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.43.zip') as z:
+            for n in z.namelist():
+              if n.endswith('class-hdar-amazon-start.php'):
+                s=z.read(n).decode();print('HD_START',n,s[:23000])
+              if n.endswith('hobby-depot-affiliate-router.php'):
+                s=z.read(n).decode()
+                methods(s,r'function\s+(?:filter_the_content|is_enabled|render_affiliate_slot_for_context|render_affiliate_slot)\(')
+              if n.endswith('trait-ppar-provider-registry.php'):
+                s=z.read(n).decode();methods(s,r'function\s+(?:amazon_settings|amazon_settings_defaults|amazon_tracking_id_valid|provider_exists)\(')
+          with zipfile.ZipFile('/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.824.zip') as z:
+            s=z.read('affiliate-portal-template-kit/includes/hobby-depot-article-hero-v150789.php').decode()
+            methods(s,r'function\s+(?:hd003_article_real_affiliate_v150817|hd003_article_existing_slot_v150817|hd003_hab_article_content_v150804)\(')
+            for i,l in enumerate(s.splitlines(),1):
+              if 'ppar-article-product-count-1' in l or 'hdar-amazon-product' in l or 'hdar-idealo' in l:print('DESIGN',i,l[:1200])
+          PY
