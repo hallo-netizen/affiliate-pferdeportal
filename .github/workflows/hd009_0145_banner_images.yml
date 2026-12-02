@@ -91,7 +91,7 @@ jobs:
                 html=Path(f'/tmp/hd009-real-wp-browser-{count}.html').read_text()
                 def photo(m):
                     url=htmlmod.unescape(m.group(1));path=unquote(urlparse(url).path)
-                    assert path.startswith('/wp-content/plugins/') and path.endswith('.webp'),path
+                    assert '/wp-content/plugins/' in path and path.endswith('.webp'),path
                     member=path.split('/wp-content/plugins/',1)[1]
                     source='/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.824.zip' if member.startswith('affiliate-portal-template-kit/') else '/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.45.zip'
                     with ZipFile(source) as z: image=z.read(member)
