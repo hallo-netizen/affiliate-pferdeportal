@@ -76,6 +76,7 @@ K0_OWN_PORTAL_SOURCE_HOSTS = frozenset({
 # One verified association document is published from its own dedicated
 # cloud bucket; never allow the whole shared hosting provider.
 K0_OFFICIAL_HOSTED_PATHS = {
+    'www.weijer.nl': ('/cms/pdf/Brochure%20Sirius%20Paardentrailers%202024_v5-Weijer_logo_verkleind.pdf',), # exact Sirius manufacturer catalogue hosted by named distributor; cover and pp. 16, 40, 46 visually verified 2026-12-02
     'storage.googleapis.com': ('/worldhorsewelfare-cloud/',),
     'www.prevet.de': ('/info/formulare/', '/hunde/tarif-basis/', '/katzen/tarif-basis', '/wp-content/uploads/TK-AVB-2103.pdf'),  # Official bound Helvetia representative preVet OHG, IHK register D-ZMBR-EGHZJ-49; only original product/form documents
 }
