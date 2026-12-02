@@ -1,3 +1,9 @@
+# Live-Korrektur 02.12.2026 – 1.50.825 NICHT freigegeben
+
+Nutzer meldet, dass die WordPress-Vorheriger/Nächster-Beitrag-Links weiterhin erscheinen. Der vorangegangene Browsertest hatte die Navigation nur innerhalb von #content nachgebildet; der produktive Ausgabeweg wurde nicht erfasst. 1.50.825 ist als technisch gebauter, aber live durchgefallener Stand gekennzeichnet. LAST_LIVE_ACCEPTED.zip 1.50.824 bleibt letzter bestätigter Stand. Die Affiliate-Zentrale 0.1.45 bleibt unverändert und freigegeben. Kein neuer Stand wird als live abgenommen bezeichnet, bevor eine tatsächliche Sichtabnahme vorliegt.
+
+---
+
 # HD003 – aktueller Designstand 1.50.825 – 02.12.2026
 
 Nutzerentscheidung: WordPress-Vorheriger/Nächster-Beitrag ist neben thematisch weiterführenden Beiträgen redundant. Nur auf Einzelbeiträgen ausgeblendet. Breadcrumbs, redaktionelle Links, verwandte Beiträge, Archiv-Paginierung und Affiliate-Platzierungen unverändert. Kein Eingriff in Inhalte, SEO-Metadaten oder Datenbank.
