@@ -1,0 +1,222 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Humbaur-Pferdeanhänger nach Ausstattung und Nutzung vergleichen",
+    "target_keyword": "humbaur pferdeanhänger",
+    "category": "recht-finanzen-organisation",
+    "article_type": "Vergleich",
+    "plan_slot": "da724dc958a6da40401d45580a3453783467075fc1c2403f51ac0d444a9cecc0"
+  },
+  "content_profile": {
+    "search_intent": "Markenberatung – Humbaur"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.humbaur.com/de/anhaenger/pferdeanhaenger/equitos",
+          "source_title": "Humbaur: Equitos"
+        },
+        {
+          "source_url": "https://www.humbaur.com/de/anhaenger/pferdeanhaenger/xanthos",
+          "source_title": "Humbaur: Xanthos"
+        }
+      ],
+      "claims": [
+        "Equitos Alu: Der Hersteller nennt je nach Ausführung 773 bis 797 kg Leergewicht.",
+        "Equitos Alu Plus: 863 bis 887 kg Leergewicht laut Hersteller.",
+        "Der Equitos Alu Plus besitzt eine abschließbare Sattelkammer mit genannter Ausstattung.",
+        "Für die Xanthos-Reihe nennt Humbaur je nach Modell 830 bis 909 kg.",
+        "Beim beschriebenen Xanthos ist eine Sattelkammer optional."
+      ],
+      "fresh_research_reference_date": "2026-12-02"
+    },
+    "production_plan_item": {
+      "article_type": "Vergleich",
+      "target_keyword": "humbaur pferdeanhänger",
+      "topic": "Humbaur-Pferdeanhänger nach Ausstattung und Nutzung vergleichen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "recht-finanzen-organisation",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "comparison_targets": [
+        "Equitos Alu",
+        "Equitos Alu Plus",
+        "Xanthos"
+      ],
+      "comparison_criteria": [
+        "Leergewicht",
+        "Sattelkammer",
+        "Einsatz und Platz"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.humbaur.com/de/anhaenger/pferdeanhaenger/equitos",
+        "source_title": "Humbaur: Equitos",
+        "evidence_text": "zwischen 773 und 797 Kilo",
+        "evidence_text_sha256": "e832d9ad7056f7a8d8b109138e7a764dd66058a23c3b63deee5c438c3d695723",
+        "statement": "Equitos Alu: Der Hersteller nennt je nach Ausführung 773 bis 797 kg Leergewicht.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.humbaur.com/de/anhaenger/pferdeanhaenger/equitos",
+        "source_title": "Humbaur: Equitos",
+        "evidence_text": "zwischen 863 und 887 Kilo",
+        "evidence_text_sha256": "f693085684f86693342b1ffcde1fb338ed3730a1a1e8492c23ae842292b61338",
+        "statement": "Equitos Alu Plus: 863 bis 887 kg Leergewicht laut Hersteller.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.humbaur.com/de/anhaenger/pferdeanhaenger/equitos",
+        "source_title": "Humbaur: Equitos",
+        "evidence_text": "abschließbare Sattelkammer mit Sattelhalter, Trensenhalter, Spiegel und Netz",
+        "evidence_text_sha256": "54c5c227e1c13370bfd37300faa451bbc833eff1d45a1c6c4c71be83e4761507",
+        "statement": "Der Equitos Alu Plus besitzt eine abschließbare Sattelkammer mit genannter Ausstattung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.humbaur.com/de/anhaenger/pferdeanhaenger/xanthos",
+        "source_title": "Humbaur: Xanthos",
+        "evidence_text": "je nach Modell zwischen 830 und 909 kg",
+        "evidence_text_sha256": "4be003e2ffcaf59eb98d0a54e931bbd4442aaaee31932c6ee0c147985c572f81",
+        "statement": "Für die Xanthos-Reihe nennt Humbaur je nach Modell 830 bis 909 kg.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.humbaur.com/de/anhaenger/pferdeanhaenger/xanthos",
+        "source_title": "Humbaur: Xanthos",
+        "evidence_text": "Die Sattelkammer ist optional verfügbar.",
+        "evidence_text_sha256": "5258ac9e5649caa18e06a783f8b7428e6171b881bd74da94432a373e461b5579",
+        "statement": "Beim beschriebenen Xanthos ist eine Sattelkammer optional.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/recht-finanzen-organisation/",
+        "anchor": "Recht, Finanzen & Organisation",
+        "block": "options"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdeanhaenger-mit-sattelkammer-beratung/",
+        "anchor": "Beratung Pferdeanhänger mit Sattelkammer",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/recht-finanzen-organisation/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdeanhaenger-mit-sattelkammer-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "recht-finanzen-organisation",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Humbaur",
+      "Pferdeanhänger",
+      "Equitos",
+      "Xanthos",
+      "Sattelkammer",
+      "Leergewicht"
+    ],
+    "comparison_source_bindings": [
+      {
+        "source_label": "Equitos Alu",
+        "nearest_option_heading": "Equitos Alu",
+        "source_url": "https://www.humbaur.com/de/anhaenger/pferdeanhaenger/equitos",
+        "source_fact_id": "F1"
+      },
+      {
+        "source_label": "Equitos Alu Plus",
+        "nearest_option_heading": "Equitos Alu Plus",
+        "source_url": "https://www.humbaur.com/de/anhaenger/pferdeanhaenger/equitos",
+        "source_fact_id": "F2"
+      },
+      {
+        "source_label": "Xanthos",
+        "nearest_option_heading": "Xanthos",
+        "source_url": "https://www.humbaur.com/de/anhaenger/pferdeanhaenger/xanthos",
+        "source_fact_id": "F4"
+      }
+    ],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "INCLUDE_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die gegenübergestellten Herstellerangaben erleichtern den konkreten Vergleich der Ausführungen beziehungsweise Tagesmengen.",
+      "reader_question": "humbaur pferdeanhänger",
+      "reader_benefit": "Konkrete Herstellerangaben lassen sich nebeneinander überblicken und anhand der eigenen Anforderungen beurteilen.",
+      "why_not_prose": "Die nebeneinander angeordneten Daten machen Unterschiede und nicht direkt vergleichbare Angaben besser sichtbar.",
+      "comparison_axes": [
+        "Leergewicht",
+        "Sattelkammer",
+        "Einsatz und Platz"
+      ],
+      "source_fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ]
+    },
+    "semantic_rule_results": {
+      "table.value_required_if_present": "PASS"
+    },
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
