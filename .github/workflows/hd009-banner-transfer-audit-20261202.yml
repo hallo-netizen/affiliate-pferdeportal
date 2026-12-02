@@ -25,10 +25,9 @@ jobs:
           import zipfile
           with zipfile.ZipFile('/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.823.zip') as z:
             s=z.read('affiliate-portal-template-kit/includes/hobby-depot-article-hero-v150789.php').decode()
-            a=s.index('function hd003_article_take_banner_v150816')
-            print('EXACT_DESIGN_EXTRACTOR',s[a:s.index('function ',a+10)])
+            print('DESIGN_FUNCTIONS',[l for l in s.splitlines() if l.strip().startswith('function ')])
             for i,l in enumerate(s.splitlines(),1):
-              if 'banner' in l.lower() and ('display:' in l or '$banner' in l or 'hdar-ci-' in l):print('DESIGN',i,l[:700])
+              if 'banner' in l.lower() or 'ppar-slot' in l.lower():print('DESIGN',i,l[:900])
           PY
       - name: Fetch Hab actual candidate source patch
         env:
