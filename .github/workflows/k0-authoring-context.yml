@@ -73,6 +73,15 @@ jobs:
               print('K0_LIVE_LINK_TARGETS_NOT_PFERDEATELIER')
           PY
 
+      - name: Install original-source PDF reader when required
+        shell: bash
+        run: |
+          set -euo pipefail
+          if grep -qi '\.pdf' "$RUN_DIR/AUTHORING_CONTEXT.json" && ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
+
       - name: Bind unique run instance and prepare canonical writer job
         shell: bash
         env:
