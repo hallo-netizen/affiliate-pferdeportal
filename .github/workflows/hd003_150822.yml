@@ -1,0 +1,66 @@
+name: HD003 1.50.822 post card readability
+on:
+  push:
+    branches: [hobbyroom/hd003-150822-post-card-readability-20261202]
+    paths: [.github/workflows/hd003_150822.yml]
+permissions:
+  contents: write
+jobs:
+  build-test-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Fetch original and build script
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd003-1.50.821-white-product-list-20261129 -R "${{ github.repository }}" -p HOBBY_DEPOT_DESIGN_HD003_1.50.821.zip -D /tmp
+          gh api "repos/${{ github.repository }}/contents/ops/hd003_150822_build.py?ref=${{ github.ref_name }}" --jq .content | base64 -d > /tmp/hd003_150822_build.py
+          gh api "repos/${{ github.repository }}/contents/ops/hd003_150817_source/test.php?ref=${{ github.ref_name }}" --jq .content | base64 -d > /tmp/hd003-817-test.php
+      - name: Build exact original with scoped CSS and verify package
+        run: |
+          python3 /tmp/hd003_150822_build.py
+          sed 's@/tmp/hd003_150817/@/tmp/hd003_150822/@g' /tmp/hd003-817-test.php >/tmp/hd003-822-test.php
+          php /tmp/hd003-822-test.php
+      - name: Test post cards at desktop tablet and mobile widths
+        run: |
+          python3 -m pip install playwright -q
+          python3 -m playwright install chromium
+          python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from pathlib import Path
+          import json
+          old=Path('/tmp/hd003-card-original.css').read_text()
+          new=Path('/tmp/hd003-card-new.css').read_text()
+          mag=json.loads(Path('/tmp/hd003-card-classes.json').read_text())
+          texts=['Airbrush Tattoos mit Schablonen selbst gestalten','Airbrushpistolen für Modellbau und Malerei auswählen','Airbrush als Hobby für Einsteiger','Muss man Airbrushfarben verdünnen?']
+          excerpts=['Airbrush Tattoo lässt sich mithilfe einer Schablone auf die Haut auftragen.','Airbrushpistolen für Modellbau und Malerei unterscheiden sich bei Düse, Bedienung und Farbzufuhr. Für fein bemalte Modellbauteile sind andere Eigenschaften wichtig.','Airbrush als Hobby verbindet Zeichnen, Sprühtechnik und Materialkunde.','Nein, man muss Farben für die Sprühtechnik nicht grundsätzlich verdünnen.']
+          with sync_playwright() as p:
+            b=p.chromium.launch()
+            page=b.new_page()
+            cases=0
+            for card,copy in [('hd-post-card','')]+[(c,'hd-mag-post-copy-v150719') for c in mag]:
+              for w,cols in [(1440,4),(1024,4),(768,2),(390,1),(320,1)]:
+                page.set_viewport_size({'width':w,'height':1000})
+                items=''.join(f'<article class="{card}"><a class="hd-post-image" href="/post-{i}"><img width="320" height="180" src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22320%22 height=%22180%22/%3E"></a><div class="{copy}"><h3><a href="/post-{i}">{t}</a></h3><p>{e}</p><a class="hd-post-link" href="/post-{i}">Weiterlesen →</a></div></article>' for i,(t,e) in enumerate(zip(texts,excerpts)))
+                page.set_content(f'<style>body{{margin:16px}} .hd-post-grid{{display:grid;grid-template-columns:repeat({cols},minmax(0,1fr));gap:12px}} article{{border:1px solid #ddd}} article>div{{padding:12px}} article img{{width:100%;height:auto;display:block}} h3{{margin:0}} p{{margin:8px 0}} {old}</style><body class="pftk-design-profile-hobby-depot"><div class="hd-post-grid">{items}</div><div class="ppar-article-product-card"><p>Product control</p></div></body>')
+                page.add_style_tag(content=f'.hd-post-grid{{grid-template-columns:repeat({cols},minmax(0,1fr))!important}}')
+                before=page.locator('.ppar-article-product-card p').evaluate('(e)=>getComputedStyle(e).fontSize')
+                page.add_style_tag(content=new)
+                data=page.locator('.hd-post-grid article').evaluate_all('''els=>els.map(e=>{let t=e.querySelector('h3'),p=e.querySelector('p'),a=e.querySelector('div>a:last-child'),r=e.getBoundingClientRect();return {top:r.top,bottom:r.bottom,cta:a.getBoundingClientRect().bottom,font:getComputedStyle(p).fontSize,title:getComputedStyle(t).fontSize,overflow:e.scrollWidth>e.clientWidth+2,href:a.getAttribute('href')}})''')
+                for i,d in enumerate(data):
+                  assert float(d['font'][:-2])>=14 and float(d['title'][:-2])>=16 and not d['overflow'] and d['href']==f'/post-{i}',(card,w,d)
+                  for other in data:
+                    if abs(d['top']-other['top'])<1:assert abs(d['cta']-other['cta'])<1,(card,w,data)
+                assert page.locator('.ppar-article-product-card p').evaluate('(e)=>getComputedStyle(e).fontSize')==before
+                assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(card,w)
+                print('BROWSER_PASS',card,w,data)
+                cases+=1
+            b.close()
+          print('BROWSER_CASES_PASS',cases)
+          PY
+      - name: Publish only after all checks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create hobby-hd003-1.50.822-post-card-readability-20261202 /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.822.zip -R "${{ github.repository }}" --target "${{ github.sha }}" --title 'Hobby Depot Design 1.50.822' --notes 'Larger post preview type, same-row reading link alignment. Full original ZIP with existing functions retained. Local/browser regression; live WordPress confirmation pending.' --prerelease
