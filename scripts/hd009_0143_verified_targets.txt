@@ -1,0 +1,295 @@
+cardistry|Cardistry Spielkarten
+contact-juggling|Kontaktjonglage Kugeln
+diabolo|Diabolo Jongliersets
+kendama|Kendama
+pen-spinning|Pen Spinning Stifte
+poi|Jonglier Poi
+speedcubing|Speedcubes
+yo-yo-tricks|Trick Yo-Yos
+baumklettern|Baumkletterausrüstung
+bouldern|Boulderschuhe
+klettern|Kletterschuhe
+bikepacking|Bikepacking Fahrradtaschen
+bushcraft|Bushcraft Rucksäcke
+camping|Campingzelte
+hammock-camping|Campinghängematten
+orientierungslauf|Orientierungslauf Kompasse
+packrafting|Packrafts
+tarp-camping|Camping Tarps
+wandern|Wanderschuhe
+wintercamping|Winterschlafsäcke
+balance-board|Balance Boards
+einradfahren|Einräder
+highlining|Highline Sets
+longboard-dancing|Dancing Longboards
+mountain-unicycling|Geländeeinräder
+mountainboarding|Mountainboards
+slacklining|Slackline Sets
+drone-soccer|Drone Soccer Drohnen
+footgolf|Fußbälle
+hema|HEMA Fechtmasken
+historisches-fechten|Historische Fechtmasken
+jugger|Jugger Spielbälle
+speedminton|Crossminton Sets
+teqball|Teqball Tische
+ultimate-frisbee|Ultimate Frisbee Scheiben
+freediving|Freediving Flossen
+kanutouren|Kanupaddel
+schwimmen|Schwimmbrillen
+stand-up-paddling-touren|SUP Boards
+drachenbau|Drachenbaumaterial
+kite-buggy|Kite Buggys
+landkiten|Powerkites
+powerkiting|Powerkites
+sportdrachen|Sport Lenkdrachen
+trick-kiting|Trick Lenkdrachen
+3d-bogenschiessen|Bogenschießen Armschutz
+traditionelles-bogenschiessen|Bogenschießen Armschutz
+boomerangwerfen|Sport Bumerangs
+discgolf|Discgolf Scheiben
+marmorpapier|Marmorierfarben
+papierherstellung|Papier Schöpfrahmen
+zines-herstellen|Zine Papier
+bean-to-bar-schokolade|Kakaobohnen Schokolade
+bier-brauen|Bierbrau Sets
+cider-herstellen|Gärgefäße
+fermentation|Fermentiergläser
+kaese-herstellen|Käseformen
+kaffee-selbst-roesten|Kaffeeröster
+kimchi|Kimchi Fermentierbehälter
+koji|Koji Starterkulturen
+kombucha|Kombucha Startersets
+pralinenherstellung|Pralinenformen
+raeuchern|Räucheröfen
+sauerteig|Sauerteiggläser
+betonkunst|Beton Gießformen
+cold-porcelain|Kaltporzellan Modelliermasse
+jesmonite|Jesmonite Gießmasse
+besenbinden|Besen Bindematerial
+holzwerken|Holzwerkzeuge
+moebelrestaurierung|Holz Restaurierungswerkzeug
+schnitzen|Schnitzwerkzeug
+glasblasen|Glasmacherwerkzeug
+raku|Raku Keramikglasuren
+lederpraegen|Lederpunzen
+sattlerarbeiten|Sattlerwerkzeug
+schuhmacherei|Schuhmacherwerkzeug
+kunstschmieden|Schmiedehämmer
+metallgiessen|Metall Gießtiegel
+sandguss|Gießsand
+schmieden|Schmiedehämmer
+automodellbau|Auto Modellbausätze
+flugzeugmodellbau|Flugzeug Modellbausätze
+funktionsmodelle|Funktionsmodellbau Bausätze
+modellraketen|Modellraketenbausätze ohne Motor
+schiffsmodellbau|Schiff Modellbausätze
+drahtschmuck|Schmuckdraht
+schmuckherstellung|Schmuckherstellung Sets
+silberschmieden|Goldschmiedewerkzeug
+filzen|Filzwolle
+amateurastronomie|Astronomie Teleskope
+astrofotografie|Astrofotografie Kameras
+deep-sky-fotografie|Deep Sky Teleskope
+mondfotografie|Astrofotografie Stative
+planetenfotografie|Planetenkameras
+radioastronomie|Radioastronomie Empfänger
+sonnenbeobachtung|Sonnenbeobachtung Fachbücher
+teleskop-astronomie|Astronomie Teleskope
+insektenkartierung|Insekten Bestimmungsbücher
+vogelzaehlungen|Vogelbeobachtung Ferngläser
+wildtiermonitoring|Wildtier Bestimmungsbücher
+bodenanalyse|Boden Testsets
+elektrochemie-als-hobby|Elektrochemie Experimentierbücher
+spektroskopie|Spektroskope
+wasseranalyse|Wasser Testsets
+gewaessermikroskopie|Mikroskope
+hobby-mikroskopie|Mikroskope
+kristallmikroskopie|Polarisationsmikroskope
+mikrofotografie|Mikroskopkameras
+planktonbeobachtung|Plankton Bestimmungsbücher
+polarisationsmikroskopie|Polarisationsmikroskope
+teichwasser-mikroskopie|Mikroskope
+flechtenbestimmung|Flechten Bestimmungsbücher
+moosbestimmung|Moose Bestimmungsbücher
+pflanzenbestimmung|Pflanzen Bestimmungsbücher
+pilzbestimmung|Pilz Bestimmungsbücher
+bioakustik|Audio Feldrecorder
+birding|Vogelbeobachtung Ferngläser
+fledermausbeobachtung|Fledermausdetektoren
+kaeferbeobachtung|Käfer Bestimmungsbücher
+libellenbeobachtung|Libellen Bestimmungsbücher
+nachtvogel-beobachtung|Vogelbeobachtung Ferngläser
+schmetterlingsbeobachtung|Schmetterling Bestimmungsbücher
+tierspuren-dokumentieren|Tierspuren Bestimmungsbücher
+wildkameras|Wildkameras
+car-spotting|Fotokameras
+plane-spotting|Spotting Ferngläser
+ship-spotting|Marine Ferngläser
+trainspotting|Fotokameras
+blitzfotografie|Fotografie Blitzgeräte
+luftqualitaetsmessung|Luftqualitätsmessgeräte
+private-wetterstation|Wetterstationen
+wetterbeobachtung|Wetterstationen
+wolkenbeobachtung|Wolken Bestimmungsbücher
+drohnenfotografie|Kameradrohnen
+dunkelkammerfotografie|Foto Vergrößerer
+lochkamerafotografie|Lochkameras
+nassplattenfotografie|Nassplattenfotografie Fachbücher
+malen|Malerei Pinselsets
+zeichnen|Zeichenstifte
+architekturmodellbau|Architekturmodellbau Material
+book-nooks|Book Nook Bausätze
+dioramenbau|Diorama Modellbau Material
+miniaturwelten|Miniatur Modellbau Zubehör
+puppenhaeuser|Puppenhaus Bausätze
+pinstriping|Pinstriping Pinsel
+schildermalerei|Schildermalerei Pinsel
+collage|Collage Papier
+federkiel-schreiben|Schreibfedern
+penjing|Bonsai Pflanzschalen
+saikei|Bonsai Pflanzschalen
+gemueseanbau|Gemüsesaatgut
+kraeuteranbau|Kräutersaatgut
+obst-im-kuebel|Pflanzkübel
+gaertnern|Gartengeräte
+hydrokultur|Hydrokultur Gefäße
+indoor-growing|Pflanzenlampen
+microgreens|Microgreens Anzuchtschalen
+semi-hydro|Mineralisches Pflanzsubstrat
+kakteen|Kakteensubstrat
+lithops|Lithops Substrat
+sukkulenten|Sukkulenten Substrat
+kokedama|Kokedama Moos
+kusamono|Pflanzschalen
+mooskultur|Moos Pflanzgefäße
+wabikusa|Wabi Kusa Pflanzschalen
+bromelien|Bromelien Substrat
+fleischfressende-pflanzen|Karnivoren Substrat
+orchideenzucht|Orchideensubstrat
+tillandsien|Tillandsien Halterungen
+pilzzucht|Speisepilz Zuchtsets
+speisepilzzucht|Speisepilz Zuchtsets
+chili-zucht|Chili Saatgut
+pflanzenkreuzungen|Pflanzenetiketten
+riesenkuerbis-zucht|Riesenkürbis Saatgut
+saatguterhaltung|Saatgut Aufbewahrung
+tomatensorten-zucht|Tomaten Saatgut
+pflanzenvermehrung|Anzuchttöpfe
+seltene-zimmerpflanzen|Zimmerpflanzen Substrat
+stecklingszucht|Stecklings Anzuchtgefäße
+alte-schluessel|Schlüssel Sammelboxen
+knoepfe|Knopf Sortierboxen
+parfuemflakons|Sammelvitrinen
+schloesser|Vorhängeschlösser Sammlung
+vorhaengeschloesser|Vorhängeschlösser
+banknoten|Banknoten Sammelalben
+medaillen|Medaillen Sammelboxen
+muenzen|Münzalben
+notgeld|Banknoten Schutzhüllen
+numismatik|Münzalben
+tokens|Münz Sammelboxen
+meteoriten-suchen|Meteoriten Bestimmungsbücher
+mikrometeoriten-sammeln|Mikroskope
+muscheln-sammeln|Muscheln Bestimmungsbücher
+seeglas-sammeln|Sammelboxen
+strandgut-sammeln|Sammelbehälter
+briefmarken-sammeln|Briefmarkenalben
+ephemera-sammeln|Archivhüllen
+exlibris-sammeln|Archivhüllen für Druckgrafik
+historische-postkarten|Postkartenalben
+landkarten-sammeln|Karten Aufbewahrungsmappen
+modellautos|Modellautos
+spielfiguren|Sammelfiguren
+spielkarten|Spielkarten
+tarotdecks|Tarotkarten
+wuerfel|Spielwürfel
+bernstein-suchen|Bernstein Bestimmungsbücher
+bottle-digging|Grabungshandschuhe
+edelsteinsuche|Edelstein Bestimmungsbücher
+fossiliensuche|Fossilien Bestimmungsbücher
+goldwaschen|Goldwaschpfannen
+magnetfischen|Bergemagnete
+sondeln-metalldetektion|Metalldetektoren
+alte-computer|Retrocomputer Zubehör
+fuellfederhalter-sammeln|Füllfederhalter
+kameras|Fotokameras
+kassetten|Audiokassetten
+minidiscs|MiniDiscs
+radios|Radios
+schallplatten|Schallplatten
+taschenrechner|Taschenrechner
+blechschilder|Blechschilder
+emailschilder|Emailschilder
+filmplakate|Filmplakate
+historische-reklame|Historische Werbeschilder
+historische-werkzeuge-sammeln|Historische Handwerkzeuge
+hobel|Handhobel
+messinstrumente|Messinstrumente
+schraubstoecke|Schraubstöcke
+effektpedale-bauen|Effektpedal Bausätze
+hifi-selbstbau|Lautsprecherchassis
+plattenspieler-restaurieren|Plattenspieler Ersatzteile
+roehrenverstaerker-bauen|Röhrenverstärker Bausätze
+alte-spielekonsolen-restaurieren|Retro Spielekonsolen Ersatzteile
+retrocomputer|Retrocomputer
+retrocomputer-restaurieren|Retrocomputer Ersatzteile
+arduino|Arduino Startersets
+elektronikbasteln|Elektronik Experimentiersets
+mikrocontroller-projekte|Mikrocontroller Boards
+raspberry-pi-projekte|Raspberry Pi Startersets
+amateurfunk|Amateurfunk Antennen
+funkpeilung|Richtantennen Funk
+satellitenfunk|Amateurfunk Antennen
+software-defined-radio|SDR Empfänger
+wettersonden-tracking|SDR Empfänger
+modell-dampfmaschinen|Modell Dampfmaschinen
+modellmaschinenbau|Modellmaschinen Bausätze
+stirlingmotoren|Stirlingmotor Modelle
+drohnenbau|Drohnen Rahmen
+fpv-drohnen|FPV Drohnen
+fpv-racing|FPV Racing Drohnen
+rc-baumaschinen|RC Baumaschinen
+rc-boote|RC Boote
+rc-crawling|RC Crawler
+rc-flugzeuge|RC Flugzeuge
+rc-helikopter|RC Helikopter
+rc-lkw|RC LKW
+rc-panzer|RC Panzer Modelle
+rc-segelboote|RC Segelboote
+rc-segelflug|RC Segelflugmodelle
+rc-u-boote|RC U-Boot Modelle
+scale-crawling|RC Scale Crawler
+battlebots-modellbau|Roboter Modellbau Chassis
+roboterbau|Roboter Bausätze
+robotik|Robotik Lernsets
+heimautomatisierung|Smart Home Zentralen
+ameisenhaltung|Formicarien
+gottesanbeterinnen|Insekten Terrarien
+kaeferzucht|Käfer Zuchtboxen
+schmetterlingszucht|Schmetterling Aufzuchtbehälter
+stabschreckenhaltung|Insekten Terrarien
+biotop-aquarien|Aquarien
+garnelenhaltung|Garnelen Aquarien
+meerwasseraquaristik|Meerwasser Aquarien
+nano-aquaristik|Nano Aquarien
+quallen-aquarium|Quallen Aquarien
+riffaquaristik|Riffaquarien
+schwarzwasser-aquarien|Aquarium Wurzeln
+bioactive-terrariums|Bioaktive Terrarien
+formicarienbau|Formicarien
+paludarium|Paludarien
+terrarienbau|Terrarien
+hummelkaesten|Hummelkästen
+schmetterlingsgaerten|Schmetterling Saatgutmischungen
+wildbienenhotels|Wildbienen Nisthilfen
+reptilienhaltung|Reptilien Terrarien
+skorpionhaltung|Terrarien
+vogelspinnenhaltung|Vogelspinnen Terrarien
+asselhaltung|Assel Zuchtboxen
+isopoden-zucht|Assel Zuchtboxen
+schneckenhaltung|Schnecken Terrarien
+artemia-zucht|Artemia Aufzuchtsets
+daphnien-zucht|Wasserflöhe Zuchtsets
+futtertierzucht|Futtertier Zuchtboxen
+regenwurmzucht|Wurmkisten
+triops|Triops Aufzuchtsets
