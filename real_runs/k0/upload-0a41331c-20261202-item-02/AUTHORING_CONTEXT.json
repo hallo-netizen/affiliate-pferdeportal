@@ -139,8 +139,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/pferdeanhaenger-mit-sattelkammer-beratung/",
-        "anchor": "Beratung Pferdeanhänger mit Sattelkammer",
+        "href": "/transport/transport-anhaenger/",
+        "anchor": "Anhänger",
         "block": "further_information"
       }
     ],
@@ -150,7 +150,7 @@
         "active": true
       },
       {
-        "href": "/category/pferdeanhaenger-mit-sattelkammer-beratung/",
+        "href": "/transport/transport-anhaenger/",
         "active": true
       }
     ],
