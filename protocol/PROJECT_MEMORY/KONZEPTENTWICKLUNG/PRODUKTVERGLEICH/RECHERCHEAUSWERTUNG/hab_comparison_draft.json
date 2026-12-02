@@ -1,0 +1,240 @@
+{
+    "contract": "PV_COMPARISON_DRAFT_V1",
+    "status": "PILOT_DOSSIER_NOT_RELEASED",
+    "group": "Akku-Außenüberwachungskameras",
+    "products": {
+        "tapo_c425_spec_current": {
+            "name": "Tapo C425 (Hersteller-Spezifikationsstand 4 MP)",
+            "demand_signal": "model_tapo",
+            "model_family_volume": 1600,
+            "facts": {
+                "solar_bundle": {
+                    "value": "optional",
+                    "source": "manufacturer"
+                },
+                "local_storage": {
+                    "value": "microSD",
+                    "source": "manufacturer"
+                },
+                "local_without_subscription": {
+                    "value": true,
+                    "source": "manufacturer"
+                },
+                "wifi": {
+                    "value": "2.4 GHz",
+                    "source": "manufacturer"
+                },
+                "resolution": {
+                    "value": "2560 × 1440",
+                    "source": "manufacturer"
+                },
+                "battery_claim": {
+                    "value": "10000 mAh; keine vergleichbare reale Laufzeitmessung",
+                    "source": "manufacturer"
+                }
+            },
+            "sources": {
+                "manufacturer": "https://www.tp-link.com/de/home-networking/cloud-camera/tapo-c425/",
+                "v1": "https://www.tp-link.com/de/home-networking/cloud-camera/tapo-c425/%28eu%29%20v1/"
+            },
+            "offer_state": "NOT_VERIFIED"
+        },
+        "reolink_argus3pro_5mp": {
+            "name": "Reolink Argus 3 Pro (5 MP)",
+            "demand_signal": "model_reolink",
+            "model_family_volume": 2400,
+            "facts": {
+                "solar_bundle": {
+                    "value": "optional",
+                    "source": "panel"
+                },
+                "local_storage": {
+                    "value": "microSD",
+                    "source": "manufacturer"
+                },
+                "local_without_subscription": {
+                    "value": true,
+                    "source": "manufacturer"
+                },
+                "wifi": {
+                    "value": "2.4/5 GHz",
+                    "source": "manufacturer"
+                },
+                "resolution": {
+                    "value": "2880 × 1620",
+                    "source": "manufacturer"
+                },
+                "battery_claim": {
+                    "value": "6000 mAh; keine vergleichbare reale Laufzeitmessung",
+                    "source": "manufacturer"
+                }
+            },
+            "sources": {
+                "manufacturer": "https://reolink.com/de/product/argus-3-pro/",
+                "panel": "https://reolink.com/product/argus-3-pro/",
+                "older_version": "https://reolink.com/de/product/argus-3-pro/accessories/"
+            },
+            "offer_state": "NOT_VERIFIED"
+        },
+        "eufy_s340_t81703w1": {
+            "name": "eufy SoloCam S340 (T81703W1)",
+            "demand_signal": "model_eufy",
+            "model_family_volume": 2400,
+            "facts": {
+                "solar_bundle": {
+                    "value": "included",
+                    "source": "manufacturer"
+                },
+                "local_storage": {
+                    "value": "internal",
+                    "source": "manufacturer"
+                },
+                "local_without_subscription": {
+                    "value": true,
+                    "source": "manufacturer"
+                },
+                "wifi": {
+                    "value": "2.4 GHz",
+                    "source": "manufacturer"
+                },
+                "resolution": {
+                    "value": "2880 × 1620 + 2304 × 1296",
+                    "source": "manufacturer"
+                },
+                "battery_claim": {
+                    "value": "Hersteller: bis 3 Monate bei 300 Sekunden Aufnahme pro Tag; keine vergleichbare reale Laufzeitmessung",
+                    "source": "manufacturer"
+                }
+            },
+            "sources": {
+                "manufacturer": "https://de.eufy.com/products/t81703w1"
+            },
+            "offer_state": "NOT_VERIFIED"
+        }
+    },
+    "unresolved": [],
+    "criteria": {
+        "solar_bundle": {
+            "signal": "solar",
+            "observed_volume": 720,
+            "product_ids": [
+                "tapo_c425_spec_current",
+                "reolink_argus3pro_5mp",
+                "eufy_s340_t81703w1"
+            ],
+            "missing_product_ids": []
+        },
+        "local_without_subscription": {
+            "signal": "no_subscription",
+            "observed_volume": 390,
+            "product_ids": [
+                "tapo_c425_spec_current",
+                "reolink_argus3pro_5mp",
+                "eufy_s340_t81703w1"
+            ],
+            "missing_product_ids": []
+        },
+        "local_storage": {
+            "signal": "recording",
+            "observed_volume": 880,
+            "product_ids": [
+                "tapo_c425_spec_current",
+                "reolink_argus3pro_5mp",
+                "eufy_s340_t81703w1"
+            ],
+            "missing_product_ids": []
+        },
+        "wifi": {
+            "signal": "wifi",
+            "observed_volume": 2400,
+            "product_ids": [
+                "tapo_c425_spec_current",
+                "reolink_argus3pro_5mp",
+                "eufy_s340_t81703w1"
+            ],
+            "missing_product_ids": []
+        },
+        "resolution": {
+            "signal": "recording",
+            "observed_volume": 880,
+            "product_ids": [
+                "tapo_c425_spec_current",
+                "reolink_argus3pro_5mp",
+                "eufy_s340_t81703w1"
+            ],
+            "missing_product_ids": []
+        },
+        "battery_claim": {
+            "signal": "battery_life",
+            "observed_volume": null,
+            "product_ids": [
+                "tapo_c425_spec_current",
+                "reolink_argus3pro_5mp",
+                "eufy_s340_t81703w1"
+            ],
+            "missing_product_ids": []
+        }
+    },
+    "recommendations": [
+        {
+            "condition": "Solarpanel soll beim Einzelkamerapaket bereits enthalten sein",
+            "criterion": "solar_bundle",
+            "demand_signal": "solar",
+            "demand_scope": "outdoor_solar",
+            "model_ids": [
+                "eufy_s340_t81703w1"
+            ],
+            "distinguishes": true,
+            "reason_fact": "included"
+        },
+        {
+            "condition": "Solarpanel soll bei Bedarf separat ergänzt werden",
+            "criterion": "solar_bundle",
+            "demand_signal": "solar",
+            "demand_scope": "outdoor_solar",
+            "model_ids": [
+                "tapo_c425_spec_current",
+                "reolink_argus3pro_5mp"
+            ],
+            "distinguishes": true,
+            "reason_fact": "optional"
+        },
+        {
+            "condition": "Lokale Aufzeichnung ohne verpflichtendes Cloud-Abo",
+            "criterion": "local_without_subscription",
+            "demand_signal": "no_subscription",
+            "demand_scope": "outdoor_wireless",
+            "model_ids": [
+                "tapo_c425_spec_current",
+                "reolink_argus3pro_5mp",
+                "eufy_s340_t81703w1"
+            ],
+            "distinguishes": false,
+            "reason_fact": true
+        },
+        {
+            "condition": "Wechselbare Speicherkarte für lokale Aufnahmen gewünscht (konkrete Ausgestaltung; nur allgemeiner Aufzeichnungsbedarf gemessen)",
+            "criterion": "local_storage",
+            "demand_signal": "recording",
+            "demand_scope": "broader_outdoor_not_continuous_or_local",
+            "model_ids": [
+                "tapo_c425_spec_current",
+                "reolink_argus3pro_5mp"
+            ],
+            "distinguishes": true,
+            "reason_fact": "microSD"
+        },
+        {
+            "condition": "Interner Speicher ohne separate Speicherkarte gewünscht (konkrete Ausgestaltung; nur allgemeiner Aufzeichnungsbedarf gemessen)",
+            "criterion": "local_storage",
+            "demand_signal": "recording",
+            "demand_scope": "broader_outdoor_not_continuous_or_local",
+            "model_ids": [
+                "eufy_s340_t81703w1"
+            ],
+            "distinguishes": true,
+            "reason_fact": "internal"
+        }
+    ],
+    "publish_allowed": false
+}
