@@ -1,0 +1,58 @@
+name: HD003 one-time size audit (read only)
+on:
+  push:
+    branches: [hobbyroom/hd003-150821-size-audit-20261202]
+    paths: [.github/workflows/hd003-size-audit-20261202.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - name: Audit unchanged original archive and lossless recompression
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import zipfile,hashlib,collections,json,re,copy
+          p=Path('protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/CURRENT.zip')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='86c392b43057a477eb7fead9354e997822ec5a46ecad104f2455ed7c890034f8'
+          with zipfile.ZipFile(p) as z:
+            assert z.testzip() is None
+            infos=z.infolist()
+            assert len(infos)==1291
+            byext=collections.defaultdict(lambda:[0,0,0]); groups=collections.defaultdict(list)
+            for i in infos:
+              ext=Path(i.filename).suffix.lower() or '(none)'
+              byext[ext][0]+=1;byext[ext][1]+=i.file_size;byext[ext][2]+=i.compress_size
+              if not i.is_dir():groups[hashlib.sha256(z.read(i)).hexdigest()].append(i)
+            print('SIZE_BY_TYPE',json.dumps(sorted(byext.items(),key=lambda x:-x[1][2])))
+            print('LARGEST',json.dumps([(i.filename,i.file_size,i.compress_size) for i in sorted(infos,key=lambda i:-i.compress_size)[:25]]))
+            dups=[v for v in groups.values() if len(v)>1]
+            print('DUPLICATE_PAYLOADS',len(dups),'potential bytes NOT safe to delete',sum(sum(i.compress_size for i in v[1:]) for v in dups))
+            print('DUPLICATE_EXAMPLES',json.dumps([[(i.filename,i.compress_size) for i in v] for v in sorted(dups,key=lambda v:-sum(i.compress_size for i in v[1:]))[:12]]))
+            print('DOCS_TEST_BACKUP',json.dumps([(i.filename,i.compress_size) for i in infos if re.search(r'(^|/)(tests?|docs?|backups?|node_modules|\.git)(/|$)|\.(bak|zip|log|map)$',i.filename,re.I)][:60]))
+            out=Path('/tmp/hd003-lossless.zip')
+            with zipfile.ZipFile(out,'w') as w:
+              w.comment=z.comment
+              for i in infos:
+                w.writestr(copy.copy(i),z.read(i),compress_type=i.compress_type,compresslevel=9 if i.compress_type==zipfile.ZIP_DEFLATED else None)
+            with zipfile.ZipFile(out) as w:
+              assert w.testzip() is None and w.namelist()==z.namelist() and w.comment==z.comment
+              for i,j in zip(z.infolist(),w.infolist()):
+                assert z.read(i)==w.read(j) and i.external_attr==j.external_attr and i.internal_attr==j.internal_attr and i.date_time==j.date_time and i.compress_type==j.compress_type and i.comment==j.comment and i.extra==j.extra
+              print('LOSSLESS_PROOF',json.dumps({'original':p.stat().st_size,'recompressed':out.stat().st_size,'saved':p.stat().st_size-out.stat().st_size,'entries_identical':len(infos),'content_paths_order_permissions_timestamps_compression_methods_comments_extra_identical':True}))
+            for i in infos:
+              if not i.filename.endswith(('.php','.css')):continue
+              s=z.read(i).decode(errors='replace')
+              if 'Weiterlesen' in s or 'Passende Beiträge' in s:
+                lines=s.splitlines()
+                hits=[(n+1,l.strip()[:250]) for n,l in enumerate(lines) if 'Weiterlesen' in l or 'Passende Beiträge' in l]
+                print('POST_CARD_SOURCE',i.filename,json.dumps(hits[:12],ensure_ascii=False))
+          PY
