@@ -1,0 +1,153 @@
+name: HD003 1.50.826 redundant article navigation and accepted plugin archive
+on:
+  push:
+    branches: [hobbyroom/hd003-150822-post-card-readability-20261202]
+    paths: [.github/workflows/hd003_150826_navigation.yml]
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Fetch accepted originals
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd003-1.50.825-no-adjacent-navigation-20261202 -R "$GITHUB_REPOSITORY" -D /tmp
+          gh release download hobby-hd009-0.1.45-banner-images-20261202 -R "$GITHUB_REPOSITORY" -D /tmp
+          gh api "repos/$GITHUB_REPOSITORY/contents/ops/hd003_150817_source/test.php?ref=59b2d7fcee84aaefe8a9a34c82b0195b1fd7c90c" --jq .content | base64 -d > /tmp/hd-test.php
+      - name: Inspect exact current navigation and build narrowly scoped change
+        run: |
+          python3 - <<'PY'
+          from zipfile import ZipFile
+          from pathlib import Path
+          import re,hashlib,subprocess
+          a=Path('/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.825.zip')
+          b=Path('/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.826.zip')
+          assert hashlib.sha256(a.read_bytes()).hexdigest()=='a961a11f2d474eae2466301caecb1acd93466f36ecb2f3eb670f19b0de731a29'
+          assert hashlib.sha256(Path('/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.45.zip').read_bytes()).hexdigest()=='11a23dfdffd0747f95b5f8223ea805add65115bb927bff36d0f6a6ae1245b17a'
+          root='affiliate-portal-template-kit/'
+          article=root+'includes/hobby-depot-article-hero-v150789.php'
+          main=root+'pferde-template-kit.php'
+          with ZipFile(a) as z:
+              infos=z.infolist();data={i.filename:z.read(i) for i in infos}
+          for n in data:
+              if n.endswith(('.php','.css')):
+                  for i,l in enumerate(data[n].decode(errors='replace').splitlines(),1):
+                      if re.search(r'post-navigation|post--navigation|post-nav|posts-navigation|navigation-post|previous_post_link|next_post_link|the_post_navigation|wp-block-post-navigation-link|post__navigation|post__nav|post-nav-links',l,re.I):print('NAV_SOURCE',n,i,l[:450])
+          s=data[article].decode()
+          marker='function hd003_remove_redundant_adjacent_post_nav_v150825()'
+          assert s.count(marker)==1 and s.rstrip().endswith("add_action('wp_head','hd003_remove_redundant_adjacent_post_nav_v150825',1000002);")
+          extra="""
+          function hd003_hide_adjacent_post_nav_v150826() {
+              return !is_admin() && !is_feed() && hd003_hab_article_preview_v150804();
+          }
+          function hd003_adjacent_nav_template_v150826($template, $class) {
+              return $class==='post-navigation' && hd003_hide_adjacent_post_nav_v150826() ? '' : $template;
+          }
+          add_filter('navigation_markup_template','hd003_adjacent_nav_template_v150826',999,2);
+          function hd003_adjacent_nav_link_v150826($html) {
+              return hd003_hide_adjacent_post_nav_v150826() ? '' : $html;
+          }
+          add_filter('previous_post_link','hd003_adjacent_nav_link_v150826',999);
+          add_filter('next_post_link','hd003_adjacent_nav_link_v150826',999);
+          add_filter('render_block_core/post-navigation-link','hd003_adjacent_nav_link_v150826',999);
+          function hd003_remove_redundant_adjacent_post_nav_v150826() {
+              if (!hd003_hide_adjacent_post_nav_v150826()) return;
+              echo '<style id="hd003-adjacent-post-nav-v150826">body.single-post :is(nav.post-navigation,.post-navigation,.post--navigation,.post__navigation,.post__nav,.post-nav-links,.wp-block-post-navigation-link,.post-nav,.post-nav-wrapper,.post-nav-wrap,.post-navigation-wrap,.navigation-post,.post--nav,.post-nav-prev,.post-nav-next,.single-post-navigation,.post-navigation-container){display:none!important;}</style>';
+          }
+          add_action('wp_head','hd003_remove_redundant_adjacent_post_nav_v150826',1000002);
+          """
+          data[article]=(s[:s.index(marker)]+extra).encode()
+          h=data[main].decode();assert '1.50.825' in h
+          data[main]=h.replace('1.50.825','1.50.826').encode()
+          with ZipFile(b,'w') as z:
+              for i in infos:z.writestr(i,data[i.filename])
+          with ZipFile(a) as x,ZipFile(b) as y:
+              assert x.namelist()==y.namelist() and y.testzip() is None
+              assert {n for n in x.namelist() if x.read(n)!=y.read(n)}=={article,main}
+              y.extractall('/tmp/hd003_150826')
+              for n in y.namelist():
+                  if n.endswith('.php'):subprocess.run(['php','-l','/tmp/hd003_150826/'+n],check=True)
+          print('COMPLETE_PACKAGE',len(infos),'no deleted files')
+          t=Path('/tmp/hd-test.php').read_text().replace('/tmp/hd003_150817/','/tmp/hd003_150826/').replace("['post_bottom_products','post_inline_banner']","['post_inline_banner','post_bottom_products']")
+          t=t.replace("ob_start();hd003_article_hero_style_v150789();$css=ob_get_clean();","ob_start();hd003_article_hero_style_v150789();hd003_remove_redundant_adjacent_post_nav_v150826();$css=ob_get_clean();")
+          Path('/tmp/hd-test.php').write_text(t)
+          print('FINAL_SHA',hashlib.sha256(b.read_bytes()).hexdigest())
+          PY
+          php /tmp/hd-test.php
+      - name: Test real WordPress native previous next functions
+        run: |
+          set -euo pipefail
+          sudo systemctl start mysql
+          mysql -uroot -proot -e "CREATE DATABASE hdqa CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci; CREATE USER 'hdqa'@'localhost' IDENTIFIED BY 'hdqa_local_only'; GRANT ALL PRIVILEGES ON hdqa.* TO 'hdqa'@'localhost';"
+          curl -fsSL --retry 2 --max-time 60 https://wordpress.org/wordpress-6.8.3.tar.gz -o /tmp/wp.tar.gz
+          mkdir -p /tmp/hd-wp
+          tar -xzf /tmp/wp.tar.gz --strip-components=1 -C /tmp/hd-wp
+          curl -fsSL --retry 2 --max-time 60 https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar -o /tmp/wp-cli.phar
+          wpq(){ php /tmp/wp-cli.phar --path=/tmp/hd-wp "$@"; }
+          wpq config create --dbname=hdqa --dbuser=hdqa --dbpass=hdqa_local_only --dbhost=localhost --skip-check
+          wpq config set DISABLE_WP_CRON true --raw
+          wpq config set WP_HTTP_BLOCK_EXTERNAL true --raw
+          wpq core install --url=http://localhost --title="Hobby Depot isolated QA" --admin_user=qaadmin --admin_password='LocalFixturePasswordOnly123!' --admin_email=qa@example.invalid --skip-email
+          cat >/tmp/nav-qa.php <<'PHP'
+          <?php
+          function ck($v,$s){if(!$v)throw new RuntimeException('FAIL '.$s);echo "PASS $s\n";}
+          $ids=[];
+          foreach([1,2,3] as $i)$ids[]=wp_insert_post(['post_type'=>'post','post_status'=>'publish','post_title'=>'Artikel '.$i,'post_content'=>'<p>Inhalt <a href="/anderer-artikel">Redaktioneller Link</a></p>','post_date'=>'2025-01-0'.$i.' 12:00:00']);
+          $q=new WP_Query(['p'=>$ids[1],'post_type'=>'post']);$GLOBALS['wp_query']=$q;$GLOBALS['wp_the_query']=$q;$q->the_post();
+          ck(is_singular('post'),'Actual WordPress single post');
+          ck(str_contains(get_the_post_navigation(),'post-navigation'),'Original WordPress native navigation exists before patch');
+          ck(get_previous_post_link()!==''&&get_next_post_link()!=='','Both native adjacent links existed before patch');
+          require '/tmp/hd003_150826/affiliate-portal-template-kit/includes/hobby-depot-article-hero-v150789.php';
+          ck(get_the_post_navigation()==='','Actual native navigation eliminated at source');
+          ck(get_previous_post_link()===''&&get_next_post_link()==='','Actual separate theme adjacent link functions eliminated');
+          ck((int)get_previous_post()->ID===$ids[0]&&(int)get_next_post()->ID===$ids[2],'Adjacent post queries untouched');
+          ck(apply_filters('render_block_core/post-navigation-link','<a href="/other">Next</a>')==='','Block theme native adjacent link removed');
+          ck(apply_filters('navigation_markup_template','archive markup','posts-navigation')==='archive markup','Archive navigation template unchanged');
+          ck(apply_filters('navigation_markup_template','comment markup','comment-navigation')==='comment markup','Comment navigation template unchanged');
+          $q->in_the_loop=false;
+          ck(get_the_post_navigation()==='','Actual navigation after loop still removed');
+          ob_start();hd003_remove_redundant_adjacent_post_nav_v150826();$style=ob_get_clean();
+          ck(str_contains($style,'body.single-post')&&!str_contains($style,'#content'),'CSS fallback independent of content wrapper');
+          $p=wp_insert_post(['post_type'=>'page','post_status'=>'publish','post_title'=>'Seite']);
+          $q=new WP_Query(['page_id'=>$p]);$GLOBALS['wp_query']=$q;$GLOBALS['wp_the_query']=$q;$q->the_post();
+          ck(!hd003_hide_adjacent_post_nav_v150826(),'Static pages unaffected');
+          ck(apply_filters('navigation_markup_template','original markup','post-navigation')==='original markup','Other page navigation unchanged');
+          $q=new WP_Query(['post_type'=>'post']);$GLOBALS['wp_query']=$q;$GLOBALS['wp_the_query']=$q;
+          ck(!hd003_hide_adjacent_post_nav_v150826(),'Archive unaffected');
+          ck(apply_filters('render_block_core/post-navigation-link','<a>Next</a>')==='<a>Next</a>','Nonarticle block navigation unchanged');
+          PHP
+          wpq eval-file /tmp/nav-qa.php
+      - name: Browser test related posts and standard navigation on mobile and desktop
+        run: |
+          python3 -m pip install playwright -q
+          python3 -m playwright install chromium
+          python3 - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          h=Path('/tmp/hd003-817-fixture.html').read_text()
+          nav='<nav class="navigation post-navigation"><div class="nav-links"><a rel="prev" href="/prev">Vorheriger Beitrag</a><a rel="next" href="/next">Nächster Beitrag</a></div></nav>'
+          h=h.replace('</body>', nav+'<nav class="pagination"><a href="/page/2">2</a></nav></body>')
+          with sync_playwright() as p:
+              b=p.chromium.launch()
+              page=b.new_page()
+              for w in [1440,1024,768,390,320]:
+                  page.set_viewport_size({'width':w,'height':1000})
+                  page.set_content(h)
+                  assert page.locator('.post-navigation').count()==1
+                  assert not page.locator('.post-navigation').is_visible()
+                  assert page.locator('.hd-article-related-v150817').is_visible()
+                  assert page.locator('.pagination').is_visible()
+                  assert page.locator('.hd-article-affiliate-v150816').is_visible()
+                  page.locator('body').evaluate("(e)=>e.classList.remove('single-post')")
+                  assert page.locator('.post-navigation').is_visible()
+                  print('NAVIGATION_BROWSER_PASS',w)
+              b.close()
+          PY
+      - name: Publish complete tested design
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create hobby-hd003-1.50.826-native-navigation-20261202 /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.826.zip -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title 'Hobby Depot Design 1.50.826' --notes 'Native WordPress adjacent post navigation disabled at source. CSS fallback independent of content wrapper. Related articles, other navigation and affiliate placements retained. Live confirmation pending.' --prerelease
