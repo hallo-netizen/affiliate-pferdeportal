@@ -1,0 +1,247 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Mineralfutter für Pferde anhand der Tagesportion vergleichen",
+    "target_keyword": "bestes mineralfutter für pferde",
+    "category": "mineralfutter-fuer-pferde-vergleich",
+    "article_type": "Vergleich",
+    "plan_slot": "e8d37b4b2d363c40798034a0849bd076de48f2b03e43c001f4f6dc25d194326e"
+  },
+  "content_profile": {
+    "search_intent": "Welche Mineralfutter-Produktprofile lassen sich hinsichtlich Mineralstoffmengen pro Tagesportion für unterschiedliche Bedarfssituationen vergleichen, statt pauschal einen Sieger zu nennen?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.pavo-futter.de/pferdefutter/allround/pavo-vital/",
+          "source_title": "Pavo: Vital"
+        },
+        {
+          "source_url": "https://www.deuka.de/heimtiere/pferde/mineral/",
+          "source_title": "deuka: Mineral"
+        }
+      ],
+      "claims": [
+        "Pavo Vital: 100 g pro Tag bei 600 kg Körpergewicht laut Hersteller.",
+        "Pavo Vital: 2500 mg zugesetztes Zink je kg.",
+        "Pavo Vital: 800 mg zugesetztes Kupfer je kg.",
+        "deuka Mineral: 70 bis 100 g täglich bei Großpferden je nach Beanspruchung.",
+        "deuka Mineral: 3000 mg Zink je kg gemäß Deklaration.",
+        "deuka Mineral: 600 mg Kupfer je kg gemäß Deklaration.",
+        "Die angegebene Tagesmenge von deuka Mineral bezieht sich auf eine reine Hafer-Heu-Ration."
+      ],
+      "fresh_research_reference_date": "2026-12-02"
+    },
+    "production_plan_item": {
+      "article_type": "Vergleich",
+      "target_keyword": "bestes mineralfutter für pferde",
+      "topic": "Mineralfutter für Pferde anhand der Tagesportion vergleichen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mineralfutter-fuer-pferde-vergleich",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "comparison_targets": [
+        "Pavo Vital",
+        "deuka Mineral"
+      ],
+      "comparison_criteria": [
+        "Tagesmenge",
+        "Deklarierte Zinkmenge",
+        "Deklarierte Kupfermenge",
+        "Rationsgrundlage"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.pavo-futter.de/pferdefutter/allround/pavo-vital/",
+        "source_title": "Pavo: Vital",
+        "evidence_text": "Pferde (600 kg): 100 g pro Tag",
+        "evidence_text_sha256": "421d638c11eabc8d38adafac6fc4063b49514b7e430753cb673a6e74e20e3157",
+        "statement": "Pavo Vital: 100 g pro Tag bei 600 kg Körpergewicht laut Hersteller.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.pavo-futter.de/pferdefutter/allround/pavo-vital/",
+        "source_title": "Pavo: Vital",
+        "evidence_text": "Zink (3b609) 2.500 mg",
+        "evidence_text_sha256": "7f01d36c95bf54ffff5b048f25ddf4ad063a44a7adc88b44398dbd0713d36ac7",
+        "statement": "Pavo Vital: 2500 mg zugesetztes Zink je kg.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.pavo-futter.de/pferdefutter/allround/pavo-vital/",
+        "source_title": "Pavo: Vital",
+        "evidence_text": "Kupfer (3b409) 800 mg",
+        "evidence_text_sha256": "2a34d85d57c2d4a86595f8622211a5de611a43b9bbea22940b9ea4586a00a787",
+        "statement": "Pavo Vital: 800 mg zugesetztes Kupfer je kg.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.deuka.de/heimtiere/pferde/mineral/",
+        "source_title": "deuka: Mineral",
+        "evidence_text": "Großpferde: je nach Beanspruchung 70,0-100,0 g/Tag",
+        "evidence_text_sha256": "6d24b7905155e8102ce29d5443f9b52840a80b81341d2961d20e499e9cbbaa7a",
+        "statement": "deuka Mineral: 70 bis 100 g täglich bei Großpferden je nach Beanspruchung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.deuka.de/heimtiere/pferde/mineral/",
+        "source_title": "deuka: Mineral",
+        "evidence_text": "Zink 3.000,00 mg/kg",
+        "evidence_text_sha256": "fb34b19e4f3f4cb0ad6ca074bebffc9902eac90b412b95d55ad696b3d4ebf517",
+        "statement": "deuka Mineral: 3000 mg Zink je kg gemäß Deklaration.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F6": {
+        "source_url": "https://www.deuka.de/heimtiere/pferde/mineral/",
+        "source_title": "deuka: Mineral",
+        "evidence_text": "Kupfer 600,00 mg/kg",
+        "evidence_text_sha256": "4025726fea7d93209bb0c61b478c0f93ef8c2a0ee72f27500f420b7d4c107d45",
+        "statement": "deuka Mineral: 600 mg Kupfer je kg gemäß Deklaration.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F7": {
+        "source_url": "https://www.deuka.de/heimtiere/pferde/mineral/",
+        "source_title": "deuka: Mineral",
+        "evidence_text": "Die empfohlenen Tagesmengen beziehen sich auf eine reine Hafer/Heu-Ration",
+        "evidence_text_sha256": "6402048488475278dbc6c69ca86b80f3db16f9a4e6d77616ff06a0cac94a15ee",
+        "statement": "Die angegebene Tagesmenge von deuka Mineral bezieht sich auf eine reine Hafer-Heu-Ration.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mineralfutter-fuer-pferde-vergleich/",
+        "anchor": "Vergleich Mineralfutter für Pferde",
+        "block": "options"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-mineral-und-ergaenzer/mineralfutter-fuer-pferde/",
+        "anchor": "Mineralfutter für Pferde",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mineralfutter-fuer-pferde-vergleich/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-mineral-und-ergaenzer/mineralfutter-fuer-pferde/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mineralfutter-fuer-pferde-vergleich",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Mineralfutter",
+      "Tagesportion",
+      "Zink",
+      "Kupfer",
+      "Vergleich",
+      "Ration"
+    ],
+    "comparison_source_bindings": [
+      {
+        "source_label": "Pavo Vital",
+        "nearest_option_heading": "Pavo Vital",
+        "source_url": "https://www.pavo-futter.de/pferdefutter/allround/pavo-vital/",
+        "source_fact_id": "F1"
+      },
+      {
+        "source_label": "deuka Mineral",
+        "nearest_option_heading": "deuka Mineral",
+        "source_url": "https://www.deuka.de/heimtiere/pferde/mineral/",
+        "source_fact_id": "F4"
+      }
+    ],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "INCLUDE_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die gegenübergestellten Herstellerangaben erleichtern den konkreten Vergleich der Ausführungen beziehungsweise Tagesmengen.",
+      "reader_question": "bestes mineralfutter für pferde",
+      "reader_benefit": "Konkrete Herstellerangaben lassen sich nebeneinander überblicken und anhand der eigenen Anforderungen beurteilen.",
+      "why_not_prose": "Die nebeneinander angeordneten Daten machen Unterschiede und nicht direkt vergleichbare Angaben besser sichtbar.",
+      "comparison_axes": [
+        "Tagesmenge",
+        "Deklarierte Zinkmenge",
+        "Deklarierte Kupfermenge",
+        "Rationsgrundlage"
+      ],
+      "source_fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7"
+      ]
+    },
+    "semantic_rule_results": {
+      "table.value_required_if_present": "PASS"
+    },
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
