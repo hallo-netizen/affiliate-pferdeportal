@@ -79,6 +79,7 @@ jobs:
           python3 - <<'PY'
           from pathlib import Path
           import re,base64,html as htmlmod
+          from zipfile import ZipFile
           from urllib.parse import urlparse,unquote
           from playwright.sync_api import sync_playwright
           with sync_playwright() as p:
@@ -91,8 +92,11 @@ jobs:
                 def photo(m):
                     url=htmlmod.unescape(m.group(1));path=unquote(urlparse(url).path)
                     assert path.startswith('/wp-content/plugins/') and path.endswith('.webp'),path
-                    f=Path('/tmp/hd-wp'+path);assert f.is_file(),f
-                    return 'src="data:image/webp;base64,'+base64.b64encode(f.read_bytes()).decode()+'"'
+                    member=path.split('/wp-content/plugins/',1)[1]
+                    source='/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.824.zip' if member.startswith('affiliate-portal-template-kit/') else '/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.45.zip'
+                    with ZipFile(source) as z: image=z.read(member)
+                    assert image[:4]==b'RIFF' and image[8:12]==b'WEBP'
+                    return 'src="data:image/webp;base64,'+base64.b64encode(image).decode()+'"'
                 html,n=re.subn(r'src="([^"\n]*wp-content/plugins/[^"\n]*\.webp)"',photo,html)
                 assert n>=1,'Actual thematic photo missing from WordPress output'
                 for w in [1440,1024,900,768,767,390,360,320]:
