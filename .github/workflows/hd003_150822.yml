@@ -1,4 +1,4 @@
-name: HD003 1.50.822 post card readability
+name: HD003 1.50.823 post card readability
 on:
   push:
     branches: [hobbyroom/hd003-150822-post-card-readability-20261202]
@@ -20,7 +20,7 @@ jobs:
       - name: Build exact original with scoped CSS and verify package
         run: |
           python3 /tmp/hd003_150822_build.py
-          sed 's@/tmp/hd003_150817/@/tmp/hd003_150822/@g' /tmp/hd003-817-test.php >/tmp/hd003-822-test.php
+          sed 's@/tmp/hd003_150817/@/tmp/hd003_150823/@g' /tmp/hd003-817-test.php >/tmp/hd003-822-test.php
           php /tmp/hd003-822-test.php
       - name: Test post cards at desktop tablet and mobile widths
         run: |
@@ -39,22 +39,22 @@ jobs:
             b=p.chromium.launch()
             page=b.new_page()
             cases=0
-            for card,copy in [('hd-post-card','')]+[(c,'hd-mag-post-copy-v150719') for c in mag]:
+            for card,copy,section in [('hd-post-card','','hd-catlevel-posts'),('hd-post-card','','hd-post-previews-hub2'),('hd-post-card','','hd-leaf-posts-v150750'),('hd-post-card','','hd-ketten-faq-posts-v150746'),('hd-post-card','','hd-post-previews')]+[(c,'hd-mag-post-copy-v150719','hd-mag-feed') for c in mag]:
               for w,cols in [(1440,4),(1024,4),(768,2),(390,1),(320,1)]:
                 page.set_viewport_size({'width':w,'height':1000})
-                items=''.join(f'<article class="{card}"><a class="hd-post-image" href="/post-{i}"><img width="320" height="180" src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22320%22 height=%22180%22/%3E"></a><div class="{copy}"><h3><a href="/post-{i}">{t}</a></h3><p>{e}</p><a class="hd-post-link" href="/post-{i}">Weiterlesen →</a></div></article>' for i,(t,e) in enumerate(zip(texts,excerpts)))
-                page.set_content(f'<style>body{{margin:16px}} .hd-post-grid{{display:grid;grid-template-columns:repeat({cols},minmax(0,1fr));gap:12px}} article{{border:1px solid #ddd}} article>div{{padding:12px}} article img{{width:100%;height:auto;display:block}} h3{{margin:0}} p{{margin:8px 0}} {old}</style><body class="pftk-design-profile-hobby-depot"><div class="hd-post-grid">{items}</div><div class="ppar-article-product-card"><p>Product control</p></div></body>')
+                items=''.join(f'<article class="{card}"><a class="hd-post-image" href="/post-{i}"><img width="320" height="180" src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22320%22 height=%22180%22/%3E"></a><div class="{copy}"><h3><a href="/post-{i}">{t}</a></h3><p>{e}</p><a class="{'hd-mag-read-v150719' if copy else 'hd-post-more'}" href="/post-{i}">Weiterlesen →</a></div></article>' for i,(t,e) in enumerate(zip(texts,excerpts)))
+                page.set_content(f'<style>body{{margin:16px}} .hd-post-grid{{display:grid;grid-template-columns:repeat({cols},minmax(0,1fr));gap:12px}} article{{border:1px solid #ddd}} article>div{{padding:12px}} article img{{width:100%;height:auto;display:block}} h3{{margin:0}} p{{margin:8px 0}} {old}</style><body class="pftk-design-profile-hobby-depot"><div class="hd-content-v150616"><section class="{section}"><div class="hd-post-grid">{items}</div></section></div><div class="ppar-article-product-card"><p>Product control</p></div></body>')
                 page.add_style_tag(content=f'.hd-post-grid{{grid-template-columns:repeat({cols},minmax(0,1fr))!important}}')
                 before=page.locator('.ppar-article-product-card p').evaluate('(e)=>getComputedStyle(e).fontSize')
                 page.add_style_tag(content=new)
                 data=page.locator('.hd-post-grid article').evaluate_all('''els=>els.map(e=>{let t=e.querySelector('h3'),p=e.querySelector('p'),a=e.querySelector('div>a:last-child'),r=e.getBoundingClientRect();return {top:r.top,bottom:r.bottom,cta:a.getBoundingClientRect().bottom,font:getComputedStyle(p).fontSize,title:getComputedStyle(t).fontSize,overflow:e.scrollWidth>e.clientWidth+2,href:a.getAttribute('href')}})''')
                 for i,d in enumerate(data):
-                  assert float(d['font'][:-2])>=14 and float(d['title'][:-2])>=16 and not d['overflow'] and d['href']==f'/post-{i}',(card,w,d)
+                  assert float(d['font'][:-2])>=14 and float(d['title'][:-2])>=18 and not d['overflow'] and d['href']==f'/post-{i}',(card,w,d)
                   for other in data:
                     if abs(d['top']-other['top'])<1:assert abs(d['cta']-other['cta'])<1,(card,w,data)
                 assert page.locator('.ppar-article-product-card p').evaluate('(e)=>getComputedStyle(e).fontSize')==before
                 assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(card,w)
-                print('BROWSER_PASS',card,w,data)
+                print('BROWSER_PASS',section,card,w,data)
                 cases+=1
             b.close()
           print('BROWSER_CASES_PASS',cases)
@@ -63,4 +63,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create hobby-hd003-1.50.822-post-card-readability-20261202 /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.822.zip -R "${{ github.repository }}" --target "${{ github.sha }}" --title 'Hobby Depot Design 1.50.822' --notes 'Larger post preview type, same-row reading link alignment. Full original ZIP with existing functions retained. Local/browser regression; live WordPress confirmation pending.' --prerelease
+          gh release create hobby-hd003-1.50.823-post-card-readability-20261202 /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.823.zip -R "${{ github.repository }}" --target "${{ github.sha }}" --title 'Hobby Depot Design 1.50.823' --notes 'Larger post preview type, same-row reading link alignment. Full original ZIP with existing functions retained. Local/browser regression; live WordPress confirmation pending.' --prerelease
