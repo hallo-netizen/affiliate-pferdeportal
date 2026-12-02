@@ -1,0 +1,174 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Die richtige Gasdruckfeder für einen Pferdeanhänger finden",
+    "target_keyword": "gasdruckfeder pferdeanhänger",
+    "category": "recht-finanzen-organisation",
+    "article_type": "Beratung",
+    "plan_slot": "1ea4cf06fa0367111b758cdb20ec47194bb09a5f6a2ddf48de62a74a3665a746"
+  },
+  "content_profile": {
+    "search_intent": "Ersatzteil – Gasdruckfeder"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.stabilus.com/de/produkte/gasfedern",
+          "source_title": "Stabilus: Gasfedern"
+        },
+        {
+          "source_url": "https://www.boeckmann.com/de/shop/product/gasfeder-250x100-350n-kugel-m8-105794",
+          "source_title": "Böckmann: Gasfeder 350 N"
+        },
+        {
+          "source_url": "https://www.boeckmann.com/de/shop/product/gasfeder-570x220-mm-2500-n-1554",
+          "source_title": "Böckmann: Gasfeder 2500 N"
+        }
+      ],
+      "claims": [
+        "Gasfedern unterscheiden sich in Abmessungen, Kraft und Anschlussarten.",
+        "Eine angebotene 350-N-Gasfeder ist für die obere Heckklappe vorgesehen.",
+        "Das konkrete 350-N-Modell hat einen Kugelanschluss mit M8-Gewinde.",
+        "Ein anderes konkretes Modell nutzt Gabelkopf und Auge.",
+        "Die genannte andere Gasfeder hat 2500 Newton Ausschubkraft."
+      ],
+      "fresh_research_reference_date": "2026-12-02"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "gasdruckfeder pferdeanhänger",
+      "topic": "Die richtige Gasdruckfeder für einen Pferdeanhänger finden",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "recht-finanzen-organisation",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Die richtige Gasdruckfeder für einen Pferdeanhänger finden",
+      "decision_criteria": [
+        "Verwendungszweck",
+        "Ausschubkraft",
+        "Länge und Hub",
+        "Anschlüsse"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.stabilus.com/de/produkte/gasfedern",
+        "source_title": "Stabilus: Gasfedern",
+        "evidence_text": "Breite Auswahl an Größen, Kraftvarianten und Anschlüssen",
+        "evidence_text_sha256": "8f0ca164fc8fb376bfbbe69ec737657e22fb884fb67ba5a7a4bda9b64c24ecb7",
+        "statement": "Gasfedern unterscheiden sich in Abmessungen, Kraft und Anschlussarten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.boeckmann.com/de/shop/product/gasfeder-250x100-350n-kugel-m8-105794",
+        "source_title": "Böckmann: Gasfeder 350 N",
+        "evidence_text": "Hebehilfe für obere Heckklappe am Pferdeanhänger",
+        "evidence_text_sha256": "6770fddc8c8f3a27fec3d29c8ed6b793eb1272224c896b758d9bee163762931d",
+        "statement": "Eine angebotene 350-N-Gasfeder ist für die obere Heckklappe vorgesehen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.boeckmann.com/de/shop/product/gasfeder-250x100-350n-kugel-m8-105794",
+        "source_title": "Böckmann: Gasfeder 350 N",
+        "evidence_text": "Kugel M8 Gewinde",
+        "evidence_text_sha256": "be336d639908997f9e33ffe8a8afffd5f74e88701b16518c026f13c08c0fa366",
+        "statement": "Das konkrete 350-N-Modell hat einen Kugelanschluss mit M8-Gewinde.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.boeckmann.com/de/shop/product/gasfeder-570x220-mm-2500-n-1554",
+        "source_title": "Böckmann: Gasfeder 2500 N",
+        "evidence_text": "Aufnahme: Gabelkopf/Auge",
+        "evidence_text_sha256": "24a7f4950f5d83b228ca9a50567e1c5440e694a9e7c69845ef5e39413b9cd917",
+        "statement": "Ein anderes konkretes Modell nutzt Gabelkopf und Auge.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.boeckmann.com/de/shop/product/gasfeder-570x220-mm-2500-n-1554",
+        "source_title": "Böckmann: Gasfeder 2500 N",
+        "evidence_text": "Ausschubkraft 2500 N",
+        "evidence_text_sha256": "2cf4f38bf8a8739c329bdeee5fa92aff64d79e38b28c123c1b6a0b8d495b7558",
+        "statement": "Die genannte andere Gasfeder hat 2500 Newton Ausschubkraft.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/recht-finanzen-organisation/",
+        "anchor": "Recht, Finanzen & Organisation",
+        "block": "criteria"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/recht-finanzen-organisation/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "recht-finanzen-organisation",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Gasdruckfeder",
+      "Heckklappe",
+      "Ausschubkraft",
+      "Anschlüsse"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Entscheidend ist die modellbezogene Freigabe und nicht ein Ranking beispielhafter Ersatzteile."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
