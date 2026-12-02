@@ -18,6 +18,13 @@ AUTHORING_CONTEXT_CONTRACT='K0_AUTHORING_CONTEXT_V1'
 # Official institutions/providers are intentionally curated, never inferred
 # from arbitrary self-declared source labels, domains ending in .org, or blogs.
 K0_OFFICIAL_SOURCE_HOSTS = frozenset({
+    'knott-anhaenger-shop.de', # Manufacturer KNOTT GmbH, official shop imprint, verified 2026-12-02
+    'humbaur.com', # Manufacturer Humbaur GmbH, official imprint, verified 2026-12-02
+    'cheval-liberte.com', # Manufacturer Cheval Liberté, official corporate website, verified 2026-12-02
+    'pavo-futter.de', # Pavo official feed producer product declarations, imprint, verified 2026-12-02
+    'deuka.de', # Deutsche Tiernahrung Cremer, official manufacturer imprint, verified 2026-12-02
+    'ucdavis.edu', # University of California Davis, School of Veterinary Medicine, verified 2026-12-02
+    'bhs.org.uk', # British Horse Society official welfare association, verified 2026-12-02
     'itaa-system.de',          # Official horse-solarium manufacturer, legal notice verified 2026-12-02
     'stabilus.com',            # Official gas spring manufacturer, legal notice verified 2026-12-02
     'boeckmann.com',           # Official horse trailer manufacturer, legal notice verified 2026-12-02
