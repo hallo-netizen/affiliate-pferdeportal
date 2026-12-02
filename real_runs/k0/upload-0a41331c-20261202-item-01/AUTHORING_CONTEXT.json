@@ -47,7 +47,8 @@
         "Passform",
         "Material",
         "Befestigung",
-        "Kontrolle vor Fahrt"
+        "Kontrolle vor Fahrt",
+        "Freiraum für Stützräder an der Deichsel"
       ]
     },
     "research_claims": {
@@ -134,7 +135,8 @@
       "Abdeckung",
       "Wetterschutz",
       "Kupplung",
-      "Anhänger"
+      "Anhänger",
+      "Stützräder"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
