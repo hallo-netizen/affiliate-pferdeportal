@@ -1,0 +1,53 @@
+name: HD009 exact hobby and equipment inventory
+on:
+  push:
+    branches: [hobbyroom/hd009-banner-transfer-audit-20261202]
+    paths: [.github/workflows/hd009-exact-owner-inventory.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-007-HOBBYREGISTER-CORE/CURRENT.zip
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE/CURRENT.zip
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - name: Fetch exact current design and internal candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd003-1.50.824-banner-20261202 -R "${{ github.repository }}" -p HOBBY_DEPOT_DESIGN_HD003_1.50.824.zip -D /tmp
+          gh release download hobby-hd009-0.1.42-amazon-banner-20261202 -R "${{ github.repository }}" -p HOBBY_DEPOT_AFFILIATE_HD009_0.1.42.zip -D /tmp
+      - name: Read all actual category owners and gear records, and original control gates
+        run: |
+          python3 - <<'PY'
+          import zipfile,json,re
+          from pathlib import Path
+          with zipfile.ZipFile('/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.42.zip') as z:
+            o=json.loads(z.read('affiliate-portal-router/assets/hdar-amazon-search-targets-v0142.json'))
+          p=Path('protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-007-HOBBYREGISTER-CORE/CURRENT.zip')
+          with zipfile.ZipFile(p) as z:
+            records=json.loads(z.read('hd-hobbyregister-core/data/hobby-register.json'))['records']
+          records=list(records.values()) if isinstance(records,dict) else records
+          byname={r['canonical_name']:r for r in records if isinstance(r,dict) and r.get('canonical_name')}
+          for k,v in sorted(o.items(),key=lambda x:x[1]['path']):
+            if v['query']:continue
+            rec=byname.get(v['title'],{})
+            equip=str((rec.get('result_profile') or {}).get('what_do_you_need',''))
+            print('REVIEW',k,'|',v['title'],'|',equip[:130])
+          with zipfile.ZipFile(p.parent.parent/'HD-009-AFFILIATE-ZENTRALE/CURRENT.zip') as z:
+            for n in z.namelist():
+              if not n.endswith('.php'):continue
+              s=z.read(n).decode(errors='replace');lines=s.splitlines()
+              for i,l in enumerate(lines,1):
+                if re.search(r'function\s+(provider_channel_pause_gate|assignment_selection_for_slot|control_emergency_stop_active|ranked_campaigns_request_cache_allowed|hdar_ci_article_empty_banner)\s*\(',l):
+                  print('GATE',n,i)
+                  for j in range(i-1,min(i+95,len(lines))):
+                    if j>i and re.match(r'^\s*(?:(?:public|private|protected|static)\s+)*function\s+\w+\s*\(',lines[j]):break
+                    print('G',j+1,lines[j][:400])
+          PY
