@@ -1,0 +1,4 @@
+PASS normalizer filter recognizes new type
+PASS existing comparison supported
+PASS fixed original writer capability still rejects new type despite normalizer filter
+PASS actual original error reproduced
