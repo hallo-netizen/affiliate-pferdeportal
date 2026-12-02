@@ -1,0 +1,152 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Sirius-Pferdeanhänger und ihre Ausstattungsvarianten im Überblick",
+    "target_keyword": "pferdeanhänger sirius",
+    "category": "recht-finanzen-organisation",
+    "article_type": "Beratung",
+    "plan_slot": "b8e054cf3b7aab029cdafdbf4dafe0670a8efbf69bdf1bedfc9e0cb931e222af"
+  },
+  "content_profile": {
+    "search_intent": "Markenberatung – Sirius"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.weijer.nl/cms/pdf/Brochure%20Sirius%20Paardentrailers%202024_v5-Weijer_logo_verkleind.pdf",
+          "source_title": "Sirius: Pferdeanhänger-Katalog 2024"
+        }
+      ],
+      "claims": [
+        "Im Sirius-Katalog 2024 wird der S75 als Aluminium-Anhänger beschrieben.",
+        "Die S80 Front Exit-Ausführung ermöglicht laut Katalog das Entladen nach vorne.",
+        "Der Katalog beschreibt eine Ausführung für kleinere Pferde mit 152,5 cm Seitenwandhöhe."
+      ],
+      "fresh_research_reference_date": "2026-12-02"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferdeanhänger sirius",
+      "topic": "Sirius-Pferdeanhänger und ihre Ausstattungsvarianten im Überblick",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "recht-finanzen-organisation",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Sirius-Pferdeanhänger und ihre Ausstattungsvarianten im Überblick",
+      "decision_criteria": [
+        "Aufbau",
+        "Ausgang",
+        "Innenhöhe",
+        "Pferdegröße",
+        "Sattelkammer"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.weijer.nl/cms/pdf/Brochure%20Sirius%20Paardentrailers%202024_v5-Weijer_logo_verkleind.pdf",
+        "source_title": "Sirius: Pferdeanhänger-Katalog 2024",
+        "evidence_text": "The full aluminium trailer",
+        "evidence_text_sha256": "e3d174145bb1e368d36d0b41b72a7035806922b86f573404d1d059f9f651c494",
+        "statement": "Im Sirius-Katalog 2024 wird der S75 als Aluminium-Anhänger beschrieben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.weijer.nl/cms/pdf/Brochure%20Sirius%20Paardentrailers%202024_v5-Weijer_logo_verkleind.pdf",
+        "source_title": "Sirius: Pferdeanhänger-Katalog 2024",
+        "evidence_text": "possibility to unload the horses to the front",
+        "evidence_text_sha256": "861d0f68660aa4e466481c4f0acaabb7c46eef1209f19f49ac9223858c8b9690",
+        "statement": "Die S80 Front Exit-Ausführung ermöglicht laut Katalog das Entladen nach vorne.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.weijer.nl/cms/pdf/Brochure%20Sirius%20Paardentrailers%202024_v5-Weijer_logo_verkleind.pdf",
+        "source_title": "Sirius: Pferdeanhänger-Katalog 2024",
+        "evidence_text": "smaller horses (side walls 152.5 cm)",
+        "evidence_text_sha256": "c8ba4f468017bf30daf82f65e0215c9ad218dc1a9bbfb7d3a1961e5c8c48a794",
+        "statement": "Der Katalog beschreibt eine Ausführung für kleinere Pferde mit 152,5 cm Seitenwandhöhe.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/recht-finanzen-organisation/",
+        "anchor": "Recht, Finanzen & Organisation",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdeanhaenger-mit-sattelkammer-beratung/",
+        "anchor": "Beratung Pferdeanhänger mit Sattelkammer",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/recht-finanzen-organisation/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdeanhaenger-mit-sattelkammer-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "recht-finanzen-organisation",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Sirius",
+      "Pferdeanhänger",
+      "Aluminium",
+      "Ausgang",
+      "Innenraum",
+      "Sattelkammer"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die aufeinander bezogenen Kriterien und notwendigen Einschränkungen werden im Fließtext erläutert; eine Tabelle würde die Entscheidung hier nicht besser unterstützen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
