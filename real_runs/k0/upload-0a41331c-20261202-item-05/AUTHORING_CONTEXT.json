@@ -17,7 +17,7 @@
       "sources": [
         {
           "source_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-c4a8b5b9-209b-4b92-af21-812f8708abdb/94700e4b-51f3-4f15-a329-5d6db694a499.pdf",
-          "source_title": "Sirius: Pferdeanhänger-Katalog 2024"
+          "source_title": "Sirius: Herstellerkatalog Pferdeanhänger (Messedokument, S. 16, 42, 48)"
         }
       ],
       "claims": [
@@ -54,7 +54,7 @@
     "research_claims": {
       "F1": {
         "source_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-c4a8b5b9-209b-4b92-af21-812f8708abdb/94700e4b-51f3-4f15-a329-5d6db694a499.pdf",
-        "source_title": "Sirius: Pferdeanhänger-Katalog 2024",
+        "source_title": "Sirius: Herstellerkatalog Pferdeanhänger (Messedokument, S. 16, 42, 48)",
         "evidence_text": "The full aluminium trailer",
         "evidence_text_sha256": "e3d174145bb1e368d36d0b41b72a7035806922b86f573404d1d059f9f651c494",
         "statement": "Im Sirius-Katalog 2024 wird der S75 als Aluminium-Anhänger beschrieben.",
@@ -65,7 +65,7 @@
       },
       "F2": {
         "source_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-c4a8b5b9-209b-4b92-af21-812f8708abdb/94700e4b-51f3-4f15-a329-5d6db694a499.pdf",
-        "source_title": "Sirius: Pferdeanhänger-Katalog 2024",
+        "source_title": "Sirius: Herstellerkatalog Pferdeanhänger (Messedokument, S. 16, 42, 48)",
         "evidence_text": "possibility to unload the horses to the front",
         "evidence_text_sha256": "861d0f68660aa4e466481c4f0acaabb7c46eef1209f19f49ac9223858c8b9690",
         "statement": "Die S80 Front Exit-Ausführung ermöglicht laut Katalog das Entladen nach vorne.",
@@ -76,7 +76,7 @@
       },
       "F3": {
         "source_url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-c4a8b5b9-209b-4b92-af21-812f8708abdb/94700e4b-51f3-4f15-a329-5d6db694a499.pdf",
-        "source_title": "Sirius: Pferdeanhänger-Katalog 2024",
+        "source_title": "Sirius: Herstellerkatalog Pferdeanhänger (Messedokument, S. 16, 42, 48)",
         "evidence_text": "smaller horses (side walls 152.5 cm)",
         "evidence_text_sha256": "c8ba4f468017bf30daf82f65e0215c9ad218dc1a9bbfb7d3a1961e5c8c48a794",
         "statement": "Der Katalog beschreibt eine Ausführung für kleinere Pferde mit 152,5 cm Seitenwandhöhe.",
