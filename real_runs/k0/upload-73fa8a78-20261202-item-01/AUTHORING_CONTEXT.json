@@ -92,30 +92,17 @@
         "article_types": [
           "Beratung"
         ]
-      },
-      "F4": {
-        "source_url": "https://www.gesetze-im-internet.de/nav/__13.html",
-        "source_title": "§ 13 NAV – Elektrische Anlage",
-        "evidence_text": "durch ein in ein Installateurverzeichnis eines Netzbetreibers eingetragenes Installationsunternehmen",
-        "evidence_text_sha256": "0dc699bc62930744ab3fc6b1a978b05d32df87cb4e7d761bf6c56bfa4db62090",
-        "statement": "Arbeiten an der festen elektrischen Anlage sind nach § 13 NAV grundsätzlich dem Netzbetreiber oder einem eingetragenen Installationsunternehmen vorbehalten.",
-        "claim_status": "FULLY_SUPPORTED",
-        "article_types": [
-          "Beratung"
-        ]
       }
     },
     "required_fact_ids": [
       "F1",
       "F2",
-      "F3",
-      "F4"
+      "F3"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
-      "F3",
-      "F4"
+      "F3"
     ],
     "bound_links": [
       {
