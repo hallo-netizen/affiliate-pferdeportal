@@ -1,0 +1,50 @@
+name: HD009 exact source and performance input audit
+on:
+  push:
+    branches: [hobbyroom/hd009-banner-transfer-audit-20261202]
+    paths: [.github/workflows/hd009-target-input-audit.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE/CURRENT.zip
+            scripts/hd009_0141_single_matcher_qa.py
+            scripts/hd009_0141_routing_qa.py
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - name: Fetch accepted design catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd003-1.50.824-banner-20261202 -R "${{ github.repository }}" -p HOBBY_DEPOT_DESIGN_HD003_1.50.824.zip -D /tmp
+      - name: Inspect exact mapping and performance functions
+        run: |
+          python3 - <<'PY'
+          import zipfile,json,re
+          from pathlib import Path
+          with zipfile.ZipFile('/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.824.zip') as z:
+            p='affiliate-portal-template-kit/assets/hobby-depot-v150750/leaf-category-map-v150750.json'
+            m=json.loads(z.read(p))
+            print('LEAF_MAP',len(m),list(m.items())[:2])
+            print('AIRBRUSH',[(k,v) for k,v in m.items() if 'airbrush' in k][:15])
+            print('PARENT_EXAMPLES',list(dict.fromkeys(str(v.get('parent_slug')) for v in m.values()))[:90])
+          p=Path('protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE/CURRENT.zip')
+          with zipfile.ZipFile(p) as z:
+            for n in z.namelist():
+              if not n.endswith(('.php','.json','.css')):continue
+              s=z.read(n).decode(errors='replace')
+              if n.endswith('.json'):print('JSON',n,len(s),s[:500])
+              for i,l in enumerate(s.splitlines(),1):
+                if re.search(r'function\s+\w*(?:normali[sz]|token|content_context|request_cache_allowed|equipment|search_target|amazon_settings|provider.*pause|control.*allow|amazon.*screen)\w*\s*\(',l,re.I):print('METHOD',n,i,l.strip())
+                if 'hdar-ci-button' in l and n.endswith('.css'):print('CSS',i,l[:700])
+            s=z.read('affiliate-portal-router/hobby-depot-affiliate-router.php').decode()
+            lines=s.splitlines()
+            for i,l in enumerate(lines,1):
+              if 3280<=i<=3370 or 1<=i<=24:print('MAIN',i,l[:1000])
+          PY
