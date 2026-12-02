@@ -161,9 +161,10 @@ c=data[css].decode()+r'''
  left:4.2%!important;right:auto!important;bottom:7%!important;
 }
 .hdar-ci-amazon-slot[data-ppar-slot="post_inline_banner"] a.hdar-ci-amazon-banner .hdar-ci-title{
- overflow-wrap:anywhere;line-height:1.15!important;
+ overflow-wrap:anywhere;line-height:1.15!important;font-size:clamp(18px,2vw,24px)!important;
 }
 @media(min-width:768px){.hdar-ci-amazon-slot[data-ppar-slot="post_inline_banner"] a.hdar-ci-amazon-banner{aspect-ratio:1 / 1!important;min-height:180px!important;}}
+@media(max-width:767px){.hdar-ci-amazon-slot[data-ppar-slot="post_inline_banner"] a.hdar-ci-amazon-banner{min-height:145px!important;}}
 '''
 data[css]=c.encode()
 # Port the Horse exact request-local normalization reuse ONLY when the original
