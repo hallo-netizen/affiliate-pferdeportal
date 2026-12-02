@@ -126,8 +126,8 @@
       },
       {
         "role": "further_information",
-        "href": "/transport/transport-anhaengerpflege/checklisten-fuer-pferdeanhaenger/",
-        "anchor": "Checklisten für Pferdeanhänger",
+        "href": "/category/2er-pferdeanhaenger-sicherheit/",
+        "anchor": "Sicherheit 2er Pferdeanhänger",
         "block": "further_information"
       }
     ],
@@ -137,7 +137,7 @@
         "active": true
       },
       {
-        "href": "/transport/transport-anhaengerpflege/checklisten-fuer-pferdeanhaenger/",
+        "href": "/category/2er-pferdeanhaenger-sicherheit/",
         "active": true
       }
     ],
@@ -157,7 +157,9 @@
       "Planenlift",
       "Befestigung",
       "Belüftung",
-      "Verschlüsse"
+      "Verschlüsse",
+      "Rampe",
+      "Aufbau"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
