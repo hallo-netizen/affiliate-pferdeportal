@@ -144,7 +144,9 @@
       "Wartung",
       "Bremsen",
       "Reifen",
-      "Kupplung"
+      "Kupplung",
+      "TÜV",
+      "Hauptuntersuchung"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
