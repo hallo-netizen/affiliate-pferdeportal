@@ -1,0 +1,158 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welches Mineralfutter eignet sich für übergewichtige Pferde bei einer Diät?",
+    "target_keyword": "Welches mineralfutter für dicke pferde?",
+    "category": "mineralfutter-fuer-pferde-faq",
+    "article_type": "FAQ",
+    "plan_slot": "efa140f9442cb940c7d89e4fc45bb8a41ac103ba5a84081b16ac108d8f0e9dc3"
+  },
+  "content_profile": {
+    "search_intent": "Welches Mineralfutter eignet sich bei einer energiereduzierten Ration übergewichtiger Pferde, insbesondere wie lassen sich Trägerstoffe und Energiezufuhr beurteilen?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-overweight-horse",
+          "source_title": "University of Minnesota Extension: Caring for the overweight horse"
+        }
+      ],
+      "claims": [
+        "Die University of Minnesota empfiehlt eine langsame, gleichmäßige Gewichtsabnahme.",
+        "Weniger oder kein Getreide kann die Energiezufuhr verringern.",
+        "Die Änderung kann zu einer Unterversorgung mit bestimmten Vitaminen und Mineralstoffen führen.",
+        "Die Universität nennt Ergänzungsfutter, das in kleinen Mengen Vitamine und Spurenelemente liefert."
+      ],
+      "fresh_research_reference_date": "2026-12-02"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Welches mineralfutter für dicke pferde?",
+      "topic": "Welches Mineralfutter eignet sich für übergewichtige Pferde bei einer Diät?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mineralfutter-fuer-pferde-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welches Mineralfutter eignet sich für übergewichtige Pferde bei einer Diät?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-overweight-horse",
+        "source_title": "University of Minnesota Extension: Caring for the overweight horse",
+        "evidence_text": "make sure the horse loses body weight slowly and steadily",
+        "evidence_text_sha256": "3dbd4469d2ff8d17c1f245c5c009c74185d71fd795d47fec2ec5d9ecd1822ced",
+        "statement": "Die University of Minnesota empfiehlt eine langsame, gleichmäßige Gewichtsabnahme.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-overweight-horse",
+        "source_title": "University of Minnesota Extension: Caring for the overweight horse",
+        "evidence_text": "Reducing or removing grain from your horse’s diet will also decrease caloric intake.",
+        "evidence_text_sha256": "0a4299247946157a51b39c51d13ffc5bfcb6db33567533aa8cd2fb51e0e4b89b",
+        "statement": "Weniger oder kein Getreide kann die Energiezufuhr verringern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-overweight-horse",
+        "source_title": "University of Minnesota Extension: Caring for the overweight horse",
+        "evidence_text": "This can result in deficiencies in certain vitamins and minerals",
+        "evidence_text_sha256": "04405afa353e280c57b8aad9d9e21add92ff2fa3ce8f49f2a56d794e3344d824",
+        "statement": "Die Änderung kann zu einer Unterversorgung mit bestimmten Vitaminen und Mineralstoffen führen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-overweight-horse",
+        "source_title": "University of Minnesota Extension: Caring for the overweight horse",
+        "evidence_text": "designed to be fed in small amounts and provide vitamins and trace minerals",
+        "evidence_text_sha256": "23f21ab0b6b8803095f7dc374953c89269b9b4d66a8720490dd36d8c816b87fa",
+        "statement": "Die Universität nennt Ergänzungsfutter, das in kleinen Mengen Vitamine und Spurenelemente liefert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mineralfutter-fuer-pferde-faq/",
+        "anchor": "FAQ Mineralfutter für Pferde",
+        "block": "details"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-mineral-und-ergaenzer/mineralfutter-fuer-pferde/",
+        "anchor": "Mineralfutter für Pferde",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mineralfutter-fuer-pferde-faq/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-mineral-und-ergaenzer/mineralfutter-fuer-pferde/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mineralfutter-fuer-pferde-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Mineralfutter",
+      "Übergewicht",
+      "Diät",
+      "Energie",
+      "Ration"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die aufeinander bezogenen Kriterien und notwendigen Einschränkungen werden im Fließtext erläutert; eine Tabelle würde die Entscheidung hier nicht besser unterstützen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
