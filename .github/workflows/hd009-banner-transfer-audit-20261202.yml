@@ -1,0 +1,52 @@
+name: HD009 read-only banner portability audit
+on:
+  push:
+    branches: [hobbyroom/hd009-banner-transfer-audit-20261202]
+    paths: [.github/workflows/hd009-banner-transfer-audit-20261202.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE/CURRENT.zip
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - name: Fetch Hab actual candidate source patch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${{ github.repository }}/contents/.github/workflows/hab-amazon-search-target-candidate-20261201.yml?ref=fb0e2cf3785a8d4c95f2ed6726b267d5658221c5" --jq .content | base64 -d > /tmp/hab.yml
+      - name: Compare original Hobby code with Hab patch, no write or paid request
+        run: |
+          python3 - <<'PY'
+          import zipfile,base64,re,io,hashlib
+          from pathlib import Path
+          p=Path('protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE/CURRENT.zip')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='175322f2a3f26e5640066d0c96e51bfbc8ef9a61ba09339ee8767c943e08f948'
+          with zipfile.ZipFile(p) as z:
+            assert z.testzip() is None
+            print('HD_FILES',z.namelist())
+            for n in z.namelist():
+              if not n.endswith(('.php','.css')):continue
+              s=z.read(n).decode(errors='replace')
+              lines=s.splitlines()
+              hits=[(i+1,l.strip()[:500]) for i,l in enumerate(lines) if re.search(r'post_inline_banner|amazon.{0,35}(?:banner|search_target|search_url|search_link)|(?:banner|search_target).{0,35}amazon|prüfung erforderlich|pruefung erforderlich',l,re.I)]
+              if hits:
+                print('HD_SOURCE',n,'matches',len(hits))
+                for i,l in hits[:80]:print(i,l)
+          m=re.search(r'payload = base64.b64decode\("""(.*?)"""\)',Path('/tmp/hab.yml').read_text(),re.S)
+          assert m
+          with zipfile.ZipFile(io.BytesIO(base64.b64decode(m.group(1)))) as z:
+            print('HAB_PATCH_FILES',z.namelist())
+            for n in z.namelist():
+              if not n.endswith(('.php','.py','.md')):continue
+              s=z.read(n).decode(errors='replace')
+              print('HAB_PATCH',n)
+              for i,l in enumerate(s.splitlines(),1):
+                if re.search(r'function |inherit|suchziel|search_target|prüf|pruef|banner_title|banner_text|ancestor|parent|amazon.de/s',l,re.I):print(i,l.strip()[:450])
+          PY
