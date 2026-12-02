@@ -1,0 +1,150 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Pferdeanhänger für drei Pferde nach Platzangebot und Gewicht auswählen",
+    "target_keyword": "pferdeanhänger 3 pferde",
+    "category": "recht-finanzen-organisation",
+    "article_type": "Beratung",
+    "plan_slot": "3abf99e34892e4128a09f4879c810258f3beef62a28f6c3d5fa11a9e889acd74"
+  },
+  "content_profile": {
+    "search_intent": "Kaufberatung – drei Pferde"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.humbaur.com/de/aktuelles/artikel/news/humbaur-und-die-hansepferd-2018-ein-perfektes-duo/",
+          "source_title": "Humbaur: Notos TRIA, HansePferd 2018"
+        }
+      ],
+      "claims": [
+        "Humbaur stellte 2018 den Notos TRIA als Dreipferdeanhänger vor.",
+        "Für das damalige Modell wurden Innenmaße von 4700 × 2000 × 2400 mm genannt.",
+        "Für den damaligen Notos TRIA nennt der Hersteller 3,5 t zulässiges Gesamtgewicht."
+      ],
+      "fresh_research_reference_date": "2026-12-02"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferdeanhänger 3 pferde",
+      "topic": "Pferdeanhänger für drei Pferde nach Platzangebot und Gewicht auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "recht-finanzen-organisation",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Pferdeanhänger für drei Pferde nach Platzangebot und Gewicht auswählen",
+      "decision_criteria": [
+        "Innenmaße",
+        "Pferdegewicht",
+        "Zuladungsreserve",
+        "Trennwände"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.humbaur.com/de/aktuelles/artikel/news/humbaur-und-die-hansepferd-2018-ein-perfektes-duo/",
+        "source_title": "Humbaur: Notos TRIA, HansePferd 2018",
+        "evidence_text": "Dreipferdeanhänger Notos TRIA",
+        "evidence_text_sha256": "f01ff29ebf8291e8b9fe19e4ce64b8ea5b8f7993b2133866bfaeb9fe66096458",
+        "statement": "Humbaur stellte 2018 den Notos TRIA als Dreipferdeanhänger vor.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.humbaur.com/de/aktuelles/artikel/news/humbaur-und-die-hansepferd-2018-ein-perfektes-duo/",
+        "source_title": "Humbaur: Notos TRIA, HansePferd 2018",
+        "evidence_text": "4700 mm x 2000 mm x 2400 mm",
+        "evidence_text_sha256": "c090547c27a3b7fd9766b9c242cf9762e237b06b4e1e837190ea930f049fd8ec",
+        "statement": "Für das damalige Modell wurden Innenmaße von 4700 × 2000 × 2400 mm genannt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.humbaur.com/de/aktuelles/artikel/news/humbaur-und-die-hansepferd-2018-ein-perfektes-duo/",
+        "source_title": "Humbaur: Notos TRIA, HansePferd 2018",
+        "evidence_text": "Mit einem zulässigen Gesamtgewicht von 3,5 t",
+        "evidence_text_sha256": "f3e37d371991f4e01541448c4150c82deeaa6ef7849757d2b5538996fec1b6ee",
+        "statement": "Für den damaligen Notos TRIA nennt der Hersteller 3,5 t zulässiges Gesamtgewicht.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/recht-finanzen-organisation/",
+        "anchor": "Recht, Finanzen & Organisation",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdeanhaenger-mit-sattelkammer-beratung/",
+        "anchor": "Beratung Pferdeanhänger mit Sattelkammer",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/recht-finanzen-organisation/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdeanhaenger-mit-sattelkammer-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "recht-finanzen-organisation",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferdeanhänger",
+      "Platz",
+      "Gewicht",
+      "Innenraum",
+      "Sattelkammer"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die aufeinander bezogenen Kriterien und notwendigen Einschränkungen werden im Fließtext erläutert; eine Tabelle würde die Entscheidung hier nicht besser unterstützen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
