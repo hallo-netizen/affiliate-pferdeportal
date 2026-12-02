@@ -1,7 +1,7 @@
 from pathlib import Path
 import zipfile,hashlib,re,json,subprocess
 src=Path('/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.821.zip')
-out=Path('/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.822.zip')
+out=Path('/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.823.zip')
 assert hashlib.sha256(src.read_bytes()).hexdigest()=='86c392b43057a477eb7fead9354e997822ec5a46ecad104f2455ed7c890034f8'
 root='affiliate-portal-template-kit/'
 profile=root+'includes/class-hobby-depot-profile-v150709.php'
@@ -25,33 +25,33 @@ magclasses=sorted(set(x.split()[0] for x in mag if re.fullmatch(r'hd-mag-[a-zA-Z
 print('MAGAZINE_CARD_CLASSES',magclasses)
 assert magclasses,'No original magazine card class detected'
 assert re.search(r'<article class="hd-post-card"',s)
-scope='body.pftk-design-profile-hobby-depot '
+scope='body.pftk-design-profile-hobby-depot.pftk-design-profile-hobby-depot.pftk-design-profile-hobby-depot '
 cards=','.join(scope+x for x in ['.hd-post-card']+['.'+x for x in magclasses])
 copy=','.join(scope+x for x in ['.hd-post-card > div','.hd-mag-post-copy-v150719'])
 css=f"""
-/* HD003 1.50.822: editorial preview readability and aligned CTA, only Hobby Depot. */
+/* HD003 1.50.823: editorial preview readability and aligned CTA, only Hobby Depot. */
 {scope}.hd-post-grid{{align-items:stretch!important;}}
 {cards}{{display:flex!important;flex-direction:column!important;align-self:stretch!important;min-width:0;}}
-{copy}{{display:flex!important;flex-direction:column!important;flex:1 1 auto!important;min-width:0;}}
+{copy}{{display:flex!important;flex-direction:column!important;flex:1 1 auto!important;min-width:0;height:auto!important;}}
 """
 # Do not alter image layout, title size of actual articles, product cards, or other sites.
 for x in ['.hd-post-card > div','.hd-mag-post-copy-v150719']:
     q=scope+x
     css+=f"""
-{q} h3{{font-size:clamp(16px,1.15vw,18px)!important;line-height:1.35!important;overflow-wrap:anywhere;}}
+{q} h3{{font-size:18px!important;line-height:1.35!important;overflow-wrap:anywhere;}}
 {q} p{{font-size:14px!important;line-height:1.55!important;overflow-wrap:anywhere;}}
-{q} > a:last-child{{margin-top:auto!important;align-self:flex-start!important;font-size:14px!important;line-height:1.4!important;}}
+{q} > :is(a.hd-post-more,a.hd-mag-read-v150719,span.hd-post-more):last-child{{margin-top:auto!important;align-self:flex-start!important;font-size:14px!important;line-height:1.4!important;}}
 {q} > p:last-of-type{{margin-bottom:10px!important;}}
 """
 # Add styling through the existing profile, only to frontend head; no existing logic removed.
 assert not s.rstrip().endswith('?>')
-assert 'hd003_post_card_readability_v150822' not in s
-addition="\n\nfunction hd003_post_card_readability_v150822() {\n    echo '<style id=\"hd003-post-card-readability-v150822\">' . " + repr(css).replace("\\n"," ") + " . '</style>';\n}\nadd_action('wp_head', 'hd003_post_card_readability_v150822', 1000001);\n"
+assert 'hd003_post_card_readability_v150823' not in s
+addition="\n\nfunction hd003_post_card_readability_v150823() {\n    echo '<style id=\"hd003-post-card-readability-v150823\">' . " + repr(css).replace("\\n"," ") + " . '</style>';\n}\nadd_action('wp_head', 'hd003_post_card_readability_v150823', 1000001);\n"
 # repr() uses single quotes here, but use safe PHP single-quoted string explicitly.
 escaped=css.replace('\\','\\\\').replace("'","\\'")
-addition="\n\nfunction hd003_post_card_readability_v150822() {\n    echo '<style id=\"hd003-post-card-readability-v150822\">" + escaped + "</style>';\n}\nadd_action('wp_head', 'hd003_post_card_readability_v150822', 1000001);\n"
+addition="\n\nfunction hd003_post_card_readability_v150823() {\n    echo '<style id=\"hd003-post-card-readability-v150823\">" + escaped + "</style>';\n}\nadd_action('wp_head', 'hd003_post_card_readability_v150823', 1000001);\n"
 data[profile]=(s+addition).encode()
-data[main]=h.replace('1.50.821','1.50.822').encode()
+data[main]=h.replace('1.50.821','1.50.823').encode()
 with zipfile.ZipFile(out,'w') as z:
     for i in infos:z.writestr(i,data[i.filename])
     z.comment=comment
@@ -59,9 +59,9 @@ with zipfile.ZipFile(src) as a,zipfile.ZipFile(out) as b:
     assert b.testzip() is None and a.namelist()==b.namelist()
     assert {n for n in a.namelist() if a.read(n)!=b.read(n)}=={profile,main}
     assert b.read(profile).decode().removesuffix(addition)==s
-    b.extractall('/tmp/hd003_150822')
+    b.extractall('/tmp/hd003_150823')
     for n in b.namelist():
-        if n.endswith('.php'): subprocess.run(['php','-l','/tmp/hd003_150822/'+n],check=True)
+        if n.endswith('.php'): subprocess.run(['php','-l','/tmp/hd003_150823/'+n],check=True)
 print('PACKAGE_PASS',len(infos),'entries, only profile CSS hook and version changed')
 # Test actual old CSS rules for the two render families plus exact new CSS.
 # Print original selector declarations for audit, retain the original card text/link markup.
