@@ -109,16 +109,27 @@
         "href": "/category/checklisten-fuer-pferdeanhaenger-faq/",
         "anchor": "Checklisten für Pferdeanhänger",
         "block": "details"
+      },
+      {
+        "role": "further_information",
+        "href": "/transport/transport-anhaengerpflege/checklisten-fuer-pferdeanhaenger/",
+        "anchor": "Checklisten für Pferdeanhänger",
+        "block": "further_information"
       }
     ],
     "link_registry": [
       {
         "href": "/category/checklisten-fuer-pferdeanhaenger-faq/",
         "active": true
+      },
+      {
+        "href": "/transport/transport-anhaengerpflege/checklisten-fuer-pferdeanhaenger/",
+        "active": true
       }
     ],
     "runtime_link_roles": [
-      "parent_category"
+      "parent_category",
+      "further_information"
     ],
     "wordpress_category": {
       "id": 0,
