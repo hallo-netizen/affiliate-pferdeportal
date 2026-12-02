@@ -1,0 +1,81 @@
+name: Archive Hobby Depot accepted affiliate and latest design
+on:
+  push:
+    branches: [hobbyroom/hd003-150822-post-card-readability-20261202]
+    paths: [.github/workflows/hd003_hd009_archive_20261202.yml]
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - name: Fetch and verify exact published packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd003-1.50.825-no-adjacent-navigation-20261202 -R "$GITHUB_REPOSITORY" -D /tmp
+          gh release download hobby-hd003-1.50.824-banner-20261202 -R "$GITHUB_REPOSITORY" -D /tmp
+          gh release download hobby-hd009-0.1.45-banner-images-20261202 -R "$GITHUB_REPOSITORY" -D /tmp
+          cd /tmp
+          echo 'a961a11f2d474eae2466301caecb1acd93466f36ecb2f3eb670f19b0de731a29  HOBBY_DEPOT_DESIGN_HD003_1.50.825.zip' | sha256sum -c
+          echo 'd3165ed23481b39b976e62cffd05ffbe881245e1ed14f0b796375e88d0897055  HOBBY_DEPOT_DESIGN_HD003_1.50.824.zip' | sha256sum -c
+          echo '11a23dfdffd0747f95b5f8223ea805add65115bb927bff36d0f6a6ae1245b17a  HOBBY_DEPOT_AFFILIATE_HD009_0.1.45.zip' | sha256sum -c
+      - name: Archive binaries and acceptance status in original office
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import shutil,zipfile,hashlib
+          office=Path('protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS')
+          d=office/'HD-003-DESIGN-TEMPLATE-KIT';a=office/'HD-009-AFFILIATE-ZENTRALE'
+          items=[
+            (d,'HOBBY_DEPOT_DESIGN_HD003_1.50.825.zip','CURRENT.zip'),
+            (d,'HOBBY_DEPOT_DESIGN_HD003_1.50.824.zip','LAST_LIVE_ACCEPTED.zip'),
+            (a,'HOBBY_DEPOT_AFFILIATE_HD009_0.1.45.zip','CURRENT.zip'),
+          ]
+          for folder,name,target in items:
+            p=Path('/tmp')/name
+            with zipfile.ZipFile(p) as z:assert z.testzip() is None
+            shutil.copyfile(p,folder/target)
+            assert p.read_bytes()==(folder/target).read_bytes()
+            print('ARCHIVE_VERIFIED',folder.name,target,p.stat().st_size,hashlib.sha256(p.read_bytes()).hexdigest())
+          design="""# HD003 – aktueller Designstand 1.50.825 – 02.12.2026
+          
+          Nutzerentscheidung: WordPress-Vorheriger/Nächster-Beitrag ist neben thematisch weiterführenden Beiträgen redundant. Nur auf Einzelbeiträgen ausgeblendet. Breadcrumbs, redaktionelle Links, verwandte Beiträge, Archiv-Paginierung und Affiliate-Platzierungen unverändert. Kein Eingriff in Inhalte, SEO-Metadaten oder Datenbank.
+          
+          Aktueller technisch geprüfter Installationsstand: CURRENT.zip (1.50.825), SHA-256 a961a11f2d474eae2466301caecb1acd93466f36ecb2f3eb670f19b0de731a29. Vollständiges Plugin. Live-Sichtabnahme der Navigationsänderung noch offen.
+          
+          Letzter live bestätigter Anzeige-Stand: LAST_LIVE_ACCEPTED.zip (1.50.824), gemeinsam mit Affiliate 0.1.45; Nutzer: Anzeige pass, 02.12.2026.
+          
+          Prüfbeleg: https://github.com/hallo-netizen/affiliate-pferdeportal/actions/runs/46861633040 (bestehende Funktionstests plus fünf Browserbreiten, Standard-Navigation in Test-HTML; produktive Theme-Ausgabe noch nicht verifiziert).
+          
+          Download: https://github.com/hallo-netizen/affiliate-pferdeportal/releases/download/hobby-hd003-1.50.825-no-adjacent-navigation-20261202/HOBBY_DEPOT_DESIGN_HD003_1.50.825.zip
+          """
+          affiliate="""# HD009 – aktueller Affiliate-Stand 0.1.45 – 02.12.2026
+          
+          Nutzerabnahme: Anzeige pass. Vollständiges Originalplugin, CURRENT.zip, SHA-256 11a23dfdffd0747f95b5f8223ea805add65115bb927bff36d0f6a6ae1245b17a, 1.624.471 Bytes.
+          
+          Enthält die funktionsfähige Amazon-Beitragsausgabe aus 0.1.44, konkrete Suchziele und Vererbung aus 0.1.43, thematische Bilder nach Hab-und-Bewahr-Konzept und orangefarbenen Button unten links. 91 individuelle Hobbymotive und 290 Gruppenmotive. Bestehende Produktausgabe bleibt erhalten. Die zwei nicht live nachgewiesenen eBay-Performance-Änderungen aus 0.1.43 sind seit 0.1.44 zurückgenommen.
+          
+          131 Funktionstests und 24 Browserprüfungen erfolgreich: https://github.com/hallo-netizen/affiliate-pferdeportal/actions/runs/46860017116. Live-Anzeige vom Nutzer bestätigt; fachliche Richtigkeit sämtlicher Idealo-Produkte und Ladezeitmessung nicht damit bestätigt. 9 unklare Hobby-Suchziele bleiben zur Prüfung markiert.
+          
+          Download: https://github.com/hallo-netizen/affiliate-pferdeportal/releases/download/hobby-hd009-0.1.45-banner-images-20261202/HOBBY_DEPOT_AFFILIATE_HD009_0.1.45.zip
+          """
+          for folder,version,body in [(d,'1.50.825',design),(a,'0.1.45',affiliate)]:
+            p=folder/'MANIFEST.md'
+            p.write_text(body+'\n---\n\n'+p.read_text())
+            (folder/('PROTOKOLL_'+version+'_20261202.md')).write_text(body)
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE
+          git commit -m "Archive HD003 1.50.825 and live accepted HD009 0.1.45; keep 1.50.824 rollback"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+          echo "OFFICE_ARCHIVE_COMMIT $(git rev-parse HEAD)"
