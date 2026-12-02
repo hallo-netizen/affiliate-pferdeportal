@@ -1,0 +1,156 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Gebrauchte Pferdeeinstreu richtig kompostieren",
+    "target_keyword": "kompost einstreu pferd",
+    "category": "alltags-pferde-haltungsformen",
+    "article_type": "Pflege",
+    "plan_slot": "89fe1e92e58847909127d76876a28c3bb961fdad3e63beddc682db5097ea2497"
+  },
+  "content_profile": {
+    "search_intent": "Stallmanagement – Kompostierung"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/livestock-operations/managing-and-composting-horse-manure",
+          "source_title": "University of Minnesota Extension: Managing and composting horse manure"
+        }
+      ],
+      "claims": [
+        "Holzspäne und Stroh liefern Kohlenstoff.",
+        "Das Material sollte ungefähr so feucht wie ein ausgewrungener Schwamm sein.",
+        "Die Temperatur ist zu beobachten und der Haufen bei Bedarf neu zu mischen.",
+        "Die abschließende Reifephase wird mit ein bis zwei Monaten beschrieben."
+      ],
+      "fresh_research_reference_date": "2026-12-02"
+    },
+    "production_plan_item": {
+      "article_type": "Pflege",
+      "target_keyword": "kompost einstreu pferd",
+      "topic": "Gebrauchte Pferdeeinstreu richtig kompostieren",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "alltags-pferde-haltungsformen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "procedure_goal": "Gebrauchte Pferdeeinstreu richtig kompostieren",
+      "procedure_steps": [
+        "Material mischen",
+        "Feuchtigkeit kontrollieren",
+        "Rotte beobachten",
+        "Kompost reifen lassen"
+      ],
+      "risk_controls": [
+        "Vernässung verhindern",
+        "Temperatur kontrollieren"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/livestock-operations/managing-and-composting-horse-manure",
+        "source_title": "University of Minnesota Extension: Managing and composting horse manure",
+        "evidence_text": "Carbon: wood shavings, straw, sawdust, manure",
+        "evidence_text_sha256": "e2c76143f4abedec2e24252303391ea172263e83f2affcbd79362861135691a3",
+        "statement": "Holzspäne und Stroh liefern Kohlenstoff.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/livestock-operations/managing-and-composting-horse-manure",
+        "source_title": "University of Minnesota Extension: Managing and composting horse manure",
+        "evidence_text": "moisture like a wrung-out sponge",
+        "evidence_text_sha256": "eec50438c7fa656b51d56b1d0f8d3b8d0e25751c1125d1172ce6d21bfb411d35",
+        "statement": "Das Material sollte ungefähr so feucht wie ein ausgewrungener Schwamm sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/livestock-operations/managing-and-composting-horse-manure",
+        "source_title": "University of Minnesota Extension: Managing and composting horse manure",
+        "evidence_text": "Check the temperatures and remix the pile as needed",
+        "evidence_text_sha256": "62231f73c895293f9b4dc630faa10a4642b22afe72cea90c924341561df3e5d1",
+        "statement": "Die Temperatur ist zu beobachten und der Haufen bei Bedarf neu zu mischen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/livestock-operations/managing-and-composting-horse-manure",
+        "source_title": "University of Minnesota Extension: Managing and composting horse manure",
+        "evidence_text": "Compost curing occurs in the last 1 to 2 months",
+        "evidence_text_sha256": "b242c8e0bdd8db4f8b8941e3d04b039edae1cbc1a61789579113d2d18fd6907a",
+        "statement": "Die abschließende Reifephase wird mit ein bis zwei Monaten beschrieben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/alltags-pferde-haltungsformen/",
+        "anchor": "Alltag & Pferdehaltungsformen",
+        "block": "steps"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/alltags-pferde-haltungsformen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "alltags-pferde-haltungsformen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Einstreu",
+      "Kompost",
+      "Feuchtigkeit",
+      "Rotte"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Pflegeanleitung folgt dem zeitlichen Ablauf der Rotte; eine Tabelle hätte keinen eigenständigen Nutzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
