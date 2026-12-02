@@ -1,0 +1,171 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 8,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Pferdesolarium selber bauen und mögliche Sicherheitsrisiken kennen",
+        "target_keyword": "solarium pferd selber bauen",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "Beratung",
+        "plan_slot": "3d232d51d39082beba62f464e6fe40e57b1c1041db5032807750c423284db29c"
+      },
+      {
+        "title": "Fliegeneier beim Pferd erkennen und entfernen",
+        "target_keyword": "fliegeneier pferd",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "Pflege",
+        "plan_slot": "19d29705e87808718c537620148f780762f667cc82a930a0eab925d13c48b2f4"
+      },
+      {
+        "title": "Gebrauchte Pferdeeinstreu richtig kompostieren",
+        "target_keyword": "kompost einstreu pferd",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "Pflege",
+        "plan_slot": "89fe1e92e58847909127d76876a28c3bb961fdad3e63beddc682db5097ea2497"
+      },
+      {
+        "title": "Einen sicheren Wassertrog für Pferde selber bauen",
+        "target_keyword": "wassertröge selber bauen",
+        "category": "wassertroege-fuer-weiden-installation",
+        "article_type": "Beratung",
+        "plan_slot": "681c7df99638b6dc2cbd7c1cbadb2bc228823f26ee86aca675b11ed130ef4805"
+      },
+      {
+        "title": "Woran erkenne ich eine Kolik beim Pferd und was muss ich tun?",
+        "target_keyword": "kolik pferd",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "d0c35cf75e694fcfd20ad6fcf285a5e74e897d12ffcdacb32e566f7f9c02f8ad"
+      },
+      {
+        "title": "Die richtige Gasdruckfeder für einen Pferdeanhänger finden",
+        "target_keyword": "gasdruckfeder pferdeanhänger",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "1ea4cf06fa0367111b758cdb20ec47194bb09a5f6a2ddf48de62a74a3665a746"
+      },
+      {
+        "title": "Worauf sollte ich beim Kauf eines gebrauchten Böckmann-Pferdeanhängers achten?",
+        "target_keyword": "böckmann pferdeanhänger gebraucht kaufen",
+        "category": "checklisten-fuer-pferdeanhaenger-faq",
+        "article_type": "FAQ",
+        "plan_slot": "08977e442ffd779a70b90fcbca4aa4d7e09d22bcd3b8883626d01a766590642c"
+      },
+      {
+        "title": "Passende Planen für Pferdeanhänger auswählen",
+        "target_keyword": "planen pferdeanhänger",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "c086ddbf57662b9b6146af29a4ebd9ca18346e743ac83cc53ed6af6adc4d0c57"
+      }
+    ],
+    "batch_sha256": "73fa8a789d340ba490e49ccc8ed10d3cd6a83a265e95c5a04ebec96c2fa80c8b"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Pferdesolarium selber bauen und mögliche Sicherheitsrisiken kennen",
+        "target_keyword": "solarium pferd selber bauen",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "Beratung",
+        "plan_slot": "3d232d51d39082beba62f464e6fe40e57b1c1041db5032807750c423284db29c"
+      },
+      "order_id": "TXE-67ac0130bedb6d18b01363874475eb1e",
+      "article_id": "article:6b3611207ce22f50823fc575",
+      "search_intent": "Sicherheit – Eigenbau"
+    },
+    {
+      "metadata_binding": {
+        "title": "Fliegeneier beim Pferd erkennen und entfernen",
+        "target_keyword": "fliegeneier pferd",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "Pflege",
+        "plan_slot": "19d29705e87808718c537620148f780762f667cc82a930a0eab925d13c48b2f4"
+      },
+      "order_id": "TXE-0a6e84d532df42625a75b3c5b08ddc4b",
+      "article_id": "article:b6bcb57f28734a0cc97f4ca4",
+      "search_intent": "Parasiten – Erkennen und Vorbeugen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Gebrauchte Pferdeeinstreu richtig kompostieren",
+        "target_keyword": "kompost einstreu pferd",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "Pflege",
+        "plan_slot": "89fe1e92e58847909127d76876a28c3bb961fdad3e63beddc682db5097ea2497"
+      },
+      "order_id": "TXE-27459d91510d58c58618297803f21671",
+      "article_id": "article:8cc9249b4877d735e35fa257",
+      "search_intent": "Stallmanagement – Kompostierung"
+    },
+    {
+      "metadata_binding": {
+        "title": "Einen sicheren Wassertrog für Pferde selber bauen",
+        "target_keyword": "wassertröge selber bauen",
+        "category": "wassertroege-fuer-weiden-installation",
+        "article_type": "Beratung",
+        "plan_slot": "681c7df99638b6dc2cbd7c1cbadb2bc228823f26ee86aca675b11ed130ef4805"
+      },
+      "order_id": "TXE-fac91b22811d1b46acb3558b8efcf155",
+      "article_id": "article:1a7e3bc10b4ff84eb148efe4",
+      "search_intent": "Anleitung – Pferdetränke"
+    },
+    {
+      "metadata_binding": {
+        "title": "Woran erkenne ich eine Kolik beim Pferd und was muss ich tun?",
+        "target_keyword": "kolik pferd",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "d0c35cf75e694fcfd20ad6fcf285a5e74e897d12ffcdacb32e566f7f9c02f8ad"
+      },
+      "order_id": "TXE-8bd5fbd5fea891f9f70f042568280507",
+      "article_id": "article:343f471c73c2a4e52b9d7eec",
+      "search_intent": "Notfallwissen – Kolik"
+    },
+    {
+      "metadata_binding": {
+        "title": "Die richtige Gasdruckfeder für einen Pferdeanhänger finden",
+        "target_keyword": "gasdruckfeder pferdeanhänger",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "1ea4cf06fa0367111b758cdb20ec47194bb09a5f6a2ddf48de62a74a3665a746"
+      },
+      "order_id": "TXE-4b035237aa071f7a4b95a34d46dc3b30",
+      "article_id": "article:2c29dbe2c46ae61d502e89a0",
+      "search_intent": "Ersatzteil – Gasdruckfeder"
+    },
+    {
+      "metadata_binding": {
+        "title": "Worauf sollte ich beim Kauf eines gebrauchten Böckmann-Pferdeanhängers achten?",
+        "target_keyword": "böckmann pferdeanhänger gebraucht kaufen",
+        "category": "checklisten-fuer-pferdeanhaenger-faq",
+        "article_type": "FAQ",
+        "plan_slot": "08977e442ffd779a70b90fcbca4aa4d7e09d22bcd3b8883626d01a766590642c"
+      },
+      "order_id": "TXE-20a9f2e4512ae6a177ca16c572be7017",
+      "article_id": "article:cf53b67042feb1d2f0667590",
+      "search_intent": "Gebrauchtkauf – Böckmann"
+    },
+    {
+      "metadata_binding": {
+        "title": "Passende Planen für Pferdeanhänger auswählen",
+        "target_keyword": "planen pferdeanhänger",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "c086ddbf57662b9b6146af29a4ebd9ca18346e743ac83cc53ed6af6adc4d0c57"
+      },
+      "order_id": "TXE-44e6b27e1fefcf92dfedf1f5cdf56046",
+      "article_id": "article:7b701c1487ef28ac6f19b4df",
+      "search_intent": "Zubehör – Anhängerplanen"
+    }
+  ],
+  "manifest_sha256": "dfa532d771add30f4fa6ae074107efafe64fa6757b8b6b5f25442d1adee6a199"
+}

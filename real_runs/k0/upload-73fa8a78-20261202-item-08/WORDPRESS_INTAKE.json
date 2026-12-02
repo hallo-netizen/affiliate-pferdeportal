@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Passende Planen für Pferdeanhänger auswählen",
+      "target_keyword": "planen pferdeanhänger",
+      "category": "recht-finanzen-organisation",
+      "article_type": "Beratung",
+      "plan_slot": "c086ddbf57662b9b6146af29a4ebd9ca18346e743ac83cc53ed6af6adc4d0c57"
+    }
+  ],
+  "batch_sha256": "07622f125b33b9d62180cc74e93025431b3c8ff383afd5153384546ead04c095"
+}

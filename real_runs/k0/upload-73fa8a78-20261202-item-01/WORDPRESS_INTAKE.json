@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Pferdesolarium selber bauen und mögliche Sicherheitsrisiken kennen",
+      "target_keyword": "solarium pferd selber bauen",
+      "category": "alltags-pferde-haltungsformen",
+      "article_type": "Beratung",
+      "plan_slot": "3d232d51d39082beba62f464e6fe40e57b1c1041db5032807750c423284db29c"
+    }
+  ],
+  "batch_sha256": "35c8a1c43f3dc6245be7c6eabb416ae5fe14eb0301201cffa593ae82fa1a9ef4"
+}

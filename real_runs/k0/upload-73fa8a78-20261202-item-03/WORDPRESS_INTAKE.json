@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Gebrauchte Pferdeeinstreu richtig kompostieren",
+      "target_keyword": "kompost einstreu pferd",
+      "category": "alltags-pferde-haltungsformen",
+      "article_type": "Pflege",
+      "plan_slot": "89fe1e92e58847909127d76876a28c3bb961fdad3e63beddc682db5097ea2497"
+    }
+  ],
+  "batch_sha256": "db0fe88b488d432bf22aff3ba0ab9cf5b33b997f50d99329dde1edadec21c090"
+}

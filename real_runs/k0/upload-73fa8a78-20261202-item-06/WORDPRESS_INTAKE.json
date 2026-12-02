@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Die richtige Gasdruckfeder für einen Pferdeanhänger finden",
+      "target_keyword": "gasdruckfeder pferdeanhänger",
+      "category": "recht-finanzen-organisation",
+      "article_type": "Beratung",
+      "plan_slot": "1ea4cf06fa0367111b758cdb20ec47194bb09a5f6a2ddf48de62a74a3665a746"
+    }
+  ],
+  "batch_sha256": "1d66239ecfa4524240fa333ad93a0a39b3f115ae35ad68a8aaf17311624ae659"
+}

@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Woran erkenne ich eine Kolik beim Pferd und was muss ich tun?",
+      "target_keyword": "kolik pferd",
+      "category": "pferdegesundheit-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "d0c35cf75e694fcfd20ad6fcf285a5e74e897d12ffcdacb32e566f7f9c02f8ad"
+    }
+  ],
+  "batch_sha256": "635d2e7772cf8520ba2812c1dd45f783fff94f08c37e2675e24544d5123a0e02"
+}

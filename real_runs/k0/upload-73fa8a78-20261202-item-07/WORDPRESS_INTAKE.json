@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Worauf sollte ich beim Kauf eines gebrauchten Böckmann-Pferdeanhängers achten?",
+      "target_keyword": "böckmann pferdeanhänger gebraucht kaufen",
+      "category": "checklisten-fuer-pferdeanhaenger-faq",
+      "article_type": "FAQ",
+      "plan_slot": "08977e442ffd779a70b90fcbca4aa4d7e09d22bcd3b8883626d01a766590642c"
+    }
+  ],
+  "batch_sha256": "d2f26748e5091b5bf6bfbb929cb05bcf406a5d5a2f7ba043b40b4fe25e94b270"
+}

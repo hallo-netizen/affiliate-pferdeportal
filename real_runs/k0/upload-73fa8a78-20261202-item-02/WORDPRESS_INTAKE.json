@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Fliegeneier beim Pferd erkennen und entfernen",
+      "target_keyword": "fliegeneier pferd",
+      "category": "pferdegesundheit-verstehen",
+      "article_type": "Pflege",
+      "plan_slot": "19d29705e87808718c537620148f780762f667cc82a930a0eab925d13c48b2f4"
+    }
+  ],
+  "batch_sha256": "ad2101819617d2ac4ac877f00c8ae9b6352d7eda2e0a8f77a45f589effdcf70e"
+}
