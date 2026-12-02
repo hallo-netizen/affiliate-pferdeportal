@@ -1,0 +1,15 @@
+PASS actual report and compiled analysis bound by digest
+PASS no guessed exact product codes
+PASS real original affiliate method contains exact hook
+PASS real original affiliate method product limit detected
+PASS real original empty identifier guard detected
+PASS real original text file lacks product comparison
+PASS real original text file read detected
+PASS active metadata only
+PASS bounded category query and measured synthetic reads
+PASS no write or external API function even defined
+PASS mismatched report never receives old analysis
+PASS unauthorized admin no read
+PASS unauthorized cap no read
+PASS unauthorized host no read
+TOTAL 14 PASS

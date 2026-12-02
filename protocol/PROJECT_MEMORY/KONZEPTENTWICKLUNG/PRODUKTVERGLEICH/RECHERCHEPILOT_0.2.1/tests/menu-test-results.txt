@@ -1,0 +1,6 @@
+PASS one top-level menu
+PASS label and permission
+PASS same slug and page callback
+PASS same stored research key
+PASS same admin actions
+PASS redirect to main menu

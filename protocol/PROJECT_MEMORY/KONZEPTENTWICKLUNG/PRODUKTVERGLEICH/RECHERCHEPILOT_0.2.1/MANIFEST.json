@@ -1,0 +1,18 @@
+{
+  "version": "0.2.1",
+  "previous": "0.2.0",
+  "zip": "Hab-und-Bewahr_Produktvergleich_Recherchepilot_0.2.1.zip",
+  "size_bytes": 11327,
+  "sha256": "183ef97bb8619756f4993e2894648bfabd0fd4891fd48efcb49f62ff10b632a2",
+  "scope": "Top-level WordPress admin menu and redirect only; version labels updated.",
+  "tests": {
+    "menu": 6,
+    "pilot_regression": 25,
+    "inspection": 14,
+    "passed": 45,
+    "live": false
+  },
+  "library": "/Eigentumsschutz/Plugins/Produktvergleich/",
+  "research_key_unchanged": true,
+  "other_plugins_unchanged": true
+}

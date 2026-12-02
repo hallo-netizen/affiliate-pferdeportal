@@ -21,3 +21,6 @@ Nutzer hat installiert und echten Bericht geliefert. [Originalbericht](Recherche
 
 ## Aktueller Folgestand 0.2.0 – 02.12.2026
 0.2.0 in der Pluginablage /Eigentumsschutz/Plugins/Produktvergleich/ gespeichert. Ersetzt 0.1.0 ohne Deinstallation. Kostenfreier Anschlussbericht: Werkzeuge > Produktvergleich > Auswertung und Anschlussbericht herunterladen. Bereits vorhandene DataForSEO-Recherche nicht wiederholen. [Aktueller Quellstand und Tests](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/RECHERCHEPILOT_0.2.0/) und [verbindliches Arbeitsprotokoll](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/ARBEITSPROTOKOLL.md). 101 lokale Prüfbehauptungen bestanden; Live-Anschluss und Produktidentitäten offen, keine Artikelproduktion oder Produktivfreigabe. Keine anderen Plugins verändert.
+
+## Aktueller Menüstand 0.2.1 – 02.12.2026
+0.2.1 ist der aktuelle Teststand, statt 0.2.0 installieren. Menüpunkt „Produktvergleich“ jetzt direkt links in der Hauptnavigation, nicht unter Werkzeuge. Gespeicherte Recherche erhalten; kostenfreien Anschlussbericht herunterladen. [Quellstand und Prüfungen 0.2.1](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/RECHERCHEPILOT_0.2.1/). 45 lokale Tests bestanden; Liveprüfung offen. Keine weitere Recherche und keine Änderung anderer Plugins.
