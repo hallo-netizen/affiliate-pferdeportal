@@ -119,16 +119,27 @@
         "href": "/category/wassertroege-fuer-weiden-installation/",
         "anchor": "Installation Wassertröge für Weiden",
         "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/wassertroege-fuer-weiden-faq/",
+        "anchor": "FAQ Wassertröge für Weiden",
+        "block": "further_information"
       }
     ],
     "link_registry": [
       {
         "href": "/category/wassertroege-fuer-weiden-installation/",
         "active": true
+      },
+      {
+        "href": "/category/wassertroege-fuer-weiden-faq/",
+        "active": true
       }
     ],
     "runtime_link_roles": [
-      "parent_category"
+      "parent_category",
+      "further_information"
     ],
     "wordpress_category": {
       "id": 0,
