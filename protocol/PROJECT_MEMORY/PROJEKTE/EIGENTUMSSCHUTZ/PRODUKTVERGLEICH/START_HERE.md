@@ -1,6 +1,6 @@
 # Hab & Bewahr – Produktvergleichsbüro
 Stand: 02.12.2026
-Status: Recherchepilot 0.1.0 lokal geprüft, Live-Recherche noch offen.
+Status: echte Recherche 0.1.0 erfolgreich, gemeinsamer Vergleichsbaustein lokal geprüft; Produktivanschluss offen.
 
 ## Verbindlicher Einstieg
 Das Büro ist die projektbezogene Ablage für Hab & Bewahr. Es schafft keine zweite Entscheidungsinstanz. Entwicklung und Zielvertrag gelten gemeinsam für alle drei Portale. Ausschließlich folgende zentrale Originaldokumente gelten:
@@ -16,5 +16,5 @@ Dateigröße: 5117 Bytes. SHA256: f40665493841a4dc7809c4fedd104cbf2f1b2665a4da13
 Versionsstand unverändert, keine Neuinstallation oder neue Softwarefreigabe. Quellcode und Testcode zusätzlich in /Eigentumsschutz/Produktvergleichsbüro. Gemeinsame ursprüngliche Ablage bleibt erhalten.
 
 ## Prüfnachweis und aktueller Auftrag
-Laut zentralem Entwicklungsprotokoll 25/25 lokale simulierte Tests bestanden. ZIP-Prüfsumme beim Ablegen erneut verifiziert. Keine Live-Abnahme, kein tatsächlich ausgelöster DataForSEO-Aufruf. Installation allein kostet nichts. Keine Cron- oder GitHub-Aktion, keine Änderungen fremder Plugins. Maximal zwei geplante Abfragen, 64 KiB eigener Datenspeicher, voraussichtliche Kosten 0,03144 USD bei dokumentiertem Preis; Kostenfreigabe im WordPress-Backend erforderlich.
-Nutzer installiert bei Hab & Bewahr; Werkzeuge > Produktvergleich > Recherche starten > Ergebnis herunterladen und im Chat bereitstellen. Fehler/Teilstand ebenfalls exportieren; nicht erneut kostenpflichtig bestellen. Nächster Entwicklungsblock: tatsächliche Nachfrage auswerten, Auswahlfilter kalibrieren, Anschluss der eigenen Beitragsart klären ohne Umbau fremder Plugins. Keine Fortsetzung auf fiktiven Daten.
+Laut zentralem Entwicklungsprotokoll 25/25 lokale simulierte Tests bestanden. ZIP-Prüfsumme beim Ablegen erneut verifiziert. Echter WordPress-Abruf am 02.12.2026 erfolgreich; 2 Aufträge, 53 Suchbegriffe, 0,03036 USD. Keine vollständige Live-Abnahme. Installation allein kostet nichts. Keine Cron- oder GitHub-Aktion, keine Änderungen fremder Plugins. Maximal zwei geplante Abfragen, 64 KiB eigener Datenspeicher, voraussichtliche Kosten 0,03144 USD bei dokumentiertem Preis; Kostenfreigabe im WordPress-Backend erforderlich.
+Nutzer hat installiert und echten Bericht geliefert. [Originalbericht](Recherchepilot_0.1.0_LIVE_2026-12-02.json). [Gemeinsame Nachfrage-/Vergleichsauswertung und Tests](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/RECHERCHEAUSWERTUNG/). 42 lokale Funktionsprüfungen und 4 Anschlussprüfungen ausgeführt. Nächster Entwicklungsblock: zulässige Beitragsart-/Fachpaketübergabe und exakte Affiliate-Identität; keine erneute Stichprobe oder unnötige Plugininstallation.
