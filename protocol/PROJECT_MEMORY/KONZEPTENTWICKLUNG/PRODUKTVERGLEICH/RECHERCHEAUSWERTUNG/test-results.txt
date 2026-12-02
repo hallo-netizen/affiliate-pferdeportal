@@ -1,0 +1,26 @@
+PASS actual report 53 unique rows
+PASS actual cost reconciled
+PASS nine requested queries without returned data
+PASS three measured model families
+PASS missing direct demand not zero
+PASS related variants not summed
+PASS subscription need kept separate
+PASS no cloud not falsely promoted to local storage
+PASS different uses not candidate demand
+PASS all real rows explicitly assigned once
+PASS repeat identical evidence
+PASS RESEARCH_NOT_COMPLETE
+PASS CONTEXT_MISMATCH
+PASS REQUEST_CONTEXT_MISMATCH
+PASS DUPLICATE_OWNERSHIP
+PASS COST_MISMATCH
+PASS explicit measured zero preserved
+PASS returned but missing volume distinct
+PASS UNREQUESTED_OVERVIEW
+PASS VOLUME_INVALID
+PASS duplicate identical observation not summed
+PASS conflicting observations not silently reconciled
+PASS unassigned preserved, not silently accepted
+PASS synthetic context routing hobby_depot
+PASS synthetic context routing pferdeatelier
+TOTAL 25 PASS
