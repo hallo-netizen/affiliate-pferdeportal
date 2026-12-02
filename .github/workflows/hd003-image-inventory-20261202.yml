@@ -1,0 +1,56 @@
+name: HD003 one-time image inventory and delete-path audit
+on:
+  push:
+    branches: [hobbyroom/hd003-150821-size-audit-20261202]
+    paths: [.github/workflows/hd003-image-inventory-20261202.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch exact published original
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd003-1.50.821-white-product-list-20261129 -R "${{ github.repository }}" -p HOBBY_DEPOT_DESIGN_HD003_1.50.821.zip -D /tmp
+      - name: Inspect all image paths and actual deletion implementation
+        run: |
+          python3 - <<'PY'
+          import zipfile,hashlib,collections,re,json
+          from pathlib import Path
+          p=Path('/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.821.zip')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='86c392b43057a477eb7fead9354e997822ec5a46ecad104f2455ed7c890034f8'
+          with zipfile.ZipFile(p) as z:
+            assert z.testzip() is None
+            files=[i for i in z.infolist() if Path(i.filename).suffix.lower() in {'.png','.jpg','.jpeg','.webp','.svg','.ico','.gif'}]
+            sources={i.filename:z.read(i).decode(errors='replace') for i in z.infolist() if i.filename.endswith(('.php','.css','.js','.json','.html','.txt'))}
+            groups=collections.defaultdict(list)
+            for i in files:
+              parts=i.filename.split('/')
+              key='/'.join(parts[2:-1]) or '(assets root)'
+              groups[key].append(i)
+            print('GROUPS',json.dumps([(k,len(v),sum(i.compress_size for i in v),[Path(i.filename).name for i in v[:5]]) for k,v in sorted(groups.items(),key=lambda kv:-sum(i.compress_size for i in kv[1]))],ensure_ascii=False))
+            for k,v in groups.items():
+              if 'hobby-depot' in k and len(v)>5:continue
+              literal=[];dynamic=[]
+              for name,s in sources.items():
+                if not name.endswith(('.php','.css','.js','.json')):continue
+                for no,line in enumerate(s.splitlines(),1):
+                  if k!='(assets root)' and k in line and len(dynamic)<12:
+                    dynamic.append([name,no,line.strip()[:360]])
+                  if len(literal)<12 and any(Path(i.filename).name in line for i in v):
+                    literal.append([name,no,line.strip()[:360]])
+              print('GROUP_REFS',json.dumps({'group':k,'examples':literal,'directory_refs':dynamic},ensure_ascii=False))
+            patterns=re.compile(r'wp_delete_attachment|wp_delete_file|wp_delete_post|wp_handle_upload|media_handle_upload|wp_insert_attachment|wp_upload_dir|WP_Filesystem|\bunlink\s*\(|->delete\s*\(|delete_image|remove_image|delete_photo|remove_photo|bild.{0,30}l[oö]sch|foto.{0,30}l[oö]sch|wp\.media|attachment_id|delete_asset|remove_asset',re.I)
+            for name,s in sources.items():
+              if not name.endswith(('.php','.js')):continue
+              lines=s.splitlines()
+              hits=[(n+1,line.strip()[:450]) for n,line in enumerate(lines) if patterns.search(line)]
+              print('IMAGE_MUTATION_SOURCE',name,'matches',len(hits),json.dumps(hits[:90],ensure_ascii=False))
+            for name,s in sources.items():
+              if not name.endswith('.php'):continue
+              hits=[(n+1,l.strip()[:400]) for n,l in enumerate(s.splitlines()) if re.search(r'add_(?:action|submenu_page|menu_page).*?(?:photo|image|bild|media|delete|remove|hobby_depot|hobby-depot)',l,re.I)]
+              if hits:print('ADMIN_HOOKS',name,json.dumps(hits[:70],ensure_ascii=False))
+          PY
