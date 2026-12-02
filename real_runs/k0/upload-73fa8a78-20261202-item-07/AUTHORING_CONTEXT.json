@@ -1,0 +1,146 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Worauf sollte ich beim Kauf eines gebrauchten Böckmann-Pferdeanhängers achten?",
+    "target_keyword": "böckmann pferdeanhänger gebraucht kaufen",
+    "category": "checklisten-fuer-pferdeanhaenger-faq",
+    "article_type": "FAQ",
+    "plan_slot": "08977e442ffd779a70b90fcbca4aa4d7e09d22bcd3b8883626d01a766590642c"
+  },
+  "content_profile": {
+    "search_intent": "Gebrauchtkauf – Böckmann"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.boeckmann.com/de/service/wartung-reparatur",
+          "source_title": "Böckmann: Wartung und Reparatur"
+        }
+      ],
+      "claims": [
+        "Böckmann empfiehlt eine fachkundige Prüfung alle zwölf Monate oder 5000 Kilometer.",
+        "Reifen, Bremsen und Bowdenzüge gehören zu den wichtigen Prüfpunkten.",
+        "Deichsel und Kupplung sind ebenfalls zu kontrollieren.",
+        "Je nach Modell sind Fenster und Versiegelungen zu prüfen."
+      ],
+      "fresh_research_reference_date": "2026-12-02"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "böckmann pferdeanhänger gebraucht kaufen",
+      "topic": "Worauf sollte ich beim Kauf eines gebrauchten Böckmann-Pferdeanhängers achten?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "checklisten-fuer-pferdeanhaenger-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Worauf sollte ich beim Kauf eines gebrauchten Böckmann-Pferdeanhängers achten?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.boeckmann.com/de/service/wartung-reparatur",
+        "source_title": "Böckmann: Wartung und Reparatur",
+        "evidence_text": "alle 12 Monate oder alle 5000 km",
+        "evidence_text_sha256": "7d252a4febf5c8774598d4c411940905d141c9dd96a00ccab6e2338a6a7212a2",
+        "statement": "Böckmann empfiehlt eine fachkundige Prüfung alle zwölf Monate oder 5000 Kilometer.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.boeckmann.com/de/service/wartung-reparatur",
+        "source_title": "Böckmann: Wartung und Reparatur",
+        "evidence_text": "Reifen, Bremsen und Bowdenzügen",
+        "evidence_text_sha256": "83be43babc7846f7f1abeb480c867065778bd5466df0c09fa11863b7f2b6dc12",
+        "statement": "Reifen, Bremsen und Bowdenzüge gehören zu den wichtigen Prüfpunkten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.boeckmann.com/de/service/wartung-reparatur",
+        "source_title": "Böckmann: Wartung und Reparatur",
+        "evidence_text": "Deichsel, Kupplung",
+        "evidence_text_sha256": "40725f64bde38178f264818beb327256b1dff4eac03df403afcab813ab1c252c",
+        "statement": "Deichsel und Kupplung sind ebenfalls zu kontrollieren.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.boeckmann.com/de/service/wartung-reparatur",
+        "source_title": "Böckmann: Wartung und Reparatur",
+        "evidence_text": "Fenstern und Versiegelungen",
+        "evidence_text_sha256": "6fa0abb2c1469d2ab561bc068b965daf9e2ff37ad74b7dcfd6b208405571a643",
+        "statement": "Je nach Modell sind Fenster und Versiegelungen zu prüfen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/checklisten-fuer-pferdeanhaenger-faq/",
+        "anchor": "Checklisten für Pferdeanhänger",
+        "block": "details"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/checklisten-fuer-pferdeanhaenger-faq/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "checklisten-fuer-pferdeanhaenger-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Böckmann",
+      "Gebrauchtanhänger",
+      "Boden",
+      "Wartung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Eine Kaufcheckliste ist bei einer konkreten Besichtigung hilfreicher als eine Tabelle."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
