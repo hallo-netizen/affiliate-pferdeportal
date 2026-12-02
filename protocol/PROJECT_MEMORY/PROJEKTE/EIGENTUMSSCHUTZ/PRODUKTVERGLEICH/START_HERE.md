@@ -36,3 +36,6 @@ Nutzer hat installiert und echten Bericht geliefert. [Originalbericht](Recherche
 
 ## Gebündeltes Mehrgruppen-Testupdate 0.4.0 – 02.12.2026
 Vier Gruppen, drei neue in einem gemeinsamen Abruf, 22 neue Begriffe (geschätzt 0,01464 USD), 241 lokale Prüfungen. Alte Berichte bleiben erhalten. [Quellen, Manifest und Tests](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/RECHERCHEPILOT_0.4.0/). 0.4.0 einmalig aktualisieren, Hauptmenü Produktvergleich > Weitere Produktgruppen > Produktgruppen gemeinsam recherchieren > Gruppenbericht herunterladen. Kein neuer Abruf bisher; keine Produktivfreigabe. Zielvertrag unverändert. Keine anderen Plugins verändert.
+
+## Wiederverwendbare Rechercheverwaltung 0.5.0 – aktueller Installationsstand
+[Quellcode, Anleitung, Manifest und Prüfungen](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/RECHERCHEVERWALTUNG_0.5.0/). Einmaliges Update statt fest eingebauter einzelner Rechercheläufe. 256 lokale Prüfungen, echte alte Berichte unverändert, neue beliebige Gruppen über Backend oder Datenimport, gemeinsamer Abruf und Aktualisierung, eigener Kostenrahmen und Archivierung. Pluginbüro /Eigentumsschutz/Plugins/Produktvergleich/Hab-und-Bewahr_Produktvergleich_Rechercheverwaltung_0.5.0.zip. Liveprüfung noch offen, keine Artikel-/Affiliate-Produktivfreigabe, keine Änderungen fremder Plugins. Zielvertrag bindend.

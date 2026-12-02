@@ -1,0 +1,38 @@
+PASS 1 three new groups, 22 phrases in one planned task
+PASS 2 16 attempted camera queries excluded from paid request
+PASS 3 one task base price, 22 items
+PASS 4 all new groups fit budget
+PASS 5 repeat same plan
+PASS 6 bounded budget defers complete groups
+PASS 7 no purchase without item budget
+PASS 8 item cap and no split groups
+PASS 9 EVIDENCE_VALIDITY_REQUIRED
+PASS 10 CONTEXT_MISMATCH
+PASS 11 GROUP_INVALID
+PASS 12 UNBOUND_GROUP_TERM
+PASS 13 CROSS_GROUP_TERM
+PASS 14 existing group extension not overwritten or lost
+PASS 15 single cost recorded once
+PASS 16 explicit zero kept
+PASS 17 unreturned model unknown
+PASS 18 water group receives its own rows only
+PASS 19 no invented group charge
+PASS 20 same market trend logic across new groups
+PASS 21 repeat identical evidence
+PASS 22 GROUP_RECEIPT_CONTEXT
+PASS 23 GROUP_RECEIPT_COST
+PASS 24 GROUP_RECEIPT_TERM
+PASS 25 GROUP_RECEIPT_TERM
+PASS 26 GROUP_RECEIPT_REQUEST
+PASS 27 GROUP_PROFILE_CHANGED
+PASS 28 empty provider rows not zero demand
+PASS 29 same comparison owner stays non-public Eigenständige Rauchwarnmelder
+PASS 30 same comparison owner stays non-public Vernetzte Wasserleckmelder
+PASS 31 manufacturer-listed HmIP-SWD-2 EAN passes exact identity checks
+PASS 32 family-only model excluded even with simulated demand
+PASS 33 same comparison owner stays non-public Mechanische Paketempfangsboxen
+PASS 34 official EAN with unknown trade status held back
+PASS 35 same core synthetic portal context hobby_depot
+PASS 36 same core synthetic portal context pferdeatelier
+LOCAL_BENCHMARK 500 plans ms=78.036779 peak_bytes=2097152 memory_delta_bytes=0
+TOTAL 36 PASS

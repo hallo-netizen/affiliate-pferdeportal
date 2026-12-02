@@ -1,0 +1,18 @@
+PASS real three-model dossier: no guessed trade identifiers
+PASS manufacturer SKU and merchant EAN are candidates only
+PASS Tapo revision not guessed
+PASS no publication
+PASS deterministic identity
+PASS synthetic source-bound GTIN accepted
+PASS same GTIN zero-padded alias
+PASS bad_checksum not handed to Affiliate
+PASS wrong_variant not handed to Affiliate
+PASS unverified_source not handed to Affiliate
+PASS stale not handed to Affiliate
+PASS wrong_scope not handed to Affiliate
+PASS unknown_market not handed to Affiliate
+PASS discontinued not handed to Affiliate
+PASS comparison excludes known discontinued product at its owner
+PASS mpn not handed to Affiliate
+PASS shared GTIN blocks both identities
+TOTAL 17 PASS
