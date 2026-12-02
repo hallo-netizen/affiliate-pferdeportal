@@ -1,0 +1,52 @@
+name: HD009 0.1.42 combined Amazon banner and performance
+on:
+  push:
+    branches: [hobbyroom/hd009-banner-transfer-audit-20261202]
+    paths: [.github/workflows/hd009_0142_banner_build.yml]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE/CURRENT.zip
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-007-HOBBYREGISTER-CORE/CURRENT.zip
+            scripts/hd009_0142_banner_build.py
+            scripts/hd009_0141_single_matcher_qa.py
+            scripts/hd009_0141_storage_qa.py
+            scripts/hd009_0141_compare_qa.py
+            scripts/hd009_0141_routing_qa.py
+            scripts/hd009_0141_refresh_qa.py
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - name: Fetch accepted design hierarchy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd003-1.50.824-banner-20261202 -R "${{ github.repository }}" -p HOBBY_DEPOT_DESIGN_HD003_1.50.824.zip -D /tmp
+      - name: Build full plugin and run focused functional checks
+        run: python3 scripts/hd009_0142_banner_build.py
+      - name: Execute existing original product matching, storage, compare, routing and refresh checks
+        run: |
+          set -euo pipefail
+          full=/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.42.zip
+          register=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-007-HOBBYREGISTER-CORE/CURRENT.zip
+          python3 scripts/hd009_0141_single_matcher_qa.py "$full" /tmp/full_match.php "$register"
+          php /tmp/full_match.php
+          python3 scripts/hd009_0141_storage_qa.py "$full" /tmp/full_storage.php "$register"
+          php /tmp/full_storage.php
+          python3 scripts/hd009_0141_compare_qa.py "$full" /tmp/full_compare.php
+          php /tmp/full_compare.php
+          python3 scripts/hd009_0141_routing_qa.py "$full" /tmp/full_target.php
+          php /tmp/full_target.php
+          python3 scripts/hd009_0141_refresh_qa.py "$full" /tmp/full_refresh.php
+          php /tmp/full_refresh.php
+      - name: Publish one complete verified candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create hobby-hd009-0.1.42-amazon-banner-20261202 /tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.42.zip -R "${{ github.repository }}" --target "${{ github.sha }}" --title 'Hobby Depot Affiliate-Zentrale 0.1.42' --notes 'One full replacement; exact mapped article search targets, independent banner rendering, request-local normalization reuse. Original product tests rerun. Unresolved target mappings withheld, private WordPress settings and live confirmation outstanding.' --prerelease
