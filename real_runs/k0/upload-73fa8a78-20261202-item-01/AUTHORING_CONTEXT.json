@@ -1,0 +1,160 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Pferdesolarium selber bauen und mögliche Sicherheitsrisiken kennen",
+    "target_keyword": "solarium pferd selber bauen",
+    "category": "alltags-pferde-haltungsformen",
+    "article_type": "Beratung",
+    "plan_slot": "3d232d51d39082beba62f464e6fe40e57b1c1041db5032807750c423284db29c"
+  },
+  "content_profile": {
+    "search_intent": "Sicherheit – Eigenbau"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://itaa-system.de/",
+          "source_title": "ITAA-System: Pferdesolarien"
+        },
+        {
+          "source_url": "https://itaa-system.de/ueber-uns",
+          "source_title": "ITAA-System: Fertigung und Prüfung"
+        },
+        {
+          "source_url": "https://www.gesetze-im-internet.de/nav/__13.html",
+          "source_title": "§ 13 NAV – Elektrische Anlage"
+        }
+      ],
+      "claims": [
+        "Für das konkret beschriebene Solaride-Gerät nennt der Hersteller einen Mindestabstand von 50 Zentimetern.",
+        "Das Gerät muss für die feuchte Stallumgebung geeignet sein.",
+        "Der Hersteller verweist auf eine elektrische Sicherheitsprüfung seiner Geräte.",
+        "Arbeiten an der festen elektrischen Anlage sind nach § 13 NAV grundsätzlich dem Netzbetreiber oder einem eingetragenen Installationsunternehmen vorbehalten."
+      ],
+      "fresh_research_reference_date": "2026-12-02"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "solarium pferd selber bauen",
+      "topic": "Pferdesolarium selber bauen und mögliche Sicherheitsrisiken kennen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "alltags-pferde-haltungsformen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Pferdesolarium selber bauen und mögliche Sicherheitsrisiken kennen",
+      "decision_criteria": [
+        "Elektrische Sicherheit",
+        "Aufhängung",
+        "Abstand",
+        "Feuchtigkeit"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://itaa-system.de/",
+        "source_title": "ITAA-System: Pferdesolarien",
+        "evidence_text": "Mindestabstand zum Pferd 50 cm",
+        "evidence_text_sha256": "9a177a450156a01f41bdf0d4903531740832dacc74bf83f105ff3e5b819008ad",
+        "statement": "Für das konkret beschriebene Solaride-Gerät nennt der Hersteller einen Mindestabstand von 50 Zentimetern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://itaa-system.de/ueber-uns",
+        "source_title": "ITAA-System: Fertigung und Prüfung",
+        "evidence_text": "läuft im feuchten, kalten Stall",
+        "evidence_text_sha256": "8e76b82b5cf3a07bc81194104d8a7860612510e3842e7149c51ebebd55cf4a58",
+        "statement": "Das Gerät muss für die feuchte Stallumgebung geeignet sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://itaa-system.de/ueber-uns",
+        "source_title": "ITAA-System: Fertigung und Prüfung",
+        "evidence_text": "Die elektrische Sicherheit unserer Pferdesolarien ist vom TÜV Thüringen geprüft",
+        "evidence_text_sha256": "1fb5de54b39a109c96f59f492e53c1763a7496c749e0bc14b8da0dc978959361",
+        "statement": "Der Hersteller verweist auf eine elektrische Sicherheitsprüfung seiner Geräte.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.gesetze-im-internet.de/nav/__13.html",
+        "source_title": "§ 13 NAV – Elektrische Anlage",
+        "evidence_text": "durch ein in ein Installateurverzeichnis eines Netzbetreibers eingetragenes Installationsunternehmen",
+        "evidence_text_sha256": "0dc699bc62930744ab3fc6b1a978b05d32df87cb4e7d761bf6c56bfa4db62090",
+        "statement": "Arbeiten an der festen elektrischen Anlage sind nach § 13 NAV grundsätzlich dem Netzbetreiber oder einem eingetragenen Installationsunternehmen vorbehalten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/alltags-pferde-haltungsformen/",
+        "anchor": "Alltag & Pferdehaltungsformen",
+        "block": "criteria"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/alltags-pferde-haltungsformen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "alltags-pferde-haltungsformen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Solarium",
+      "Eigenbau",
+      "Stall",
+      "Sicherheit"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Ein Eigenbau erfordert eine individuelle Sicherheitsbewertung; eine Tabelle würde allgemeingültige Maße suggerieren."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
