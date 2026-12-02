@@ -16,15 +16,23 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-metabolic-syndrome",
-          "source_title": "UC Davis: Equine metabolic syndrome"
+          "source_url": "https://vetmed.umn.edu/equine/research/equine-genetics-and-genomics-laboratory/projects/equine-metabolic-syndrome/management",
+          "source_title": "University of Minnesota College of Veterinary Medicine: Management"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/understanding-your-hay-analysis",
+          "source_title": "University of Minnesota Extension: Understanding your hay analysis"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/hay-in-horse-diets",
+          "source_title": "University of Minnesota Extension: Using hay in horse diets"
         }
       ],
       "claims": [
-        "UC Davis nennt die Begrenzung der gesamten Energieaufnahme als Teil des Managements von EMS.",
-        "UC Davis nennt für das Heu idealerweise weniger als zehn Prozent nichtstrukturelle Kohlenhydrate in der Trockenmasse.",
-        "UC Davis empfiehlt bei gewässertem Heu eine mineralische Ergänzung.",
-        "Der Fütterungsplan sollte mit der Tierarztpraxis besprochen werden."
+        "Bei EMS wird die Energieaufnahme zur Unterstützung der Gewichtsabnahme reduziert.",
+        "Die Universität empfiehlt für übergewichtige Pferde mit EMS eine Ration aus zucker- und stärkearmem Grasheu mit Mineralstoff- und Vitaminergänzung.",
+        "Bei zucker- und stärkeempfindlichen Pferden kann der NSC-Gehalt bei der Heuauswahl helfen.",
+        "Die Universität verweist auf energiearme Mineralstoff- und Vitaminergänzungen, die das Raufutter ergänzen."
       ],
       "fresh_research_reference_date": "2026-12-02"
     },
@@ -47,44 +55,44 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-metabolic-syndrome",
-        "source_title": "UC Davis: Equine metabolic syndrome",
-        "evidence_text": "restriction of total calorie intake",
-        "evidence_text_sha256": "813f192defeea9a685e0a90c8f867fa460d7dad937c05da605a5a4f2cc764513",
-        "statement": "UC Davis nennt die Begrenzung der gesamten Energieaufnahme als Teil des Managements von EMS.",
+        "source_url": "https://vetmed.umn.edu/equine/research/equine-genetics-and-genomics-laboratory/projects/equine-metabolic-syndrome/management",
+        "source_title": "University of Minnesota College of Veterinary Medicine: Management",
+        "evidence_text": "The amount of energy in the diet is reduced to facilitate weight loss",
+        "evidence_text_sha256": "ac1eb5dfb66e1a1c064e2aa539314abcb67759e829b74410bac90347aac0e8bb",
+        "statement": "Bei EMS wird die Energieaufnahme zur Unterstützung der Gewichtsabnahme reduziert.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F2": {
-        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-metabolic-syndrome",
-        "source_title": "UC Davis: Equine metabolic syndrome",
-        "evidence_text": "Ideally, NSCs should comprise <10% of the hay dry matter",
-        "evidence_text_sha256": "5ce91c649fa2fcbcdb3a1ad2c28c2b8d695492b803c28787201de53e85b9daad",
-        "statement": "UC Davis nennt für das Heu idealerweise weniger als zehn Prozent nichtstrukturelle Kohlenhydrate in der Trockenmasse.",
+        "source_url": "https://vetmed.umn.edu/equine/research/equine-genetics-and-genomics-laboratory/projects/equine-metabolic-syndrome/management",
+        "source_title": "University of Minnesota College of Veterinary Medicine: Management",
+        "evidence_text": "Obese horses and ponies should be provided a low NSC grass hay diet with mineral/vitamin supplementation.",
+        "evidence_text_sha256": "aad518d285056e48a7c1def42b814470e4ffd224f03c614367e5c617f58c4892",
+        "statement": "Die Universität empfiehlt für übergewichtige Pferde mit EMS eine Ration aus zucker- und stärkearmem Grasheu mit Mineralstoff- und Vitaminergänzung.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F3": {
-        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-metabolic-syndrome",
-        "source_title": "UC Davis: Equine metabolic syndrome",
-        "evidence_text": "give a mineral supplement to animals fed soaked hay",
-        "evidence_text_sha256": "c9f6a04144f84e4983ea0ac7ae1fe957d9f6cc2c4446696663d95be808d41368",
-        "statement": "UC Davis empfiehlt bei gewässertem Heu eine mineralische Ergänzung.",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/understanding-your-hay-analysis",
+        "source_title": "University of Minnesota Extension: Understanding your hay analysis",
+        "evidence_text": "the NSC level can be helpful in selecting hay",
+        "evidence_text_sha256": "bedb9325bdc3a19546f0e901819a580c1c3d97799c660c76794ea7f0f120625e",
+        "statement": "Bei zucker- und stärkeempfindlichen Pferden kann der NSC-Gehalt bei der Heuauswahl helfen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F4": {
-        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-metabolic-syndrome",
-        "source_title": "UC Davis: Equine metabolic syndrome",
-        "evidence_text": "a diet plan should be discussed with a veterinarian",
-        "evidence_text_sha256": "65d00ea289e1ad6878958c8313a0d8e5f3f1fa3484c00e2eaf40c5d2741c9bc6",
-        "statement": "Der Fütterungsplan sollte mit der Tierarztpraxis besprochen werden.",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/hay-in-horse-diets",
+        "source_title": "University of Minnesota Extension: Using hay in horse diets",
+        "evidence_text": "Most commercial feed companies offer a vitamin and mineral supplement that’s low in digestible energy and complements the nutrient content of forages.",
+        "evidence_text_sha256": "1d39bb1336045eedef750102bd9d593ddb25bd2ebda2c7a053feb3743165b1bd",
+        "statement": "Die Universität verweist auf energiearme Mineralstoff- und Vitaminergänzungen, die das Raufutter ergänzen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
