@@ -104,8 +104,8 @@
       },
       {
         "role": "further_information",
-        "href": "/transport/transport-anhaengerpflege/checklisten-fuer-pferdeanhaenger/",
-        "anchor": "Checklisten für Pferdeanhänger",
+        "href": "/category/stuetzraeder-sicherheit/",
+        "anchor": "Sicherheit Stützräder",
         "block": "further_information"
       }
     ],
@@ -115,7 +115,7 @@
         "active": true
       },
       {
-        "href": "/transport/transport-anhaengerpflege/checklisten-fuer-pferdeanhaenger/",
+        "href": "/category/stuetzraeder-sicherheit/",
         "active": true
       }
     ],
