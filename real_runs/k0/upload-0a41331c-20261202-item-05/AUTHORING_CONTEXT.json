@@ -105,8 +105,8 @@
       },
       {
         "role": "further_information",
-        "href": "/transport/transport-anhaenger/holz-poly-pferdeanhaenger/",
-        "anchor": "Holz-Poly-Pferdeanhänger",
+        "href": "/transport/transport-anhaenger/pferdeanhaenger-mit-sattelkammer/",
+        "anchor": "Pferdeanhänger mit Sattelkammer",
         "block": "further_information"
       }
     ],
@@ -116,7 +116,7 @@
         "active": true
       },
       {
-        "href": "/transport/transport-anhaenger/holz-poly-pferdeanhaenger/",
+        "href": "/transport/transport-anhaenger/pferdeanhaenger-mit-sattelkammer/",
         "active": true
       }
     ],
