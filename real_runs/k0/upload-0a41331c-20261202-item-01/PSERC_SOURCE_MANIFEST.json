@@ -1,0 +1,247 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 12,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Deichselabdeckungen für Pferdeanhänger als Wetterschutz nutzen",
+        "target_keyword": "deichselabdeckung pferdeanhänger",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "b7fd96a40beb2e97de345f31242aa1bde1d6fe8a4fa76c058c6e95b0181c7408"
+      },
+      {
+        "title": "Humbaur-Pferdeanhänger nach Ausstattung und Nutzung vergleichen",
+        "target_keyword": "humbaur pferdeanhänger",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Vergleich",
+        "plan_slot": "da724dc958a6da40401d45580a3453783467075fc1c2403f51ac0d444a9cecc0"
+      },
+      {
+        "title": "Pferdeanhänger für vier Pferde und die Anforderungen an das Zugfahrzeug",
+        "target_keyword": "pferdeanhänger 4 pferde",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "6ec8c317e2c0bbd3a254dca7a32916b812a97b6ad1424e6177861c7d4bda3ae5"
+      },
+      {
+        "title": "Pferdeanhänger für drei Pferde nach Platzangebot und Gewicht auswählen",
+        "target_keyword": "pferdeanhänger 3 pferde",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "3abf99e34892e4128a09f4879c810258f3beef62a28f6c3d5fa11a9e889acd74"
+      },
+      {
+        "title": "Sirius-Pferdeanhänger und ihre Ausstattungsvarianten im Überblick",
+        "target_keyword": "pferdeanhänger sirius",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "b8e054cf3b7aab029cdafdbf4dafe0670a8efbf69bdf1bedfc9e0cb931e222af"
+      },
+      {
+        "title": "Wie zeigen Pferde Trauer nach einem Verlust?",
+        "target_keyword": "Wie zeigen Pferde Trauer?",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "01611f44db8f9b4845d5310f4969cae184687703244b085389574e6f2757977a"
+      },
+      {
+        "title": "Mineralfutter für ältere Pferde bei veränderter Futteraufnahme",
+        "target_keyword": "mineralfutter für ältere pferde",
+        "category": "mineralfutter-fuer-pferde-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "aceae6d2a3bb34dc08ec86dbfc361dff15c1cdec2a38e4a379ef3de14e096425"
+      },
+      {
+        "title": "Gutes Mineralfutter für Pferde an der Deklaration erkennen",
+        "target_keyword": "gutes mineralfutter für pferde",
+        "category": "mineralfutter-fuer-pferde-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "ac7ba376ec7ed9c1674b60ae159aa4eefdb2f1d9ca79f319441b77bca14f8712"
+      },
+      {
+        "title": "Mineralfutter für Pferde anhand der Tagesportion vergleichen",
+        "target_keyword": "bestes mineralfutter für pferde",
+        "category": "mineralfutter-fuer-pferde-vergleich",
+        "article_type": "Vergleich",
+        "plan_slot": "e8d37b4b2d363c40798034a0849bd076de48f2b03e43c001f4f6dc25d194326e"
+      },
+      {
+        "title": "Woran man hochwertiges Mineralfutter für Pferde erkennt",
+        "target_keyword": "hochwertiges mineralfutter für pferde",
+        "category": "mineralfutter-fuer-pferde-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "0cf2d61ad2e899a94cc4b77413fac9b82ac5d1d58e0ba4bbaa8dc8481cb84088"
+      },
+      {
+        "title": "Welches Mineralfutter eignet sich für übergewichtige Pferde bei einer Diät?",
+        "target_keyword": "Welches mineralfutter für dicke pferde?",
+        "category": "mineralfutter-fuer-pferde-faq",
+        "article_type": "FAQ",
+        "plan_slot": "efa140f9442cb940c7d89e4fc45bb8a41ac103ba5a84081b16ac108d8f0e9dc3"
+      },
+      {
+        "title": "Welches Mineralfutter eignet sich für Pferde mit EMS bei energiebegrenzter Fütterung?",
+        "target_keyword": "Welches mineralfutter für ems pferde?",
+        "category": "mineralfutter-fuer-pferde-faq",
+        "article_type": "FAQ",
+        "plan_slot": "c558cff0e09e5f141204fff2b748202ef5154b19edb913cb9263730451a7a989"
+      }
+    ],
+    "batch_sha256": "0a41331cbac241fcde85f26ab2d15ae70b6fa93516c4e29c422edbd03bd95db0"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Deichselabdeckungen für Pferdeanhänger als Wetterschutz nutzen",
+        "target_keyword": "deichselabdeckung pferdeanhänger",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "b7fd96a40beb2e97de345f31242aa1bde1d6fe8a4fa76c058c6e95b0181c7408"
+      },
+      "order_id": "TXE-7829e9e96cdc5eaafebe1fb9aefbf254",
+      "article_id": "article:ffcbc346ce84e8464651d43c",
+      "search_intent": "Zubehör – Deichselschutz"
+    },
+    {
+      "metadata_binding": {
+        "title": "Humbaur-Pferdeanhänger nach Ausstattung und Nutzung vergleichen",
+        "target_keyword": "humbaur pferdeanhänger",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Vergleich",
+        "plan_slot": "da724dc958a6da40401d45580a3453783467075fc1c2403f51ac0d444a9cecc0"
+      },
+      "order_id": "TXE-7eb7b116d7df3f486f21edc0079beb3a",
+      "article_id": "article:2965f53520894d5c885889dd",
+      "search_intent": "Markenberatung – Humbaur"
+    },
+    {
+      "metadata_binding": {
+        "title": "Pferdeanhänger für vier Pferde und die Anforderungen an das Zugfahrzeug",
+        "target_keyword": "pferdeanhänger 4 pferde",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "6ec8c317e2c0bbd3a254dca7a32916b812a97b6ad1424e6177861c7d4bda3ae5"
+      },
+      "order_id": "TXE-f8489ed8651c9de418572e146a1baf0c",
+      "article_id": "article:36efe6a8554ae6e417188c80",
+      "search_intent": "Kaufberatung – vier Pferde"
+    },
+    {
+      "metadata_binding": {
+        "title": "Pferdeanhänger für drei Pferde nach Platzangebot und Gewicht auswählen",
+        "target_keyword": "pferdeanhänger 3 pferde",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "3abf99e34892e4128a09f4879c810258f3beef62a28f6c3d5fa11a9e889acd74"
+      },
+      "order_id": "TXE-6fa3cd362b7f2922509d1bb47520f079",
+      "article_id": "article:c7574ad9a2d94461acba02c6",
+      "search_intent": "Kaufberatung – drei Pferde"
+    },
+    {
+      "metadata_binding": {
+        "title": "Sirius-Pferdeanhänger und ihre Ausstattungsvarianten im Überblick",
+        "target_keyword": "pferdeanhänger sirius",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "b8e054cf3b7aab029cdafdbf4dafe0670a8efbf69bdf1bedfc9e0cb931e222af"
+      },
+      "order_id": "TXE-63db9f1fcb25866d7385d2346dd39ad8",
+      "article_id": "article:b87514720e994978c0f0b835",
+      "search_intent": "Markenberatung – Sirius"
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie zeigen Pferde Trauer nach einem Verlust?",
+        "target_keyword": "Wie zeigen Pferde Trauer?",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "01611f44db8f9b4845d5310f4969cae184687703244b085389574e6f2757977a"
+      },
+      "order_id": "TXE-045ace93241739060275ae06e9d30bd0",
+      "article_id": "article:61b96d2c10c758613da2e3d3",
+      "search_intent": "An welchen Verhaltensänderungen lässt sich mögliche Trauer eines Pferdes nach einem Verlust erkennen, ohne menschliche Gefühle ungeprüft zu übertragen?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Mineralfutter für ältere Pferde bei veränderter Futteraufnahme",
+        "target_keyword": "mineralfutter für ältere pferde",
+        "category": "mineralfutter-fuer-pferde-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "aceae6d2a3bb34dc08ec86dbfc361dff15c1cdec2a38e4a379ef3de14e096425"
+      },
+      "order_id": "TXE-f6de5dc126d8f4ca415cbbd78aff203b",
+      "article_id": "article:f620758439a9d888cedfb80e",
+      "search_intent": "Welche besonderen Anforderungen an Mineralfutter ergeben sich bei älteren Pferden aus altersbedingt verändertem Fressverhalten und der Futteraufnahme?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Gutes Mineralfutter für Pferde an der Deklaration erkennen",
+        "target_keyword": "gutes mineralfutter für pferde",
+        "category": "mineralfutter-fuer-pferde-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "ac7ba376ec7ed9c1674b60ae159aa4eefdb2f1d9ca79f319441b77bca14f8712"
+      },
+      "order_id": "TXE-e79175ec09f4e4629fdcb9262132a6e5",
+      "article_id": "article:87e442d53a5d6fbe217fb560",
+      "search_intent": "Woran erkennt man ein geeignetes Mineralfutter anhand konkreter Deklarationsmerkmale und der tatsächlichen Nährstoffmenge pro Tagesportion?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Mineralfutter für Pferde anhand der Tagesportion vergleichen",
+        "target_keyword": "bestes mineralfutter für pferde",
+        "category": "mineralfutter-fuer-pferde-vergleich",
+        "article_type": "Vergleich",
+        "plan_slot": "e8d37b4b2d363c40798034a0849bd076de48f2b03e43c001f4f6dc25d194326e"
+      },
+      "order_id": "TXE-4742c7889ed1c77d46a78a5de843494c",
+      "article_id": "article:f7ec3d88006fdbede530d135",
+      "search_intent": "Welche Mineralfutter-Produktprofile lassen sich hinsichtlich Mineralstoffmengen pro Tagesportion für unterschiedliche Bedarfssituationen vergleichen, statt pauschal einen Sieger zu nennen?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Woran man hochwertiges Mineralfutter für Pferde erkennt",
+        "target_keyword": "hochwertiges mineralfutter für pferde",
+        "category": "mineralfutter-fuer-pferde-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "0cf2d61ad2e899a94cc4b77413fac9b82ac5d1d58e0ba4bbaa8dc8481cb84088"
+      },
+      "order_id": "TXE-d97b0652fd4941aef7f31f0deb87825d",
+      "article_id": "article:0f7dce0e77394b3a16f5dcdc",
+      "search_intent": "Wie lassen sich Qualitätsmerkmale eines Mineralfutters wie nachvollziehbare Zusammensetzung, Rohstoffangaben und Deklaration beurteilen?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Welches Mineralfutter eignet sich für übergewichtige Pferde bei einer Diät?",
+        "target_keyword": "Welches mineralfutter für dicke pferde?",
+        "category": "mineralfutter-fuer-pferde-faq",
+        "article_type": "FAQ",
+        "plan_slot": "efa140f9442cb940c7d89e4fc45bb8a41ac103ba5a84081b16ac108d8f0e9dc3"
+      },
+      "order_id": "TXE-e8286c7bd55b25994a0dcfb3b8d1b4b6",
+      "article_id": "article:6b91371a0df77e0964ce0ea0",
+      "search_intent": "Welches Mineralfutter eignet sich bei einer energiereduzierten Ration übergewichtiger Pferde, insbesondere wie lassen sich Trägerstoffe und Energiezufuhr beurteilen?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Welches Mineralfutter eignet sich für Pferde mit EMS bei energiebegrenzter Fütterung?",
+        "target_keyword": "Welches mineralfutter für ems pferde?",
+        "category": "mineralfutter-fuer-pferde-faq",
+        "article_type": "FAQ",
+        "plan_slot": "c558cff0e09e5f141204fff2b748202ef5154b19edb913cb9263730451a7a989"
+      },
+      "order_id": "TXE-31f1b4b990d0f0e06e9789d6a55d51fb",
+      "article_id": "article:5562f26e0fc0e7fde2c4aa2e",
+      "search_intent": "Welches Mineralfutter kommt bei EMS insbesondere hinsichtlich Zucker, Stärke und der mineralischen Ergänzung einer energiebegrenzten Ration infrage?"
+    }
+  ],
+  "manifest_sha256": "6c2c8f0d68d446df1883f3bb141a3d2a56b95588e8d6c25b6d2b7efbf79d4a63"
+}

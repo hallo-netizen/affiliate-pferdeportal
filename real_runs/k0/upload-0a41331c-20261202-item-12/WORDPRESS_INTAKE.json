@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welches Mineralfutter eignet sich für Pferde mit EMS bei energiebegrenzter Fütterung?",
+      "target_keyword": "Welches mineralfutter für ems pferde?",
+      "category": "mineralfutter-fuer-pferde-faq",
+      "article_type": "FAQ",
+      "plan_slot": "c558cff0e09e5f141204fff2b748202ef5154b19edb913cb9263730451a7a989"
+    }
+  ],
+  "batch_sha256": "896acef36baf30d3fa46c84709b61ad710f0b57f0a0783e8088b6fa4647d37da"
+}

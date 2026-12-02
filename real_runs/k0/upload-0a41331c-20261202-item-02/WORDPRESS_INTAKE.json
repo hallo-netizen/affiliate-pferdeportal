@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Humbaur-Pferdeanhänger nach Ausstattung und Nutzung vergleichen",
+      "target_keyword": "humbaur pferdeanhänger",
+      "category": "recht-finanzen-organisation",
+      "article_type": "Vergleich",
+      "plan_slot": "da724dc958a6da40401d45580a3453783467075fc1c2403f51ac0d444a9cecc0"
+    }
+  ],
+  "batch_sha256": "df6b2be528de9ee7dc993cd2c8adde646910bc3533964538e93f0c3c67de4710"
+}

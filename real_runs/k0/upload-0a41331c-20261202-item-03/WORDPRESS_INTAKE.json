@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Pferdeanhänger für vier Pferde und die Anforderungen an das Zugfahrzeug",
+      "target_keyword": "pferdeanhänger 4 pferde",
+      "category": "recht-finanzen-organisation",
+      "article_type": "Beratung",
+      "plan_slot": "6ec8c317e2c0bbd3a254dca7a32916b812a97b6ad1424e6177861c7d4bda3ae5"
+    }
+  ],
+  "batch_sha256": "0fe0223b87dbd3b08153a894bd0730b07776736ce3103cf3f0e52a8b515f6460"
+}

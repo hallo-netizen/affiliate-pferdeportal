@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Woran man hochwertiges Mineralfutter für Pferde erkennt",
+      "target_keyword": "hochwertiges mineralfutter für pferde",
+      "category": "mineralfutter-fuer-pferde-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "0cf2d61ad2e899a94cc4b77413fac9b82ac5d1d58e0ba4bbaa8dc8481cb84088"
+    }
+  ],
+  "batch_sha256": "a2701dde09b4e04e122e0d15c7172d26a8c4e6339f424b3251153c929b0a21a6"
+}

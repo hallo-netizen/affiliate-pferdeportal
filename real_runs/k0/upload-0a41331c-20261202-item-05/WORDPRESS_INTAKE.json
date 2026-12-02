@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Sirius-Pferdeanhänger und ihre Ausstattungsvarianten im Überblick",
+      "target_keyword": "pferdeanhänger sirius",
+      "category": "recht-finanzen-organisation",
+      "article_type": "Beratung",
+      "plan_slot": "b8e054cf3b7aab029cdafdbf4dafe0670a8efbf69bdf1bedfc9e0cb931e222af"
+    }
+  ],
+  "batch_sha256": "386d42c462ab5960732893cf039c4921687c4750405f71d07636b2da02d65d3f"
+}

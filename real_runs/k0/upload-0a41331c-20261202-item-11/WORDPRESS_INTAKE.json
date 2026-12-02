@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welches Mineralfutter eignet sich für übergewichtige Pferde bei einer Diät?",
+      "target_keyword": "Welches mineralfutter für dicke pferde?",
+      "category": "mineralfutter-fuer-pferde-faq",
+      "article_type": "FAQ",
+      "plan_slot": "efa140f9442cb940c7d89e4fc45bb8a41ac103ba5a84081b16ac108d8f0e9dc3"
+    }
+  ],
+  "batch_sha256": "6ef410bf34bab17e8e0d48c626f3b843391f91a11846deba2e96bcfd8c004a79"
+}

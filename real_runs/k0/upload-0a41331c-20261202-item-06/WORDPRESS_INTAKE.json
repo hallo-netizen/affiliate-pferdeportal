@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie zeigen Pferde Trauer nach einem Verlust?",
+      "target_keyword": "Wie zeigen Pferde Trauer?",
+      "category": "pferde-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "01611f44db8f9b4845d5310f4969cae184687703244b085389574e6f2757977a"
+    }
+  ],
+  "batch_sha256": "5867969862bb7e882420f47d6967c2d2cd62e1d29731fbfae99eec3b64b43dbf"
+}

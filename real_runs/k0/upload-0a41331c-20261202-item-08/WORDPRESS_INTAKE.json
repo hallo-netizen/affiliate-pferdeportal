@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Gutes Mineralfutter für Pferde an der Deklaration erkennen",
+      "target_keyword": "gutes mineralfutter für pferde",
+      "category": "mineralfutter-fuer-pferde-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "ac7ba376ec7ed9c1674b60ae159aa4eefdb2f1d9ca79f319441b77bca14f8712"
+    }
+  ],
+  "batch_sha256": "a0b44f5248c01db53aa65999b0e22dae4dc575ec7e80ebc41aae657c3c3985a8"
+}

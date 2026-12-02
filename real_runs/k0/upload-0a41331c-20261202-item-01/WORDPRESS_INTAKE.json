@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Deichselabdeckungen für Pferdeanhänger als Wetterschutz nutzen",
+      "target_keyword": "deichselabdeckung pferdeanhänger",
+      "category": "recht-finanzen-organisation",
+      "article_type": "Beratung",
+      "plan_slot": "b7fd96a40beb2e97de345f31242aa1bde1d6fe8a4fa76c058c6e95b0181c7408"
+    }
+  ],
+  "batch_sha256": "b57f4e919d1a2082d2f91b797355e87341ab24ee44f14171abd8eecb517a4b17"
+}

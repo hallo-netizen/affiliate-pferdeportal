@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Mineralfutter für ältere Pferde bei veränderter Futteraufnahme",
+      "target_keyword": "mineralfutter für ältere pferde",
+      "category": "mineralfutter-fuer-pferde-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "aceae6d2a3bb34dc08ec86dbfc361dff15c1cdec2a38e4a379ef3de14e096425"
+    }
+  ],
+  "batch_sha256": "769c82aabe4eaef8cca33e95a906bcd92add7c5a36833f38dbc147d8db9aab65"
+}
