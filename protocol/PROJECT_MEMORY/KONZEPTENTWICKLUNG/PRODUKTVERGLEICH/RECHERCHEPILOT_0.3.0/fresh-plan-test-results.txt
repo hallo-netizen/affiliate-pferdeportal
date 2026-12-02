@@ -1,0 +1,13 @@
+PASS real completed pilot does not reorder any of 12 requested terms
+PASS all 50 real observed phrases reused
+PASS only missing unique terms planned, one task
+PASS budget truncates batch without discarding remainder
+PASS no paid task without result budget
+PASS item cap enforced
+PASS unassigned existing search value not reordered
+PASS returned missing volume not automatically reordered
+PASS cross-portal evidence not silently reused
+PASS overlength keyword rejected
+PASS hard batch limit
+PASS deterministic planning only, no execution
+TOTAL 12 PASS

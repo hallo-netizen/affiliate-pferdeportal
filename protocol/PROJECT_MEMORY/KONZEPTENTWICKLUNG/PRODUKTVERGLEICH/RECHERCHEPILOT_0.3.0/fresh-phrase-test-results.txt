@@ -1,0 +1,22 @@
+PASS existing 53 real terms unchanged
+PASS known solar wording or unknown modifier: überwachungskamera außen solar kaufen
+PASS known solar wording or unknown modifier: solar überwachungskamera für außen
+PASS known solar wording or unknown modifier: überwachungskamera außen mit solar-panel
+PASS subscription wording
+PASS unresolved überwachungskamera außen ohne solar
+PASS unresolved überwachungskamera außen kein solar
+PASS unresolved überwachungskamera außen solar ohne wlan
+PASS unresolved überwachungskamera außen solar arlo
+PASS unresolved überwachungskamera außen solar dashcam
+PASS unresolved überwachungskamera außen solar defekt
+PASS unresolved überwachungskamera außen solarset
+PASS unresolved überwachungskamera außen solar mit sim karte
+PASS unresolved überwachungskamera außen ohne abo ohne wlan
+PASS unresolved tapo c425 v2 akku
+PASS unresolved überwachungskamera außen solar ohne abo
+PASS ambiguous signals not assigned
+PASS no guessed model identity
+PASS unanchored one-word rule rejected
+PASS synthetic generic profile hobby_depot
+PASS synthetic generic profile pferdeatelier
+TOTAL 21 PASS

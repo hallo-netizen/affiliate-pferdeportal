@@ -27,3 +27,6 @@ Nutzer hat installiert und echten Bericht geliefert. [Originalbericht](Recherche
 
 ## Aktueller Folgestand nach Live-Anschlussbericht 0.2.1
 [Originalbericht](Anschlussbericht_0.2.1_LIVE_2026-12-02.json) erhalten. 2 zusätzliche DB-Abfragen, 4,24 ms (nur Admin-Prüfpfad), keine neuen Kosten, Recherche unverändert. Exakte Affiliate-Methoden bestätigt, vollständige Auswahl noch offen. Originaltext unterstützt Produktvergleich weiterhin nicht. [Gemeinsamer Recherchebaustein und Prüfungen](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/RECHERCHEAUSWERTUNG/) erweitert. Keine neue Installation; Zielvertrag und zentrale Protokollierung unverändert.
+
+## Aktueller Folgestand 0.3.0 – 02.12.2026
+0.3.0 in /Eigentumsschutz/Plugins/Produktvergleich/ gespeichert, ersetzt 0.2.1 ohne Deinstallation. [Quellstand, Manifest und Tests](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/RECHERCHEPILOT_0.3.0/). 135 lokale Prüfbehauptungen bestanden. Nächster Schritt im Hauptmenü Produktvergleich: Weitere Modellkandidaten, einmalige Kostenfreigabe (geschätzt 0,01248 USD), Modellnachfrage ergänzen, Ergänzungsbericht herunterladen. Alte Recherche nicht erneut starten. Keine anderen Plugins verändert. Kein Live-PASS oder produktive Artikelerstellung. Zielvertrag bleibt bindend.

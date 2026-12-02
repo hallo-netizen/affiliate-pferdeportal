@@ -1,0 +1,16 @@
+{
+  "terms": [
+    "tapo c410",
+    "reolink argus 4 pro",
+    "eufy solocam s220",
+    "arlo essential outdoor 2 generation"
+  ],
+  "sources": {
+    "tapo c410": "https://www.tp-link.com/de/home-networking/cloud-camera/tapo-c410/",
+    "reolink argus 4 pro": "https://reolink.com/de/product/argus-4-pro/",
+    "eufy solocam s220": "https://de.eufy.com/blogs/security-camera/solar-wireless-security-cameras",
+    "arlo essential outdoor 2 generation": "https://www.arlo.com/de_de/support/faq/device-features/arlo-essential-outdoor-camera-2nd-generation-faq"
+  },
+  "checked_on": "2026-12-02",
+  "scope": "Further manufacturer-documented candidates, no market completeness or verified trade identity claimed. Blink Outdoor 4 excluded here because primary cells rather than confirmed rechargeable battery."
+}

@@ -1,0 +1,39 @@
+{
+  "version": "0.3.0",
+  "prior": "0.2.1",
+  "zip": "Hab-und-Bewahr_Produktvergleich_Recherchepilot_0.3.0.zip",
+  "zip_bytes": 18216,
+  "zip_sha256": "5d4da23531df0d85b4973a44aba8c4aaeb497bb638fa612c034bbdf7c8583497",
+  "scope": "One additional bounded market model-family overview batch, existing original pilot unchanged, no publication.",
+  "actual_existing_report_sha256": "c123525ed661fd71e380427cb6b62ad3180c04c5c9daf855c6fb9384651875b5",
+  "tests_fresh": {
+    "demand": 25,
+    "phrase": 21,
+    "plan": 12,
+    "pilot": 25,
+    "menu": 6,
+    "inspection": 14,
+    "market": 32,
+    "total": 135
+  },
+  "limits": {
+    "additional_requests": 1,
+    "new_model_phrases": 4,
+    "estimated_max_usd": 0.01248,
+    "own_additional_storage_bytes": 16384,
+    "external_cost_this_development": 0
+  },
+  "live_status": "NOT_TESTED",
+  "original_research_unchanged": true,
+  "other_plugins_unchanged": true,
+  "publish_allowed": false,
+  "files": {
+    "produktvergleich-recherche/demand.php": "3d67d773c1d230e69e4479e22333cf43f09339b75bfe708a595cced61214637e",
+    "produktvergleich-recherche/produktvergleich-recherche.php": "171dd3e05077f769dd57af999368178f2196b5f88edf855f2ebede96bd74902b",
+    "produktvergleich-recherche/inspection.php": "d9290002a10d679e7c463b8968e82eebc7290b6caf8ebe49295fd5a26b6f794d",
+    "produktvergleich-recherche/data/analysis-summary.json": "db8766d69d28e36678157b2323c0e3f2f6bf977678837719abd253551ab98864",
+    "produktvergleich-recherche/data/market-candidates.json": "4897e2a66e4f81af5a14b4631a9b7bf77293ab28f9acba90f19eb7bf9899de6f",
+    "produktvergleich-recherche/data/market-profile.json": "955bf9e48a62ea403c142c372412f60f098fe7ddf4823f1566b8b1df5fc92e34",
+    "produktvergleich-recherche/data/market-plan.json": "55d468f69114b182e652109df67f51ecd4303843de37ab2f29a765d9901f095a"
+  }
+}

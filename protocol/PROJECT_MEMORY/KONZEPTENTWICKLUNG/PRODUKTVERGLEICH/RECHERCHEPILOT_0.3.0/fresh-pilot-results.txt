@@ -1,0 +1,26 @@
+PASS 1 frontend registers no hooks, no reads/writes/network
+PASS 2 only admin hooks
+PASS 3 no consent no purchase
+PASS 4 wrong portal blocked
+PASS 5 unreadable credentials no purchase
+PASS 6 normal two-stage completion
+PASS 7 bounded two calls
+PASS 8 complete exact metrics reused instead of reordered
+PASS 9 actual provider costs preserved
+PASS 10 bounded compact state contains no credentials or arbitrary raw fields
+PASS 11 HTTPS fixed endpoint, no redirects, response bounded
+PASS 12 repeat no writes or purchase
+PASS 13 lost atomic reservation no purchase
+PASS 14 first timeout stops further purchases
+PASS 15 timeout replay no purchase
+PASS 16 second timeout preserves first result
+PASS 17 second timeout replay blocked
+PASS 18 malformed provider response no retry
+PASS 19 too many results blocked
+PASS 20 unexpected first cost no further purchase
+PASS 21 all planned metrics present, second request skipped
+PASS 22 failed persistence before purchase prevents request
+PASS 23 missing volume unknown
+PASS 24 zero volume preserved
+PASS 25 oversize response blocked
+TOTAL 25 PASS

@@ -1,0 +1,290 @@
+{
+  "portal": "hab_und_bewahr",
+  "group": "Akku-Außenüberwachungskameras",
+  "location": "Germany",
+  "language": "German",
+  "signals": {
+    "model_tapo": {
+      "type": "model",
+      "scope": "model_family",
+      "terms": [
+        "tapo c425"
+      ]
+    },
+    "model_reolink": {
+      "type": "model",
+      "scope": "model_family",
+      "terms": [
+        "reolink argus 3 pro"
+      ]
+    },
+    "model_eufy": {
+      "type": "model",
+      "scope": "model_family",
+      "terms": [
+        "eufy solocam s340"
+      ]
+    },
+    "direct_pair_1": {
+      "type": "comparison",
+      "scope": "exact_model_families",
+      "terms": [
+        "tapo c425 vs reolink argus 3 pro"
+      ]
+    },
+    "direct_pair_2": {
+      "type": "comparison",
+      "scope": "exact_model_families",
+      "terms": [
+        "reolink argus 3 pro vs eufy solocam s340"
+      ]
+    },
+    "battery_comparison": {
+      "type": "comparison",
+      "scope": "battery_outdoor",
+      "terms": [
+        "akku überwachungskamera außen vergleich"
+      ]
+    },
+    "wireless_comparison": {
+      "type": "comparison",
+      "scope": "outdoor_wireless_not_necessarily_battery",
+      "terms": [
+        "beste überwachungskamera außen kabellos",
+        "überwachungskamera kabellos testsieger"
+      ]
+    },
+    "outdoor_comparison": {
+      "type": "comparison",
+      "scope": "broader_outdoor",
+      "terms": [
+        "überwachungskamera außen test"
+      ]
+    },
+    "no_subscription": {
+      "type": "need",
+      "scope": "outdoor_wireless",
+      "terms": [
+        "beste überwachungskamera außen kabellos ohne abo",
+        "akku überwachungskamera außen ohne abo",
+        "überwachungskamera solar testsieger ohne abo"
+      ],
+      "rules": [
+        {
+          "all": [
+            "überwachungskamera",
+            "außen",
+            "ohne abo"
+          ],
+          "allow": [
+            "beste",
+            "kabellos",
+            "akku",
+            "vergleich",
+            "test",
+            "kaufen"
+          ]
+        }
+      ]
+    },
+    "solar": {
+      "type": "need",
+      "scope": "outdoor_solar",
+      "terms": [
+        "überwachungskamera außen solar",
+        "überwachungskamera solar testsieger",
+        "akku überwachungskamera außen mit solar"
+      ],
+      "rules": [
+        {
+          "all": [
+            "überwachungskamera",
+            "außen",
+            "solar"
+          ],
+          "allow": [
+            "mit",
+            "für",
+            "beste",
+            "vergleich",
+            "test",
+            "kabellos",
+            "akku",
+            "solarpanel",
+            "kaufen"
+          ]
+        }
+      ]
+    },
+    "battery": {
+      "type": "need",
+      "scope": "battery_camera",
+      "terms": [
+        "überwachungskamera akku",
+        "überwachungskamera mit akku",
+        "überwachungskamera außen akku",
+        "kabellose überwachungskamera mit akku-outdoor",
+        "akku überwachungskamera außen kaufen"
+      ]
+    },
+    "wireless": {
+      "type": "need",
+      "scope": "outdoor_wireless_not_necessarily_battery",
+      "terms": [
+        "überwachungskamera außen kabellos",
+        "überwachungskameras außen kabellos"
+      ]
+    },
+    "local_storage": {
+      "type": "need",
+      "scope": "battery_outdoor",
+      "terms": [
+        "akku überwachungskamera außen mit lokaler speicherung"
+      ]
+    },
+    "no_cloud": {
+      "type": "need",
+      "scope": "broader_camera",
+      "terms": [
+        "überwachungskamera ohne cloud"
+      ]
+    },
+    "recording": {
+      "type": "need",
+      "scope": "broader_outdoor_not_continuous_or_local",
+      "terms": [
+        "überwachungskamera außen mit aufzeichnung"
+      ]
+    },
+    "night": {
+      "type": "need",
+      "scope": "battery_outdoor",
+      "terms": [
+        "akku überwachungskamera außen nachts"
+      ]
+    },
+    "battery_life": {
+      "type": "need",
+      "scope": "battery_outdoor",
+      "terms": [
+        "akku überwachungskamera außen lange akkulaufzeit"
+      ]
+    },
+    "mobile": {
+      "type": "need",
+      "scope": "outdoor_wireless",
+      "terms": [
+        "überwachungskamera außen kabellos über handy"
+      ]
+    },
+    "motion": {
+      "type": "need",
+      "scope": "broader_camera",
+      "terms": [
+        "überwachungskamera mit bewegungsmelder"
+      ]
+    },
+    "outdoor_demand": {
+      "type": "context",
+      "scope": "broader_outdoor",
+      "terms": [
+        "überwachungskamera außen",
+        "überwachungskamera outdoor",
+        "ip kamera outdoor",
+        "sicherheitskamera außen"
+      ]
+    },
+    "wifi": {
+      "type": "context",
+      "scope": "outdoor_wifi",
+      "terms": [
+        "überwachungskamera außen wlan",
+        "überwachungskamera außen mit wlan"
+      ]
+    },
+    "other_network": {
+      "type": "other",
+      "scope": "not_same_connectivity",
+      "terms": [
+        "überwachungskamera ohne wlan",
+        "überwachungskamera mit sim karte",
+        "überwachungskamera ohne wlan mit handy verbinden",
+        "überwachungskamera ohne wlan und strom"
+      ]
+    },
+    "indoor": {
+      "type": "other",
+      "scope": "different_installation",
+      "terms": [
+        "überwachungskamera innen",
+        "innen überwachungskamera",
+        "indoor kamera"
+      ],
+      "rules": [
+        {
+          "all": [
+            "überwachungskamera",
+            "innen"
+          ],
+          "allow": [
+            "für",
+            "beste",
+            "test",
+            "vergleich",
+            "kaufen"
+          ]
+        }
+      ]
+    },
+    "dashcam": {
+      "type": "other",
+      "scope": "vehicle",
+      "terms": [
+        "dashcam vorne und hinten kabellos testsieger",
+        "beste dashcam vorne und hinten mit parküberwachung"
+      ]
+    },
+    "other_form": {
+      "type": "other",
+      "scope": "different_form_factor",
+      "terms": [
+        "mini überwachungskamera",
+        "überwachungskamera klein unauffällig",
+        "spionage mini kamera",
+        "kleine überwachungskamera außen",
+        "mini überwachungskamera außen",
+        "überwachungskamera steckdose",
+        "außenleuchte mit kamera und bewegungsmelder",
+        "türkamera mit monitor kabellos"
+      ]
+    },
+    "other_sets": {
+      "type": "other",
+      "scope": "multi_camera_not_model_comparison",
+      "terms": [
+        "überwachungskamera set",
+        "überwachungskamera set testsieger"
+      ]
+    },
+    "brand_or_model_unverified": {
+      "type": "other",
+      "scope": "not_yet_identified_in_battery_scope",
+      "terms": [
+        "ring überwachungskamera",
+        "ring outdoor camera",
+        "ring outdoor cam plus",
+        "home assistant ring kamera",
+        "bosch überwachungskamera außen",
+        "ubiquiti kamera outdoor"
+      ]
+    },
+    "general": {
+      "type": "context",
+      "scope": "broader_camera",
+      "terms": [
+        "überwachungskamera test",
+        "überwachungskamera für zuhause"
+      ]
+    }
+  }
+}
