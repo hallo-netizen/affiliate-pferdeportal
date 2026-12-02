@@ -1,3 +1,9 @@
+# Live-Ablehnung 02.12.2026 – 1.50.826 NICHT freigegeben
+
+Die Links zum vorherigen/nächsten Beitrag sind laut Nutzer trotz 1.50.826 weiterhin sichtbar. Die ursprüngliche WordPress-Prüfung prüfte ausschließlich Standardfunktionen. Der öffentlich verfügbare ListingHive-Originalcode (`templates/post/single/post-navigation.php`) erzeugt den Block `post-navbar` direkt über get_previous_post()/get_next_post() und get_permalink(). Diese Variante wird vom Standardfilter und bisherigen Selektor nicht erfasst. Der neue Korrekturkandidat basiert ausschließlich auf 1.50.824 (letzter live bestätigter Anzeige-Stand) und ergänzt eine gezielte Regel für den originalen Theme-Block. Neue Freigabe erst nach reproduziertem Altfehler und positivem/negativem Browsertest; die Live-Theme-Version ist nicht direkt bestätigt. Affiliate 0.1.45 bleibt unberührt.
+
+---
+
 # Live-Korrektur 02.12.2026 – 1.50.825 NICHT freigegeben
 
 Nutzer meldet, dass die WordPress-Vorheriger/Nächster-Beitrag-Links weiterhin erscheinen. Der vorangegangene Browsertest hatte die Navigation nur innerhalb von #content nachgebildet; der produktive Ausgabeweg wurde nicht erfasst. 1.50.825 ist als technisch gebauter, aber live durchgefallener Stand gekennzeichnet. LAST_LIVE_ACCEPTED.zip 1.50.824 bleibt letzter bestätigter Stand. Die Affiliate-Zentrale 0.1.45 bleibt unverändert und freigegeben. Kein neuer Stand wird als live abgenommen bezeichnet, bevor eine tatsächliche Sichtabnahme vorliegt.
