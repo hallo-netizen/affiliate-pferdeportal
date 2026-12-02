@@ -47,7 +47,8 @@
         "Innenmaße",
         "Pferdegewicht",
         "Zuladungsreserve",
-        "Trennwände"
+        "Trennwände",
+        "Zugfahrzeug und zulässige Anhängelast"
       ]
     },
     "research_claims": {
@@ -104,8 +105,8 @@
       },
       {
         "role": "further_information",
-        "href": "/transport/transport-anhaenger/",
-        "anchor": "Anhänger",
+        "href": "/transport/transport-zugfahrzeug/",
+        "anchor": "Zugfahrzeug",
         "block": "further_information"
       }
     ],
@@ -115,7 +116,7 @@
         "active": true
       },
       {
-        "href": "/transport/transport-anhaenger/",
+        "href": "/transport/transport-zugfahrzeug/",
         "active": true
       }
     ],
@@ -134,7 +135,8 @@
       "Platz",
       "Gewicht",
       "Innenraum",
-      "Sattelkammer"
+      "Sattelkammer",
+      "Zugfahrzeug"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
