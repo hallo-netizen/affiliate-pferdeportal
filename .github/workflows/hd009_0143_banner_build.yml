@@ -1,0 +1,106 @@
+name: HD009 0.1.43 combined Amazon banner and performance
+on:
+  push:
+    branches: [hobbyroom/hd009-banner-transfer-audit-20261202]
+    paths: [.github/workflows/hd009_0143_banner_build.yml]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE/CURRENT.zip
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-007-HOBBYREGISTER-CORE/CURRENT.zip
+            scripts/hd009_0143_banner_build.py
+            scripts/hd009_0143_verified_targets.txt
+            scripts/hd009_0141_single_matcher_qa.py
+            scripts/hd009_0141_storage_qa.py
+            scripts/hd009_0141_compare_qa.py
+            scripts/hd009_0141_routing_qa.py
+            scripts/hd009_0141_refresh_qa.py
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - name: Fetch accepted design hierarchy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd003-1.50.824-banner-20261202 -R "${{ github.repository }}" -p HOBBY_DEPOT_DESIGN_HD003_1.50.824.zip -D /tmp
+      - name: Build full plugin and run focused functional checks
+        run: python3 scripts/hd009_0143_banner_build.py
+      - name: Execute existing original product matching, storage, compare, routing and refresh checks
+        run: |
+          set -euo pipefail
+          full=/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.43.zip
+          register=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-007-HOBBYREGISTER-CORE/CURRENT.zip
+          python3 scripts/hd009_0141_single_matcher_qa.py "$full" /tmp/full_match.php "$register"
+          php /tmp/full_match.php
+          python3 scripts/hd009_0141_storage_qa.py "$full" /tmp/full_storage.php "$register"
+          php /tmp/full_storage.php
+          python3 scripts/hd009_0141_compare_qa.py "$full" /tmp/full_compare.php
+          php /tmp/full_compare.php
+          python3 scripts/hd009_0141_routing_qa.py "$full" /tmp/full_target.php
+          php /tmp/full_target.php
+          python3 scripts/hd009_0141_refresh_qa.py "$full" /tmp/full_refresh.php
+          php /tmp/full_refresh.php
+      - name: Run actual production banner through accepted design and browser
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${{ github.repository }}/contents/ops/hd003_150817_source/test.php?ref=59b2d7fcee84aaefe8a9a34c82b0195b1fd7c90c" --jq .content | base64 -d > /tmp/design-test.php
+          python3 - <<'PY'
+          from zipfile import ZipFile
+          from pathlib import Path
+          import re,base64
+          with ZipFile('/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.824.zip') as z:
+              for n in z.namelist():
+                  if n.endswith('.php'):z.extract(n,'/tmp/hd009_0143')
+          p=Path('/tmp/design-test.php')
+          t=p.read_text().replace('/tmp/hd003_150817/','/tmp/hd009_0143/').replace("['post_bottom_products','post_inline_banner']","['post_inline_banner','post_bottom_products']")
+          t=re.sub(r'^\$banner=.*?;
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create hobby-hd009-0.1.43-amazon-banner-20261202 /tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.43.zip -R "${{ github.repository }}" --target "${{ github.sha }}" --title 'Hobby Depot Affiliate-Zentrale 0.1.43' --notes 'One full replacement; exact mapped article search targets, independent banner rendering, request-local normalization reuse. Original product tests rerun. All 3376 leaf categories tested against actual owners, unresolved targets withheld; private WordPress settings and live confirmation outstanding.' --prerelease
+,"$banner=file_get_contents('/tmp/hd009-banner-fixture.html');",t,count=1,flags=re.M)
+          p.write_text(t)
+          PY
+          php /tmp/design-test.php
+          python3 -m pip install playwright -q
+          python3 -m playwright install chromium
+          python3 - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          import base64,re
+          base=Path('/tmp/hd009_0143/affiliate-portal-router/assets')
+          css=(base/'frontend.css').read_text()+(base/'hdar-amazon-start.css').read_text()
+          html=Path('/tmp/hd003-817-fixture.html').read_text()
+          badge='data:image/png;base64,'+base64.b64encode((base/'hdar-amazon-available-at-amazon-de-official.png').read_bytes()).decode()
+          html=re.sub(r'(src=")[^"]*hdar-amazon-available-at-amazon-de-official\.png"',lambda m:m.group(1)+badge+'"',html)
+          html=html.replace('</head>','<style>'+css+'</style></head>')
+          with sync_playwright() as p:
+            b=p.chromium.launch()
+            page=b.new_page()
+            page.route('https://**/*',lambda route:route.abort())
+            for w in [1440,1024,900,768,767,390,360,320]:
+                page.set_viewport_size({'width':w,'height':1000})
+                page.set_content(html,wait_until='domcontentloaded')
+                ad=page.locator('.hd-article-affiliate-v150816 .hdar-ci-amazon-banner')
+                assert ad.count()==1,(w,ad.count())
+                d=ad.evaluate("""e=>{const r=e.getBoundingClientRect(),t=e.querySelector('.hdar-ci-title').getBoundingClientRect(),q=e.querySelector('.hdar-ci-button').getBoundingClientRect();return {w:r.width,h:r.height,shown:getComputedStyle(e).display!=='none',side:!!e.closest('.hd-article-sidebar-v150804'),x:q.left-r.left,y:r.bottom-q.bottom,buttonWidth:q.width,buttonHeight:q.height,title:t.height,link:e.href}}""")
+                assert d['shown'] and d['w']>120 and d['h']>100,(w,d)
+                assert d['side']==(w>=768),(w,d)
+                assert -1<=d['x']<=d['w']*.25 and -1<=d['y']<=d['h']*.3 and d['buttonWidth']>40,(w,d)
+                assert 'k=Airbrushpistolen' in d['link'] and 'tag=test-21' in d['link'],(w,d)
+                print('BROWSER_PASS',w,d)
+            b.close()
+          print('BROWSER_CASES_PASS 8')
+          PY
+      - name: Publish one complete verified candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create hobby-hd009-0.1.43-amazon-banner-20261202 /tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.43.zip -R "${{ github.repository }}" --target "${{ github.sha }}" --title 'Hobby Depot Affiliate-Zentrale 0.1.43' --notes 'One full replacement; exact mapped article search targets, independent banner rendering, request-local normalization reuse. Original product tests rerun. Unresolved target mappings withheld, private WordPress settings and live confirmation outstanding.' --prerelease
