@@ -1,0 +1,160 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Passende Planen für Pferdeanhänger auswählen",
+    "target_keyword": "planen pferdeanhänger",
+    "category": "recht-finanzen-organisation",
+    "article_type": "Beratung",
+    "plan_slot": "c086ddbf57662b9b6146af29a4ebd9ca18346e743ac83cc53ed6af6adc4d0c57"
+  },
+  "content_profile": {
+    "search_intent": "Zubehör – Anhängerplanen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.boeckmann.com/de/shop/ersatzteile-und-zubehor/aufbau/plane-und-spriegel",
+          "source_title": "Böckmann: Plane und Spriegel"
+        },
+        {
+          "source_url": "https://www.boeckmann.com/de/shop/product/planenlift-3958",
+          "source_title": "Böckmann: Planenlift"
+        },
+        {
+          "source_url": "https://www.boeckmann.com/de/shop/product/gummispannring-schwarz-200mm-schwer-1573",
+          "source_title": "Böckmann: Gummispannring"
+        }
+      ],
+      "claims": [
+        "Eine beispielhafte Abdeckplane misst 2560 mal 1650 Millimeter.",
+        "Eine andere Abdeckplane hat 3060 mal 1650 Millimeter.",
+        "Der Hersteller fragt beim Planenlift nach der Fahrgestellnummer.",
+        "Ein passender Gummispannring dient dem Abspannen des Planenlifts."
+      ],
+      "fresh_research_reference_date": "2026-12-02"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "planen pferdeanhänger",
+      "topic": "Passende Planen für Pferdeanhänger auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "recht-finanzen-organisation",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Passende Planen für Pferdeanhänger auswählen",
+      "decision_criteria": [
+        "Bauart",
+        "Maße",
+        "Fahrgestellnummer",
+        "Befestigung"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.boeckmann.com/de/shop/ersatzteile-und-zubehor/aufbau/plane-und-spriegel",
+        "source_title": "Böckmann: Plane und Spriegel",
+        "evidence_text": "Maße: 2560 mm x 1650 mm",
+        "evidence_text_sha256": "b0a91d28fe680404aaa80e7fceb6939d105fe616e25163440f2862033687282f",
+        "statement": "Eine beispielhafte Abdeckplane misst 2560 mal 1650 Millimeter.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.boeckmann.com/de/shop/ersatzteile-und-zubehor/aufbau/plane-und-spriegel",
+        "source_title": "Böckmann: Plane und Spriegel",
+        "evidence_text": "Maße: 3060 mm x 1650 mm",
+        "evidence_text_sha256": "83cae6e80525329323e2180e2ec1f20054113141d7e22af9d33b0516c06dc7c3",
+        "statement": "Eine andere Abdeckplane hat 3060 mal 1650 Millimeter.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.boeckmann.com/de/shop/product/planenlift-3958",
+        "source_title": "Böckmann: Planenlift",
+        "evidence_text": "Ihre Fahrgestellnummer beginnt immer mit WB0",
+        "evidence_text_sha256": "ec1f54f88195a93e2a16d32365969811e3ab039e956ef7455e8b6322a47c9b8f",
+        "statement": "Der Hersteller fragt beim Planenlift nach der Fahrgestellnummer.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.boeckmann.com/de/shop/product/gummispannring-schwarz-200mm-schwer-1573",
+        "source_title": "Böckmann: Gummispannring",
+        "evidence_text": "an der Hinterklappe des Pferdeanhängers abgespannt",
+        "evidence_text_sha256": "658daed0786a340ca5ae2aee7cf0002bca6318762cb8bdd825399dcc3555f04a",
+        "statement": "Ein passender Gummispannring dient dem Abspannen des Planenlifts.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/recht-finanzen-organisation/",
+        "anchor": "Recht, Finanzen & Organisation",
+        "block": "criteria"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/recht-finanzen-organisation/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "recht-finanzen-organisation",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Plane",
+      "Pferdeanhänger",
+      "Planenlift",
+      "Befestigung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Eine konkrete Ersatzteilsuche nach Fahrzeugmodell und Bauart ist sinnvoller als eine pauschale Größenübersicht."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
