@@ -1,0 +1,159 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welches Mineralfutter eignet sich für Pferde mit EMS bei energiebegrenzter Fütterung?",
+    "target_keyword": "Welches mineralfutter für ems pferde?",
+    "category": "mineralfutter-fuer-pferde-faq",
+    "article_type": "FAQ",
+    "plan_slot": "c558cff0e09e5f141204fff2b748202ef5154b19edb913cb9263730451a7a989"
+  },
+  "content_profile": {
+    "search_intent": "Welches Mineralfutter kommt bei EMS insbesondere hinsichtlich Zucker, Stärke und der mineralischen Ergänzung einer energiebegrenzten Ration infrage?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-metabolic-syndrome",
+          "source_title": "UC Davis: Equine metabolic syndrome"
+        }
+      ],
+      "claims": [
+        "UC Davis nennt die Begrenzung der gesamten Energieaufnahme als Teil des Managements von EMS.",
+        "UC Davis nennt für das Heu idealerweise weniger als zehn Prozent nichtstrukturelle Kohlenhydrate in der Trockenmasse.",
+        "UC Davis empfiehlt bei gewässertem Heu eine mineralische Ergänzung.",
+        "Der Fütterungsplan sollte mit der Tierarztpraxis besprochen werden."
+      ],
+      "fresh_research_reference_date": "2026-12-02"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Welches mineralfutter für ems pferde?",
+      "topic": "Welches Mineralfutter eignet sich für Pferde mit EMS bei energiebegrenzter Fütterung?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mineralfutter-fuer-pferde-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welches Mineralfutter eignet sich für Pferde mit EMS bei energiebegrenzter Fütterung?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-metabolic-syndrome",
+        "source_title": "UC Davis: Equine metabolic syndrome",
+        "evidence_text": "restriction of total calorie intake",
+        "evidence_text_sha256": "813f192defeea9a685e0a90c8f867fa460d7dad937c05da605a5a4f2cc764513",
+        "statement": "UC Davis nennt die Begrenzung der gesamten Energieaufnahme als Teil des Managements von EMS.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-metabolic-syndrome",
+        "source_title": "UC Davis: Equine metabolic syndrome",
+        "evidence_text": "Ideally, NSCs should comprise <10% of the hay dry matter",
+        "evidence_text_sha256": "5ce91c649fa2fcbcdb3a1ad2c28c2b8d695492b803c28787201de53e85b9daad",
+        "statement": "UC Davis nennt für das Heu idealerweise weniger als zehn Prozent nichtstrukturelle Kohlenhydrate in der Trockenmasse.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-metabolic-syndrome",
+        "source_title": "UC Davis: Equine metabolic syndrome",
+        "evidence_text": "give a mineral supplement to animals fed soaked hay",
+        "evidence_text_sha256": "c9f6a04144f84e4983ea0ac7ae1fe957d9f6cc2c4446696663d95be808d41368",
+        "statement": "UC Davis empfiehlt bei gewässertem Heu eine mineralische Ergänzung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-metabolic-syndrome",
+        "source_title": "UC Davis: Equine metabolic syndrome",
+        "evidence_text": "a diet plan should be discussed with a veterinarian",
+        "evidence_text_sha256": "65d00ea289e1ad6878958c8313a0d8e5f3f1fa3484c00e2eaf40c5d2741c9bc6",
+        "statement": "Der Fütterungsplan sollte mit der Tierarztpraxis besprochen werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mineralfutter-fuer-pferde-faq/",
+        "anchor": "FAQ Mineralfutter für Pferde",
+        "block": "details"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-mineral-und-ergaenzer/mineralfutter-fuer-pferde/",
+        "anchor": "Mineralfutter für Pferde",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mineralfutter-fuer-pferde-faq/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-mineral-und-ergaenzer/mineralfutter-fuer-pferde/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mineralfutter-fuer-pferde-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Mineralfutter",
+      "EMS",
+      "Zucker",
+      "Stärke",
+      "Heu",
+      "Energie"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die aufeinander bezogenen Kriterien und notwendigen Einschränkungen werden im Fließtext erläutert; eine Tabelle würde die Entscheidung hier nicht besser unterstützen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
