@@ -1,0 +1,131 @@
+name: HD009 0.1.45 thematic photo and orange CTA acceptance
+on:
+  push:
+    branches: [hobbyroom/hd009-banner-transfer-audit-20261202]
+    paths: [.github/workflows/hd009_0145_banner_images.yml]
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-007-HOBBYREGISTER-CORE/CURRENT.zip
+            scripts/hd009_0145_banner_images.py
+            scripts/hd009_0144_wp_qa.php
+            scripts/hd009_0144_product_qa.py
+            scripts/hd009_0141_single_matcher_qa.py
+            scripts/hd009_0141_storage_qa.py
+            scripts/hd009_0141_compare_qa.py
+            scripts/hd009_0141_routing_qa.py
+            scripts/hd009_0141_refresh_qa.py
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - name: Fetch exact originals
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd009-0.1.44-original-delivery-20261202 -R "$GITHUB_REPOSITORY" -D /tmp
+          gh release download hab-affiliate-rc44-hub2-target-and-banner-only-20261114 -R "$GITHUB_REPOSITORY" -D /tmp
+          gh release download hobby-hd003-1.50.824-banner-20261202 -R "$GITHUB_REPOSITORY" -D /tmp
+      - name: Build complete plugin; syntax and archive verification
+        run: python3 scripts/hd009_0145_banner_images.py
+      - name: Existing original product regression
+        run: |
+          set -euo pipefail
+          full=/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.45.zip
+          register=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-007-HOBBYREGISTER-CORE/CURRENT.zip
+          python3 scripts/hd009_0141_single_matcher_qa.py "$full" /tmp/full_match.php "$register"
+          php /tmp/full_match.php
+          python3 scripts/hd009_0141_storage_qa.py "$full" /tmp/full_storage.php "$register"
+          php /tmp/full_storage.php
+          python3 scripts/hd009_0141_compare_qa.py "$full" /tmp/full_compare.php
+          php /tmp/full_compare.php
+          python3 scripts/hd009_0141_routing_qa.py "$full" /tmp/full_target.php
+          php /tmp/full_target.php
+          python3 scripts/hd009_0141_refresh_qa.py "$full" /tmp/full_refresh.php
+          php /tmp/full_refresh.php
+      - name: Install isolated genuine WordPress with no outbound providers
+        run: |
+          set -euo pipefail
+          sudo systemctl start mysql
+          mysql -uroot -proot -e "CREATE DATABASE hdqa CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci; CREATE USER 'hdqa'@'localhost' IDENTIFIED BY 'hdqa_local_only'; GRANT ALL PRIVILEGES ON hdqa.* TO 'hdqa'@'localhost';"
+          curl -fsSL --retry 2 --max-time 60 https://wordpress.org/wordpress-6.8.3.tar.gz -o /tmp/wp.tar.gz
+          mkdir -p /tmp/hd-wp
+          tar -xzf /tmp/wp.tar.gz --strip-components=1 -C /tmp/hd-wp
+          curl -fsSL --retry 2 --max-time 60 https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar -o /tmp/wp-cli.phar
+          wpq(){ php /tmp/wp-cli.phar --path=/tmp/hd-wp "$@"; }
+          wpq config create --dbname=hdqa --dbuser=hdqa --dbpass=hdqa_local_only --dbhost=localhost --skip-check
+          wpq config set DISABLE_WP_CRON true --raw
+          wpq config set WP_HTTP_BLOCK_EXTERNAL true --raw
+          wpq core install --url=http://localhost --title="Hobby Depot isolated QA" --admin_user=qaadmin --admin_password='LocalFixturePasswordOnly123!' --admin_email=qa@example.invalid --skip-email
+          unzip -q /tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.45.zip -d /tmp/hd-wp/wp-content/plugins
+          unzip -q /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.824.zip -d /tmp/hd-wp/wp-content/plugins
+          wpq plugin activate affiliate-portal-router
+          wpq plugin list
+      - name: Actual WordPress filter, shortcode, taxonomy, banner and original product renderer
+        run: |
+          cp scripts/hd009_0144_wp_qa.php /tmp/hd009-wp-qa.php
+          sed "s@/tmp/hd009_0144/@/tmp/hd009_0145/@g" scripts/hd009_0144_product_qa.py > /tmp/hd009-product-qa.py
+          python3 /tmp/hd009-product-qa.py
+          php /tmp/wp-cli.phar --path=/tmp/hd-wp eval-file /tmp/hd009-wp-qa.php
+      - name: Actual design browser checks one to three native cards with one banner
+        run: |
+          python3 -m pip install playwright -q
+          python3 -m playwright install chromium
+          python3 - <<'PY'
+          from pathlib import Path
+          import re,base64,html as htmlmod
+          from urllib.parse import urlparse,unquote
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+            b=p.chromium.launch()
+            page=b.new_page()
+            page.route('http://**/*',lambda route:route.abort())
+            page.route('https://**/*',lambda route:route.abort())
+            for count in (1,2,3):
+                html=Path(f'/tmp/hd009-real-wp-browser-{count}.html').read_text()
+                def photo(m):
+                    url=htmlmod.unescape(m.group(1));path=unquote(urlparse(url).path)
+                    assert path.startswith('/wp-content/plugins/') and path.endswith('.webp'),path
+                    f=Path('/tmp/hd-wp'+path);assert f.is_file(),f
+                    return 'src="data:image/webp;base64,'+base64.b64encode(f.read_bytes()).decode()+'"'
+                html,n=re.subn(r'src="([^"\n]*wp-content/plugins/[^"\n]*\.webp)"',photo,html)
+                assert n>=1,'Actual thematic photo missing from WordPress output'
+                for w in [1440,1024,900,768,767,390,360,320]:
+                    page.set_viewport_size({'width':w,'height':1000})
+                    page.set_content(html,wait_until='domcontentloaded')
+                    ad=page.locator('.hd-article-affiliate-v150816 .hdar-ci-amazon-banner')
+                    assert ad.count()==1,(w,count,ad.count())
+                    d=ad.evaluate("""e=>{const r=e.getBoundingClientRect(),q=e.querySelector('.hdar-ci-button').getBoundingClientRect();return {w:r.width,h:r.height,side:!!e.closest('.hd-article-sidebar-v150804'),x:q.left-r.left,y:r.bottom-q.bottom,link:e.href}}""")
+                    assert d['w']>120 and d['h']>100 and d['side']==(w>=768),(w,count,d)
+                    assert -1<=d['x']<=d['w']*.25 and -1<=d['y']<=d['h']*.3 and 'k=Airbrushpistolen' in d['link'] and 'tag=fixture_test-21' in d['link'],(w,count,d)
+                    img=ad.locator('.hdar-ci-photo>img')
+                    assert img.count()==1
+                    img.evaluate("(e)=>{e.loading='eager'}")
+                    page.wait_for_function("document.querySelector('.hdar-ci-photo>img').naturalWidth>0")
+                    pic=img.evaluate("""e=>{let r=e.getBoundingClientRect(),s=getComputedStyle(e);return {w:r.width,h:r.height,opacity:s.opacity,fit:s.objectFit}}""")
+                    assert pic['w']>=d['w']*.95 and pic['h']>=d['h']*.95 and pic['opacity']=='1' and pic['fit']=='cover',(w,pic,d)
+                    btn=ad.locator('.hdar-ci-button')
+                    assert btn.evaluate("(e)=>getComputedStyle(e).backgroundColor")=='rgb(255, 177, 59)',(w,count)
+                    assert btn.evaluate("(e)=>getComputedStyle(e).color")=='rgb(23, 23, 23)'
+                    assert ad.locator('.hdar-ci-title').evaluate("(e)=>getComputedStyle(e).color")=='rgb(25, 58, 62)'
+                    print('PHOTO_AND_ORANGE_PASS',count,w,pic)
+                    cards=page.locator('.ppar-article-product-card')
+                    assert cards.count()==count,(w,count,cards.count())
+                    info=cards.evaluate_all("""els=>els.map(e=>{let a=e.querySelector('.ppar-article-product-link'),c=e.querySelector('.ppar-article-product-cta'),r=e.getBoundingClientRect(),ar=a.getBoundingClientRect(),cr=c.getBoundingClientRect();return {bg:getComputedStyle(e).backgroundColor,border:getComputedStyle(e).borderLeftWidth,card:r.width,cta:cr.width,overflow:e.scrollWidth>e.clientWidth+2||a.scrollWidth>a.clientWidth+2,link:a.href,display:getComputedStyle(a).display,inside:cr.left>=r.left-2&&cr.right<=r.right+2}})""")
+                    for v in info:
+                        assert not v['overflow'] and v['inside'] and v['cta']>=80 and 'fixture_product=' in v['link'],(w,count,v)
+                        assert v['bg']=='rgb(255, 255, 255)' and v['border']=='0px',(w,count,v)
+                    print('BROWSER_PASS',count,w,d,info)
+            b.close()
+          print('BROWSER_CASES_PASS 24')
+          PY
+      - name: Publish one complete candidate only after real integration pass
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create hobby-hd009-0.1.45-banner-images-20261202 /tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.45.zip -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title 'Hobby Depot Affiliate-Zentrale 0.1.45' --notes 'Full replacement of 0.1.44. Hab thematic image concept, existing exact Hobby master/group/world image mapping, orange CTA. Actual WordPress filter, 24 browser combinations with decoded photos. Existing links and control switches preserved. Live confirmation pending.' --prerelease
