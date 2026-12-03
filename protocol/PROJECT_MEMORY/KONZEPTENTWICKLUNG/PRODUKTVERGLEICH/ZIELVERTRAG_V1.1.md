@@ -43,3 +43,7 @@ Mindestens ein realer 2er- und ein 3–5er-Vergleich je Portal. Nachfrage, fachl
 
 ## Fortschritt
 Nur ARBEITSPROTOKOLL.md aktualisieren; dieser Vertrag ändert sich ausschließlich auf ausdrückliche Entscheidung des Nutzers.
+
+
+## Ausdrückliche Nutzervorgabe vom 03.12.2026 – begrenzte Erweiterung der Original-Texterstellung
+Die bestehende Texterstellung muss die neue Beitragsart „Produktvergleich“ kennen und akzeptieren und die fertigen Produktinformationen übernehmen. Der Nutzer erlaubt ausdrücklich die hierfür notwendige gezielte Erweiterung des bestehenden Textplugins und des bestehenden Original-Textworkflows. Dies ist die eng begrenzte Ausnahme zu Nr. 6 und Etappen 2/3: keine Änderung sonstiger Funktionen, keine Umgestaltung oder Ersatztextmaschine, keine neuen Prüfstationen, keine zusätzlichen, doppelten oder nachgelagerten fachlichen Prüfungen; bestehende notwendige Text- und technische Prüfungen bleiben an ihrem bisherigen Ort im Gesamtworkflow. Bereits getroffene Fachentscheidungen werden unverändert übernommen. K0, Affiliate-Zentrale, Design und andere Plugins bleiben unangetastet. Alle bisherigen Beitragsarten und Funktionen müssen unverändert funktionieren. Keine Installationsfreigabe ohne nachgewiesene vollständige 1:1-Simulation und anschließende lokale Positiv-/Negativtests, einschließlich der übrigen Abnahmeanforderungen. Keine weitere Ausnahme.
