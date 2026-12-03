@@ -274,7 +274,7 @@ if one_owner:
         assert prohibited not in rr,prohibited
     assert "ebay_product_campaigns_share_provider_cohort($product_campaigns_once)" in br
     assert "$product_campaigns_once[] = $campaign;" in br
-    assert br.count("ranked_campaigns_for_slot($context, 'post_bottom_products')")==2
+    assert br.count("ranked_campaigns_for_slot($context, 'post_bottom_products')")==1
     assert "hb_amazon_article_fallback($post_id)" not in sr
     actual=fixed_fixture
     # In the no-downstream-check contract a revoked product invalidates the plan
