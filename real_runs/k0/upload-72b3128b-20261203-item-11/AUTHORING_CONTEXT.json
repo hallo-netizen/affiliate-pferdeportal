@@ -16,25 +16,29 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_title": "Helvetia – Geschichte",
-          "source_url": "https://www.helvetia.de/de/ueber-uns/geschichte.html"
+          "source_url": "https://www.baloise.com/de/home/news-stories/news/medienmitteilungen/2022/baloise-vereinfacht-markenwelt-und-positioniert-sich-fuer-die-zukunft.html",
+          "source_title": "Baloise – Markenwelt 2022"
         },
         {
-          "source_title": "Helvetia Deutschland – Überblick",
-          "source_url": "https://www.helvetia.de/de/ueber-uns/ueberblick.html"
+          "source_url": "https://www.helvetia-baloise.com/corporate/hb/de/home/news-stories/publikationen/medienmitteilungen/2026/20260917-98c08db6-c035-4898-a358-7916c2ae1253.html",
+          "source_title": "Helvetia Baloise – Medienmitteilung September 2026"
         },
         {
-          "source_title": "Baloise – Allgemeine Bedingungen für den Pferde-OP-Schutz (ABPO 2022), BAS 8266 09.25",
-          "source_url": "https://www.ipzv-versicherungen.de/_files/ugd/71ecd4_2249764e4db04c52b7d9ead7bab91400.pdf"
+          "source_url": "https://www.ipzv-versicherungen.de/pferde-op-versicherung",
+          "source_title": "Schütz & Thies – Pferde-OP-Versicherung"
+        },
+        {
+          "source_url": "https://www.ipzv-versicherungen.de/_files/ugd/71ecd4_2249764e4db04c52b7d9ead7bab91400.pdf",
+          "source_title": "Baloise – ABPO 2022, BAS 8266 09.25"
         }
       ],
       "claims": [
-        "Aus der Marke Basler wurde in Deutschland im Jahr 2022 Baloise.",
-        "Seit Mai 2026 treten Baloise und Helvetia in Deutschland gemeinsam unter der Marke Helvetia auf.",
-        "Die Originalbedingungen des Baloise Pferde-OP-Schutzes nennen die Tarife Basis, Premium und Premium Plus.",
-        "Nach den Baloise-Bedingungen müssen Operationen medizinisch notwendig und angemessen sein.",
+        "2022 kündigte Baloise die Vereinheitlichung der Marken unter Baloise an.",
+        "Im September 2026 meldete Helvetia Baloise den Abschluss des neuen Markenauftritts in Deutschland und der Schweiz.",
+        "Der Vermittler führt einen Tarif Premium-Plus für Pferdeoperationen auf.",
+        "Die Baloise-Bedingungen verlangen medizinisch notwendige und angemessene Leistungen.",
         "Die Baloise-Bedingungen sehen einen Wartezeitentfall bei einem Unfall vor.",
-        "Baloise schließt Folgen von bei Vertragsabschluss bestehenden Krankheiten und Mängeln aus."
+        "Transportkosten für das Pferd werden in den Baloise-Bedingungen als Ausschluss genannt."
       ],
       "fresh_research_reference_date": "2026-12-03"
     },
@@ -57,44 +61,44 @@
     },
     "research_claims": {
       "F1": {
-        "source_title": "Helvetia – Geschichte",
-        "source_url": "https://www.helvetia.de/de/ueber-uns/geschichte.html",
-        "evidence_text": "Aus Basler wird Baloise.",
-        "evidence_text_sha256": "d1636fae7963e2fe0620b199983e1aa3d8707fd40063866efabfcd668e2197b2",
-        "statement": "Aus der Marke Basler wurde in Deutschland im Jahr 2022 Baloise.",
+        "source_title": "Baloise – Markenwelt 2022",
+        "source_url": "https://www.baloise.com/de/home/news-stories/news/medienmitteilungen/2022/baloise-vereinfacht-markenwelt-und-positioniert-sich-fuer-die-zukunft.html",
+        "evidence_text": "Künftig treten deshalb alle Ländergesellschaften einheitlich unter dem Brand 'Baloise' auf",
+        "evidence_text_sha256": "a8a86f31e4ceed9c393a10768c6087fe40ee8a07ebe351b13351f90c1152d529",
+        "statement": "2022 kündigte Baloise die Vereinheitlichung der Marken unter Baloise an.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F2": {
-        "source_title": "Helvetia Deutschland – Überblick",
-        "source_url": "https://www.helvetia.de/de/ueber-uns/ueberblick.html",
-        "evidence_text": "in Deutschland treten Baloise und Helvetia seit dem 5. Mai 2026 unter der gemeinsamen Marke Helvetia auf",
-        "evidence_text_sha256": "02d84843b9a2c36049594ca26e5bd6466cc9036e42e73bfbb741ce7672c325f6",
-        "statement": "Seit Mai 2026 treten Baloise und Helvetia in Deutschland gemeinsam unter der Marke Helvetia auf.",
+        "source_title": "Helvetia Baloise – Medienmitteilung September 2026",
+        "source_url": "https://www.helvetia-baloise.com/corporate/hb/de/home/news-stories/publikationen/medienmitteilungen/2026/20260917-98c08db6-c035-4898-a358-7916c2ae1253.html",
+        "evidence_text": "Die Umstellung auf den neuen Markenauftritt ist in beiden Märkten abgeschlossen.",
+        "evidence_text_sha256": "4bbc25a9ce5f97390d62330307bfc10b2764ff03bf4f4f27707f6bab340abfdd",
+        "statement": "Im September 2026 meldete Helvetia Baloise den Abschluss des neuen Markenauftritts in Deutschland und der Schweiz.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F3": {
-        "source_title": "Baloise – Allgemeine Bedingungen für den Pferde-OP-Schutz (ABPO 2022), BAS 8266 09.25",
-        "source_url": "https://www.ipzv-versicherungen.de/_files/ugd/71ecd4_2249764e4db04c52b7d9ead7bab91400.pdf",
-        "evidence_text": "für den Pferde-OP-Schutz (ABPO 2022) Tarife Basis, Premium und Premium Plus",
-        "evidence_text_sha256": "779412c8d0f483d48372729c0b5da9985f3e5a26e3a6d3406fdc04c1b46c5704",
-        "statement": "Die Originalbedingungen des Baloise Pferde-OP-Schutzes nennen die Tarife Basis, Premium und Premium Plus.",
+        "source_title": "Schütz & Thies – Pferde-OP-Versicherung",
+        "source_url": "https://www.ipzv-versicherungen.de/pferde-op-versicherung",
+        "evidence_text": "Pferde OP Versicherung - Tarif Premium-Plus",
+        "evidence_text_sha256": "1ed58afdaa6c4952d86ae90a292b379097ebe2e78b367781a5c0a043da9bd39d",
+        "statement": "Der Vermittler führt einen Tarif Premium-Plus für Pferdeoperationen auf.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F4": {
-        "source_title": "Baloise – Allgemeine Bedingungen für den Pferde-OP-Schutz (ABPO 2022), BAS 8266 09.25",
+        "source_title": "Baloise – ABPO 2022, BAS 8266 09.25",
         "source_url": "https://www.ipzv-versicherungen.de/_files/ugd/71ecd4_2249764e4db04c52b7d9ead7bab91400.pdf",
-        "evidence_text": "Die durchgeführten Operationen und Behandlungen müssen medizinisch notwendig, angemessen und für die jeweilige Erkrankung oder Unfallfolge geeignet sein.",
-        "evidence_text_sha256": "a018371f6200d9219094abffae4d3380594b2fdf64f9f5162622fb708fd89038",
-        "statement": "Nach den Baloise-Bedingungen müssen Operationen medizinisch notwendig und angemessen sein.",
+        "evidence_text": "medizinisch notwendig, angemessen",
+        "evidence_text_sha256": "7af326fe27889fe762178195051e001020249ea57db569fbe3f30b86ce775e71",
+        "statement": "Die Baloise-Bedingungen verlangen medizinisch notwendige und angemessene Leistungen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -112,11 +116,11 @@
         ]
       },
       "F6": {
-        "source_title": "Baloise – Allgemeine Bedingungen für den Pferde-OP-Schutz (ABPO 2022), BAS 8266 09.25",
+        "source_title": "Baloise – ABPO 2022, BAS 8266 09.25",
         "source_url": "https://www.ipzv-versicherungen.de/_files/ugd/71ecd4_2249764e4db04c52b7d9ead7bab91400.pdf",
-        "evidence_text": "Folgen von Mängeln und Krankheiten, die bei Abschluss der Versicherung bestehen",
-        "evidence_text_sha256": "ba34045ac3c9879aa29c5cb5a176fcda75fdec15c286fdd8f2026a80f0206a28",
-        "statement": "Baloise schließt Folgen von bei Vertragsabschluss bestehenden Krankheiten und Mängeln aus.",
+        "evidence_text": "Transportkosten für das Pferd",
+        "evidence_text_sha256": "281f67b5d1adb292a35368982eadc1543a2a509c6ca4affdf6ecdcff2899f064",
+        "statement": "Transportkosten für das Pferd werden in den Baloise-Bedingungen als Ausschluss genannt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
