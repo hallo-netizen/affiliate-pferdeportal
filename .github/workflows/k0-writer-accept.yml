@@ -235,12 +235,13 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python3 -m engine.k0_full_rules final /tmp/K0_SEALED_WRITER_PRODUCT.json /tmp/k0-category.json /tmp/k0-lt68-result.json /tmp/k0-full-rule-final.json
+          python3 -m engine.k0_full_rules final /tmp/K0_SEALED_WRITER_PRODUCT.json /tmp/k0-category.json /tmp/k0-lt68-result.json /tmp/k0-gates.json /tmp/k0-full-rule-final.json
           python3 - <<'PY'
           import json
           x=json.load(open('/tmp/k0-full-rule-final.json'))
           assert x['status']=='PASS',x
           assert int(x['article_hard_rule_count'])>0,x
+          assert x['reused_pre_lt68_receipt_count']==x['article_hard_rule_count']-1,x
           print('K0_ALL_RULES_FINAL_PASS')
           PY
 

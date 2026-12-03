@@ -3,7 +3,7 @@ import copy, json, re, sys
 from pathlib import Path
 
 from .core import ROOT, load_catalog, load_values, catalog_hash, values_hash, stable
-from .checkers import run_article_content_checks, run_article_checks, article_hash
+from .checkers import run_article_content_checks, adapter_receipts, article_hash
 from .final_integrity import verify_article_pre_lt68, verify_article
 
 CONTRACT='K0_FULL_RULE_BUNDLE_V1'
@@ -407,6 +407,10 @@ def build_check_article(package,category_payload,lt_status=None):
     bundle=writer_rule_bundle(ident.get('article_type'))
     if binding!=rule_binding(bundle):
         raise Blocked('K0_WRITER_RULE_BINDING_INVALID')
+    return _assemble_check_article(package,category_payload,ctx,lt_status)
+
+def _assemble_check_article(package,category_payload,ctx,lt_status=None):
+    ident=package.get('identity') or {}
     article={
       'article_id':str(ident.get('plan_slot') or ''),
       'article_type':ident.get('article_type'),
@@ -448,14 +452,44 @@ def verify_pre_lt68(package,category_payload):
       'catalog_sha256':catalog_hash(),
       'rule_values_sha256':values_hash(article['article_type']),
       'body_sha256':stable(str(package.get('html') or '')),
+      'package_sha256':stable(package),
+      'checked_input_sha256':stable(article),
+      'receipts':receipts,
       'publish_allowed':False,
     }
 
-def verify_final(package,category_payload,lt):
+def verify_final(package,category_payload,lt,pre):
     if not isinstance(lt,dict) or lt.get('status')!='PASS' or int(lt.get('finding_count') or 0)!=0:
         raise Blocked('K0_FULL_RULE_LT68_NOT_PASS')
-    article=build_check_article(package,category_payload,'PASS')
-    receipts=run_article_checks(article)
+    # The original content owners already checked this exact package before LT.
+    # Final acceptance verifies their original receipts, not the content again.
+    if (not isinstance(pre,dict) or pre.get('contract')!='K0_FULL_RULE_PRE_LT68_V1'
+            or pre.get('status')!='READY_FOR_LT68' or pre.get('publish_allowed') is not False):
+        raise Blocked('K0_FULL_RULE_PRE_LT68_PROOF_REQUIRED')
+    if pre.get('package_sha256')!=stable(package):
+        raise Blocked('K0_FULL_RULE_PRE_LT68_PACKAGE_CHANGED')
+    body=str(package.get('html') or '')
+    if lt.get('html_sha256')!=__import__('hashlib').sha256(body.encode('utf-8')).hexdigest():
+        raise Blocked('K0_FULL_RULE_LT68_BODY_MISMATCH')
+    # Reconstruct the technical binding only. Do not validate the link choices,
+    # inspect HTML, or call any content owner a second time.
+    article=_assemble_check_article(package,category_payload,package['rule_context'])
+    if (pre.get('checked_input_sha256')!=stable(article)
+            or pre.get('article_id')!=article['article_id']
+            or pre.get('article_sha256')!=article_hash(article)
+            or pre.get('body_sha256')!=stable(body)
+            or pre.get('catalog_sha256')!=catalog_hash()
+            or pre.get('rule_values_sha256')!=values_hash(article['article_type'])):
+        raise Blocked('K0_FULL_RULE_PRE_LT68_BINDING_CHANGED')
+    original=pre.get('receipts')
+    required_count=len([r for r in load_catalog()['rules'] if r.get('scope')=='ARTICLE' and r.get('classification')=='HARD' and r.get('id')!='lt68.language_zero_unresolved'])
+    if (not isinstance(original,list) or len(original)!=required_count
+            or pre.get('required_receipt_count')!=required_count
+            or pre.get('hard_rule_receipts')!=required_count
+            or any(not isinstance(r,dict) or r.get('rule_id')=='lt68.language_zero_unresolved' for r in original)):
+        raise Blocked('K0_FULL_RULE_PRE_LT68_RECEIPTS_INVALID')
+    article['external_results']={'LanguageTool 6.8':'PASS'}
+    receipts=original+adapter_receipts(article)
     report=verify_article(article['article_id'],article_hash(article),receipts,article['article_type'])
     if report.get('status')!='PASS':
         failed=[r['rule_id'] for r in receipts if r.get('status')!='PASS']
@@ -470,6 +504,8 @@ def verify_final(package,category_payload,lt):
       'catalog_sha256':catalog_hash(),
       'rule_values_sha256':values_hash(article['article_type']),
       'html_sha256':__import__('hashlib').sha256(str(package.get('html') or '').encode('utf-8')).hexdigest(),
+      'reused_pre_lt68_receipt_count':len(original),
+      'pre_lt68_receipts_sha256':stable(original),
       'publish_allowed':False,
     }
 
@@ -479,9 +515,12 @@ def main():
             out=verify_pre_lt68(_load(sys.argv[2]),_load(sys.argv[3]))
             Path(sys.argv[4]).write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
             print(json.dumps(out,ensure_ascii=False)); return
-        if len(sys.argv)==6 and sys.argv[1]=='final':
-            out=verify_final(_load(sys.argv[2]),_load(sys.argv[3]),_load(sys.argv[4]))
-            Path(sys.argv[5]).write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        if len(sys.argv)==7 and sys.argv[1]=='final':
+            gate=_load(sys.argv[5])
+            if gate.get('contract')!='K0_PRODUCTION_GATES_V1' or gate.get('status')!='PASS':
+                raise Blocked('K0_FULL_RULE_PRODUCTION_GATE_NOT_PASS')
+            out=verify_final(_load(sys.argv[2]),_load(sys.argv[3]),_load(sys.argv[4]),gate.get('all_rules_pre_lt68_proof'))
+            Path(sys.argv[6]).write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
             print(json.dumps(out,ensure_ascii=False)); return
         raise Blocked('K0_FULL_RULE_USAGE_INVALID')
     except Exception as exc:

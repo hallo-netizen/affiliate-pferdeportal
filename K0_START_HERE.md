@@ -35,7 +35,7 @@ Die erste sichtbare Antwort ist ausschließlich:
 
 Portalzuordnung automatisch.
 
-Interne Links: **1 bis 3 sinnvolle Links**, ausschließlich auf bestehende WordPress-Kategorien oder veröffentlichte WordPress-Seiten, **niemals einzelne Beiträge/Artikel**. Die eine vorhandene Linkentscheidung vor dem Writer prüft die echte Seitenbeschreibung bzw. den Seiteninhalt, bevorzugt konkrete Themenziele und lässt unpassende optionale Links automatisch weg. Die übergeordnete Kategorie (`parent_category`) bleibt Pflicht; `semantic_related` und `further_information` sind nur bei nachgewiesenem Bezug erlaubt. Haupttextlinks stehen in verschiedenen Abschnitten; ein `further_information`-Link steht ausschließlich im Abschnitt `further_information`. Kein Ersatzlink auf die allgemeine Magazin-Startseite, keine zusätzliche Prüfstation.
+Interne Links: **Verbindlich ist ausschließlich `RULE_VALUES.json`, Abschnitt `global` (Linkanzahl und Pflichtrollen).** Nur vorhandene WordPress-Kategorien oder veröffentlichte WordPress-Seiten, niemals einzelne Beiträge. Die bestehende Entscheidung vor dem Writer bindet sinnvolle Ziele und offizielle Linktexte. Die Pflichtrollen bleiben verbindlich; nur unpassende optionale Ziele dürfen entfallen. Links im Haupttext stehen in verschiedenen Abschnitten, der weiterführende Link im Abschnitt `further_information`. Keine allgemeinen Ersatzlinks und keine neue fachliche Entscheidung nach dem Writer. Die zentrale Inhaltsprüfung erfolgt einmal vor LanguageTool; der Abschluss übernimmt ihre gebundenen Prüfnachweise und ergänzt ausschließlich den Sprachprüfnachweis.
 
 Repository: `hallo-netizen/affiliate-pferdeportal`
 

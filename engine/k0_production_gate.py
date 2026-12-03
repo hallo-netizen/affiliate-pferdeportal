@@ -206,6 +206,7 @@ def verify(package, portal, category_payload):
       'ppm679_status':'PASS',
       'ppm679_rule_count':104,
       'all_rules_pre_lt68_status':'PASS',
+      'all_rules_pre_lt68_proof':full_rules,
       'all_rules_required_receipt_count':full_rules.get('required_receipt_count'),
       'all_rules_catalog_sha256':full_rules.get('catalog_sha256'),
       'all_rules_values_sha256':full_rules.get('rule_values_sha256'),

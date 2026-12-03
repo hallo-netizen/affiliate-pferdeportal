@@ -94,7 +94,8 @@ class AnleitungSmoke(unittest.TestCase):
         result=verify_pre_lt68(pkg,cat)
         self.assertEqual(result["status"],"READY_FOR_LT68",result)
         self.assertGreaterEqual(result["required_receipt_count"],75)
-        final=verify_final(pkg,cat,{"status":"PASS","finding_count":0})
+        import hashlib
+        final=verify_final(pkg,cat,{"status":"PASS","finding_count":0,"html_sha256":hashlib.sha256(pkg["html"].encode()).hexdigest()},result)
         self.assertEqual(final["status"],"PASS",final)
 
     def test_full_fresh_writer_to_wordpress_export_contract(self):
@@ -154,13 +155,13 @@ class AnleitungSmoke(unittest.TestCase):
         }
         product=seal(job,draft)
         self.assertEqual(verify_writer(job,product)["status"],"PASS")
-        self.assertEqual(verify_pre_lt68(product,categories)["status"],"READY_FOR_LT68")
         gates=verify_gate(product,portal,categories)
+        self.assertEqual(gates["all_rules_pre_lt68_proof"]["status"],"READY_FOR_LT68")
         self.assertEqual(gates["status"],"PASS",gates)
         # Exactly a simulated external LT PASS; no real LanguageTool execution.
         lt={"status":"PASS","finding_count":0,
             "html_sha256":hashlib.sha256(product["html"].encode()).hexdigest()}
-        final=verify_final(product,categories,lt)
+        final=verify_final(product,categories,lt,gates['all_rules_pre_lt68_proof'])
         self.assertEqual(final["status"],"PASS",final)
         binding={"contract":"K10_CANONICAL_ARTICLE_BINDINGS_V1","status":"PASS",
                  "bindings":{ident["plan_slot"]:aid}}
