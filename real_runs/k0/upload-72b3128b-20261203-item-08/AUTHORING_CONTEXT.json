@@ -1,0 +1,207 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welche Wartezeiten gelten bei einer Pferde-OP-Versicherung?",
+    "target_keyword": "pferde op versicherung wartezeit",
+    "category": "pferde-op-versicherung-leistungen",
+    "article_type": "FAQ",
+    "plan_slot": "13768981ecb88a252c232d0a4ce9fa3a2c2092e93382b37073062ddd44fc4719"
+  },
+  "content_profile": {
+    "search_intent": "Erklären, welche Wartezeiten bei Pferde-OP-Versicherungen üblich beziehungsweise tarifabhängig sind und ab welchem Zeitpunkt welcher Schutz gilt; besondere Fristen nach Operationsgrund berücksichtigen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/"
+        },
+        {
+          "source_title": "Allianz – OP-Versicherung für Pferde",
+          "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/"
+        }
+      ],
+      "claims": [
+        "Bei der Uelzener gelten für Kolik- und Unfalloperationen fünf Tage Wartezeit.",
+        "Bei der Uelzener gelten für krankheitsbedingte Operationen zwei Monate Wartezeit.",
+        "Für bestimmte besondere Operationen, unbekannte vorvertragliche Erkrankungen und Fehlentwicklungen gilt bei der Uelzener ein Jahr Wartezeit.",
+        "Bei der Allianz entfällt die Wartezeit für Unfälle.",
+        "Bei der Allianz gelten drei Monate Wartezeit für Krankheiten und fünf Tage für Kolik.",
+        "Bei nahtlosem Versicherungswechsel rechnet die Uelzener Wartezeiten für bereits versicherte Leistungen an.",
+        "Für neu hinzukommende Risiken bleibt bei der Uelzener die Wartezeit bestehen."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "pferde op versicherung wartezeit",
+      "topic": "Welche Wartezeiten gelten bei einer Pferde-OP-Versicherung?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-op-versicherung-leistungen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welche Wartezeiten gelten bei einer Pferde-OP-Versicherung?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "Die Wartezeit für Operationen aufgrund von Koliken und Unfällen beträgt 5 Tage ab Versicherungsbeginn.",
+        "evidence_text_sha256": "e4f983dc2b97fd09de83a8d5e14a06e6c95f94f21e58673cc282f50adbb2ff15",
+        "statement": "Bei der Uelzener gelten für Kolik- und Unfalloperationen fünf Tage Wartezeit.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "Die Wartezeit für Operationen aufgrund von Krankheiten beträgt 2 Monate ab Versicherungsbeginn",
+        "evidence_text_sha256": "7c910c8732f18e27f490c7b4235430d8d381e298d612e1d6102c2d95fd95dca2",
+        "statement": "Bei der Uelzener gelten für krankheitsbedingte Operationen zwei Monate Wartezeit.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "Fehlentwicklungen beträgt 1 Jahr ab Versicherungsbeginn.",
+        "evidence_text_sha256": "b5c0e3f7247c58057abbda2ed35cf3abcc485a5e9989ad3748d318297f2127dd",
+        "statement": "Für bestimmte besondere Operationen, unbekannte vorvertragliche Erkrankungen und Fehlentwicklungen gilt bei der Uelzener ein Jahr Wartezeit.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_title": "Allianz – OP-Versicherung für Pferde",
+        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
+        "evidence_text": "Bei Unfällen gibt es keine Wartezeit, der Versicherungsschutz beginnt sofort.",
+        "evidence_text_sha256": "349427fd2558b0469054999982ff732b9337c15be2e00cbef856ff9f5954e500",
+        "statement": "Bei der Allianz entfällt die Wartezeit für Unfälle.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_title": "Allianz – OP-Versicherung für Pferde",
+        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
+        "evidence_text": "Für Krankheiten gilt eine Wartezeit von drei Monaten. Für Kolik gilt eine Wartezeit von 5 Tagen.",
+        "evidence_text_sha256": "70e5362055e871d0c59bbff9ea163f3a9d1e75e777e517d4176ab6f3e27e0bb6",
+        "statement": "Bei der Allianz gelten drei Monate Wartezeit für Krankheiten und fünf Tage für Kolik.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "rechnen wir die Wartezeit für bereits versicherte Leistungen an, sofern der Versicherungsschutz nahtlos ineinander übergeht",
+        "evidence_text_sha256": "ae16f6a0066b5aaf32bbb64eef622fb4cf3b4175fcf67e78eb896ca2b8866d6f",
+        "statement": "Bei nahtlosem Versicherungswechsel rechnet die Uelzener Wartezeiten für bereits versicherte Leistungen an.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F7": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "Für neu hinzukommende Risiken bleibt die Wartezeit unverändert bestehen.",
+        "evidence_text_sha256": "0a503c1c2d486d6cdcaf5c16eabf1fe696fab07a5fd6bcf3661da457b0bc9d1a",
+        "statement": "Für neu hinzukommende Risiken bleibt bei der Uelzener die Wartezeit bestehen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-op-versicherung-leistungen/",
+        "anchor": "Leistungen & Bedingungen Pferde-OP-Versicherung",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferde-op-versicherung-faq/",
+        "anchor": "FAQ Pferde-OP-Versicherung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-op-versicherung-leistungen/",
+        "active": true
+      },
+      {
+        "href": "/category/pferde-op-versicherung-faq/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-op-versicherung-leistungen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Wartezeit",
+      "Versicherung",
+      "Unfall",
+      "Kolik",
+      "Krankheit",
+      "Vertragsbeginn",
+      "Tarif"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich durch erläuterte Kriterien, Beispiele und eine Handlungsliste beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Angaben wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
