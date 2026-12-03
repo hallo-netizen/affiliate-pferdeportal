@@ -1,0 +1,220 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Pferdehaftpflicht und OP-Versicherung sinnvoll kombinieren",
+    "target_keyword": "pferde-haftpflicht und op-versicherung",
+    "category": "recht-finanzen-organisation",
+    "article_type": "Beratung",
+    "plan_slot": "26c69af045244c9d4cf1f3a55aec07c326dfba5eb1378158b96417b9b99b66d0"
+  },
+  "content_profile": {
+    "search_intent": "Pferdehaftpflicht und OP-Versicherung nach ihren unterschiedlichen Aufgaben einordnen und klären, wie sich beide Schutzarten sinnvoll ergänzen; mögliche Kombination oder getrennte Verträge beurteilen, nicht bloß Beiträge vergleichen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "BGB § 833 Haftung des Tierhalters",
+          "source_url": "https://www.gesetze-im-internet.de/bgb/__833.html"
+        },
+        {
+          "source_title": "Allianz – Pferdehaftpflichtversicherung",
+          "source_url": "https://www.allianz.de/recht-und-eigentum/pferdehaftpflichtversicherung/"
+        },
+        {
+          "source_title": "Allianz – OP-Versicherung für Pferde",
+          "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/"
+        },
+        {
+          "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/"
+        }
+      ],
+      "claims": [
+        "Nach § 833 BGB haftet der Tierhalter grundsätzlich für den durch sein Tier verursachten Schaden.",
+        "Die Pferdehaftpflicht schützt im vereinbarten Umfang vor Ansprüchen Dritter.",
+        "Bei der Allianz sind unter anderem Reitbeteiligte und Fremdreiter mitversichert.",
+        "Mietsachschäden etwa an Boxen und Zäunen können von der Pferdehaftpflicht umfasst sein.",
+        "Bei der Haftpflicht ist eine ausreichend hohe Versicherungssumme wichtig.",
+        "Der Allianz OP-Schutz deckt medizinisch notwendige Operationen im tariflichen Umfang ab.",
+        "Bei der Uelzener sind Jahresgrenzen von 15.000, 25.000 oder 50.000 Euro wählbar."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferde-haftpflicht und op-versicherung",
+      "topic": "Pferdehaftpflicht und OP-Versicherung sinnvoll kombinieren",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "recht-finanzen-organisation",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Pferdehaftpflicht und OP-Versicherung sinnvoll kombinieren",
+      "decision_criteria": [
+        "Haftung gegenüber Dritten",
+        "Kosten am eigenen Pferd",
+        "Getrennte Deckung und Vertragsgrenzen"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "BGB § 833 Haftung des Tierhalters",
+        "source_url": "https://www.gesetze-im-internet.de/bgb/__833.html",
+        "evidence_text": "so ist derjenige, welcher das Tier hält, verpflichtet, dem Verletzten den daraus entstehenden Schaden zu ersetzen",
+        "evidence_text_sha256": "cd3bac1772e7f3496bdb3d2e52ae5f7aad43cfd0e1a193c050fcfa72af146c5e",
+        "statement": "Nach § 833 BGB haftet der Tierhalter grundsätzlich für den durch sein Tier verursachten Schaden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_title": "Allianz – Pferdehaftpflichtversicherung",
+        "source_url": "https://www.allianz.de/recht-und-eigentum/pferdehaftpflichtversicherung/",
+        "evidence_text": "Die Pferdehalter-Haftpflichtversicherung kommt für Schäden auf, die Ihr Pferd Dritten gegenüber verursacht.",
+        "evidence_text_sha256": "7d71b01bc0506aec647b6470910ebc14e24dd0c4abba1bf036625a00d67e77ef",
+        "statement": "Die Pferdehaftpflicht schützt im vereinbarten Umfang vor Ansprüchen Dritter.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_title": "Allianz – Pferdehaftpflichtversicherung",
+        "source_url": "https://www.allianz.de/recht-und-eigentum/pferdehaftpflichtversicherung/",
+        "evidence_text": "Reitbeteiligte, Hüter:innen, Gast- oder Fremdreiter:innen sind mitversichert.",
+        "evidence_text_sha256": "52a2367c5087b0aafccdb6fda54f6485d9102113e4a8eef6ce7da6534838ec3e",
+        "statement": "Bei der Allianz sind unter anderem Reitbeteiligte und Fremdreiter mitversichert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_title": "Allianz – Pferdehaftpflichtversicherung",
+        "source_url": "https://www.allianz.de/recht-und-eigentum/pferdehaftpflichtversicherung/",
+        "evidence_text": "zum Beispiel Stallungen, Pferdeboxen und Koppelzäunen",
+        "evidence_text_sha256": "280ebf27b63058a5dbb3706b31cc3e8185191a7448f837342cb7a24b82e0c434",
+        "statement": "Mietsachschäden etwa an Boxen und Zäunen können von der Pferdehaftpflicht umfasst sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_title": "Allianz – Pferdehaftpflichtversicherung",
+        "source_url": "https://www.allianz.de/recht-und-eigentum/pferdehaftpflichtversicherung/",
+        "evidence_text": "Achten Sie auf eine hohe Versicherungssumme",
+        "evidence_text_sha256": "0d190d0d6a162a1cf238b4cf7993b55a6c9a91c9c8fd28ff71f7ccea7e4bb4b5",
+        "statement": "Bei der Haftpflicht ist eine ausreichend hohe Versicherungssumme wichtig.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F6": {
+        "source_title": "Allianz – OP-Versicherung für Pferde",
+        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
+        "evidence_text": "Der Pferde OP-Schutz deckt die Kosten für medizinisch notwendige Operationen ab.",
+        "evidence_text_sha256": "29db57eb322a6b3012c2a4c8653f1b7c88740b1c16844e5274adc614c887096f",
+        "statement": "Der Allianz OP-Schutz deckt medizinisch notwendige Operationen im tariflichen Umfang ab.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F7": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "zwischen einer Erstattungshöhe von 15.000 €, 25.000 € oder 50.000 € pro Versicherungsjahr",
+        "evidence_text_sha256": "2ea8ec52ff91d6409af80d53a6a18553448661c9fb324166bde97ad82102feb9",
+        "statement": "Bei der Uelzener sind Jahresgrenzen von 15.000, 25.000 oder 50.000 Euro wählbar.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/recht-finanzen-organisation/",
+        "anchor": "Recht, Finanzen & Organisation",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdehaftpflicht-beratung/",
+        "anchor": "Beratung Pferdehaftpflicht",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/recht-finanzen-organisation/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdehaftpflicht-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "recht-finanzen-organisation",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferdehaftpflicht",
+      "Haftpflicht",
+      "OP",
+      "Versicherung",
+      "Schaden",
+      "Kosten",
+      "Deckung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich durch erläuterte Kriterien, Beispiele und eine Handlungsliste beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Angaben wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
