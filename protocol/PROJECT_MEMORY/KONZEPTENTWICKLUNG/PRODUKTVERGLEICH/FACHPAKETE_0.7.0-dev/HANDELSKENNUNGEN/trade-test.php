@@ -1,0 +1,55 @@
+<?php
+error_reporting(E_ALL);define('ABSPATH',__DIR__);$GLOBALS['admin']=false;$GLOBALS['host']='hab-und-bewahr.de';$GLOBALS['can']=true;$GLOBALS['hooks']=[];$GLOBALS['calls']=[];$GLOBALS['scenario']='normal';$GLOBALS['cred']=true;
+function is_admin(){return $GLOBALS['admin'];}function current_user_can($c){return $GLOBALS['can']&&$c==='manage_options';}function add_action($n,$cb){$GLOBALS['hooks'][$n]=$cb;}function wp_parse_url($u,$p){return parse_url($u,$p);}function home_url(){return 'https://'.$GLOBALS['host'];}
+function esc_html($s){return htmlspecialchars((string)$s,ENT_QUOTES|ENT_SUBSTITUTE,'UTF-8');}function esc_attr($s){return esc_html($s);}function esc_textarea($s){return esc_html($s);}function esc_url($s){return esc_html($s);}function admin_url($s){return 'https://hab-und-bewahr.de/wp-admin/'.$s;}function wp_nonce_url($url,$action){return $url.'&nonce=fixture';}function wp_nonce_field($action){echo '<input type="hidden" name="nonce" value="fixture">';}function submit_button($s){echo '<button>'.esc_html($s).'</button>';}
+function add_menu_page(...$args){$GLOBALS['menu']=$args;}function wp_unslash($s){return $s;}function get_posts($x){return [(object)['ID'=>61,'post_title'=>'Fenstersicherungen']];}function get_terms($x){return [(object)['term_id'=>51,'name'=>'Tresore & Kassetten']];}
+class PSTE_Credentials {static function resolve(){if(!$GLOBALS['cred'])throw new Exception('secret');return ['login'=>'test-login','password'=>'test-password'];}}
+class DB {public $options='wp_options',$last_error='',$rows=[],$reads=0,$writes=0,$race=false,$failSave=false,$failReserve=false,$afterRemote=false;function prepare($sql,...$p){return [$sql,$p];}function get_var($q){$this->reads++;if(!in_array($q[1][0],[PV_Research_Pilot::KEY,PV_Research_Pilot::MARKET_KEY,PV_Research_Pilot::GROUP_KEY,PV_Workspace::KEY],true))throw new Exception('foreign read');return $this->rows[$q[1][0]]??null;}function query($q){$this->writes++;[$sql,$p]=$q;if(str_starts_with($sql,'INSERT IGNORE')){if($p[0]!==PV_Workspace::KEY)throw new Exception('foreign insert');if($this->failReserve)return false;if(isset($this->rows[$p[0]])||$this->race)return 0;$this->rows[$p[0]]=$p[1];return 1;}if(str_starts_with($sql,'UPDATE')){if($p[1]!==PV_Workspace::KEY)throw new Exception('foreign update');if(($this->rows[$p[1]]??null)!==$p[2]||$this->failReserve||($this->afterRemote&&$this->failSave)||$this->race)return 0;$this->rows[$p[1]]=$p[0];return 1;}throw new Exception('foreign SQL');}}
+$GLOBALS['wpdb']=new DB;
+function is_wp_error($r){return $r===false;}function wp_remote_retrieve_response_code($r){return $r['code'];}function wp_remote_retrieve_body($r){return $r['body'];}
+function item($kw,$volume=0){return ['keyword'=>$kw,'keyword_info'=>['search_volume'=>$volume,'cpc'=>0.23,'competition'=>0.4,'monthly_searches'=>array_map(fn($m)=>['year'=>2026,'month'=>$m,'search_volume'=>100+$m],range(1,10))],'keyword_properties'=>['keyword_difficulty'=>15],'search_intent_info'=>['main_intent'=>'commercial']];}
+function wp_remote_post($url,$args){$GLOBALS['calls'][]=[$url,$args];$GLOBALS['wpdb']->afterRemote=true;$p=json_decode($args['body'],true)[0];$rows=[];if(str_contains($url,'keyword_ideas')){$rows=[item($p['keywords'][0].' test',100),item('unrelated ikea test',9000),item($p['keywords'][0].' vergleich',200)];$rows=array_slice($rows,0,$p['limit']);}else foreach($p['keywords'] as $i=>$t)$rows[]=item($t,$i===0?0:100+$i);$cost=.012+.00012*count($rows);switch($GLOBALS['scenario']){case 'timeout':return false;case 'missing':array_splice($rows,0,1);$cost-=.00012;break;case 'empty':$rows=[];$cost=.012;break;case 'foreign':$rows[0]['keyword']='tapo c425';break;case 'duplicate':$rows[1]=$rows[0];break;case 'cost':$cost=.1;break;case 'invalid':return ['code'=>200,'body'=>'not json'];}return ['code'=>200,'body'=>json_encode(['status_code'=>20000,'tasks'=>[['id'=>'fixture-task-'.count($GLOBALS['calls']),'status_code'=>20000,'cost'=>$cost,'result'=>[['items_count'=>count($rows),'items'=>$rows]]]]])];}
+require $argv[1];
+$count=0;function ck($b,$s){global $count;if(!$b)throw new RuntimeException('FAIL '.$s);echo 'PASS '.(++$count).' '.$s.PHP_EOL;}
+ck(!$GLOBALS['hooks']&&!$GLOBALS['wpdb']->reads&&!$GLOBALS['wpdb']->writes&&!$GLOBALS['calls']&&!class_exists('PV_Workspace',false),'frontend: no hooks, reads, writes, requests or workspace load');
+$GLOBALS['admin']=true;PV_Research_Pilot::boot();ck(count($GLOBALS['hooks'])===7&&!isset($GLOBALS['hooks']['admin_post_pv_group_run'],$GLOBALS['hooks']['admin_post_pv_market_run'],$GLOBALS['hooks']['admin_post_pv_research_run']),'only new generic paid path, four legacy exports retained');PV_Research_Pilot::menu();ck($GLOBALS['menu'][1]==='Produktvergleich'&&$GLOBALS['menu'][3]==='pv-research-pilot','top-level menu unchanged');
+$raw=file_get_contents($argv[2]);$supp=file_get_contents($argv[3]);
+function reset_case($scenario='normal'){$GLOBALS['wpdb']=new DB;$GLOBALS['wpdb']->rows=[PV_Research_Pilot::KEY=>$GLOBALS['raw'],PV_Research_Pilot::MARKET_KEY=>$GLOBALS['supp']];$GLOBALS['host']='hab-und-bewahr.de';$GLOBALS['can']=true;$GLOBALS['calls']=[];$GLOBALS['cred']=true;$GLOBALS['scenario']=$scenario;}
+function state(){return PV_Workspace::read()[0];}function untouched(){return $GLOBALS['wpdb']->rows[PV_Research_Pilot::KEY]===$GLOBALS['raw']&&$GLOBALS['wpdb']->rows[PV_Research_Pilot::MARKET_KEY]===$GLOBALS['supp'];}
+function reject($f,$reason){try{$f();throw new LogicException('not rejected');}catch(RuntimeException $e){ck($e->getMessage()===$reason,$reason);}}
+function budget($monthly=500000,$run=25000){PV_Workspace::settings(['monthly_micros'=>$monthly,'run_micros'=>$run,'task_micros'=>12000,'item_micros'=>120]);}
+function execute($mode='measure',$group='all',$approved=true){$p=PV_Workspace::preview($mode,$group);return PV_Workspace::run($mode,$group,PV_Workspace::planToken($p),$approved);}
+function group($name,$seed,$models,$needs='',$comparisons=''){$g=PV_Workspace::fromFields($name,$seed,['model'=>$models,'need'=>$needs,'comparison'=>$comparisons],null);PV_Workspace::saveGroup($g);return 'g_'.substr(hash('sha256',strtolower($name)),0,24);}
+function mutate($f){$s=state();$f($s);$GLOBALS['wpdb']->rows[PV_Workspace::KEY]=json_encode($s,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR);}
+// argv: original plugin, original reports, real workspace export, previous facts, updated facts, matcher fixture, output
+reset_case();$live=json_decode(file_get_contents($argv[4]),true,64,JSON_THROW_ON_ERROR);
+$GLOBALS['wpdb']->rows[PV_Workspace::KEY]=json_encode($live['workspace'],JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR);
+PV_Workspace::import(file_get_contents($argv[5]));$before=state();$w=$GLOBALS['wpdb']->writes;
+PV_Workspace::import(file_get_contents($argv[6]));$after=state();$exp=PV_Workspace::exportData();
+$ids=[];foreach($before['groups'] as $id=>$row)$ids[$row['profile']['group']]=$id;
+$sm=$ids['Eigenständige Rauchwarnmelder'];$sw=$ids['Vernetzte Wasserleckmelder'];$cam=$ids['Akku-Außenüberwachungskameras'];$box=$ids['Mechanische Paketempfangsboxen'];
+ck($GLOBALS['wpdb']->writes===$w+1,'only one write for changed evidence');
+foreach($before as $k=>$v)if($k!=='groups')ck($after[$k]===$v,'unchanged '.$k);
+ck($after['groups'][$cam]===$before['groups'][$cam]&&$after['groups'][$box]===$before['groups'][$box],'unrelated group decisions unchanged');
+foreach([$sm,$sw] as $id){$a=$after['groups'][$id];$b=$before['groups'][$id];ck($a['profile']===$b['profile']&&$a['seed']===$b['seed'],'unchanged profile '.$a['profile']['group']);foreach(['signals','market_sample','selected_ids','recommendations','criteria','unresolved','comparison_status'] as $key)ck($a['summary'][$key]===$b['summary'][$key],'unchanged '.$key.' '.$a['profile']['group']);}
+$a=$after['groups'][$sm]['summary']['affiliate_preview'];$b=$after['groups'][$sw]['summary']['affiliate_preview'];$ar=array_column($a['requirements'],'identifiers','subject_id');$br=array_column($b['requirements'],'identifiers','subject_id');
+ck($a['resolved_identity_count']===1&&$b['resolved_identity_count']===0,'one exact selected trade identity; four still blocked');
+ck($ar['abus_rwm150']===[['type'=>'GTIN','value'=>'4003318372421'],['type'=>'GTIN','value'=>'04003318372421']],'verified ABUS identity and same GTIN alias only');
+ck($ar['ei650_standard']===[]&&$ar['hekatron_genius_plus_edition']===[]&&$br['tapo_t300']===[]&&$br['aqara_water_family']===[],'ambiguous or third-party evidence does not release identifiers');
+ck(!$exp['publish_allowed']&&!$exp['editorial_preparation'][$sm]['handoff_allowed']&&!$exp['editorial_preparation'][$sw]['handoff_allowed'],'original editorial and publication gates stay closed');
+ck(untouched()&&!$GLOBALS['calls'],'original reports and zero new purchases');
+$w=$GLOBALS['wpdb']->writes;PV_Workspace::import(file_get_contents($argv[6]));ck(state()===$after&&$GLOBALS['wpdb']->writes===$w&&!$GLOBALS['calls'],'repeat import does not write or purchase');
+function absint($v){return abs((int)$v);}function sanitize_text_field($v){return trim((string)$v);}function apply_filters($hook,$default,...$args){if($hook!=='ppar_affiliate_exact_product_requirements')throw new RuntimeException('unexpected hook');return $GLOBALS['req'];}
+require $argv[7];$f=new OriginalMatcherFixture;
+$GLOBALS['req']=$a['requirements'];$normalized=$f->requirements();ck(count($normalized)===3&&$normalized[1]['subject_id']==='abus_rwm150','original requirement receiver preserves three requested products');
+$want=$normalized[1]['identifiers'];ck($want===$ar['abus_rwm150'],'original receiver consumes exact real identifier');
+ck($f->matches(['product_gtins'=>['4003318372421']],$want),'exact ABUS EAN accepted in simulated campaign');
+ck($f->matches(['product_identifiers'=>[['type'=>'GTIN','value'=>'04003318372421']]],$want),'same GTIN alias accepted');
+ck(!$f->matches(['title'=>'ABUS RWM150'], $want),'model title alone rejected');
+ck(!$f->matches(['product_gtins'=>['4003318372422']],$want),'different EAN rejected');
+ck(!$f->matches(['product_identifiers'=>[['type'=>'MPN','value'=>'RWM150']]],$want),'unverified model-number match rejected');
+foreach([0,2] as $i)ck(!$f->matches(['product_gtins'=>['4003318372421']],$normalized[$i]['identifiers']),'empty identifier row remains blocked');
+$GLOBALS['req']=$b['requirements'];$normalized=$f->requirements();ck(count($normalized)===2&&$normalized[0]['identifiers']===[]&&$normalized[1]['identifiers']===[],'two-water-model requirements retained with no substituted products');
+$packages=[];foreach([$sm,$sw] as $id){$row=$after['groups'][$id];$packages[$id]=['group'=>$row['profile']['group'],'summary'=>$row['summary'],'knowledge_reference'=>'Hab_Fachwissen_Handelskennungen_2026-12-03.json','editorial'=>$exp['editorial_preparation'][$id]];}
+file_put_contents($argv[8],json_encode(['contract'=>'PV_INTERNAL_FACHVORSCHAU_V1','publish_allowed'=>false,'handoff_allowed'=>false,'packages'=>$packages],JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES|JSON_PRETTY_PRINT|JSON_THROW_ON_ERROR).PHP_EOL);
+echo 'TOTAL '.$count.' PASS'.PHP_EOL;

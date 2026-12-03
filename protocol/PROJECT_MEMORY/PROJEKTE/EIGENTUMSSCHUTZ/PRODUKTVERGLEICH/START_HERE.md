@@ -51,3 +51,6 @@ Vier Gruppen, drei neue in einem gemeinsamen Abruf, 22 neue Begriffe (geschätzt
 
 ## Interner Fachpaket-Folgestand 0.7.0-dev
 [Quellen, Herstellerdaten und Fachvorschauen](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/FACHPAKETE_0.7.0-dev/). Tatsächliche Datenbasis 0.6.0, neue geprüfte Herstellerangaben, drei Rauchwarnmelder und zwei Wassermelder mit bedingten Empfehlungen; 328 lokale Prüfbehauptungen. Keine neuen Recherchekosten, keine neue Installation, keine freigegebene Artikel-/Affiliate-Übergabe. Arbeitsarchiv und Datendateien im Produktvergleichsbüro der Bibliothek. Zielvertrag unverändert.
+
+## Handelskennungen und Originalübergabe – aktueller Folgestand
+[Datendateien und Prüfnachweis](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/FACHPAKETE_0.7.0-dev/HANDELSKENNUNGEN/). Eine von fünf Handelsidentitäten bestätigt, übrige bewusst offen; 53 lokale Prüfbehauptungen, keine weiteren Anbieterabfragen oder Plugininstallation. Original-K-Multi benötigt neben der eigenen Beitragsart einen geeigneten Fachpaket-Transport. Keine Änderung fremder Plugins, keine Freigabe zur Produktion. Zielvertrag bindend.

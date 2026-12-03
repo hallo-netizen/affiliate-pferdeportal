@@ -1,0 +1,54 @@
+PASS 1 frontend: no hooks, reads, writes, requests or workspace load
+PASS 2 only new generic paid path, four legacy exports retained
+PASS 3 top-level menu unchanged
+PASS 4 only one write for changed evidence
+PASS 5 unchanged contract
+PASS 6 unchanged settings
+PASS 7 unchanged month
+PASS 8 unchanged spent_micros
+PASS 9 unchanged reserved_unknown_micros
+PASS 10 unchanged lifetime_known_micros
+PASS 11 unchanged lifetime_unknown_micros
+PASS 12 unchanged price_hold
+PASS 13 unchanged archived_groups
+PASS 14 unchanged observations
+PASS 15 unchanged retired_terms
+PASS 16 unchanged discoveries
+PASS 17 unchanged retired_discoveries
+PASS 18 unchanged pending
+PASS 19 unchanged last
+PASS 20 unchanged inventory
+PASS 21 unrelated group decisions unchanged
+PASS 22 unchanged profile Eigenständige Rauchwarnmelder
+PASS 23 unchanged signals Eigenständige Rauchwarnmelder
+PASS 24 unchanged market_sample Eigenständige Rauchwarnmelder
+PASS 25 unchanged selected_ids Eigenständige Rauchwarnmelder
+PASS 26 unchanged recommendations Eigenständige Rauchwarnmelder
+PASS 27 unchanged criteria Eigenständige Rauchwarnmelder
+PASS 28 unchanged unresolved Eigenständige Rauchwarnmelder
+PASS 29 unchanged comparison_status Eigenständige Rauchwarnmelder
+PASS 30 unchanged profile Vernetzte Wasserleckmelder
+PASS 31 unchanged signals Vernetzte Wasserleckmelder
+PASS 32 unchanged market_sample Vernetzte Wasserleckmelder
+PASS 33 unchanged selected_ids Vernetzte Wasserleckmelder
+PASS 34 unchanged recommendations Vernetzte Wasserleckmelder
+PASS 35 unchanged criteria Vernetzte Wasserleckmelder
+PASS 36 unchanged unresolved Vernetzte Wasserleckmelder
+PASS 37 unchanged comparison_status Vernetzte Wasserleckmelder
+PASS 38 one exact selected trade identity; four still blocked
+PASS 39 verified ABUS identity and same GTIN alias only
+PASS 40 ambiguous or third-party evidence does not release identifiers
+PASS 41 original editorial and publication gates stay closed
+PASS 42 original reports and zero new purchases
+PASS 43 repeat import does not write or purchase
+PASS 44 original requirement receiver preserves three requested products
+PASS 45 original receiver consumes exact real identifier
+PASS 46 exact ABUS EAN accepted in simulated campaign
+PASS 47 same GTIN alias accepted
+PASS 48 model title alone rejected
+PASS 49 different EAN rejected
+PASS 50 unverified model-number match rejected
+PASS 51 empty identifier row remains blocked
+PASS 52 empty identifier row remains blocked
+PASS 53 two-water-model requirements retained with no substituted products
+TOTAL 53 PASS

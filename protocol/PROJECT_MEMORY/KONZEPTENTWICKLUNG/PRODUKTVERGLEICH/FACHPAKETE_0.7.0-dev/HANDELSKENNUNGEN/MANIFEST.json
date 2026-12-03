@@ -1,0 +1,20 @@
+{
+  "status": "INTERNAL_DATA_ONLY_NOT_RELEASED",
+  "baseline": "FACHPAKETE_0.7.0-dev",
+  "real_source_sha256": "57ec5295aae4369c2d51c15eac0d87fa6ca9793397b5b30ef9436ee87e29f3e0",
+  "tests": {
+    "total_assertions": 53,
+    "live": false
+  },
+  "new_cost_usd": 0,
+  "other_plugins_modified": false,
+  "files": {
+    "README.md": "a2919b98eac2828af7e8ed9e4fd356606d64eccbb053c41b89e2ab576768e86c",
+    "prepare-identities.py": "c322628fbae4458673663a79f36f38371841f36c204a3f46d3662c11e69abccf",
+    "prepare-original-matcher.py": "850140100b7ea6eb74ce00bd9f65a962e85d183706a59ab54a755f7f033fe23d",
+    "trade-test.php": "b93ad9e1edacbfcac3318102e36aca08c497f1e9094db60107df6f8a9e321b59",
+    "Pruefung.txt": "74fd2cb7bbfce8e9dc9ff3eeba0a435a0a54d34c046823d4f962d0d1cbd3e11d",
+    "Hab_Fachwissen_Handelskennungen_2026-12-03.json": "2506877e15853382ed728fc85e41ef2e8f9be04a51c252ca90d1c5aedefdb967",
+    "Hab_Fachvorschauen_Handelskennungen_2026-12-03.json": "86678eb29c197ca45f6c777d2f13e657924887c8710622e4e94f22a4cd71463f"
+  }
+}
