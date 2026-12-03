@@ -284,15 +284,15 @@ if one_owner:
         "private function ebay_product_campaigns_share_provider_cohort($campaigns){return true;}",
         "private function ebay_product_campaigns_share_provider_cohort($campaigns){return !($GLOBALS['cohort_bad']??false);}"
     )
-    actual=actual.replace(
-      'echo "ALL KISS_CORRECTED_RC44_IN_MEMORY_SOURCE_REPLAY_CASES=26 PASS; NO_PLUGIN_INSTALL\n";',
-      """$a=newcase();$GLOBALS['cohort_bad']=true;$a->ranking=[product(101),product(102)];$rejected=$a->simulate_plan_build(9);
+    # PHP fixture uses an escaped \n, so insert before its stable echo prefix.
+    marker='echo "ALL KISS_CORRECTED_RC44_IN_MEMORY_SOURCE_REPLAY_CASES=26 PASS; NO_PLUGIN_INSTALL'
+    assert marker in actual
+    actual=actual.replace(marker, """$a=newcase();$GLOBALS['cohort_bad']=true;$a->ranking=[product(101),product(102)];$rejected=$a->simulate_plan_build(9);
 expect(($rejected['products']['status']??'')==='none','ONE OWNER mismatched provider group veto occurs at selection only');
 expect(empty($rejected['products']['campaign_post_ids']),'ONE OWNER no rejected model saved to post plan');
 expect($a->hab_bw_article_slot(9,'products')==='','ONE OWNER rejected group produces no product cards');
 unset($GLOBALS['cohort_bad']);
-echo "ONE_OWNER_REAL_ZIP_FULLCHAIN_AND_NEGATIVES_PASS\\n";"""
-    )
+echo "ONE_OWNER_REAL_ZIP_FULLCHAIN_AND_NEGATIVES_PASS""")
     assert 'ONE_OWNER_REAL_ZIP_FULLCHAIN_AND_NEGATIVES_PASS' in actual
     php=actual.replace("SLOT_METHOD",sr).replace("RENDER_METHOD",rr).replace("BUILD_METHOD",br)
     with TemporaryDirectory() as d:
