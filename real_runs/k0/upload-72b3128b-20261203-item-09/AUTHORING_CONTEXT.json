@@ -1,0 +1,215 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Gibt es eine Pferde-OP-Versicherung ohne Wartezeit?",
+    "target_keyword": "pferde op-versicherung ohne wartezeit",
+    "category": "pferde-op-versicherung-leistungen",
+    "article_type": "FAQ",
+    "plan_slot": "02db979cc68b2795b1ea77c6e98c7a568f7ea69d8eee2abebb04eaf2f61143bc"
+  },
+  "content_profile": {
+    "search_intent": "Prüfen, ob Pferde-OP-Versicherungen ausdrücklich ohne Wartezeit erhältlich sind und unter welchen konkreten Bedingungen oder Ausnahmen sofortiger Schutz besteht; Fokus auf tatsächlich sofort wirksame Tarife statt allgemeiner Dauer der Wartezeit."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "Allianz – OP-Versicherung für Pferde",
+          "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/"
+        },
+        {
+          "source_title": "GHV – Pferde-OP-Versicherung",
+          "source_url": "https://www.ghv-versicherung.de/pferd/pferde-op-versicherung"
+        },
+        {
+          "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/"
+        },
+        {
+          "source_title": "Agria – Wartezeit bei Tierversicherungen",
+          "source_url": "https://www.agriatierversicherung.de/versicherung/versicherungsalphabet/wartezeit-bei-tierversicherungen/"
+        }
+      ],
+      "claims": [
+        "Bei der Allianz entfällt die Wartezeit für Unfälle.",
+        "Bei der Allianz gelten drei Monate Wartezeit für Krankheiten und fünf Tage für Kolik.",
+        "Die GHV nimmt unfallbedingte Operationen von ihrer allgemeinen Wartezeit aus.",
+        "Bei der GHV beträgt die Wartezeit bei Koliken sieben Tage.",
+        "Bei der GHV beträgt die Wartezeit für krankheitsbedingte Operationen drei Monate.",
+        "Bei nahtlosem Versicherungswechsel rechnet die Uelzener Wartezeiten für bereits versicherte Leistungen an.",
+        "Agria schließt bereits vor Versicherungsabschluss entstandene Krankheiten und Verletzungen grundsätzlich aus."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "pferde op-versicherung ohne wartezeit",
+      "topic": "Gibt es eine Pferde-OP-Versicherung ohne Wartezeit?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-op-versicherung-leistungen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Gibt es eine Pferde-OP-Versicherung ohne Wartezeit?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "Allianz – OP-Versicherung für Pferde",
+        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
+        "evidence_text": "Bei Unfällen gibt es keine Wartezeit, der Versicherungsschutz beginnt sofort.",
+        "evidence_text_sha256": "349427fd2558b0469054999982ff732b9337c15be2e00cbef856ff9f5954e500",
+        "statement": "Bei der Allianz entfällt die Wartezeit für Unfälle.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_title": "Allianz – OP-Versicherung für Pferde",
+        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
+        "evidence_text": "Für Krankheiten gilt eine Wartezeit von drei Monaten. Für Kolik gilt eine Wartezeit von 5 Tagen.",
+        "evidence_text_sha256": "70e5362055e871d0c59bbff9ea163f3a9d1e75e777e517d4176ab6f3e27e0bb6",
+        "statement": "Bei der Allianz gelten drei Monate Wartezeit für Krankheiten und fünf Tage für Kolik.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_title": "GHV – Pferde-OP-Versicherung",
+        "source_url": "https://www.ghv-versicherung.de/pferd/pferde-op-versicherung",
+        "evidence_text": "Davon ausgenommen sind Unfälle, die Operationen erfordern.",
+        "evidence_text_sha256": "b8a2ac42cd3633b98fc764557d9d752e2e4703f082d476e90c5627e8c39861d8",
+        "statement": "Die GHV nimmt unfallbedingte Operationen von ihrer allgemeinen Wartezeit aus.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_title": "GHV – Pferde-OP-Versicherung",
+        "source_url": "https://www.ghv-versicherung.de/pferd/pferde-op-versicherung",
+        "evidence_text": "Bei Koliken gilt eine Wartezeit von 7 Tagen.",
+        "evidence_text_sha256": "57e20df60de8cecc8e4a52ad3aaabe6fbd356d7fd36eaaea5a7f802b000fba9f",
+        "statement": "Bei der GHV beträgt die Wartezeit bei Koliken sieben Tage.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_title": "GHV – Pferde-OP-Versicherung",
+        "source_url": "https://www.ghv-versicherung.de/pferd/pferde-op-versicherung",
+        "evidence_text": "Krankheitsbedingte Operationen sind nach dem Ablauf der Wartezeit von 3 Monaten versichert.",
+        "evidence_text_sha256": "2d74500eec681c70fa3432ada065b7ec1cab0734a21cc32eecde6393b12096ea",
+        "statement": "Bei der GHV beträgt die Wartezeit für krankheitsbedingte Operationen drei Monate.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "rechnen wir die Wartezeit für bereits versicherte Leistungen an, sofern der Versicherungsschutz nahtlos ineinander übergeht",
+        "evidence_text_sha256": "ae16f6a0066b5aaf32bbb64eef622fb4cf3b4175fcf67e78eb896ca2b8866d6f",
+        "statement": "Bei nahtlosem Versicherungswechsel rechnet die Uelzener Wartezeiten für bereits versicherte Leistungen an.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F7": {
+        "source_title": "Agria – Wartezeit bei Tierversicherungen",
+        "source_url": "https://www.agriatierversicherung.de/versicherung/versicherungsalphabet/wartezeit-bei-tierversicherungen/",
+        "evidence_text": "Die Versicherung gilt grundsätzlich nicht für Krankheiten, Verletzungen oder andere Schadensereignisse, die schon vor Abschluss deiner Versicherung aufgetreten sind oder sich entwickelt haben.",
+        "evidence_text_sha256": "eabe97e838b57c2ada455ed81ec7b9e57a391108df33dc3aff7ac6af6770b0ea",
+        "statement": "Agria schließt bereits vor Versicherungsabschluss entstandene Krankheiten und Verletzungen grundsätzlich aus.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-op-versicherung-leistungen/",
+        "anchor": "Leistungen & Bedingungen Pferde-OP-Versicherung",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "anchor": "Beratung Pferde-OP-Versicherung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-op-versicherung-leistungen/",
+        "active": true
+      },
+      {
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-op-versicherung-leistungen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Versicherung",
+      "Wartezeit",
+      "Unfall",
+      "Kolik",
+      "Krankheit",
+      "Wechsel",
+      "Schutz"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich durch erläuterte Kriterien, Beispiele und eine Handlungsliste beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Angaben wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
