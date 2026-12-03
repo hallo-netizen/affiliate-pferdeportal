@@ -1,0 +1,221 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Mash für leichtfuttrige und übergewichtige Pferde auswählen",
+    "target_keyword": "mash für leichtfuttrige pferde",
+    "category": "mash-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "f4659f08937aaa421ded2ea683b31c4e928ef334897fd9ecf064d4db11c58530"
+  },
+  "content_profile": {
+    "search_intent": "Mash für leichtfuttrige und übergewichtige Pferde anhand von Energie, Zucker, Stärke und der bedarfsgerechten Gesamtportion auswählen; Gewichtszunahme vermeiden beziehungsweise Gewichtsmanagement berücksichtigen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "British Horse Society – Feeding horses",
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/"
+        },
+        {
+          "source_title": "University of Minnesota Extension – Managing forage carbohydrate content",
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-forage-carbohydrate-content"
+        },
+        {
+          "source_title": "marstall – Bergwiesen-Mash",
+          "source_url": "https://www.marstall.de/bergwiesen-mash/12.5kg"
+        },
+        {
+          "source_title": "British Horse Society – Understanding a feed bag",
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/understanding-a-feed-bag/"
+        }
+      ],
+      "claims": [
+        "Zu viel energiereiches Futter kann unter anderem Übergewicht begünstigen.",
+        "Körperkondition regelmäßig beurteilen.",
+        "Zucker- und stärkereiche Rationen sind für Pferde mit Insulinresistenz ungeeignet.",
+        "Die Futterportion an Körpergewicht und Arbeitsleistung anpassen.",
+        "Hochwertiges Raufutter bildet die Grundlage der Fütterung.",
+        "Das Bergwiesen-Mash wird als getreidefreie Mischung für einen kalten oder warmen Brei angeboten.",
+        "Zucker- und Stärkeangaben können auf einer Futterdeklaration fehlen."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "mash für leichtfuttrige pferde",
+      "topic": "Mash für leichtfuttrige und übergewichtige Pferde auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mash-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Mash für leichtfuttrige und übergewichtige Pferde auswählen",
+      "decision_criteria": [
+        "Energiebedarf",
+        "Zucker und Stärke",
+        "Gesamtportion",
+        "Körperkondition"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "British Horse Society – Feeding horses",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "evidence_text": "Feeding too much high energy feed can lead to behavioural issues as well as conditions such as gastric ulceration and obesity.",
+        "evidence_text_sha256": "d169a17d9f517517b85fc020334ae68aa09a25facf238f50669cd918305569d7",
+        "statement": "Zu viel energiereiches Futter kann unter anderem Übergewicht begünstigen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_title": "British Horse Society – Feeding horses",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "evidence_text": "regular fat scoring",
+        "evidence_text_sha256": "bedbcf0c3811685cbd30728150a1fbd0521dd87828877a2e96ff6e6883826675",
+        "statement": "Körperkondition regelmäßig beurteilen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_title": "University of Minnesota Extension – Managing forage carbohydrate content",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-forage-carbohydrate-content",
+        "evidence_text": "diets high in simple sugars (and starch found in grain) aren’t a good option for insulin resistant horses",
+        "evidence_text_sha256": "6cf7d6ebd13acd99e1ac03ba5bfafc75ca620dab76511ec0a1c9d56534e52b25",
+        "statement": "Zucker- und stärkereiche Rationen sind für Pferde mit Insulinresistenz ungeeignet.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_title": "British Horse Society – Feeding horses",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "evidence_text": "Feed according to bodyweight and workload",
+        "evidence_text_sha256": "95bb1eb532c34ec834b831992aa8923f5efb7a043930846a6c29fba2952d3d4a",
+        "statement": "Die Futterportion an Körpergewicht und Arbeitsleistung anpassen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_title": "British Horse Society – Feeding horses",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "evidence_text": "Feed good quality forage",
+        "evidence_text_sha256": "71d12a7043d3085d74197e58cffd6ab94b4b2ea3c680428d710b7d2f9b387f95",
+        "statement": "Hochwertiges Raufutter bildet die Grundlage der Fütterung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F6": {
+        "source_title": "marstall – Bergwiesen-Mash",
+        "source_url": "https://www.marstall.de/bergwiesen-mash/12.5kg",
+        "evidence_text": "Unser getreidefreies Bergwiesen-Mash ergibt einen kalten oder warmen Brei für alle Pferde.",
+        "evidence_text_sha256": "df67aadd9caf812383d4bf4856e448d3e96988af6fb7d418b6c70161c65fc521",
+        "statement": "Das Bergwiesen-Mash wird als getreidefreie Mischung für einen kalten oder warmen Brei angeboten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F7": {
+        "source_title": "British Horse Society – Understanding a feed bag",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/understanding-a-feed-bag/",
+        "evidence_text": "the decision to include levels of sugar or starch",
+        "evidence_text_sha256": "c276a8653ea326518b3e1059e5e3c8ca285c65dbfea69f46919a7c2d425fca81",
+        "statement": "Zucker- und Stärkeangaben können auf einer Futterdeklaration fehlen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mash-beratung/",
+        "anchor": "Beratung Mash",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/mash-anwendung/",
+        "anchor": "Anwendung Mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mash-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/mash-anwendung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mash-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Mash",
+      "Übergewicht",
+      "Energie",
+      "Zucker",
+      "Stärke",
+      "Körperkondition",
+      "Ration"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Fütterungsfrage lässt sich mit erklärenden Absätzen und einer Handlungsliste verständlich beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Kriterien wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
