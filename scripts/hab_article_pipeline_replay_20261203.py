@@ -175,6 +175,51 @@ with TemporaryDirectory() as d:
     print(result.stdout)
     print(result.stderr)
     assert result.returncode==0, "Original HAB source replay did not pass"
+
+# Test the minimal KISS correction IN MEMORY only. This does not create an installable ZIP.
+fallback_start=render.index("        if (!$admin_test && count($campaigns) < $desired_count) {")
+fallback_end=render.index("        if (!$admin_test && method_exists($this, 'ebay_product_campaigns_share_provider_cohort')",fallback_start)
+render_kiss=render[:fallback_start]+"        // KISS: do NOT make another product selection after the saved plan.\n\n"+render[fallback_end:]
+assert render_kiss.count("ranked_campaigns_for_slot(")==0
+assert render_kiss.count("article_plan_render_product_card_markup(")==1
+assert slot.count("return $this->hb_amazon_article_fallback($post_id);")==1
+slot_kiss=slot.replace("return $this->hb_amazon_article_fallback($post_id);","return '';",1)
+legacy_search="            $amazon=$this->hb_amazon_article_fallback($post_id);\n            return $amazon!=='' ? $amazon : $existing;"
+assert legacy_search in slot_kiss
+slot_kiss=slot_kiss.replace(legacy_search,"            return '';",1)
+fixed_fixture=fixture
+fixed_fixture=fixed_fixture.replace(
+    "expect(str_contains($html,'Passende Angebote bei Amazon suchen')&&!str_contains($html,'ppar-article-product-card'),'NEG no fake product for empty plan; only generic link from original');",
+    "expect($html==='' && $a->amazon_fallback_count===0,'KISS empty plan is empty, no generic search or invented card');")
+fixed_fixture=fixed_fixture.replace(
+    "$design_accepts=str_contains($old,'ppar-article-product-block') && str_contains($old,'ppar-article-product-card');\nexpect(!$design_accepts,'REPRO Design 0.1.205 expected markup rejects original legal legacy offer');",
+    "$design_accepts=trim($old)!=='';\nexpect($design_accepts,'KISS design accepts the original owner product HTML without second format judgement');")
+fixed_fixture=fixed_fixture.replace(
+    "expect(str_contains($sub,'Testmodell 104')&&!str_contains($sub,'Testmodell 102'),'REPRO original renderer substitutes a different model after selection');",
+    "expect(str_contains($sub,'Testmodell 101')&&!str_contains($sub,'Testmodell 104')&&!str_contains($sub,'Testmodell 102'),'KISS missing planned model stays missing; no unrelated replacement');")
+fixed_fixture=fixed_fixture.replace(
+    "expect($a->rank_calls===1,'REPRO original renderer repeats central ranking (KISS violation)');",
+    "expect($a->rank_calls===0,'KISS removed model does not trigger a second ranking decision');")
+fixed_fixture=fixed_fixture.replace(
+    "expect($a->rank_calls===1,'REPRO even without replacement a second selection is attempted');",
+    "expect($a->rank_calls===0,'KISS no hidden second rank attempt when no product exists');")
+fixed_fixture=fixed_fixture.replace(
+    "ALL ORIGINAL_HAB_RC44_SOURCE_REPLAY_CASES=26 PASS; KISS_BUGS_REPRODUCED=2",
+    "ALL KISS_CORRECTED_RC44_IN_MEMORY_SOURCE_REPLAY_CASES=26 PASS; NO_PLUGIN_INSTALL")
+fixed_script=fixed_fixture.replace('SLOT_METHOD',slot_kiss).replace('RENDER_METHOD',render_kiss).replace('BUILD_METHOD',build)
+with TemporaryDirectory() as d:
+    p=Path(d)/'hab_kiss_in_memory.php'
+    p.write_text(fixed_script)
+    lint=run(['php','-l',str(p)],capture_output=True,text=True)
+    assert lint.returncode==0,lint.stdout+lint.stderr
+    result=run(['php',str(p)],capture_output=True,text=True)
+    print(result.stdout)
+    print(result.stderr)
+    assert result.returncode==0, "In-memory corrected source regression failed"
+report["in_memory_kiss_corrected_source_replay"]="PASS"
+report["in_memory_changes_only"]=["HAB article renderer re-ranking removal","HAB article product-slot generic search suppression","Design product-output format judgement removed"]
+report["release_approved"]=False
+
 report.update({"php_source_replay":"PASS", "known_kiss_violation":"REPRODUCED: original article renderer re-ranks if a selected product becomes inactive",
                "design_0205_legacy_markup_issue":"REPRODUCED: design's strict class check rejects real legacy card HTML",
                "replay_real_provider_feeds":False})
