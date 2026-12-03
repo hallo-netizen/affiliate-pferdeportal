@@ -158,8 +158,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/pferdegesundheit-verstehen/",
-        "anchor": "Pferdegesundheit verstehen",
+        "href": "/category/gesundheit-senioren-seniorenfutter-beratung/",
+        "anchor": "Beratung Seniorenfutter",
         "block": "further_information"
       }
     ],
@@ -169,7 +169,7 @@
         "active": true
       },
       {
-        "href": "/category/pferdegesundheit-verstehen/",
+        "href": "/category/gesundheit-senioren-seniorenfutter-beratung/",
         "active": true
       }
     ],
@@ -191,7 +191,9 @@
       "Raufutter",
       "Zähne",
       "Futter",
-      "Körperkondition"
+      "Körperkondition",
+      "Seniorenfutter",
+      "Seniorenpferde"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
