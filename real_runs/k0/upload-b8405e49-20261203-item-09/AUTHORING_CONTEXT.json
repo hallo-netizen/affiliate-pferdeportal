@@ -1,0 +1,187 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Bietet Die Bayerische eine OP Versicherung für Pferde an?",
+    "target_keyword": "die bayerische pferde op versicherung",
+    "category": "pferde-op-versicherung-faq",
+    "article_type": "FAQ",
+    "plan_slot": "9cd8c832afc9dbea72f46ff5ddaf581d59397c77f8a8167b37c1c9d54a6f25d9"
+  },
+  "content_profile": {
+    "search_intent": "Ob Die Bayerische eine eigenständige Pferde-OP-Versicherung anbietet und welche Art von OP-Schutz gegebenenfalls besteht"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "Die Bayerische – Pferde-OP-Versicherung",
+          "source_url": "https://www.diebayerische.de/tierversicherungen/pferde-op-versicherung/"
+        }
+      ],
+      "claims": [
+        "Die Bayerische bietet den Pferde-OP-Schutz gemeinsam mit der Barmenia an.",
+        "Die Bayerische nennt keine Mindest- oder Höchstaltersgrenze.",
+        "Die Wartezeit entfällt laut Anbieter bei einer unfallbedingten Operation.",
+        "Die Bayerische nennt wählbare Selbstbeteiligungen von 250, 500 oder 1.000 Euro.",
+        "Für Kolikoperationen nennt die Bayerische fünf Tage Wartezeit.",
+        "Die Bayerische nennt weltweiten Schutz bei vorübergehenden Auslandsaufenthalten bis zu zwölf Monaten."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "die bayerische pferde op versicherung",
+      "topic": "Bietet Die Bayerische eine OP Versicherung für Pferde an?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-op-versicherung-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Bietet Die Bayerische eine OP Versicherung für Pferde an?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "Die Bayerische – Pferde-OP-Versicherung",
+        "source_url": "https://www.diebayerische.de/tierversicherungen/pferde-op-versicherung/",
+        "evidence_text": "gemeinsam mit unserem Partner Barmenia",
+        "evidence_text_sha256": "1762a9f0ae924bcba609009a270570d68bb10ed432783396b3c075dbed66f9a5",
+        "statement": "Die Bayerische bietet den Pferde-OP-Schutz gemeinsam mit der Barmenia an.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_title": "Die Bayerische – Pferde-OP-Versicherung",
+        "source_url": "https://www.diebayerische.de/tierversicherungen/pferde-op-versicherung/",
+        "evidence_text": "Keine Altersbeschränkungen (keine Mindest- oder Höchstalter)",
+        "evidence_text_sha256": "6a9b41c65027044651ab43fb38a01d9927ad6a5cdedde8520d529b94c6a7cd41",
+        "statement": "Die Bayerische nennt keine Mindest- oder Höchstaltersgrenze.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_title": "Die Bayerische – Pferde-OP-Versicherung",
+        "source_url": "https://www.diebayerische.de/tierversicherungen/pferde-op-versicherung/",
+        "evidence_text": "Benötigt Ihr Pferd eine Operation nach einem Unfall entfällt die Wartezeit.",
+        "evidence_text_sha256": "56176b16af8d3eea2377dd2be53ec0ea46768e0eabedbf9b93e24687af06f630",
+        "statement": "Die Wartezeit entfällt laut Anbieter bei einer unfallbedingten Operation.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_title": "Die Bayerische – Pferde-OP-Versicherung",
+        "source_url": "https://www.diebayerische.de/tierversicherungen/pferde-op-versicherung/",
+        "evidence_text": "Bei Vertragsabschluss können Sie eine Selbstbeteiligung zwischen 250 EUR, 500 EUR und 1.000 EUR wählen.",
+        "evidence_text_sha256": "9da8f636fb2366985177ce251a4f7a3598fe0dfee40fa9d59240ce566a411c3a",
+        "statement": "Die Bayerische nennt wählbare Selbstbeteiligungen von 250, 500 oder 1.000 Euro.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_title": "Die Bayerische – Pferde-OP-Versicherung",
+        "source_url": "https://www.diebayerische.de/tierversicherungen/pferde-op-versicherung/",
+        "evidence_text": "Die Wartezeit für Bauchhöhlen-OPs (Kolik) beträgt fünf Tage.",
+        "evidence_text_sha256": "e7f362f99fa6dee7cd73ea63c582a27899c7c21830da3aeb75549299fb7deced",
+        "statement": "Für Kolikoperationen nennt die Bayerische fünf Tage Wartezeit.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_title": "Die Bayerische – Pferde-OP-Versicherung",
+        "source_url": "https://www.diebayerische.de/tierversicherungen/pferde-op-versicherung/",
+        "evidence_text": "Bei vorübergehenden Auslandsaufenthalten (bis zu 12 Monate)",
+        "evidence_text_sha256": "a9d85d5ddcf83a117d0ee0bbb2fe632242541d33780a0d2b71756383274b8083",
+        "statement": "Die Bayerische nennt weltweiten Schutz bei vorübergehenden Auslandsaufenthalten bis zu zwölf Monaten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-op-versicherung-faq/",
+        "anchor": "FAQ Pferde-OP-Versicherung",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "anchor": "Beratung Pferde-OP-Versicherung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-op-versicherung-faq/",
+        "active": true
+      },
+      {
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-op-versicherung-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Bayerische",
+      "Barmenia",
+      "Versicherung",
+      "Pferd",
+      "Wartezeit"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich mit einer Erläuterung und einer gezielten Prüfliste beantworten; eine zusätzliche Matrix würde Bedingungen zu stark vereinfachen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
