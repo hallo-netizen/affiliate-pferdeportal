@@ -8,6 +8,7 @@ on:
       - scripts/hab_article_pipeline_replay_20261203.py
       - scripts/hab_rc44_kiss_candidate_build_20261203.py
       - scripts/hab_rc44_article_one_owner_build_20261203.py
+      - scripts/hab_rc44_bridge_wiring_20261203.py
   workflow_dispatch:
 permissions:
   contents: write
@@ -24,6 +25,7 @@ jobs:
             scripts/hab_article_pipeline_replay_20261203.py
             scripts/hab_rc44_kiss_candidate_build_20261203.py
             scripts/hab_rc44_article_one_owner_build_20261203.py
+            scripts/hab_rc44_bridge_wiring_20261203.py
           sparse-checkout-cone-mode: false
       - name: Read original HAB plugin and trace exact WordPress integration
         run: |
@@ -69,6 +71,10 @@ jobs:
           set -euo pipefail
           python3 protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/AFFILIATE/IMPLEMENTIERUNG_FULL_CARDS_20261112/qa_buttons.py
 
+      - name: Trace the ORIGINAL HAB bridge and exact product plan
+        run: |
+          set -euo pipefail
+          python3 scripts/hab_rc44_bridge_wiring_20261203.py
       - name: Build KISS test ZIP from exact original HAB RC44 (never auto-install)
         run: |
           set -euo pipefail
