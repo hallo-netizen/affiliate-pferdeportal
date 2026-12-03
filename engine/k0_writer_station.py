@@ -18,6 +18,9 @@ AUTHORING_CONTEXT_CONTRACT='K0_AUTHORING_CONTEXT_V1'
 # Official institutions/providers are intentionally curated, never inferred
 # from arbitrary self-declared source labels, domains ending in .org, or blogs.
 K0_OFFICIAL_SOURCE_HOSTS = frozenset({
+    'dfsi-institut.de',       # Original DFSI rating publisher; official imprint HRB 62651 Koeln, verified 2026-12-03
+    'diebayerische.de',       # Official insurer product publisher; official imprint HRB 262 Muenchen, verified 2026-12-03
+    'aeguron.de',             # Official AurumPROTECT product publisher; imprint HRB 245920 Muenchen, verified 2026-12-03
     'bundestieraerztekammer.de', # Original Bundestieraerztekammer GOT Merkblatt, official imprint VR 30048 B, verified 2026-12-03
     'baloise.com', # Original corporate 2022 brand announcement, verified 2026-12-03
     'helvetia-baloise.com', # Original merged insurance group's 2026 corporate announcement, verified 2026-12-03
