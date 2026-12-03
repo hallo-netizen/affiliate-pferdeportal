@@ -1,0 +1,21 @@
+{
+  "portal": "Hab und Bewahr",
+  "origin": "Original RC44 ZIP, not the live RC46",
+  "source_sha256": "2a9701c465fdf4ac1830a6b02b9329f5613337587c65379f09be94c20b00e681",
+  "result_sha256": "80826421126695558e54a1f9bc4c38a760e678d96051bfa79bb58b02e5d8926f",
+  "changed_files": [
+    "affiliate-portal-router/affiliate-portal-router.php",
+    "affiliate-portal-router/includes/trait-ppar-article-plans.php"
+  ],
+  "unchanged_files": 34,
+  "php_files": 25,
+  "zip_entries": 36,
+  "single_central_choice": true,
+  "central_provider_cohort_check": true,
+  "product_renderer_has_no_matching_quality_or_duplicate_checks": true,
+  "product_renderer_does_not_replace_products": true,
+  "category_product_logic_untouched": true,
+  "general_amazon_banner_untouched": true,
+  "live_installed_rc46_source_compared": false,
+  "installation_approved": false
+}
