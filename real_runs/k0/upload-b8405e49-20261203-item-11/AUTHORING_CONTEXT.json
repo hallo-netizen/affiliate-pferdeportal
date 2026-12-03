@@ -1,0 +1,195 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welche Altersbegrenzung gilt bei der OP Versicherung für Pferde?",
+    "target_keyword": "Gibt es eine Altersbegrenzung für die OP-Versicherung von Pferden?",
+    "category": "pferde-op-versicherung-leistungen",
+    "article_type": "FAQ",
+    "plan_slot": "3aba5ef491dd7356486b1758d6260b713aa71e7fce5a3fa7ea6d25ab4f2bb82a"
+  },
+  "content_profile": {
+    "search_intent": "Welche Altersgrenzen für den Abschluss und Fortbestand einer eigenständigen Pferde-OP-Versicherung gelten, abgegrenzt von der allgemeinen Krankenversicherung älterer Pferde"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "Uelzener – Pferde-OP-Versicherung",
+          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/"
+        },
+        {
+          "source_title": "R+V – Fragen zur Pferde-OP-Versicherung",
+          "source_url": "https://www.ruv.de/tierversicherung/pferdeversicherung/pferde-op-versicherung"
+        },
+        {
+          "source_title": "CHECK24 – Pferde-OP-Versicherungsvergleich",
+          "source_url": "https://www.check24.de/pferde-op-versicherung/"
+        }
+      ],
+      "claims": [
+        "Die Uelzener nennt keine Altersobergrenze für die Anmeldung.",
+        "R+V nennt ein Höchstaufnahmealter von 15 Jahren.",
+        "Vorerkrankungen können laut CHECK24 beim Pferde-OP-Schutz zu Ausschlüssen führen.",
+        "Bei der Uelzener beträgt die Wartezeit für Kolik- und Unfalloperationen fünf Tage.",
+        "Die Uelzener bietet wählbare Jahresgrenzen von 15.000, 25.000 oder 50.000 Euro.",
+        "Die R+V nennt einen stabilen Beitrag im Pferdealter als Tarifmerkmal."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Gibt es eine Altersbegrenzung für die OP-Versicherung von Pferden?",
+      "topic": "Welche Altersbegrenzung gilt bei der OP Versicherung für Pferde?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-op-versicherung-leistungen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welche Altersbegrenzung gilt bei der OP Versicherung für Pferde?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "jedes Pferd – egal welches Alter – kann versichert werden",
+        "evidence_text_sha256": "ca86075e0277dc40d5b03cada08270214ee82fc38fd8e3dd6faa16d0d4ccd8ed",
+        "statement": "Die Uelzener nennt keine Altersobergrenze für die Anmeldung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_title": "R+V – Fragen zur Pferde-OP-Versicherung",
+        "source_url": "https://www.ruv.de/tierversicherung/pferdeversicherung/pferde-op-versicherung",
+        "evidence_text": "In der R+V Pferde-OP-Versicherung beträgt das Höchstaufnahmealter 15 Jahre.",
+        "evidence_text_sha256": "02833860125ad3024b440cde7fa59816b91136b6ab5c67ef0813fce4481ec6cb",
+        "statement": "R+V nennt ein Höchstaufnahmealter von 15 Jahren.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_title": "CHECK24 – Pferde-OP-Versicherungsvergleich",
+        "source_url": "https://www.check24.de/pferde-op-versicherung/",
+        "evidence_text": "Hierzu zählen vor allem Vorerkrankungen des Pferdes.",
+        "evidence_text_sha256": "0a0109045e13d7baf33b700b29e3fff855a21d52f8f00637aad109f258c67827",
+        "statement": "Vorerkrankungen können laut CHECK24 beim Pferde-OP-Schutz zu Ausschlüssen führen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "Die Wartezeit für Operationen aufgrund von Koliken und Unfällen beträgt 5 Tage ab Versicherungsbeginn.",
+        "evidence_text_sha256": "e4f983dc2b97fd09de83a8d5e14a06e6c95f94f21e58673cc282f50adbb2ff15",
+        "statement": "Bei der Uelzener beträgt die Wartezeit für Kolik- und Unfalloperationen fünf Tage.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "zwischen einer Erstattungshöhe von 15.000 €, 25.000 € oder 50.000 € pro Versicherungsjahr",
+        "evidence_text_sha256": "2ea8ec52ff91d6409af80d53a6a18553448661c9fb324166bde97ad82102feb9",
+        "statement": "Die Uelzener bietet wählbare Jahresgrenzen von 15.000, 25.000 oder 50.000 Euro.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_title": "R+V – Fragen zur Pferde-OP-Versicherung",
+        "source_url": "https://www.ruv.de/tierversicherung/pferdeversicherung/pferde-op-versicherung",
+        "evidence_text": "Stabiler Beitrag im Pferdealter",
+        "evidence_text_sha256": "169a41ff97e3733ac3d4710a446b7d6b389d43e998f441372db7de855a7e93ff",
+        "statement": "Die R+V nennt einen stabilen Beitrag im Pferdealter als Tarifmerkmal.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-op-versicherung-leistungen/",
+        "anchor": "Leistungen & Bedingungen Pferde-OP-Versicherung",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "anchor": "Beratung Pferde-OP-Versicherung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-op-versicherung-leistungen/",
+        "active": true
+      },
+      {
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-op-versicherung-leistungen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Alter",
+      "Altersgrenze",
+      "Versicherung",
+      "Pferd",
+      "Aufnahme"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich mit einer Erläuterung und einer gezielten Prüfliste beantworten; eine zusätzliche Matrix würde Bedingungen zu stark vereinfachen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
