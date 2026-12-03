@@ -1,0 +1,210 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Gibt es einen Testsieger bei OP Versicherungen für Pferde?",
+    "target_keyword": "pferde op versicherung testsieger",
+    "category": "pferde-op-versicherung-faq",
+    "article_type": "FAQ",
+    "plan_slot": "73afdd9e578c7daa4b876e65d7bc01eae6ab27648796cd8a081775161fb5a218"
+  },
+  "content_profile": {
+    "search_intent": "Ob ein konkreter, belastbarer Testsieger für eigenständige Pferde-OP-Versicherungen aus veröffentlichten Tests ableitbar ist; gegenüber der bestehenden Warentest-Auskunft breiterer Fokus auf nachgewiesene Testsieger"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "DFSI – Die besten Tierkrankenversicherungen 2026",
+          "source_url": "https://www.dfsi-institut.de/studie/163/die-besten-tierkrankenversicherungen-2026"
+        },
+        {
+          "source_title": "CHECK24 – Erstinformation Pferde-OP-Versicherung",
+          "source_url": "https://www.check24.de/vp-vers/erstinformation-pop/"
+        },
+        {
+          "source_title": "CHECK24 – Pferde-OP-Versicherungsvergleich",
+          "source_url": "https://www.check24.de/pferde-op-versicherung/"
+        }
+      ],
+      "claims": [
+        "Die DFSI-Studie 2026 führt die Uelzener in der Bewertung der Pferde-OP-Tarife.",
+        "Die DFSI-Gesamtwertung gewichtet die Leistungsmerkmale mit 75 Prozent.",
+        "Die DFSI-Gesamtwertung gewichtet Prämien mit 25 Prozent.",
+        "Die DFSI-Gesamtwertung führt die Uelzener Pferde-OP-Versicherung #2024 mit 96,6 Prozent.",
+        "CHECK24 gibt für seinen Pferde-OP-Versicherungsvergleich eine Marktabdeckung von 33 Prozent an.",
+        "CHECK24 unterscheidet die jährliche Leistungsgrenze von der Grenze je Operation.",
+        "Vorerkrankungen können laut CHECK24 beim Pferde-OP-Schutz zu Ausschlüssen führen."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "pferde op versicherung testsieger",
+      "topic": "Gibt es einen Testsieger bei OP Versicherungen für Pferde?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-op-versicherung-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Gibt es einen Testsieger bei OP Versicherungen für Pferde?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "DFSI – Die besten Tierkrankenversicherungen 2026",
+        "source_url": "https://www.dfsi-institut.de/studie/163/die-besten-tierkrankenversicherungen-2026",
+        "evidence_text": "Uelzener",
+        "evidence_text_sha256": "8de3fdb615647713633f986f36c98d1cffc6cba52af372b5793f39674dec460d",
+        "statement": "Die DFSI-Studie 2026 führt die Uelzener in der Bewertung der Pferde-OP-Tarife.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_title": "DFSI – Die besten Tierkrankenversicherungen 2026",
+        "source_url": "https://www.dfsi-institut.de/studie/163/die-besten-tierkrankenversicherungen-2026",
+        "evidence_text": "Bewertung Leistungsmerkmale (Gewichtung 75%)",
+        "evidence_text_sha256": "c1e5490849401ebed888db0d0ee8cf0f0821552891d8f61963bca6957e03398e",
+        "statement": "Die DFSI-Gesamtwertung gewichtet die Leistungsmerkmale mit 75 Prozent.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_title": "DFSI – Die besten Tierkrankenversicherungen 2026",
+        "source_url": "https://www.dfsi-institut.de/studie/163/die-besten-tierkrankenversicherungen-2026",
+        "evidence_text": "Bewertung Prämienhöhe (Gewichtung 25%)",
+        "evidence_text_sha256": "badca59d0271bc8f0ed1a0be88ac7a5c730294b1a13abd07c88d2953532e32f6",
+        "statement": "Die DFSI-Gesamtwertung gewichtet Prämien mit 25 Prozent.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_title": "DFSI – Die besten Tierkrankenversicherungen 2026",
+        "source_url": "https://www.dfsi-institut.de/studie/163/die-besten-tierkrankenversicherungen-2026",
+        "evidence_text": "96,6%",
+        "evidence_text_sha256": "895161439c220f004a9a680696a4cabb60dcfbbf1c85d300429e2f1e333b7df6",
+        "statement": "Die DFSI-Gesamtwertung führt die Uelzener Pferde-OP-Versicherung #2024 mit 96,6 Prozent.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_title": "CHECK24 – Erstinformation Pferde-OP-Versicherung",
+        "source_url": "https://www.check24.de/vp-vers/erstinformation-pop/",
+        "evidence_text": "Der Pferde-OP-Versicherungsvergleich bietet aktuell eine Marktabdeckung von 33%.",
+        "evidence_text_sha256": "630cfc5b4553e128836890839efbecc8e07a589c5070930a0635435cf5c67686",
+        "statement": "CHECK24 gibt für seinen Pferde-OP-Versicherungsvergleich eine Marktabdeckung von 33 Prozent an.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_title": "CHECK24 – Pferde-OP-Versicherungsvergleich",
+        "source_url": "https://www.check24.de/pferde-op-versicherung/",
+        "evidence_text": "Unterschied zwischen der jährlichen Höchstleistungsgrenze und der Höchstleistungsgrenze pro Operation",
+        "evidence_text_sha256": "70a271c512310b3e641a0afbdd1d668c954bdb43ab4d2a613eb95b8909fdff34",
+        "statement": "CHECK24 unterscheidet die jährliche Leistungsgrenze von der Grenze je Operation.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F7": {
+        "source_title": "CHECK24 – Pferde-OP-Versicherungsvergleich",
+        "source_url": "https://www.check24.de/pferde-op-versicherung/",
+        "evidence_text": "Hierzu zählen vor allem Vorerkrankungen des Pferdes.",
+        "evidence_text_sha256": "0a0109045e13d7baf33b700b29e3fff855a21d52f8f00637aad109f258c67827",
+        "statement": "Vorerkrankungen können laut CHECK24 beim Pferde-OP-Schutz zu Ausschlüssen führen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-op-versicherung-faq/",
+        "anchor": "FAQ Pferde-OP-Versicherung",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "anchor": "Beratung Pferde-OP-Versicherung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-op-versicherung-faq/",
+        "active": true
+      },
+      {
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-op-versicherung-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Testsieger",
+      "Test",
+      "Tarif",
+      "Versicherung",
+      "Pferd",
+      "DFSI"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich mit einer Erläuterung und einer gezielten Prüfliste beantworten; eine zusätzliche Matrix würde Bedingungen zu stark vereinfachen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
