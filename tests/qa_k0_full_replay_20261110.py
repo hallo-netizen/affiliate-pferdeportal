@@ -93,7 +93,7 @@ def main(jar):
     production = verify_production(product, portals[0], category_payload)
     check(production["status"] == "PASS", "FULL_K0_PRODUCTION_QUALITY_GATE")
     check(production["all_rules_pre_lt68_status"] == "PASS", "ALL_80_CONTENT_RULES_BEFORE_LT68")
-    pre = verify_pre_lt68(product, category_payload)
+    pre = production['all_rules_pre_lt68_proof']
     check(pre["status"] == "READY_FOR_LT68" and pre["required_receipt_count"] == 80,
           "PRE_LANGUAGE_TOOL_80_RULES")
 
@@ -105,7 +105,7 @@ def main(jar):
     check(lt["html_sha256"] == hashlib.sha256(product["html"].encode()).hexdigest(),
           "LT_HTML_HASH_EQUALS_CURRENT_WRITER_BODY")
 
-    full = verify_final(product, category_payload, lt)
+    full = verify_final(product, category_payload, lt, pre)
     check(full["status"] == "PASS" and full["article_hard_rule_count"] == 81,
           "K0_FINAL_81_RULES_AFTER_LT68")
 

@@ -436,11 +436,11 @@ class K0LinkRegressionTests(unittest.TestCase):
         self.assertEqual(job['writer_rule_binding']['article_hard_rule_count'],81)
         self.assertEqual(product['html'],archived_product['html'])
         self.assertEqual(verify_writer(job,product)['status'],'PASS')
-        self.assertEqual(verify_pre_lt68(product,cat)['status'],'READY_FOR_LT68')
         gate=production_verify(product,portal,cat)
+        self.assertEqual(gate['all_rules_pre_lt68_proof']['status'],'READY_FOR_LT68')
         self.assertEqual(gate['status'],'PASS')
         lt={'status':'PASS','finding_count':0,'html_sha256':hashlib.sha256(product['html'].encode('utf-8')).hexdigest()}
-        final=verify_final(product,cat,lt)
+        final=verify_final(product,cat,lt,gate['all_rules_pre_lt68_proof'])
         self.assertEqual(final['status'],'PASS')
         bindings={'contract':'K10_CANONICAL_ARTICLE_BINDINGS_V1','status':'PASS','bindings':{ident['plan_slot']:original['articles'][0]['article_id']}}
         exported=build_wordpress(intake,product,portal,gate,lt,final,bindings,cat)
@@ -469,9 +469,48 @@ class K0FullRuleChainTests(unittest.TestCase):
         p,cat=package_from_article(make_base())
         pre=verify_pre_lt68(p,cat)
         self.assertEqual(pre['status'],'READY_FOR_LT68',pre)
-        final=verify_final(p,cat,{'status':'PASS','finding_count':0})
+        import hashlib
+        final=verify_final(p,cat,{'status':'PASS','finding_count':0,'html_sha256':hashlib.sha256(p['html'].encode()).hexdigest()},pre)
         self.assertEqual(final['status'],'PASS',final)
         self.assertEqual(final['article_hard_rule_count'],81)
+
+
+    def test_final_reuses_each_content_receipt_once_no_link_recheck(self):
+        import hashlib
+        from unittest.mock import patch
+        p,cat=package_from_article(make_base())
+        lt={'status':'PASS','finding_count':0,'html_sha256':hashlib.sha256(p['html'].encode()).hexdigest()}
+        with patch('engine.checkers.structural_receipts',wraps=structural_receipts) as structural:
+            pre=verify_pre_lt68(p,cat)
+            self.assertEqual(structural.call_count,1)
+            final=verify_final(p,cat,lt,pre)
+            self.assertEqual(structural.call_count,1)
+        self.assertEqual(final['status'],'PASS')
+        self.assertEqual(final['reused_pre_lt68_receipt_count'],80)
+        self.assertEqual(final['hard_rule_receipts'],81)
+        self.assertEqual(len([r for r in pre['receipts'] if r['rule_id'].startswith('links.')]),10)
+
+    def test_final_refuses_missing_altered_or_stale_preproof_without_rechecking(self):
+        import hashlib
+        from unittest.mock import patch
+        p,cat=package_from_article(make_base())
+        pre=verify_pre_lt68(p,cat)
+        lt={'status':'PASS','finding_count':0,'html_sha256':hashlib.sha256(p['html'].encode()).hexdigest()}
+        missing=copy.deepcopy(pre); missing['receipts'].pop()
+        tampered=copy.deepcopy(pre); tampered['receipts'][0]['evidence']={'tampered':True}
+        duplicated=copy.deepcopy(pre); duplicated['receipts'][1]=copy.deepcopy(duplicated['receipts'][0])
+        changed=copy.deepcopy(p); changed['html']=changed['html'].replace('href="','href="/unapproved/',1)
+        stale_category=copy.deepcopy(cat); stale_category[0]['id']+=1
+        wrong_lt=dict(lt,html_sha256='0'*64)
+        with patch('engine.checkers.structural_receipts',side_effect=AssertionError('content rechecked')):
+            for package,category,language,proof in (
+                (p,cat,lt,None),(p,cat,lt,missing),(p,cat,lt,tampered),
+                (p,cat,lt,duplicated),(changed,cat,lt,pre),(p,stale_category,lt,pre),
+                (p,cat,wrong_lt,pre),(p,cat,dict(lt,status='FAIL'),pre),
+            ):
+                with self.subTest(proof=type(proof).__name__):
+                    with self.assertRaises(Blocked):
+                        verify_final(package,category,language,proof)
 
     def test_title_is_not_rejudged_by_k0_after_upstream_approval(self):
         # Editorial keyword/title judgment was delegated upstream on 10 Nov.
