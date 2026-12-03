@@ -1,0 +1,236 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Ein Pferd ruhig und sicher begrüßen",
+    "target_keyword": "Wie begrüßt man ein Pferd richtig?",
+    "category": "pferde-verstehen",
+    "article_type": "Pflege",
+    "plan_slot": "67b3b2933a0232455952f66f80ac3124906ec7309f90c33e8324a2977cada827"
+  },
+  "content_profile": {
+    "search_intent": "Ein Pferd bei der ersten Annäherung oder im täglichen Umgang ruhig und sicher begrüßen und seine Reaktion respektieren; konkrete Handlung beim Kontaktaufbau statt allgemeiner Anzeichen von Zuneigung."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "British Horse Society – Handling your Horse, Bronze training plan",
+          "source_url": "https://www.bhs.org.uk/media/2gkfouaz/bronze-handling-your-horse.pdf"
+        },
+        {
+          "source_title": "World Horse Welfare – How to read your horse's body language",
+          "source_url": "https://www.worldhorsewelfare.org/advice/welfare-wednesdays/how-to-read-your-horses-body-language"
+        },
+        {
+          "source_title": "Deutsche Reiterliche Vereinigung – Abzeichen Bodenarbeit",
+          "source_url": "https://app.pferd-aktuell.de/ausbildung/abzeichen-im-pferdesport/abzeichen-bodenarbeit"
+        }
+      ],
+      "claims": [
+        "Bei der Annäherung zuerst in Richtung der linken Schulter gehen.",
+        "Vor dem Betreten der Box das Pferd ansprechen, damit es nicht erschrickt.",
+        "In der Nähe von Pferden ruhige Bewegungen machen.",
+        "Beim Kontakt mit Pferden ausreichend Platz für sicheres Handeln lassen.",
+        "Bei der Annäherung auf der Weide andere Pferde und schnelles Ausweichen beachten.",
+        "Ungeübte Personen sollten den Umgang mit ruhigen Pferden unter Aufsicht üben.",
+        "Pferde verständigen sich über Körpersprache und Gesichtsausdruck.",
+        "Die Ausbildung im Umgang mit Pferden soll sichere und pferdegerechte Handlungskompetenz vermitteln."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "Pflege",
+      "target_keyword": "Wie begrüßt man ein Pferd richtig?",
+      "topic": "Ein Pferd ruhig und sicher begrüßen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "procedure_goal": "Ein Pferd ruhig und sicher begrüßen",
+      "procedure_steps": [
+        "Pferd aus Abstand beobachten",
+        "Pferd ruhig ansprechen",
+        "Seitlich zur Schulter annähern",
+        "Reaktion respektieren"
+      ],
+      "risk_controls": [
+        "Sicheren Abstand und Kontrolle beachten",
+        "Bei Unsicherheit erfahrene Unterstützung hinzuziehen"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "British Horse Society – Handling your Horse, Bronze training plan",
+        "source_url": "https://www.bhs.org.uk/media/2gkfouaz/bronze-handling-your-horse.pdf",
+        "evidence_text": "approaching left shoulder first",
+        "evidence_text_sha256": "892b5c8b9275a806a3c5054562bc1a951577b0e7f959006c7b36dd965b098296",
+        "statement": "Bei der Annäherung zuerst in Richtung der linken Schulter gehen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F2": {
+        "source_title": "British Horse Society – Handling your Horse, Bronze training plan",
+        "source_url": "https://www.bhs.org.uk/media/2gkfouaz/bronze-handling-your-horse.pdf",
+        "evidence_text": "talking to horse before entry so not startled",
+        "evidence_text_sha256": "c396157ccb481e2a4886b86cb226e9e4dfc3287d7757b63cada71c1f2c155664",
+        "statement": "Vor dem Betreten der Box das Pferd ansprechen, damit es nicht erschrickt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F3": {
+        "source_title": "British Horse Society – Handling your Horse, Bronze training plan",
+        "source_url": "https://www.bhs.org.uk/media/2gkfouaz/bronze-handling-your-horse.pdf",
+        "evidence_text": "not making sudden startling movements around them",
+        "evidence_text_sha256": "ec9d591889a9c34c3bc838f74bbba123a0ffd04385a76a79e74adf769c570042",
+        "statement": "In der Nähe von Pferden ruhige Bewegungen machen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F4": {
+        "source_title": "British Horse Society – Handling your Horse, Bronze training plan",
+        "source_url": "https://www.bhs.org.uk/media/2gkfouaz/bronze-handling-your-horse.pdf",
+        "evidence_text": "allow room to work safely",
+        "evidence_text_sha256": "c89ecda24b2e31c5c58b28f26a9228b029e396a13a78068ea8e28a58a98869ad",
+        "statement": "Beim Kontakt mit Pferden ausreichend Platz für sicheres Handeln lassen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F5": {
+        "source_title": "British Horse Society – Handling your Horse, Bronze training plan",
+        "source_url": "https://www.bhs.org.uk/media/2gkfouaz/bronze-handling-your-horse.pdf",
+        "evidence_text": "other horses in the field, horse can move off at speed",
+        "evidence_text_sha256": "e6de02be8dd5008e2734795d3b543addb4b61560736000e17c6b088ae82f8525",
+        "statement": "Bei der Annäherung auf der Weide andere Pferde und schnelles Ausweichen beachten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F6": {
+        "source_title": "British Horse Society – Handling your Horse, Bronze training plan",
+        "source_url": "https://www.bhs.org.uk/media/2gkfouaz/bronze-handling-your-horse.pdf",
+        "evidence_text": "different quiet horses under close supervision",
+        "evidence_text_sha256": "e2d77a94c164508493244e280463a956caade04c422d5bd04bf7c63043894149",
+        "statement": "Ungeübte Personen sollten den Umgang mit ruhigen Pferden unter Aufsicht üben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F7": {
+        "source_title": "World Horse Welfare – How to read your horse's body language",
+        "source_url": "https://www.worldhorsewelfare.org/advice/welfare-wednesdays/how-to-read-your-horses-body-language",
+        "evidence_text": "horses communicate using their body language and facial expressions",
+        "evidence_text_sha256": "635406be998f06da6cbc748499768eb9658c34638b865216b0f618b00cafb7b2",
+        "statement": "Pferde verständigen sich über Körpersprache und Gesichtsausdruck.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F8": {
+        "source_title": "Deutsche Reiterliche Vereinigung – Abzeichen Bodenarbeit",
+        "source_url": "https://app.pferd-aktuell.de/ausbildung/abzeichen-im-pferdesport/abzeichen-bodenarbeit",
+        "evidence_text": "Handlungskompetenz zum sicheren und pferdegerechten Umgang mit dem Pferd erwerben",
+        "evidence_text_sha256": "02355b6bd13e0a9f552d197f4d78cbd4c7427093de04ba8a59bc191b3757858f",
+        "statement": "Die Ausbildung im Umgang mit Pferden soll sichere und pferdegerechte Handlungskompetenz vermitteln.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7",
+      "F8"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7",
+      "F8"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-verstehen/",
+        "anchor": "Pferde verstehen",
+        "block": "steps"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/ausbildung-reitweisen/",
+        "anchor": "Ausbildung & Reitweisen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/category/ausbildung-reitweisen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferd",
+      "Begrüßen",
+      "Annäherung",
+      "Schulter",
+      "Box",
+      "Weide",
+      "Körpersprache",
+      "Ausbildung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich durch erläuterte Kriterien, Beispiele und eine Handlungsliste beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Angaben wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "steps"
+  },
+  "publish_allowed": false
+}
