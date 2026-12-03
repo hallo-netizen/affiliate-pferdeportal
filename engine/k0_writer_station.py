@@ -21,6 +21,7 @@ K0_OFFICIAL_SOURCE_HOSTS = frozenset({
     'knott-anhaenger-shop.de', # Manufacturer KNOTT GmbH, official shop imprint, verified 2026-12-02
     'humbaur.com', # Manufacturer Humbaur GmbH, official imprint, verified 2026-12-02
     'cheval-liberte.com', # Manufacturer Cheval Liberté, official corporate website, verified 2026-12-02
+    'st-hippolyt.de', # Official St. Hippolyt Muehle Ebert GmbH; imprint HRB 351052 and product declarations verified 2026-12-03
     'pavo-futter.de', # Pavo official feed producer product declarations, imprint, verified 2026-12-02
     'deuka.de', # Deutsche Tiernahrung Cremer, official manufacturer imprint, verified 2026-12-02
     'ucdavis.edu', # University of California Davis, School of Veterinary Medicine, verified 2026-12-02
