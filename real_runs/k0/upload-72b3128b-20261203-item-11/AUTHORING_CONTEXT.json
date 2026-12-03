@@ -16,12 +16,8 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.baloise.com/de/home/news-stories/news/medienmitteilungen/2022/baloise-vereinfacht-markenwelt-und-positioniert-sich-fuer-die-zukunft.html",
-          "source_title": "Baloise – Markenwelt 2022"
-        },
-        {
-          "source_url": "https://www.helvetia-baloise.com/corporate/hb/de/home/news-stories/publikationen/medienmitteilungen/2026/20260917-98c08db6-c035-4898-a358-7916c2ae1253.html",
-          "source_title": "Helvetia Baloise – Medienmitteilung September 2026"
+          "source_url": "https://www.check24.de/risikolebensversicherung/baloise/",
+          "source_title": "CHECK24 – Anbieterprofil Helvetia Baloise"
         },
         {
           "source_url": "https://www.ipzv-versicherungen.de/pferde-op-versicherung",
@@ -33,8 +29,8 @@
         }
       ],
       "claims": [
-        "2022 kündigte Baloise die Vereinheitlichung der Marken unter Baloise an.",
-        "Im September 2026 meldete Helvetia Baloise den Abschluss des neuen Markenauftritts in Deutschland und der Schweiz.",
+        "Das Anbieterprofil nennt den Markenwechsel von Basler zu Baloise im Herbst 2022.",
+        "Das Anbieterprofil nennt die Zugehörigkeit zur Helvetia Baloise Gruppe seit Mai 2026.",
         "Der Vermittler führt einen Tarif Premium-Plus für Pferdeoperationen auf.",
         "Die Baloise-Bedingungen verlangen medizinisch notwendige und angemessene Leistungen.",
         "Die Baloise-Bedingungen sehen einen Wartezeitentfall bei einem Unfall vor.",
@@ -61,22 +57,22 @@
     },
     "research_claims": {
       "F1": {
-        "source_title": "Baloise – Markenwelt 2022",
-        "source_url": "https://www.baloise.com/de/home/news-stories/news/medienmitteilungen/2022/baloise-vereinfacht-markenwelt-und-positioniert-sich-fuer-die-zukunft.html",
-        "evidence_text": "Künftig treten deshalb alle Ländergesellschaften einheitlich unter dem Brand 'Baloise' auf",
-        "evidence_text_sha256": "a8a86f31e4ceed9c393a10768c6087fe40ee8a07ebe351b13351f90c1152d529",
-        "statement": "2022 kündigte Baloise die Vereinheitlichung der Marken unter Baloise an.",
+        "source_title": "CHECK24 – Anbieterprofil Helvetia Baloise",
+        "source_url": "https://www.check24.de/risikolebensversicherung/baloise/",
+        "evidence_text": "Seit Herbst 2022 tritt die Versicherung unter dem Markennamen Baloise (zuvor Basler) auf.",
+        "evidence_text_sha256": "e15d42d038de77890934466043102d43bb506baffb271ec24f420fa51482b506",
+        "statement": "Das Anbieterprofil nennt den Markenwechsel von Basler zu Baloise im Herbst 2022.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F2": {
-        "source_title": "Helvetia Baloise – Medienmitteilung September 2026",
-        "source_url": "https://www.helvetia-baloise.com/corporate/hb/de/home/news-stories/publikationen/medienmitteilungen/2026/20260917-98c08db6-c035-4898-a358-7916c2ae1253.html",
-        "evidence_text": "Die Umstellung auf den neuen Markenauftritt ist in beiden Märkten abgeschlossen.",
-        "evidence_text_sha256": "4bbc25a9ce5f97390d62330307bfc10b2764ff03bf4f4f27707f6bab340abfdd",
-        "statement": "Im September 2026 meldete Helvetia Baloise den Abschluss des neuen Markenauftritts in Deutschland und der Schweiz.",
+        "source_title": "CHECK24 – Anbieterprofil Helvetia Baloise",
+        "source_url": "https://www.check24.de/risikolebensversicherung/baloise/",
+        "evidence_text": "Seit Mai 2026 ist sie Teil der Helvetia Baloise Gruppe.",
+        "evidence_text_sha256": "571a8070e89e7432290eba25513e3caa276847a1e0e33beb42a7140a9763d5ed",
+        "statement": "Das Anbieterprofil nennt die Zugehörigkeit zur Helvetia Baloise Gruppe seit Mai 2026.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
