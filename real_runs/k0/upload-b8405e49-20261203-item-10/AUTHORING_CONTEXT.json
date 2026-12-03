@@ -1,0 +1,205 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Bezahlt die OP Versicherung eine Szintigraphie beim Pferd?",
+    "target_keyword": "szintigraphie pferd op versicherung",
+    "category": "pferde-op-versicherung-op-arten",
+    "article_type": "FAQ",
+    "plan_slot": "d48b8060d46b7886e99665d8b448b24f2c5a203fb1cc1e5d10b6e6d07384e9ab"
+  },
+  "content_profile": {
+    "search_intent": "Ob eine Pferde-OP-Versicherung die Szintigraphie als diagnostische Maßnahme im Zusammenhang mit einem versicherten Eingriff erstattet und welche Vertragsgrenzen gelten"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "Uelzener – Pferde-OP-Versicherung",
+          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/"
+        },
+        {
+          "source_title": "Österreichische Hagelversicherung – Pferdeversicherung",
+          "source_url": "https://www.hagel.at/versicherung/tierhaltung/pferdeversicherung/"
+        }
+      ],
+      "claims": [
+        "Die Uelzener nennt medizinisch notwendige bildgebende Verfahren im Zusammenhang mit der OP als versicherbare Leistungen.",
+        "Die Uelzener nennt drei Tage Vorbehandlung und siebzehn Kalendertage Nachbehandlung.",
+        "Die Uelzener beschreibt den Schutz als Erstattung von Leistungen im Zusammenhang mit einer versicherten Operation.",
+        "Die Uelzener bietet wählbare Jahresgrenzen von 15.000, 25.000 oder 50.000 Euro.",
+        "Für notwendige tierärztliche Behandlungen ohne OP-Zusammenhang bietet die Uelzener einen zusätzlichen Baustein.",
+        "Die Hagelversicherung nennt ab 2026 einen Vorbehandlungszeitraum von zwei Tagen.",
+        "Die Hagelversicherung nennt Nachsorge bis zum zwanzigsten Tag nach der Operation."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "szintigraphie pferd op versicherung",
+      "topic": "Bezahlt die OP Versicherung eine Szintigraphie beim Pferd?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-op-versicherung-op-arten",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Bezahlt die OP Versicherung eine Szintigraphie beim Pferd?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "Medizinisch notwendige bildgebende Verfahren im Rahmen der OP sowie der Vor- und Nachbehandlung",
+        "evidence_text_sha256": "412e43a5ddc208cd60e3a5bd741aafeb2c6d7af4b7e2ef3f0900130f564c1eef",
+        "statement": "Die Uelzener nennt medizinisch notwendige bildgebende Verfahren im Zusammenhang mit der OP als versicherbare Leistungen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "3 Tage Vor- und 17 Kalendertage Nachbehandlung",
+        "evidence_text_sha256": "224346299c82c116c7ea8037c4ce0ff311ed67fdd05c27f9e6b2df3497d90ccc",
+        "statement": "Die Uelzener nennt drei Tage Vorbehandlung und siebzehn Kalendertage Nachbehandlung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "In der OP-Versicherung werden Leistungen erstattet, die mit einer versicherten OP zusammenhängen.",
+        "evidence_text_sha256": "50915182ef604e8fe073ef2c5d9bf04539ecc3b548be3c307cd2eedea2c6dd85",
+        "statement": "Die Uelzener beschreibt den Schutz als Erstattung von Leistungen im Zusammenhang mit einer versicherten Operation.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "zwischen einer Erstattungshöhe von 15.000 €, 25.000 € oder 50.000 € pro Versicherungsjahr",
+        "evidence_text_sha256": "2ea8ec52ff91d6409af80d53a6a18553448661c9fb324166bde97ad82102feb9",
+        "statement": "Die Uelzener bietet wählbare Jahresgrenzen von 15.000, 25.000 oder 50.000 Euro.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "nicht im Zusammenhang mit einer Operation stehen.",
+        "evidence_text_sha256": "a11c88f50ab1ce1381367510367ee723d138577a1cd5453f10b7d7920d6a90bf",
+        "statement": "Für notwendige tierärztliche Behandlungen ohne OP-Zusammenhang bietet die Uelzener einen zusätzlichen Baustein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_title": "Österreichische Hagelversicherung – Pferdeversicherung",
+        "source_url": "https://www.hagel.at/versicherung/tierhaltung/pferdeversicherung/",
+        "evidence_text": "zwei Tage vor der Operation",
+        "evidence_text_sha256": "3931bbcd3f5fd05dc97bef1f28b0a7a285337bb12cf296f32ac3cd154f415516",
+        "statement": "Die Hagelversicherung nennt ab 2026 einen Vorbehandlungszeitraum von zwei Tagen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F7": {
+        "source_title": "Österreichische Hagelversicherung – Pferdeversicherung",
+        "source_url": "https://www.hagel.at/versicherung/tierhaltung/pferdeversicherung/",
+        "evidence_text": "bis zum 20. Tag nach der Operation",
+        "evidence_text_sha256": "d64cac4d9f83d7db5e1263aee67dd46646f56821c77ace0e9b76e57e582c1037",
+        "statement": "Die Hagelversicherung nennt Nachsorge bis zum zwanzigsten Tag nach der Operation.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-op-versicherung-op-arten/",
+        "anchor": "OP-Arten & Kostenübernahme Pferde-OP-Versicherung",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "anchor": "Beratung Pferde-OP-Versicherung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-op-versicherung-op-arten/",
+        "active": true
+      },
+      {
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-op-versicherung-op-arten",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Szintigraphie",
+      "Diagnostik",
+      "Versicherung",
+      "Operation",
+      "Pferd"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich mit einer Erläuterung und einer gezielten Prüfliste beantworten; eine zusätzliche Matrix würde Bedingungen zu stark vereinfachen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
