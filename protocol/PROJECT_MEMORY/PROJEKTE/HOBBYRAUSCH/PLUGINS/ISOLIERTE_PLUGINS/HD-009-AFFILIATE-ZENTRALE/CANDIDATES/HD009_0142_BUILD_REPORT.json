@@ -1,0 +1,21 @@
+{
+  "contract": "HOBBY_HD009_0142_ARTICLE_PRODUCTS_SOURCE_PATCH_V1",
+  "source_name": "HOBBY_DEPOT_AFFILIATE_HD009_0.1.41.zip",
+  "source_sha256": "175322f2a3f26e5640066d0c96e51bfbc8ef9a61ba09339ee8767c943e08f948",
+  "candidate_name": "HOBBY_DEPOT_AFFILIATE_HD009_0.1.42_ARTIKELPRODUKTE_PRUEFKANDIDAT.zip",
+  "candidate_sha256": "ad9dc8964397ac765343bbbc48c60096a8d16f6e78d3595ce85cfce53a00965d",
+  "zip_entries": 41,
+  "php_files": 24,
+  "unchanged_entries": 39,
+  "changed_entries": [
+    "affiliate-portal-router/hobby-depot-affiliate-router.php",
+    "affiliate-portal-router/includes/trait-ppar-article-plans.php"
+  ],
+  "removed_runtime_product_redecision": true,
+  "original_saved_article_product_selection_reused": true,
+  "existing_exact_gtin_provider_comparison_untouched": true,
+  "existing_amazon_banner_and_amazon_article_cards_untouched": true,
+  "existing_0_1_2_3_grid_and_disclosure_untouched": true,
+  "no_k0_or_design_change": true,
+  "live_installed_or_activated": false
+}

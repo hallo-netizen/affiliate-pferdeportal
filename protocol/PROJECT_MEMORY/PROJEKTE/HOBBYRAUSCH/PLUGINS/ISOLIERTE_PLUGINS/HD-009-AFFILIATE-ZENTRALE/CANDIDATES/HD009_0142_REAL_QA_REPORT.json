@@ -1,0 +1,24 @@
+{
+  "contract": "HOBBY_HD009_0142_ORIGINAL_ARTICLE_SELECTION_QA_V1",
+  "baseline_sha256": "175322f2a3f26e5640066d0c96e51bfbc8ef9a61ba09339ee8767c943e08f948",
+  "candidate_sha256": "ad9dc8964397ac765343bbbc48c60096a8d16f6e78d3595ce85cfce53a00965d",
+  "zip_ok": true,
+  "original_root_reused": true,
+  "php_syntax_pass": 24,
+  "real_php_assertions_pass": 22,
+  "changed_files": [
+    "affiliate-portal-router/hobby-depot-affiliate-router.php",
+    "affiliate-portal-router/includes/trait-ppar-article-plans.php"
+  ],
+  "untouched_files": 39,
+  "all_original_provider_backends_byte_identical": true,
+  "original_product_selection_from_saved_post_plan_only": true,
+  "render_reselection_count": 0,
+  "new_wp_tables": 0,
+  "new_wp_plugins": 0,
+  "new_frontend_network_calls": 0,
+  "exact_GTIN_offer_merging_original_unmodified": true,
+  "general_amazon_banner_original_unmodified": true,
+  "WP_live_and_real_partner_price_tests": "OFFEN",
+  "original_Hobby_Design_1_50_827_changed": false
+}
