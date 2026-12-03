@@ -256,3 +256,51 @@ if candidate_path:
         print(qa.stdout)
     print("CANDIDATE_REAL_ZIP_FULLCHAIN_PASS: original PHP build, persistent post meta, original provider card renderer; positive and negative")
 
+
+# Test stricter KISS: no downstream product qualification. Cohort veto is moved
+# from rendering to the original single plan-build decision using approved records.
+one_owner=os.environ.get("HAB_ONE_OWNER_CANDIDATE","")
+if one_owner:
+    from zipfile import ZipFile
+    p=Path(one_owner); assert p.is_file()
+    with ZipFile(p) as z:
+        assert z.testzip() is None
+        mr=z.read("affiliate-portal-router/affiliate-portal-router.php").decode()
+        tr=z.read("affiliate-portal-router/includes/trait-ppar-article-plans.php").decode()
+    sr=extract("    public function hab_bw_article_slot(","    public function hab_bw_area_slot(",mr)
+    rr=extract("    private function article_plan_render_products(","    private function article_plan_apply_to_content(",tr)
+    br=extract("    private function article_plan_build(","    public function handle_article_plan_post_save(",tr)
+    for prohibited in ("ranked_campaigns_for_slot(","article_product_quality_report(","article_plan_campaign_publicly_usable(","article_plan_product_dedupe_key(","campaign_is_complete(","ebay_product_campaigns_share_provider_cohort("):
+        assert prohibited not in rr,prohibited
+    assert "ebay_product_campaigns_share_provider_cohort($product_campaigns_once)" in br
+    assert "$product_campaigns_once[] = $campaign;" in br
+    assert br.count("ranked_campaigns_for_slot($context, 'post_bottom_products')")==1
+    assert "hb_amazon_article_fallback($post_id)" not in sr
+    actual=fixed_fixture
+    # In the no-downstream-check contract a revoked product invalidates the plan
+    # centrally. Deleted/unresolvable records can of course not render.
+    actual=actual.replace("$a->catalog[102]['active']=false;","unset($a->catalog[102]);")
+    actual=actual.replace(
+        "private function ebay_product_campaigns_share_provider_cohort($campaigns){return true;}",
+        "private function ebay_product_campaigns_share_provider_cohort($campaigns){return !($GLOBALS['cohort_bad']??false);}"
+    )
+    actual=actual.replace(
+      'echo "ALL KISS_CORRECTED_RC44_IN_MEMORY_SOURCE_REPLAY_CASES=26 PASS; NO_PLUGIN_INSTALL\n";',
+      """$a=newcase();$GLOBALS['cohort_bad']=true;$a->ranking=[product(101),product(102)];$rejected=$a->simulate_plan_build(9);
+expect(($rejected['products']['status']??'')==='none','ONE OWNER mismatched provider group veto occurs at selection only');
+expect(empty($rejected['products']['campaign_post_ids']),'ONE OWNER no rejected model saved to post plan');
+expect($a->hab_bw_article_slot(9,'products')==='','ONE OWNER rejected group produces no product cards');
+unset($GLOBALS['cohort_bad']);
+echo "ONE_OWNER_REAL_ZIP_FULLCHAIN_AND_NEGATIVES_PASS\\n";"""
+    )
+    assert 'ONE_OWNER_REAL_ZIP_FULLCHAIN_AND_NEGATIVES_PASS' in actual
+    php=actual.replace("SLOT_METHOD",sr).replace("RENDER_METHOD",rr).replace("BUILD_METHOD",br)
+    with TemporaryDirectory() as d:
+        dest=Path(d)/"one_owner_original_php.php"
+        dest.write_text(php)
+        lint=run(["php","-l",str(dest)],capture_output=True,text=True)
+        assert lint.returncode==0,lint.stdout+lint.stderr
+        qa=run(["php",str(dest)],capture_output=True,text=True)
+        print(qa.stdout);print(qa.stderr)
+        assert qa.returncode==0,"One-owner actual patched ZIP failed the full-chain fixture"
+    print("CANDIDATE_ONE_OWNER_PRODUCT_SELECTION_ONCE_NO_DOWNSTREAM_CHECK_PASS")
