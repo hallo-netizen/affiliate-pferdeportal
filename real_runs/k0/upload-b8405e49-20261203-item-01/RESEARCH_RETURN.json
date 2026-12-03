@@ -1,0 +1,22 @@
+{
+  "contract": "K0_RESEARCH_RETURN_V1",
+  "status": "REPAIR_REQUIRED",
+  "owner": "SAME_RESEARCH_OWNER",
+  "identity": {
+    "title": "Lohnt sich eine OP Versicherung für Pferde?",
+    "target_keyword": "Lohnt sich eine OP-Versicherung für Pferde?",
+    "category": "pferde-op-versicherung-beratung",
+    "article_type": "FAQ",
+    "plan_slot": "8a695fef28b46c25a118eb6ebd4d9d444b00bad5278a1e074b78b7454f5cb8bf"
+  },
+  "run_instance_id": "run:f56e3ad0a2cb98bad9edab7c",
+  "return_to": "AUTHORING_CONTEXT.json",
+  "issues": [
+    {
+      "fact_id": "F1",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    }
+  ],
+  "next_action": "RESEARCH_AGAIN_OR_PROVE_ORIGINAL_SOURCE_AND_RESUBMIT_SAME_RUN",
+  "publish_allowed": false
+}
