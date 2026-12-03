@@ -24,8 +24,8 @@
           "source_title": "Uelzener – Pferde-OP-Versicherung"
         },
         {
-          "source_url": "https://www.bundestieraerztekammer.de/tieraerzte/beruf/got/downloads/GOT_allgemein_MerkblattTierhalter2022.pdf?m=1661777277&m=1670575798",
-          "source_title": "Bundestierärztekammer – GOT-Merkblatt für Tierhalter"
+          "source_url": "https://uelzener.de/magazin/hund/haeufige-fragen/hunde-op-versicherung-oder-hundekrankenversicherung/",
+          "source_title": "Uelzener – GOT-Sätze und Notdienst"
         }
       ],
       "claims": [
@@ -34,7 +34,7 @@
         "Bildgebende Diagnostik kann im Zusammenhang mit der Operation und der Vor- und Nachbehandlung anfallen.",
         "Klinikunterbringung und Futter zählen zu möglichen erstattungsfähigen Leistungen.",
         "Je nach Schwierigkeitsgrad kann eine Operation die genannten Beispielkosten überschreiten.",
-        "Die einzelne tierärztliche Leistung kann mit dem einfachen bis dreifachen Gebührensatz berechnet werden.",
+        "Die einzelne tierärztliche Leistung wird üblicherweise mit dem einfachen bis dreifachen Gebührensatz berechnet.",
         "Im Notdienst gilt für Leistungen der zwei- bis vierfache Gebührensatz."
       ],
       "fresh_research_reference_date": "2026-12-03"
@@ -113,21 +113,21 @@
         ]
       },
       "F6": {
-        "source_title": "Bundestierärztekammer – GOT-Merkblatt für Tierhalter",
-        "source_url": "https://www.bundestieraerztekammer.de/tieraerzte/beruf/got/downloads/GOT_allgemein_MerkblattTierhalter2022.pdf?m=1661777277&m=1670575798",
-        "evidence_text": "Die einzelne Leistung kann mit dem Ein- bis Dreifachen",
-        "evidence_text_sha256": "85eacb8e9e93e42c61029c304f803ae0b818f736f625e14f49acdf4868f8a1e6",
-        "statement": "Die einzelne tierärztliche Leistung kann mit dem einfachen bis dreifachen Gebührensatz berechnet werden.",
+        "source_title": "Uelzener – GOT-Sätze und Notdienst",
+        "source_url": "https://uelzener.de/magazin/hund/haeufige-fragen/hunde-op-versicherung-oder-hundekrankenversicherung/",
+        "evidence_text": "Üblich ist das Einfache bis Dreifache des Gebührensatzes (§ 2 GOT).",
+        "evidence_text_sha256": "f1c614502fdf73a5666a2512af845b102a0121a03581eeedad07f8b9a8188dfe",
+        "statement": "Die einzelne tierärztliche Leistung wird üblicherweise mit dem einfachen bis dreifachen Gebührensatz berechnet.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F7": {
-        "source_title": "Bundestierärztekammer – GOT-Merkblatt für Tierhalter",
-        "source_url": "https://www.bundestieraerztekammer.de/tieraerzte/beruf/got/downloads/GOT_allgemein_MerkblattTierhalter2022.pdf?m=1661777277&m=1670575798",
-        "evidence_text": "im Notdienst vom Zwei- bis Vierfachen des jeweiligen Gebührensatzes berechnet werden.",
-        "evidence_text_sha256": "77005e49fcd78e77eb67f62f113d530c99b4604de40d262ba07fb60ff0d1d7b4",
+        "source_title": "Uelzener – GOT-Sätze und Notdienst",
+        "source_url": "https://uelzener.de/magazin/hund/haeufige-fragen/hunde-op-versicherung-oder-hundekrankenversicherung/",
+        "evidence_text": "Im Notdienst bei Nacht, am Wochenende oder an Feiertagen steigt der Satz auf das Zwei- bis Vierfache.",
+        "evidence_text_sha256": "722cc8a91eb8157fbeca65eea95cc3c781f3b0571cab14f680978214f4d5d4b2",
         "statement": "Im Notdienst gilt für Leistungen der zwei- bis vierfache Gebührensatz.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
