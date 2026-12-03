@@ -40,14 +40,14 @@ class OldRules {
         return $slot==='post_bottom_products' || strpos($slot,'category_product')===0 ? 'product' : 'banner';
     }
     private function campaign_matches_contract_slot_rule($c,$slot){return false;}
-    ORIGINAL
+    __ORIGINAL_METHODS__
 }
 class NewRules {
     private function slot_required_creative_type($slot) {
         return $slot==='post_bottom_products' || strpos($slot,'category_product')===0 ? 'product' : 'banner';
     }
     private function campaign_matches_contract_slot_rule($c,$slot){return false;}
-    UPDATED
+    __UPDATED_METHODS__
 }
 $old=new OldRules();$new=new NewRules();
 $categoryProduct=['creative_type'=>'product','placements'=>['category_product']];
@@ -78,7 +78,7 @@ passed(count(array_intersect($new->equivalent_slot_names('post_bottom_products')
        'ALL four existing category product formats are reused by the one article decision');
 echo "ALL_ARTICLE_ONLY_CATEGORY_POOL_QA_PASS\n";
 '''
-script=stub.replace("ORIGINAL",get_old+"\n"+allowed_old).replace("UPDATED",get_new+"\n"+allowed_new)
+script=stub.replace("__ORIGINAL_METHODS__",get_old+"\n"+allowed_old).replace("__UPDATED_METHODS__",get_new+"\n"+allowed_new)
 with TemporaryDirectory() as d:
     p=Path(d)/"article_reuse_real_methods.php"
     p.write_text(script)
