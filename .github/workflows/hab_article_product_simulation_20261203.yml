@@ -9,6 +9,8 @@ on:
       - scripts/hab_rc44_kiss_candidate_build_20261203.py
       - scripts/hab_rc44_article_one_owner_build_20261203.py
       - scripts/hab_rc44_bridge_wiring_20261203.py
+      - scripts/hab_rc44_article_category_reuse_build_20261203.py
+      - scripts/hab_article_category_slot_reuse_qa_20261203.py
   workflow_dispatch:
 permissions:
   contents: write
@@ -26,6 +28,8 @@ jobs:
             scripts/hab_rc44_kiss_candidate_build_20261203.py
             scripts/hab_rc44_article_one_owner_build_20261203.py
             scripts/hab_rc44_bridge_wiring_20261203.py
+            scripts/hab_rc44_article_category_reuse_build_20261203.py
+            scripts/hab_article_category_slot_reuse_qa_20261203.py
           sparse-checkout-cone-mode: false
       - name: Read original HAB plugin and trace exact WordPress integration
         run: |
@@ -146,13 +150,51 @@ jobs:
                       assert r.returncode==0,(file,r.stdout,r.stderr)
           print('STRICT_ONE_OWNER_25_PHP_AND_ZIP_CRC_PASS')
           PY
+      - name: Build article-only reuse of EXISTING category product source in central plan
+        run: |
+          set -euo pipefail
+          python3 scripts/hab_rc44_article_category_reuse_build_20261203.py
+      - name: Prove actual original PHP category/banner rules untouched and article-only gap repaired
+        run: |
+          set -euo pipefail
+          python3 scripts/hab_article_category_slot_reuse_qa_20261203.py
+      - name: Replay KISS article category product candidate through original plan and output
+        env:
+          HAB_ONE_OWNER_CANDIDATE: protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE/CANDIDATES/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_KATEGORIE_REUSE_NUR_TEST.zip
+        run: |
+          set -euo pipefail
+          python3 scripts/hab_article_pipeline_replay_20261203.py | grep -E 'ONE_OWNER_REAL_ZIP_FULLCHAIN_AND_NEGATIVES_PASS|CANDIDATE_ONE_OWNER_PRODUCT_SELECTION_ONCE_NO_DOWNSTREAM_CHECK_PASS'
+      - name: Validate category reuse ZIP 25 PHP sources and preserved provider routines
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from zipfile import ZipFile
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from subprocess import run
+          p=Path('protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE/CANDIDATES/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_KATEGORIE_REUSE_NUR_TEST.zip')
+          with ZipFile(p) as z:
+              assert z.testzip() is None and len(z.namelist())==36
+              with TemporaryDirectory() as d:
+                  z.extractall(d)
+                  phps=[Path(d)/n for n in z.namelist() if n.endswith('.php')]
+                  assert len(phps)==25
+                  for file in phps:
+                      r=run(['php','-l',str(file)],capture_output=True,text=True)
+                      assert r.returncode==0,(file,r.stdout,r.stderr)
+          print('PASS HAB category reuse 25/25 PHP, ZIP CRC')
+          PY
+          src=protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/AFFILIATE/IMPLEMENTIERUNG_FULL_CARDS_20261112/qa_buttons.py
+          sed 's@HAB-004-AFFILIATE/CURRENT.zip@HAB-004-AFFILIATE/CANDIDATES/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_KATEGORIE_REUSE_NUR_TEST.zip@g' "$src" >/tmp/hab_category_reuse_providers.py
+          python3 /tmp/hab_category_reuse_providers.py
+
       - name: Archive TEST candidate and proof in original HAB plugin office on separate branch
         run: |
           set -euo pipefail
           path=protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE/CANDIDATES
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "$path/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_KISS_NUR_TEST.zip" "$path/HAB_RC44_ARTIKELPRODUKTE_KISS_TEST_REPORT.json" "$path/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_EIN_OWNER_NUR_TEST.zip" "$path/HAB_RC44_ARTIKELPRODUKTE_EIN_OWNER_BERICHT.json"
+          git add "$path/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_KISS_NUR_TEST.zip" "$path/HAB_RC44_ARTIKELPRODUKTE_KISS_TEST_REPORT.json" "$path/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_EIN_OWNER_NUR_TEST.zip" "$path/HAB_RC44_ARTIKELPRODUKTE_EIN_OWNER_BERICHT.json" "$path/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_KATEGORIE_REUSE_NUR_TEST.zip" "$path/HAB_RC44_ARTIKELPRODUKTE_KATEGORIE_REUSE_BERICHT.json"
           if git diff --cached --quiet; then
             echo "PASS Existing identical candidate and proof already archived; no duplicate commit."
           else
