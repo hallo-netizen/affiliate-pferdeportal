@@ -1,0 +1,114 @@
+name: Hobby Depot HD009 0.1.42 – Original article product cards regression
+on:
+  push:
+    branches:
+      - hobbyroom/hd009-0142-article-products-20261203
+    paths:
+      - scripts/hd009_0142_article_products_build.py
+      - scripts/hd009_0142_article_products_qa.py
+      - .github/workflows/hd009_0142_article_products_qa.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  article_product_original_qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Checkout original GitHub office and already tested original QA
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-007-HOBBYREGISTER-CORE
+            scripts/hd009_0142_article_products_build.py
+            scripts/hd009_0142_article_products_qa.py
+            scripts/hd009_0141_single_matcher_qa.py
+            scripts/hd009_0141_storage_qa.py
+            scripts/hd009_0141_compare_qa.py
+            scripts/hd009_0141_routing_qa.py
+            scripts/hd009_0141_refresh_qa.py
+          sparse-checkout-cone-mode: false
+      - name: Build once against exact fully released Hobby HD009 0.1.41
+        run: |
+          set -euo pipefail
+          office=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE
+          original="$office/HOBBY_DEPOT_AFFILIATE_HD009_0.1.41.zip"
+          candidate=/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.42_ARTIKELPRODUKTE_PRUEFKANDIDAT.zip
+          python3 scripts/hd009_0142_article_products_build.py "$original" "$candidate" /tmp/HD009_0142_BUILD_REPORT.json
+          test -s "$candidate"
+      - name: Real positive, negative, repeatable PHP behavior and complete PHP syntax
+        run: |
+          set -euo pipefail
+          office=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE
+          original="$office/HOBBY_DEPOT_AFFILIATE_HD009_0.1.41.zip"
+          candidate=/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.42_ARTIKELPRODUKTE_PRUEFKANDIDAT.zip
+          python3 scripts/hd009_0142_article_products_qa.py "$original" "$candidate" /tmp/HD009_0142_REAL_QA_REPORT.json
+      - name: Repeat the original provider/product eligibility, identity, data storage and refresh tests
+        run: |
+          set -euo pipefail
+          office=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS
+          candidate=/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.42_ARTIKELPRODUKTE_PRUEFKANDIDAT.zip
+          register="$office/HD-007-HOBBYREGISTER-CORE/CURRENT.zip"
+          python3 scripts/hd009_0141_single_matcher_qa.py "$candidate" /tmp/product_match_qa.php "$register"
+          php /tmp/product_match_qa.php
+          python3 scripts/hd009_0141_storage_qa.py "$candidate" /tmp/product_storage_qa.php "$register"
+          php /tmp/product_storage_qa.php
+          python3 scripts/hd009_0141_compare_qa.py "$candidate" /tmp/product_provider_qa.php
+          php /tmp/product_provider_qa.php
+          python3 scripts/hd009_0141_routing_qa.py "$candidate" /tmp/product_routing_qa.php
+          php /tmp/product_routing_qa.php
+          python3 scripts/hd009_0141_refresh_qa.py "$candidate" /tmp/product_refresh_qa.php
+          php /tmp/product_refresh_qa.php
+          echo ORIGINAL_HD009_PROVIDER_REGRESSION_PASS
+      - name: Archive tested candidate in the original plugin office without replacing CURRENT
+        run: |
+          set -euo pipefail
+          office=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE
+          mkdir -p "$office/CANDIDATES"
+          cp /tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.42_ARTIKELPRODUKTE_PRUEFKANDIDAT.zip "$office/CANDIDATES/"
+          cp /tmp/HD009_0142_BUILD_REPORT.json "$office/CANDIDATES/"
+          cp /tmp/HD009_0142_REAL_QA_REPORT.json "$office/CANDIDATES/"
+          sha256sum "$office/CURRENT.zip" "$office/HOBBY_DEPOT_AFFILIATE_HD009_0.1.41.zip" \
+            "$office/CANDIDATES/HOBBY_DEPOT_AFFILIATE_HD009_0.1.42_ARTIKELPRODUKTE_PRUEFKANDIDAT.zip"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$office/CANDIDATES/HOBBY_DEPOT_AFFILIATE_HD009_0.1.42_ARTIKELPRODUKTE_PRUEFKANDIDAT.zip" \
+                  "$office/CANDIDATES/HD009_0142_BUILD_REPORT.json" "$office/CANDIDATES/HD009_0142_REAL_QA_REPORT.json"
+          git commit -m "candidate(hobby HD009): verified article-level real products; keep CURRENT untouched"
+          git push origin HEAD:"$GITHUB_REF_NAME"
+          echo ORIGINAL_CANDIDATE_ARCHIVED_NO_LIVE_CHANGE
+      - name: Publish uniquely named downloadable candidate without automatic activation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=hobby-hd009-0.1.42-article-products-candidate-20261203
+          candidate=/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.42_ARTIKELPRODUKTE_PRUEFKANDIDAT.zip
+          cat >/tmp/notes.md <<'EOF'
+          Hobby Depot HD009 0.1.42 – installable testing candidate, not auto-activated.
+          Full original 0.1.41 plugin; only its own article-plan render owner
+          stops replacing missing products at display time. Original saved
+          article selection, exact-GTIN Amazon/eBay/Idealo/provider offer
+          matcher, general Amazon banner, HD003 design and existing background
+          worker remain untouched.
+          Original 0.1.41 CURRENT and rollback are preserved in GitHub.
+          Source tests: real PHP 0-3 products, missing/deactivated, duplicate GTIN,
+          24 PHP syntax checks and five original provider regression harnesses.
+          Live WordPress, actual feeds, mobile views and browser performance remain
+          unverified until explicitly installed and tested.
+          EOF
+          gh release create "$tag" "$candidate" /tmp/HD009_0142_REAL_QA_REPORT.json \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_REF_NAME" --prerelease \
+            --title "Hobby Depot HD009 0.1.42 – artikelbezogene Produktbox (Prüfkandidat)" \
+            --notes-file /tmp/notes.md
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json url,assets \
+            --jq '{url:.url,assets:[.assets[]|{name:.name,size:.size,url:.url}]}'
+      - name: Archive downloadable QA proof for verification
+        uses: actions/upload-artifact@v4
+        with:
+          name: HOBBY_HD009_0142_ARTICLE_PRODUCT_CHECKS
+          path: |
+            /tmp/HD009_0142_BUILD_REPORT.json
+            /tmp/HD009_0142_REAL_QA_REPORT.json
+          retention-days: 14
