@@ -1,0 +1,217 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Mash für Pferde mit PSSM bedarfsgerecht auswählen",
+    "target_keyword": "mash für pssm pferde",
+    "category": "mash-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "200c5a5591df046b54f54034d4d7aac1ce8dc60b03a156d33ae59d20ae2eb349"
+  },
+  "content_profile": {
+    "search_intent": "Mash für Pferde mit PSSM anhand der Zusammensetzung und Eignung für die individuell fachlich abgestimmte Ration auswählen; Futterwahl statt Behandlung, abgegrenzt von vorhandenem Mineralfutter für PSSM und PSSM2."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "UC Davis – Polysaccharide Storage Myopathy",
+          "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/polysaccharide-storage-myopathy-pssm"
+        },
+        {
+          "source_title": "MSD Veterinary Manual – Exertional Myopathies in Horses",
+          "source_url": "https://www.msdvetmanual.com/musculoskeletal-system/myopathies-in-horses/exertional-myopathies-in-horses"
+        },
+        {
+          "source_title": "British Horse Society – Feeding horses",
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/"
+        }
+      ],
+      "claims": [
+        "Bei PSSM ist die Begrenzung nichtstruktureller Kohlenhydrate in der Ration wichtig.",
+        "Für viele Pferde mit PSSM reichen kohlenhydratarmes Grasheu und ein bedarfsgerechtes Ergänzungsfutter aus.",
+        "Bei zusätzlichem Energiebedarf kommen kohlenhydratarme oder fettreichere Futtermittel infrage.",
+        "Vor einer energiereicheren Fütterung bei PSSM den Energiebedarf beurteilen.",
+        "Für PSSM2 liegen weniger wissenschaftliche Erkenntnisse zur Fütterung und Betreuung vor als für PSSM1.",
+        "Eine ausreichende Versorgung mit hochwertigem Protein ist bei der Rationsplanung zu berücksichtigen.",
+        "Futteränderungen schrittweise vornehmen."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "mash für pssm pferde",
+      "topic": "Mash für Pferde mit PSSM bedarfsgerecht auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mash-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Mash für Pferde mit PSSM bedarfsgerecht auswählen",
+      "decision_criteria": [
+        "Diagnose und Futterplan",
+        "Kohlenhydrate und Energie",
+        "Portion und Protein"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "UC Davis – Polysaccharide Storage Myopathy",
+        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/polysaccharide-storage-myopathy-pssm",
+        "evidence_text": "Dietary nonstructural carbohydrate (NSC) intake in affected horses should be limited",
+        "evidence_text_sha256": "25cc4e00a5ef101c03d30ee6ce3297bcbe338f7eb9a12b8e97308dfa35c8aaf2",
+        "statement": "Bei PSSM ist die Begrenzung nichtstruktureller Kohlenhydrate in der Ration wichtig.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_title": "UC Davis – Polysaccharide Storage Myopathy",
+        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/polysaccharide-storage-myopathy-pssm",
+        "evidence_text": "a low-NSC grass hay and a good-quality ration balancer is usually sufficient",
+        "evidence_text_sha256": "7af3f6e0e0921d93c923d53bf745579caae5c5fe82b9963f52c32204fc3f1148",
+        "statement": "Für viele Pferde mit PSSM reichen kohlenhydratarmes Grasheu und ein bedarfsgerechtes Ergänzungsfutter aus.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_title": "UC Davis – Polysaccharide Storage Myopathy",
+        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/polysaccharide-storage-myopathy-pssm",
+        "evidence_text": "If additional calories are needed, a low-NSC and/or high fat feed source should be incorporated",
+        "evidence_text_sha256": "d7a8476be0b14cd85d42d28e9eadcbe6760bf068ea1f515f8a96a75a1f7a0e0d",
+        "statement": "Bei zusätzlichem Energiebedarf kommen kohlenhydratarme oder fettreichere Futtermittel infrage.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_title": "MSD Veterinary Manual – Exertional Myopathies in Horses",
+        "source_url": "https://www.msdvetmanual.com/musculoskeletal-system/myopathies-in-horses/exertional-myopathies-in-horses",
+        "evidence_text": "Caloric needs should be assessed first",
+        "evidence_text_sha256": "c442d83eedf5dae0bacca14b85a662de0ddf78d1b5201bfd0f469deb7cc82955",
+        "statement": "Vor einer energiereicheren Fütterung bei PSSM den Energiebedarf beurteilen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_title": "UC Davis – Polysaccharide Storage Myopathy",
+        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/polysaccharide-storage-myopathy-pssm",
+        "evidence_text": "There is less evidence-based data available regarding management of horses with PSSM2",
+        "evidence_text_sha256": "58bfe4fbcc56beb43d6bf49c5601d3d9d0cb20545e79f5902d77214435953ea5",
+        "statement": "Für PSSM2 liegen weniger wissenschaftliche Erkenntnisse zur Fütterung und Betreuung vor als für PSSM1.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F6": {
+        "source_title": "UC Davis – Polysaccharide Storage Myopathy",
+        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/polysaccharide-storage-myopathy-pssm",
+        "evidence_text": "Ensuring an adequate source of quality protein in the diet appears to be important",
+        "evidence_text_sha256": "8b7a1964dfe7fc6b3abbb4b5c8bcf6ade8cba23ee55a6da3f0df8ccc65532e38",
+        "statement": "Eine ausreichende Versorgung mit hochwertigem Protein ist bei der Rationsplanung zu berücksichtigen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F7": {
+        "source_title": "British Horse Society – Feeding horses",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "evidence_text": "Make changes to feed gradually",
+        "evidence_text_sha256": "9ab9e4b38448e3a33a9008e67f720ce32ea028973b9199ec3f3f7107f7299ac2",
+        "statement": "Futteränderungen schrittweise vornehmen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mash-beratung/",
+        "anchor": "Beratung Mash",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/mash-anwendung/",
+        "anchor": "Anwendung Mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mash-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/mash-anwendung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mash-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "PSSM",
+      "Mash",
+      "Kohlenhydrate",
+      "Stärke",
+      "Futter",
+      "Ration",
+      "Energie",
+      "Protein"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die individuelle Futterauswahl und die praktische Verwendung werden anhand der Kriterien im Fließtext erläutert; eine zusätzliche Tabelle wiederholt die Angaben."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
