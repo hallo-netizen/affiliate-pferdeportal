@@ -1,0 +1,214 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Mash von St Hippolyt für Pferde nach Zusammensetzung auswählen",
+    "target_keyword": "mash pferde st hippolyt",
+    "category": "mash-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "990626625b72825e7f82b7c1c7393e9bacb8a2ced3fee67ec858ad718990bc1a"
+  },
+  "content_profile": {
+    "search_intent": "Das Mash-Angebot der ausdrücklich genannten Marke St. Hippolyt anhand der tatsächlich nachweisbaren Rezepturen, Deklarationen und Fütterungshinweise einordnen; Produktdaten erst in K0 recherchieren."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "EQUIVA – Produktdeklaration Irish Mash von St. Hippolyt",
+          "source_url": "https://www.equiva.com/st.-hippolyt-irish-mash-7267"
+        },
+        {
+          "source_title": "EQUIVA – Produktdeklaration Glyx-Mash von St. Hippolyt",
+          "source_url": "https://www.equiva.com/st.-hippolyt-glyx-mash-207562"
+        }
+      ],
+      "claims": [
+        "Die Zutatenliste für Irish Mash von St. Hippolyt bei EQUIVA enthält Weizenkleie.",
+        "Irish Mash enthält laut der Produktdeklaration bei EQUIVA fermentierte Gerstenflocken.",
+        "Die bei EQUIVA ausgewiesenen Werte für Irish Mash sind 23 % Stärke und 10,6 % Zucker.",
+        "Die Produktdeklaration für Glyx-Mash bei EQUIVA nennt Rübentrockenschnitzel.",
+        "EQUIVA nennt für Glyx-Mash 4 % Stärke und 5,5 % Zucker.",
+        "Glyx-Mash wird laut EQUIVA mit der 1,5-fachen bis doppelten Menge warmem oder heißem Wasser angerührt.",
+        "Laut EQUIVA wird Irish Mash mit der 1,5-fachen bis doppelten Wassermenge angerührt."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "mash pferde st hippolyt",
+      "topic": "Mash von St Hippolyt für Pferde nach Zusammensetzung auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mash-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Mash von St Hippolyt für Pferde nach Zusammensetzung auswählen",
+      "decision_criteria": [
+        "Rezeptur",
+        "Deklarierte Stärke und Zucker",
+        "Zubereitung"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "EQUIVA – Produktdeklaration Irish Mash von St. Hippolyt",
+        "source_url": "https://www.equiva.com/st.-hippolyt-irish-mash-7267",
+        "evidence_text": "Weizenkleie",
+        "evidence_text_sha256": "c64ed04f3d611425eaf2611260e0b04d64e0625e87c45bf0d83db4923647e909",
+        "statement": "Die Zutatenliste für Irish Mash von St. Hippolyt bei EQUIVA enthält Weizenkleie.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_title": "EQUIVA – Produktdeklaration Irish Mash von St. Hippolyt",
+        "source_url": "https://www.equiva.com/st.-hippolyt-irish-mash-7267",
+        "evidence_text": "Gerstenflocken (lactofermentiert)",
+        "evidence_text_sha256": "b558b9c91c9a18f7f067cdbee01a5c2788f985f7c4d9dd28004921eb281b4ebe",
+        "statement": "Irish Mash enthält laut der Produktdeklaration bei EQUIVA fermentierte Gerstenflocken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_title": "EQUIVA – Produktdeklaration Irish Mash von St. Hippolyt",
+        "source_url": "https://www.equiva.com/st.-hippolyt-irish-mash-7267",
+        "evidence_text": "Stärke 23 % Zucker 10.6 %",
+        "evidence_text_sha256": "5be5ce235f79c1387c6895d2d59766c84425213a5cf71447aa46ab50a720b975",
+        "statement": "Die bei EQUIVA ausgewiesenen Werte für Irish Mash sind 23 % Stärke und 10,6 % Zucker.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_title": "EQUIVA – Produktdeklaration Glyx-Mash von St. Hippolyt",
+        "source_url": "https://www.equiva.com/st.-hippolyt-glyx-mash-207562",
+        "evidence_text": "Rübentrockenschnitzel",
+        "evidence_text_sha256": "93c88ea069aa4a7d17dc8835866df47dea24c02c75466725e97f2c02c989dcf3",
+        "statement": "Die Produktdeklaration für Glyx-Mash bei EQUIVA nennt Rübentrockenschnitzel.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_title": "EQUIVA – Produktdeklaration Glyx-Mash von St. Hippolyt",
+        "source_url": "https://www.equiva.com/st.-hippolyt-glyx-mash-207562",
+        "evidence_text": "Stärke 4 % Zucker 5.5 %",
+        "evidence_text_sha256": "70d376c3bc6038d32f8ad82de3c43b43aaa02606e4a4de002423a23c25cbb2e5",
+        "statement": "EQUIVA nennt für Glyx-Mash 4 % Stärke und 5,5 % Zucker.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F6": {
+        "source_title": "EQUIVA – Produktdeklaration Glyx-Mash von St. Hippolyt",
+        "source_url": "https://www.equiva.com/st.-hippolyt-glyx-mash-207562",
+        "evidence_text": "Mit der 1,5-fachen bis doppelten Menge warmem/heißem Wasser anrühren",
+        "evidence_text_sha256": "de7915fbffdf69bc2ebc8b8da36643f1fb4d901d4d6377a86f8e9b4d04e93268",
+        "statement": "Glyx-Mash wird laut EQUIVA mit der 1,5-fachen bis doppelten Menge warmem oder heißem Wasser angerührt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F7": {
+        "source_title": "EQUIVA – Produktdeklaration Irish Mash von St. Hippolyt",
+        "source_url": "https://www.equiva.com/st.-hippolyt-irish-mash-7267",
+        "evidence_text": "Mit 1,5-facher bis doppelter Menge Wasser anrühren",
+        "evidence_text_sha256": "fbeda8ed5b2fecfd28a2006ceabda8a4bbafc62a838c3dcaf162fd432a5c9f75",
+        "statement": "Laut EQUIVA wird Irish Mash mit der 1,5-fachen bis doppelten Wassermenge angerührt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mash-beratung/",
+        "anchor": "Beratung Mash",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/mash-anwendung/",
+        "anchor": "Anwendung Mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mash-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/mash-anwendung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mash-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Irish",
+      "Glyx",
+      "Mash",
+      "Hippolyt",
+      "Zutaten",
+      "Stärke",
+      "Zucker",
+      "Wasser",
+      "Futter"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Fütterungsfrage lässt sich mit erklärenden Absätzen und einer Handlungsliste verständlich beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Kriterien wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
