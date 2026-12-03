@@ -1,0 +1,183 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie füttert man ein altes Pferd mit Untergewicht auf?",
+    "target_keyword": "Wie füttere ich alte, dünne Pferde auf?",
+    "category": "pferdeernaehrung-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "c7709b376c59d29b0b8cfa6b3e30998826190c813798577d403d8c1137f9c9c1"
+  },
+  "content_profile": {
+    "search_intent": "Ein altes untergewichtiges Pferd durch eine ganzheitliche, schrittweise Anpassung der Gesamtration wieder auf ein angemessenes Gewicht bringen; Ursachen, Kauvermögen, Raufutter, Energieversorgung und Verlaufskontrolle berücksichtigen, nicht lediglich Seniorenfutter oder Mash auswählen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/care-of-elderly-horse/",
+          "source_title": "British Horse Society – Care of elderly horses"
+        },
+        {
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+          "source_title": "British Horse Society – Feeding horses"
+        }
+      ],
+      "claims": [
+        "Unerwarteten Gewichtsverlust tierärztlich abklären lassen.",
+        "Bei eingeschränktem Kauvermögen können eingeweichte, weichere Futtermittel als Raufutterersatz dienen.",
+        "Bei älteren Pferden mit Gewichtsverlust auf faser- und proteinreiche Fütterung achten.",
+        "Hochwertiges Raufutter bildet die Grundlage.",
+        "Futteränderungen schrittweise vornehmen.",
+        "Wenn nach tierärztlicher Abklärung zusätzliche Energie erforderlich ist, energiereicheres Raufutter oder ergänzendes Kraftfutter erwägen."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wie füttere ich alte, dünne Pferde auf?",
+      "topic": "Wie füttert man ein altes Pferd mit Untergewicht auf?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdeernaehrung-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wie füttert man ein altes Pferd mit Untergewicht auf?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/care-of-elderly-horse/",
+        "source_title": "British Horse Society – Care of elderly horses",
+        "evidence_text": "always seek support from your vet",
+        "evidence_text_sha256": "a408a79628de43bad470bd3d93ed49af67ca061b1e182aee8b0e5279b3ecc680",
+        "statement": "Unerwarteten Gewichtsverlust tierärztlich abklären lassen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/care-of-elderly-horse/",
+        "source_title": "British Horse Society – Care of elderly horses",
+        "evidence_text": "Soaked and softer feeds are preferable as a fibre replacement",
+        "evidence_text_sha256": "c4a1389239f63965c6b8b5113095127fbe6368316e338555db77f36b67e4ce92",
+        "statement": "Bei eingeschränktem Kauvermögen können eingeweichte, weichere Futtermittel als Raufutterersatz dienen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/care-of-elderly-horse/",
+        "source_title": "British Horse Society – Care of elderly horses",
+        "evidence_text": "feed high fibre and protein rich feeds",
+        "evidence_text_sha256": "150fc1062166065f8e06d9b017988a65c2201e97cb4019fee211855deeef9ff6",
+        "statement": "Bei älteren Pferden mit Gewichtsverlust auf faser- und proteinreiche Fütterung achten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "source_title": "British Horse Society – Feeding horses",
+        "evidence_text": "Feed good quality forage",
+        "evidence_text_sha256": "71d12a7043d3085d74197e58cffd6ab94b4b2ea3c680428d710b7d2f9b387f95",
+        "statement": "Hochwertiges Raufutter bildet die Grundlage.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "source_title": "British Horse Society – Feeding horses",
+        "evidence_text": "Make changes to feed gradually",
+        "evidence_text_sha256": "9ab9e4b38448e3a33a9008e67f720ce32ea028973b9199ec3f3f7107f7299ac2",
+        "statement": "Futteränderungen schrittweise vornehmen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "source_title": "British Horse Society – Feeding horses",
+        "evidence_text": "higher calorie forage or additional concentrate feeds",
+        "evidence_text_sha256": "227917d43847d4356a8e498512c3be4b618914491770655b6a9e618b7c3282f0",
+        "statement": "Wenn nach tierärztlicher Abklärung zusätzliche Energie erforderlich ist, energiereicheres Raufutter oder ergänzendes Kraftfutter erwägen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "Pferdeernährung verstehen",
+        "block": "answer"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdeernaehrung-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferd",
+      "Untergewicht",
+      "Fütterung",
+      "Gewicht",
+      "Raufutter",
+      "Zähne",
+      "Futter",
+      "Körperkondition"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die individuell notwendige Futteranpassung lässt sich als schrittweise Erklärung ohne scheinpräzise Mengenangaben besser vermitteln."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
