@@ -1,0 +1,216 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welche Körpersprache ist beim Longieren wichtig?",
+    "target_keyword": "Welche Körpersprache wird beim Longieren wichtig?",
+    "category": "ausbildung-reitweisen",
+    "article_type": "FAQ",
+    "plan_slot": "f548b65848bf172bd2773b36efd8575fc5882ad7856d2d7f9f1bf4fb4319d852"
+  },
+  "content_profile": {
+    "search_intent": "Die beim Longieren wichtigen Körpersignale der longierenden Person und die Reaktionen des Pferdes erklären; Schwerpunkt Verständigung, Richtung, Tempo und Druckentlastung statt ausschließlich Standort."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "British Horse Society – Stage 2 Lunge Syllabus",
+          "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-2/stage-2-lunge-syllabus/"
+        },
+        {
+          "source_title": "British Horse Society – Stage 3 Lunge Syllabus",
+          "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-3/stage-3-lunge-syllabus/"
+        },
+        {
+          "source_title": "World Horse Welfare – Why has World Horse Welfare produced guidance on whether and how to use a whip?",
+          "source_url": "https://www.worldhorsewelfare.org/blog/why-has-world-horse-welfare-produced-guidance-on-whether-and-how-to-use-a-whip"
+        },
+        {
+          "source_title": "World Horse Welfare – How to read your horse's body language",
+          "source_url": "https://www.worldhorsewelfare.org/advice/welfare-wednesdays/how-to-read-your-horses-body-language"
+        }
+      ],
+      "claims": [
+        "Eine unpassende Körperposition kann Longierprobleme verursachen.",
+        "Ein unpassender Ton der Kommandos kann beim Longieren Probleme verursachen.",
+        "Die Position der Longierpeitsche beeinflusst die Longiertechnik.",
+        "Die Körpersprache gehört zur sicheren Kontrolle an der Longe.",
+        "Gleichgewicht, Tempo und angemessenes Vorwärtsgehen des Pferdes beachten.",
+        "Bei Druck und Nachlassen im Training möglichst geringe Belastung einsetzen.",
+        "Pferde verständigen sich über Körpersprache und Gesichtsausdruck."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Welche Körpersprache wird beim Longieren wichtig?",
+      "topic": "Welche Körpersprache ist beim Longieren wichtig?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "ausbildung-reitweisen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welche Körpersprache ist beim Longieren wichtig?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "British Horse Society – Stage 2 Lunge Syllabus",
+        "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-2/stage-2-lunge-syllabus/",
+        "evidence_text": "Inappropriate body position",
+        "evidence_text_sha256": "8427771d89e9f8d15c462cae087c9a0bdb0d6d3623b4025b29e8d56b4f38a65b",
+        "statement": "Eine unpassende Körperposition kann Longierprobleme verursachen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_title": "British Horse Society – Stage 2 Lunge Syllabus",
+        "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-2/stage-2-lunge-syllabus/",
+        "evidence_text": "Inappropriate tone of commands",
+        "evidence_text_sha256": "d4600ac715606d134acf1b97a53b7be38d2b5aa7244cf7aa26436672a58387f6",
+        "statement": "Ein unpassender Ton der Kommandos kann beim Longieren Probleme verursachen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_title": "British Horse Society – Stage 3 Lunge Syllabus",
+        "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-3/stage-3-lunge-syllabus/",
+        "evidence_text": "Position of whip",
+        "evidence_text_sha256": "d47aebb340b9314cf39dd0441fa82c12407c1dd61df102b0edb505a3027cc5e8",
+        "statement": "Die Position der Longierpeitsche beeinflusst die Longiertechnik.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_title": "British Horse Society – Stage 3 Lunge Syllabus",
+        "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-3/stage-3-lunge-syllabus/",
+        "evidence_text": "Body language",
+        "evidence_text_sha256": "3b2813d85850880f72c1acec4fa0fa9f9d9455d30d00d46b5dd5b88527279be2",
+        "statement": "Die Körpersprache gehört zur sicheren Kontrolle an der Longe.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_title": "British Horse Society – Stage 2 Lunge Syllabus",
+        "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-2/stage-2-lunge-syllabus/",
+        "evidence_text": "Balancing, tempo and appropriate forwardness of the horse",
+        "evidence_text_sha256": "3021b1bfd8d61ecb04df6d89573b6da3b3c899c47432142662593bc03b4ee4a1",
+        "statement": "Gleichgewicht, Tempo und angemessenes Vorwärtsgehen des Pferdes beachten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_title": "World Horse Welfare – Why has World Horse Welfare produced guidance on whether and how to use a whip?",
+        "source_url": "https://www.worldhorsewelfare.org/blog/why-has-world-horse-welfare-produced-guidance-on-whether-and-how-to-use-a-whip",
+        "evidence_text": "minimally aversive use of negative reinforcement (pressure and release)",
+        "evidence_text_sha256": "f57e5cfd5609a49e9da529f61d3b03cff58fdf60728571e22d8e54281458f2e1",
+        "statement": "Bei Druck und Nachlassen im Training möglichst geringe Belastung einsetzen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F7": {
+        "source_title": "World Horse Welfare – How to read your horse's body language",
+        "source_url": "https://www.worldhorsewelfare.org/advice/welfare-wednesdays/how-to-read-your-horses-body-language",
+        "evidence_text": "horses communicate using their body language and facial expressions",
+        "evidence_text_sha256": "635406be998f06da6cbc748499768eb9658c34638b865216b0f618b00cafb7b2",
+        "statement": "Pferde verständigen sich über Körpersprache und Gesichtsausdruck.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/ausbildung-reitweisen/",
+        "anchor": "Ausbildung & Reitweisen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/longierpeitschen-faq/",
+        "anchor": "FAQ Longierpeitschen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/ausbildung-reitweisen/",
+        "active": true
+      },
+      {
+        "href": "/category/longierpeitschen-faq/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "ausbildung-reitweisen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Longieren",
+      "Körpersprache",
+      "Pferd",
+      "Signale",
+      "Position",
+      "Tempo",
+      "Hilfen",
+      "Longierpeitsche"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich durch erläuterte Kriterien, Beispiele und eine Handlungsliste beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Angaben wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
