@@ -1,0 +1,20 @@
+PASS 1 all original owners accounted for, proposal is not coverage
+PASS 2 one distinct seed per proposed group
+PASS 3 all four original identifiers and seeds retained
+PASS 4 shared group references, not duplicate research tasks
+PASS 5 no paid or publication permission from proposals
+PASS 6 all 2128 original category refs preserved once
+PASS 7 70 uncertain categories and default category remain visible
+PASS 8 deterministic same input
+PASS 9 exact source binding
+PASS 10 GROUP_DUPLICATE
+PASS 11 UNKNOWN_OR_DUPLICATE_OWNER
+PASS 12 UNACCOUNTED_SECTIONS
+PASS 13 SOURCE_MISMATCH
+PASS 14 EXISTING_SEED_CHANGED
+PASS 15 DUPLICATE_TERM
+PASS 16 initial data only: no unverified model names or facts
+PASS 17 BATCH_LIMIT
+PASS 18 DO_NOT_OVERWRITE_EXISTING
+PASS 19 originals unchanged
+TOTAL 19 PASS; local elapsed 118.4 ms

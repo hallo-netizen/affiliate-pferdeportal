@@ -1,0 +1,64 @@
+{
+  "contract": "PV_CATALOG_WORK_MANIFEST_V1",
+  "source_sha256": "57ec5295aae4369c2d51c15eac0d87fa6ca9793397b5b30ef9436ee87e29f3e0",
+  "groups": 126,
+  "existing": 4,
+  "new": 122,
+  "topic_refs": 380,
+  "topics_with_proposals": 228,
+  "topics_review_required": 59,
+  "insurance_separate": 46,
+  "tests": {
+    "catalog": 19,
+    "import": 34,
+    "total": 53,
+    "live": false
+  },
+  "new_paid_cost_usd": 0,
+  "files": {
+    "README.md": {
+      "sha256": "d9d7eb72e84aad5617eb3781d9610153ddf0878887905f47efc95105869e0205",
+      "bytes": 6182
+    },
+    "gruppen.tsv": {
+      "sha256": "1078990c4cc4a558b7640aa8e85e22fa22d2ebea7bdc6065711bdd3f8742f6b8",
+      "bytes": 15062
+    },
+    "offen.tsv": {
+      "sha256": "a7c6c8fa74dc8e9ac12162c8dcac41ed9b8347aaf22cb50a0c707bb893125826",
+      "bytes": 5447
+    },
+    "katalog.py": {
+      "sha256": "ff800a5c7edc17397125283f93d9f33e81f5a06f16cb52fca8b7c894a78e8e3a",
+      "bytes": 6635
+    },
+    "katalog-test.py": {
+      "sha256": "f74b524af0495316f0646bda804e1397a3e2572db8eaa7a0080c87525aa9f972",
+      "bytes": 3150
+    },
+    "import-test.php": {
+      "sha256": "d67776cc37e0e8ca6c2c769ead9dca298e936105c283f464705217eb5f0ee4de",
+      "bytes": 12053
+    },
+    "Hab_Produktgruppen_Recherchevorschlaege.json": {
+      "sha256": "34b721576c44d073ec21663baa30c65b90820ebcd0dbf9bc6e18124dae577945",
+      "bytes": 144546
+    },
+    "Hab_Recherchethemen_Startpaket.json": {
+      "sha256": "96d1c6e2d33e916621feb5acb69bb266761378ef20a0f3981eff8d5595ed3369",
+      "bytes": 5635
+    },
+    "Testpakete.json": {
+      "sha256": "43f9a6e04748efb9b5366a438a7a81e0f2d07b7b1bb1631ff011840b5f0bee6d",
+      "bytes": 55895
+    },
+    "Katalogpruefung.txt": {
+      "sha256": "10b820cf803eb0440fd146171bb0fd2b299be81849b7cee5ed1c7a16ba75a3a8",
+      "bytes": 812
+    },
+    "Importpruefung.txt": {
+      "sha256": "ef65d8b8f08eea874cea22b6ff39e38d0f58be274dd49c97f14080fb064d2cf3",
+      "bytes": 1767
+    }
+  }
+}
