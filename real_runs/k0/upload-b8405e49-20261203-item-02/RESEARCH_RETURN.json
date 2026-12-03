@@ -1,0 +1,22 @@
+{
+  "contract": "K0_RESEARCH_RETURN_V1",
+  "status": "REPAIR_REQUIRED",
+  "owner": "SAME_RESEARCH_OWNER",
+  "identity": {
+    "title": "Übernimmt die OP Versicherung für Pferde eine Kastration?",
+    "target_keyword": "pferde-op versicherung kastration",
+    "category": "pferde-op-versicherung-op-arten",
+    "article_type": "FAQ",
+    "plan_slot": "9fedafa59b5b1e0cb42d9f0c5ab4875d7b0d5038a0b951d15bb5aa249abad14a"
+  },
+  "run_instance_id": "run:a92381a04657dd96ca4fcfef",
+  "return_to": "AUTHORING_CONTEXT.json",
+  "issues": [
+    {
+      "fact_id": "F2",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    }
+  ],
+  "next_action": "RESEARCH_AGAIN_OR_PROVE_ORIGINAL_SOURCE_AND_RESUBMIT_SAME_RUN",
+  "publish_allowed": false
+}
