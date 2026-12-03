@@ -1,0 +1,125 @@
+PASS 1 frontend: no hooks, reads, writes, requests or workspace load
+PASS 2 only new generic paid path, four legacy exports retained
+PASS 3 top-level menu unchanged
+PASS 4 real inventory binds the prepared catalogue
+PASS 5 no action without confirmation
+PASS 6 register 122 proposals for free
+PASS 7 entire actual workspace unchanged apart from catalogue
+PASS 8 no repeated registration
+PASS 9 60 new terms in first shared request
+PASS 10 30 repeated previews no writes or orders
+PASS 11 one visible action and report
+PASS 12 batch 1 uses original measure path
+PASS 13 new terms only
+PASS 14 simulated batch stored
+PASS 15 stale click does not order
+PASS 16 batch 2 uses original measure path
+PASS 17 new terms only
+PASS 18 simulated batch stored
+PASS 19 stale click does not order
+PASS 20 batch 3 uses original measure path
+PASS 21 new terms only
+PASS 22 simulated batch stored
+PASS 23 stale click does not order
+PASS 24 batch 4 uses original measure path
+PASS 25 new terms only
+PASS 26 simulated batch stored
+PASS 27 stale click does not order
+PASS 28 batch 5 uses original measure path
+PASS 29 new terms only
+PASS 30 simulated batch stored
+PASS 31 stale click does not order
+PASS 32 all 244 distinct terms over five purchases
+PASS 33 exact simulated costs
+PASS 34 all proposals have first query result, no suitability claimed
+PASS 35 initial search does not occupy 122 active slots
+PASS 36 original four group decisions and original reports unchanged
+AFTER_SCREEN_BYTES 622684
+PASS 37 at most 12 qualified search proposals activated
+PASS 38 free promotion, no new purchase
+PASS 39 no editorial release or fake article
+PASS 40 screened count does not shrink after activation
+PASS 41 bounded discovery using existing provider path
+PASS 42 bounded discovery using existing provider path
+PASS 43 bounded discovery using existing provider path
+PASS 44 bounded discovery using existing provider path
+PASS 45 parked initial profile keeps catalogue and evidence references
+PASS 46 frees one active slot
+PASS 47 next eligible group takes free slot without reordering old one
+PASS 48 continued rotation
+PASS 49 resume through existing import; measured data reused
+PASS 50 KATALOG_AENDERUNG_OFFEN
+PASS 51 no silent removal of a catalogue entry
+PASS 52 real inventory binds the prepared catalogue
+PASS 53 no action without confirmation
+PASS 54 register 122 proposals for free
+PASS 55 entire actual workspace unchanged apart from catalogue
+PASS 56 no repeated registration
+PASS 57 KATALOG_BESTAND_GEAENDERT
+PASS 58 KATALOG_FORMAT
+PASS 59 KATALOG_BEZUG_FEHLT
+PASS 60 invalid catalogue no writes or purchases
+PASS 61 identical catalog import no write
+PASS 62 monthly ceiling includes actual historical costs
+PASS 63 missing results not zero or rejection
+PASS 64 unknown search results never repurchased blindly
+PASS 65 real inventory binds the prepared catalogue
+PASS 66 no action without confirmation
+PASS 67 register 122 proposals for free
+PASS 68 entire actual workspace unchanged apart from catalogue
+PASS 69 no repeated registration
+PASS 70 unclear bill reserved
+PASS 71 timeout terms not repeated
+PASS 72 real inventory binds the prepared catalogue
+PASS 73 no action without confirmation
+PASS 74 register 122 proposals for free
+PASS 75 entire actual workspace unchanged apart from catalogue
+PASS 76 no repeated registration
+PASS 77 unexpected cost blocks next purchase
+PASS 78 real inventory binds the prepared catalogue
+PASS 79 no action without confirmation
+PASS 80 register 122 proposals for free
+PASS 81 entire actual workspace unchanged apart from catalogue
+PASS 82 no repeated registration
+PASS 83 SPEICHER_KONFLIKT
+PASS 84 save failure leaves purchase locked
+PASS 85 real inventory binds the prepared catalogue
+PASS 86 no action without confirmation
+PASS 87 register 122 proposals for free
+PASS 88 entire actual workspace unchanged apart from catalogue
+PASS 89 no repeated registration
+PASS 90 changed portal stops catalogue orders
+PASS 91 no extra request from changed inventory
+PASS 92 real inventory binds the prepared catalogue
+PASS 93 no action without confirmation
+PASS 94 register 122 proposals for free
+PASS 95 entire actual workspace unchanged apart from catalogue
+PASS 96 no repeated registration
+PASS 97 archived prior attempt not repurchased
+PASS 98 real inventory binds the prepared catalogue
+PASS 99 no action without confirmation
+PASS 100 register 122 proposals for free
+PASS 101 entire actual workspace unchanged apart from catalogue
+PASS 102 no repeated registration
+PASS 103 permissions preserved
+PASS 104 cross portal blocked
+PASS 105 real inventory binds the prepared catalogue
+PASS 106 no action without confirmation
+PASS 107 register 122 proposals for free
+PASS 108 entire actual workspace unchanged apart from catalogue
+PASS 109 no repeated registration
+PASS 110 cleanup retains catalogue evidence even when older than 90 days
+PASS 111 real inventory binds the prepared catalogue
+PASS 112 no action without confirmation
+PASS 113 register 122 proposals for free
+PASS 114 entire actual workspace unchanged apart from catalogue
+PASS 115 no repeated registration
+PASS 116 simulate near-full bounded data store
+PASS 117 storage guard stops purchases with honest open status
+PASS 118 real inventory binds the prepared catalogue
+PASS 119 no action without confirmation
+PASS 120 register 122 proposals for free
+PASS 121 entire actual workspace unchanged apart from catalogue
+PASS 122 no repeated registration
+PASS 123 new catalogue data added via same import without plugin change
+TOTAL 123 PASS

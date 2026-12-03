@@ -48,3 +48,6 @@ Vier Gruppen, drei neue in einem gemeinsamen Abruf, 22 neue Begriffe (geschätzt
 
 ## Interner Katalog-Folgestand 0.7.0-dev
 [Quellcode, Manifest und Prüfungen](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/KATALOGVERWALTUNG_0.7.0-dev/). 122 neue Vorschläge in begrenzter Katalogverwaltung, 244 Suchbegriffe in fünf simulierten Abrufen, 256 lokale Prüfbehauptungen, keine neuen realen Kosten. Installierter Stand 0.6.0 unverändert, Entwicklungsstand noch nicht zur Installation freigegeben. Modell-/Faktenprüfung und Original-Redaktionsübergabe offen. Zielvertrag bindend.
+
+## Interner Fachpaket-Folgestand 0.7.0-dev
+[Quellen, Herstellerdaten und Fachvorschauen](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/FACHPAKETE_0.7.0-dev/). Tatsächliche Datenbasis 0.6.0, neue geprüfte Herstellerangaben, drei Rauchwarnmelder und zwei Wassermelder mit bedingten Empfehlungen; 328 lokale Prüfbehauptungen. Keine neuen Recherchekosten, keine neue Installation, keine freigegebene Artikel-/Affiliate-Übergabe. Arbeitsarchiv und Datendateien im Produktvergleichsbüro der Bibliothek. Zielvertrag unverändert.

@@ -1,0 +1,501 @@
+{
+  "contract": "PV_GROUP_IMPORT_V1",
+  "groups": [
+    {
+      "profile": {
+        "portal": "hab_und_bewahr",
+        "location": "Germany",
+        "language": "German",
+        "group": "Eigenständige Rauchwarnmelder",
+        "signals": {
+          "model_ei650": {
+            "type": "model",
+            "scope": "model_family",
+            "terms": [
+              "ei electronics ei650"
+            ]
+          },
+          "model_abus150": {
+            "type": "model",
+            "scope": "model_family",
+            "terms": [
+              "abus rwm150"
+            ]
+          },
+          "model_genius": {
+            "type": "model",
+            "scope": "model_family",
+            "terms": [
+              "hekatron genius plus"
+            ]
+          },
+          "comparison": {
+            "type": "comparison",
+            "scope": "standalone_smoke",
+            "terms": [
+              "rauchmelder 10 jahre batterie vergleich"
+            ]
+          },
+          "battery": {
+            "type": "need",
+            "scope": "standalone_smoke",
+            "terms": [
+              "rauchmelder 10 jahre batterie"
+            ]
+          },
+          "night": {
+            "type": "need",
+            "scope": "standalone_smoke",
+            "terms": [
+              "rauchmelder ohne led blinken"
+            ]
+          },
+          "size": {
+            "type": "need",
+            "scope": "standalone_smoke",
+            "terms": [
+              "rauchmelder flach"
+            ]
+          },
+          "maintenance": {
+            "type": "need",
+            "scope": "standalone_smoke",
+            "terms": [
+              "rauchmelder mit app auslesen"
+            ]
+          }
+        },
+        "scope_note": "Vorab eingegrenzte Produktgruppe. Modell-/Bedarfssuchbegriffe sind noch ungemessen; keine Kategoriezuordnung und kein finales Fachurteil."
+      },
+      "seed": "rauchmelder",
+      "knowledge": {
+        "knowledge": {
+          "group": "Eigenständige Rauchwarnmelder",
+          "checked_on": "2026-12-03",
+          "scope": "Herstellerangaben, keine eigenen Tests oder unabhängige Sicherheitsbewertung. Suchvolumen aus vorhandenem DataForSEO-Bericht auf Modellfamilienebene, nicht für einzelne Handelsvarianten. Keine verifizierten Angebote.",
+          "products": [
+            {
+              "id": "ei650_standard",
+              "name": "Ei Electronics Ei650",
+              "group": "Eigenständige Rauchwarnmelder",
+              "identity_state": "MANUFACTURER_VARIANT_DOCUMENTED",
+              "demand_signal": "model_ei650",
+              "offer_state": "NOT_VERIFIED",
+              "sources": {
+                "manufacturer": "https://www.eielectronics.de/produkte/ei650",
+                "revision_note": "https://www.eielectronics.de/hinweis-ei650-serie"
+              },
+              "facts": {
+                "battery": {
+                  "value": "fest eingebaut, Herstellerangabe mindestens 10 Jahre",
+                  "source": "manufacturer"
+                },
+                "height_mm": {
+                  "value": 50,
+                  "source": "manufacturer"
+                },
+                "night_behavior": {
+                  "value": "kein LED-Blinken",
+                  "source": "manufacturer"
+                },
+                "standard": {
+                  "value": "EN 14604, Q-Label laut Hersteller",
+                  "source": "manufacturer"
+                },
+                "night_status_led": {
+                  "value": false,
+                  "source": "manufacturer",
+                  "detail": "Kein regelmäßiges Betriebsblinken im Normalzustand; Alarm- und Störungssignale bleiben davon getrennt."
+                }
+              },
+              "market_evidence": {
+                "state": "UNKNOWN",
+                "note": "Herstellerfamilie dokumentiert; Handelsstatus des exakten Pakets offen."
+              }
+            },
+            {
+              "id": "abus_rwm150",
+              "name": "ABUS RWM150",
+              "group": "Eigenständige Rauchwarnmelder",
+              "identity_state": "MANUFACTURER_VARIANT_DOCUMENTED",
+              "demand_signal": "model_abus150",
+              "offer_state": "NOT_VERIFIED",
+              "sources": {
+                "manufacturer": "https://www.abus.com/de/Privat/Brandschutz-Gefahrenmelder/Brandschutz/Rauchwarnmelder/Rauchmelder/RWM150",
+                "manual": "https://c1.abus.com/akg-pim-assets-01/WEB%20PDF%20Dateien/Bedienungsanleitungen/Haussicherheit/Warnmelder/RWM150_Smoke_alarm_device_Manual_V4.pdf#page=3"
+              },
+              "facts": {
+                "battery": {
+                  "value": "fest eingebaut, Herstellerangabe bis 10 Jahre",
+                  "source": "manufacturer"
+                },
+                "height_mm": {
+                  "value": 36,
+                  "source": "manufacturer"
+                },
+                "standard": {
+                  "value": "DIN EN 14604, VdS 3131 laut Hersteller",
+                  "source": "manufacturer"
+                },
+                "night_status_led": {
+                  "value": true,
+                  "source": "manual",
+                  "detail": "Regelmäßige Betriebsanzeige etwa alle sechs Minuten laut Anleitung."
+                },
+                "night_behavior": {
+                  "value": "Regelmäßiges Betriebsblinken etwa alle sechs Minuten",
+                  "source": "manual"
+                }
+              },
+              "market_evidence": {
+                "state": "UNKNOWN",
+                "note": "Herstellerfamilie dokumentiert; Handelsstatus des exakten Pakets offen."
+              }
+            },
+            {
+              "id": "hekatron_genius_plus_edition",
+              "name": "Hekatron Genius Plus Edition",
+              "group": "Eigenständige Rauchwarnmelder",
+              "identity_state": "MANUFACTURER_VARIANT_DOCUMENTED",
+              "demand_signal": "model_genius",
+              "offer_state": "NOT_VERIFIED",
+              "sources": {
+                "manufacturer": "https://www.hekatron-brandschutz.de/produkte/rauchmelder/produkte/genius-plus",
+                "catalog_2026": "https://www.hekatron-brandschutz.de/fileadmin/hekatron_elo/eloid/Katalog_CO-_und_Rauchwarnmelder_2026__7050795-0126_.pdf#page=23"
+              },
+              "facts": {
+                "night_behavior": {
+                  "value": "nächtliche Unterdrückung von Störungsmeldungen laut Hersteller; Brandalarm bleibt aktiv",
+                  "source": "manufacturer"
+                },
+                "app_readout": {
+                  "value": true,
+                  "source": "manufacturer"
+                },
+                "battery": {
+                  "value": "Fest eingebaut; typische Laufzeit 10 Jahre",
+                  "source": "catalog_2026"
+                },
+                "standard": {
+                  "value": "DIN EN 14604, VdS G 215026 und Q-Label laut Hersteller",
+                  "source": "catalog_2026"
+                },
+                "night_status_led": {
+                  "value": false,
+                  "source": "catalog_2026",
+                  "detail": "Automatische LED-Abschaltung 21–7 Uhr MEZ; Brandalarm bleibt aktiv."
+                },
+                "height_mm": {
+                  "value": 48,
+                  "source": "catalog_2026"
+                }
+              },
+              "market_evidence": {
+                "state": "UNKNOWN",
+                "note": "2026er Herstellerkatalog bestätigt Edition 31-5000020-06-02; tatsächliche Handelsverfügbarkeit des gewählten Einzelangebots bleibt offen."
+              },
+              "trade_evidence": [
+                {
+                  "type": "GTIN",
+                  "value": "4260432550016",
+                  "status": "CANDIDATE",
+                  "source": "catalog_2026",
+                  "source_kind": "OFFICIAL_DOCUMENTATION",
+                  "checked_on": "2026-12-03",
+                  "reason": "Katalog nennt Edition mit Klebepad und Mindestabnahme 10 Stück. Verkaufseinheit konkreter Affiliate-Angebote noch nicht geprüft."
+                }
+              ]
+            }
+          ]
+        },
+        "criteria": [
+          {
+            "fact": "battery",
+            "signal": "battery",
+            "preferences": []
+          },
+          {
+            "fact": "night_status_led",
+            "signal": "night",
+            "preferences": [
+              {
+                "condition": "Nachts kein regelmäßiges Betriebsblinken gewünscht (nicht Brand- oder Störungsalarm abschalten)",
+                "equals": false
+              }
+            ]
+          },
+          {
+            "fact": "height_mm",
+            "signal": "size",
+            "preferences": [
+              {
+                "condition": "Möglichst geringe Bauhöhe unter den verglichenen Modellen gewünscht",
+                "extreme": "min"
+              }
+            ]
+          },
+          {
+            "fact": "app_readout",
+            "signal": "maintenance",
+            "preferences": []
+          },
+          {
+            "fact": "standard",
+            "signal": "comparison",
+            "preferences": []
+          }
+        ]
+      }
+    },
+    {
+      "profile": {
+        "portal": "hab_und_bewahr",
+        "location": "Germany",
+        "language": "German",
+        "group": "Vernetzte Wasserleckmelder",
+        "signals": {
+          "model_t300": {
+            "type": "model",
+            "scope": "model_family",
+            "terms": [
+              "tapo t300"
+            ]
+          },
+          "model_swd2": {
+            "type": "model",
+            "scope": "model_family",
+            "terms": [
+              "hmip swd 2"
+            ]
+          },
+          "model_aqara_water": {
+            "type": "model",
+            "scope": "model_family",
+            "terms": [
+              "aqara wassersensor"
+            ]
+          },
+          "comparison": {
+            "type": "comparison",
+            "scope": "connected_water_leak",
+            "terms": [
+              "wassermelder smart home vergleich"
+            ]
+          },
+          "app": {
+            "type": "need",
+            "scope": "connected_water_leak",
+            "terms": [
+              "wassermelder mit app"
+            ]
+          },
+          "local_alarm": {
+            "type": "need",
+            "scope": "connected_water_leak",
+            "terms": [
+              "wassermelder mit sirene"
+            ]
+          },
+          "protection": {
+            "type": "need",
+            "scope": "connected_water_leak",
+            "terms": [
+              "wassermelder ip67"
+            ]
+          },
+          "battery": {
+            "type": "need",
+            "scope": "connected_water_leak",
+            "terms": [
+              "wassermelder batteriebetrieben"
+            ]
+          }
+        },
+        "scope_note": "Vorab eingegrenzte Produktgruppe. Modell-/Bedarfssuchbegriffe sind noch ungemessen; keine Kategoriezuordnung und kein finales Fachurteil."
+      },
+      "seed": "wassermelder smart home",
+      "knowledge": {
+        "knowledge": {
+          "group": "Vernetzte Wasserleckmelder",
+          "checked_on": "2026-12-03",
+          "scope": "Herstellerangaben, keine eigenen Tests oder unabhängige Sicherheitsbewertung. Suchvolumen aus vorhandenem DataForSEO-Bericht auf Modellfamilienebene, nicht für einzelne Handelsvarianten. Keine verifizierten Angebote.",
+          "products": [
+            {
+              "id": "tapo_t300",
+              "name": "Tapo T300",
+              "group": "Vernetzte Wasserleckmelder",
+              "identity_state": "MANUFACTURER_VARIANT_DOCUMENTED",
+              "demand_signal": "model_t300",
+              "offer_state": "NOT_VERIFIED",
+              "sources": {
+                "manufacturer": "https://www.tp-link.com/de/smart-home/smart-sensor/tapo-t300/"
+              },
+              "facts": {
+                "protection": {
+                  "value": "IP67",
+                  "source": "manufacturer"
+                },
+                "alarm_location": {
+                  "value": "integrierte Sirene",
+                  "source": "manufacturer"
+                },
+                "app_hub": {
+                  "value": "Tapo H100/H200 erforderlich",
+                  "source": "manufacturer"
+                },
+                "battery": {
+                  "value": "Hersteller: über 1 Jahr; je nach Betriebsart unterschiedliche Angaben",
+                  "source": "manufacturer"
+                },
+                "battery_type": {
+                  "value": "2 × AAA",
+                  "source": "manufacturer"
+                }
+              },
+              "market_evidence": {
+                "state": "UNKNOWN",
+                "note": "Herstellerfamilie dokumentiert; Handelsstatus des exakten Pakets offen."
+              }
+            },
+            {
+              "id": "hmip_swd2_160017a0",
+              "name": "Homematic IP HmIP-SWD-2 (160017A0)",
+              "group": "Vernetzte Wasserleckmelder",
+              "identity_state": "MANUFACTURER_VARIANT_DOCUMENTED",
+              "demand_signal": "model_swd2",
+              "offer_state": "NOT_VERIFIED",
+              "sources": {
+                "manufacturer": "https://homematic-ip.com/de/produkt/wassersensor"
+              },
+              "facts": {
+                "protection": {
+                  "value": "IP44",
+                  "source": "manufacturer"
+                },
+                "alarm_location": {
+                  "value": "integrierte Sirene",
+                  "source": "manufacturer"
+                },
+                "battery": {
+                  "value": "Herstellerangabe typisch 5 Jahre",
+                  "source": "manufacturer"
+                },
+                "battery_type": {
+                  "value": "2 × AAA",
+                  "source": "manufacturer"
+                },
+                "app_hub": {
+                  "value": "Homematic IP App / passendes System",
+                  "source": "manufacturer"
+                }
+              },
+              "market_evidence": {
+                "state": "CURRENT",
+                "note": "Hersteller-Produktseite mit Bestellinformationen; keine Lagerbestandsprüfung.",
+                "source_kind": "MANUFACTURER",
+                "source": "manufacturer",
+                "checked_on": "2026-12-03"
+              },
+              "trade_evidence": [
+                {
+                  "type": "EAN",
+                  "value": "4047976600175",
+                  "status": "VERIFIED_EXACT_PACKAGE",
+                  "scope": "EXACT_PACKAGE",
+                  "product_id": "hmip_swd2_160017a0",
+                  "source_kind": "MANUFACTURER",
+                  "source": "manufacturer",
+                  "checked_on": "2026-12-03"
+                }
+              ]
+            },
+            {
+              "id": "aqara_water_family",
+              "name": "Aqara Water Leak Sensor (SJCGQ11LM)",
+              "group": "Vernetzte Wasserleckmelder",
+              "identity_state": "MANUFACTURER_VARIANT_DOCUMENTED",
+              "demand_signal": "model_aqara_water",
+              "offer_state": "NOT_VERIFIED",
+              "sources": {
+                "manufacturer": "https://www.aqara.com/de/product/water-sensor/",
+                "specs": "https://www.aqara.com/de/product/water-sensor/specs/",
+                "lifecycle": "https://www.aqara.com/en/security-certifications/"
+              },
+              "facts": {
+                "protection": {
+                  "value": "IP67",
+                  "source": "manufacturer"
+                },
+                "alarm_location": {
+                  "value": "Alarm über Hub dokumentiert",
+                  "source": "manufacturer"
+                },
+                "app_hub": {
+                  "value": "Aqara Hub erforderlich",
+                  "source": "manufacturer"
+                },
+                "battery": {
+                  "value": "Herstellerangabe über 2 Jahre bei normaler Nutzung",
+                  "source": "manufacturer"
+                },
+                "model_number": {
+                  "value": "SJCGQ11LM",
+                  "source": "specs"
+                },
+                "battery_type": {
+                  "value": "CR2032",
+                  "source": "specs"
+                }
+              },
+              "market_evidence": {
+                "state": "UNKNOWN",
+                "note": "Herstellerfamilie dokumentiert; Handelsstatus des exakten Pakets offen."
+              }
+            }
+          ]
+        },
+        "criteria": [
+          {
+            "fact": "alarm_location",
+            "signal": "local_alarm",
+            "preferences": [
+              {
+                "condition": "Integrierte Sirene ausdrücklich gewünscht",
+                "equals": "integrierte Sirene"
+              }
+            ]
+          },
+          {
+            "fact": "protection",
+            "signal": "protection",
+            "preferences": [
+              {
+                "condition": "IP67 laut Hersteller gewünscht",
+                "equals": "IP67"
+              }
+            ]
+          },
+          {
+            "fact": "app_hub",
+            "signal": "app",
+            "preferences": [
+              {
+                "condition": "App-Warnung gewünscht und bereits kompatibler Tapo H100/H200 vorhanden (allgemeine App-Nachfrage, keine gemessene Hub-Präferenz)",
+                "equals": "Tapo H100/H200 erforderlich"
+              },
+              {
+                "condition": "App-Warnung gewünscht und bereits kompatibler Aqara Hub vorhanden (allgemeine App-Nachfrage, keine gemessene Hub-Präferenz)",
+                "equals": "Aqara Hub erforderlich"
+              }
+            ]
+          },
+          {
+            "fact": "battery",
+            "signal": "battery",
+            "preferences": []
+          }
+        ]
+      }
+    }
+  ]
+}

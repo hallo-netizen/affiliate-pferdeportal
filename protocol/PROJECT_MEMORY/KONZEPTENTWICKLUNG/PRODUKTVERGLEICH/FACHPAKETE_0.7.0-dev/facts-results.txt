@@ -1,0 +1,39 @@
+PASS 1 frontend: no hooks, reads, writes, requests or workspace load
+PASS 2 only new generic paid path, four legacy exports retained
+PASS 3 top-level menu unchanged
+PASS 4 three smoke detector candidates from real data
+PASS 5 two water detector candidates with verified manufacturer model
+PASS 6 missing model demand not invented
+PASS 7 smallest documented height is relative, not global winner
+PASS 8 night LED comparison based on complete manufacturer evidence
+PASS 9 conditional ecosystem recommendations based on general app demand
+PASS 10 actual search signals unchanged
+PASS 11 stored criteria and checked date from single comparison owner
+PASS 12 unchanged contract
+PASS 13 unchanged settings
+PASS 14 unchanged month
+PASS 15 unchanged spent_micros
+PASS 16 unchanged reserved_unknown_micros
+PASS 17 unchanged lifetime_known_micros
+PASS 18 unchanged lifetime_unknown_micros
+PASS 19 unchanged price_hold
+PASS 20 unchanged archived_groups
+PASS 21 unchanged observations
+PASS 22 unchanged retired_terms
+PASS 23 unchanged discoveries
+PASS 24 unchanged retired_discoveries
+PASS 25 unchanged pending
+PASS 26 unchanged last
+PASS 27 unchanged inventory
+PASS 28 unrelated group decisions unchanged
+PASS 29 zero new purchase and old reports unchanged
+PASS 30 no live editorial handoff or publication
+PASS 31 no guessed affiliate identifiers
+PASS 32 same facts twice: no write, order or changed result
+PASS 33 missing height prevents relative recommendation
+PASS 34 numeric string not silently converted
+PASS 35 ties keep both models
+PASS 36 all equal does not pretend distinction
+PASS 37 ambiguous preference rejected
+PASS 38 no measured need no relative preference
+TOTAL 38 PASS

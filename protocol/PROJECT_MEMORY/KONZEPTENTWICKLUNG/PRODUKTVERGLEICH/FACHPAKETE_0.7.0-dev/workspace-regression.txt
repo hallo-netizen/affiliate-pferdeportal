@@ -1,0 +1,90 @@
+PASS 1 frontend: no hooks, reads, writes, requests or workspace load
+PASS 2 only new generic paid path, four legacy exports retained
+PASS 3 top-level menu unchanged
+PASS 4 actual old cost and term evidence loaded, no copy
+PASS 5 old positive and missing evidence distinct
+PASS 6 default zero budget and no write on preview
+PASS 7 4 default groups initialized, old metrics not duplicated
+PASS 8 unchanged evaluation no new decision or write
+PASS 9 one batch for 22 new prepared phrases
+PASS 10 no paid repeat of legacy observed or attempted terms
+PASS 11 camera legacy seed not ordered again
+PASS 12 no consent no purchase
+PASS 13 not administrator no purchase
+PASS 14 wrong portal no purchase
+PASS 15 first generic batch works, legacy bytes unchanged
+PASS 16 cost counted once; one additional option
+PASS 17 real zero preserved
+PASS 18 100 repeated starts no calls, no writes, no changed decisions
+PASS 19 arbitrary two new groups, generated topic and comparison phrase, same installed code
+PASS 20 second different group batch without plugin change
+PASS 21 third new batch without plugin change
+PASS 22 previous groups remain stored; old reports untouched
+PASS 23 arbitrary topic discovery not tied to existing model list
+PASS 24 new ideas request through same provider client
+PASS 25 unrelated discovery evidence never becomes a model
+PASS 26 repeat same discovery seed blocked
+PASS 27 classify already paid idea with no further cost
+PASS 28 BEGRIFF_IN_MEHREREN_GRUPPEN
+PASS 29 BEGRIFF_DOPPELT
+PASS 30 stale approval cannot buy changed plan
+PASS 31 existing same-month real costs included in cap
+PASS 32 small budget splits without overrun
+PASS 33 ZUGANG_NICHT_LESBAR
+PASS 34 missing credentials before reservation
+PASS 35 one attempt finalized: timeout
+PASS 36 no same-term repeat: timeout
+PASS 37 unknown cost reserved: timeout
+PASS 38 one attempt finalized: invalid
+PASS 39 no same-term repeat: invalid
+PASS 40 unknown cost reserved: invalid
+PASS 41 one attempt finalized: foreign
+PASS 42 no same-term repeat: foreign
+PASS 43 one attempt finalized: duplicate
+PASS 44 no same-term repeat: duplicate
+PASS 45 one attempt finalized: empty
+PASS 46 no same-term repeat: empty
+PASS 47 missing not zero: empty
+PASS 48 one attempt finalized: missing
+PASS 49 no same-term repeat: missing
+PASS 50 missing not zero: missing
+PASS 51 one attempt finalized: cost
+PASS 52 no same-term repeat: cost
+PASS 53 unexpected price held, actual cost recorded
+PASS 54 SPEICHER_KONFLIKT
+PASS 55 failed reservation no network
+PASS 56 SPEICHER_KONFLIKT
+PASS 57 concurrent reservation no second request
+PASS 58 SPEICHER_KONFLIKT
+PASS 59 lost save remains reserved
+PASS 60 ABRUF_NOCH_RESERVIERT
+PASS 61 manual resolution retains unknown cost without reordering
+PASS 62 unrelated new group continues after unknown attempt
+PASS 63 only stale measured exact term eligible for refresh
+PASS 64 failed refresh retains last value but marks unclear
+PASS 65 unclear refresh never repeated
+PASS 66 cleanup keeps no-reorder marker and removes old unassigned row
+PASS 67 batch profile data import no code change or purchase
+PASS 68 GRUPPENKONTEXT
+PASS 69 simplified main page, no manual controls or old reports
+PASS 70 page view no purchases or writes
+PASS 71 credentials not rendered
+PASS 72 bounded category and page proposals available
+PASS 73 bulk selection creates groups without paid request
+PASS 74 same selected proposals not duplicated
+PASS 75 VORSCHLAG_GEAENDERT
+PASS 76 12 groups imported in one data file
+PASS 77 IMPORT_FORMAT
+PASS 78 0.4 receipt reused and cost accounted
+PASS 79 third legacy report byte identical
+PASS 80 term capacity prevents new paid work
+PASS 81 paused group can be archived after backup
+PASS 82 restore group definition without plugin update
+PASS 83 archived paid observation cannot be treated as new
+PASS 84 explicit stale refresh for assigned archive marker possible
+PASS 85 fresh ideas not refreshed
+PASS 86 due idea refresh uses same plugin, does not overwrite existing measurements
+PASS 87 new discovery receipt resets refresh age
+LOCAL_100_PREVIEWS_MS 62.73
+PASS 88 100 previews no calls and no growth
+TOTAL 88 PASS

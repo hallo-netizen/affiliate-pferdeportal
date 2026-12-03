@@ -1,0 +1,48 @@
+PASS 1 frontend: no hooks, reads, writes, requests or workspace load
+PASS 2 only new generic paid path, four legacy exports retained
+PASS 3 top-level menu unchanged
+PASS 4 real last run: 22 requested, 11 measured, 11 unknown
+PASS 5 real costs shown correctly
+PASS 6 one visible export
+PASS 7 one work action on overview
+PASS 8 no technical/manual decisions on overview
+PASS 9 four actual group states translated accurately
+PASS 10 results readable from existing stored evidence without new decisions
+PASS 11 opening page is read only, no scan or purchase
+PASS 12 manual functions preserved in settings
+PASS 13 friendly error, no raw state
+PASS 14 first next step is free scan
+PASS 15 no action without explicit click
+PASS 16 one bounded scan step with actual owner metadata
+PASS 17 stale double click cannot rescan
+PASS 18 cursor resumes to end, all fixtures captured
+PASS 19 existing active category ownership, editorial/inactive excluded, broken marked
+PASS 20 inventory does not alter prior research, groups, or budget
+PASS 21 actual data: next action is broaden smoke detector evidence, not reorder 22 terms
+PASS 22 one automatic paid proposal with estimate
+PASS 23 same existing paid request path used, including resolved group after reused seed
+PASS 24 repeat cannot order again
+PASS 25 old exact reports preserved after new execution
+PASS 26 one report includes original report hashes and full current data
+PASS 27 all four preparation records blocked, no invented handoff
+PASS 28 export no writes or orders
+PASS 29 other portal rejected
+PASS 30 unauthorized rejected
+PASS 31 PORTALSTRUKTUR_NICHT_LESBAR
+PASS 32 failed scan retains old data
+PASS 33 SPEICHER_KONFLIKT
+PASS 34 concurrent save fails without foreign changes
+PASS 35 small scan complete in one click
+PASS 36 no money remaining, no purchase
+PASS 37 unknown cost recorded by existing path
+PASS 38 unclear discovery not automatically reordered
+PASS 39 higher price stops automation
+PASS 40 SPEICHER_KONFLIKT
+PASS 41 failed write after paid request blocks next purchase
+PASS 42 2128 simulated managed families and 4 pages fit within one free scan
+LOCAL_2128_INVENTORY_BYTES 290630 MS 117.87
+PASS 43 large structure stops at byte cap, visibly incomplete
+LOCAL_SCAN_MS 23.7
+PASS 44 100 next-work previews no writes, scans, or orders
+PASS 45 new group processed via same auto planner
+TOTAL 45 PASS

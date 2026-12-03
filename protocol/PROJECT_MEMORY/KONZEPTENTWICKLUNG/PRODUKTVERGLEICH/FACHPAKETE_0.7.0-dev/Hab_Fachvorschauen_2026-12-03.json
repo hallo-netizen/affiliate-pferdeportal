@@ -1,0 +1,487 @@
+{
+    "contract": "PV_INTERNAL_FACHVORSCHAU_V1",
+    "publish_allowed": false,
+    "handoff_allowed": false,
+    "packages": {
+        "g_c78b95d3dce247ef40e39745": {
+            "group": "Eigenständige Rauchwarnmelder",
+            "summary": {
+                "digest": "52081e63c27fb9addbb9de56459a092de9c1a4346e77b2a136ea95a7bbdb2698",
+                "signals": {
+                    "model_ei650": {
+                        "type": "model",
+                        "volume": 1900,
+                        "states": {
+                            "ei electronics ei650": "MEASURED"
+                        }
+                    },
+                    "model_abus150": {
+                        "type": "model",
+                        "volume": 880,
+                        "states": {
+                            "abus rwm150": "MEASURED"
+                        }
+                    },
+                    "model_genius": {
+                        "type": "model",
+                        "volume": 3600,
+                        "states": {
+                            "hekatron genius plus": "MEASURED"
+                        }
+                    },
+                    "comparison": {
+                        "type": "comparison",
+                        "volume": null,
+                        "states": {
+                            "rauchmelder 10 jahre batterie vergleich": "NOT_RETURNED"
+                        }
+                    },
+                    "battery": {
+                        "type": "need",
+                        "volume": 170,
+                        "states": {
+                            "rauchmelder 10 jahre batterie": "MEASURED"
+                        }
+                    },
+                    "night": {
+                        "type": "need",
+                        "volume": 40,
+                        "states": {
+                            "rauchmelder ohne led blinken": "MEASURED"
+                        }
+                    },
+                    "size": {
+                        "type": "need",
+                        "volume": 210,
+                        "states": {
+                            "rauchmelder flach": "MEASURED"
+                        }
+                    },
+                    "maintenance": {
+                        "type": "need",
+                        "volume": null,
+                        "states": {
+                            "rauchmelder mit app auslesen": "NOT_RETURNED"
+                        }
+                    }
+                },
+                "market_sample": {
+                    "scope": "OBSERVED_MODEL_FAMILIES_ONLY_NOT_MARKET_SHARE",
+                    "candidate_count": 3,
+                    "measured_count": 3,
+                    "models": {
+                        "model_ei650": {
+                            "volume": 1900,
+                            "rank": 2,
+                            "relative_to_max_pct": 52.8,
+                            "trend_keyword": "ei electronics ei650",
+                            "trend": {
+                                "recent_period": [
+                                    "2026-08",
+                                    "2026-10"
+                                ],
+                                "previous_period": [
+                                    "2026-05",
+                                    "2026-07"
+                                ],
+                                "recent_average": 2066.67,
+                                "previous_average": 1700,
+                                "change_pct": 21.6
+                            }
+                        },
+                        "model_abus150": {
+                            "volume": 880,
+                            "rank": 3,
+                            "relative_to_max_pct": 24.4,
+                            "trend_keyword": "abus rwm150",
+                            "trend": {
+                                "recent_period": [
+                                    "2026-08",
+                                    "2026-10"
+                                ],
+                                "previous_period": [
+                                    "2026-05",
+                                    "2026-07"
+                                ],
+                                "recent_average": 880,
+                                "previous_average": 720,
+                                "change_pct": 22.2
+                            }
+                        },
+                        "model_genius": {
+                            "volume": 3600,
+                            "rank": 1,
+                            "relative_to_max_pct": 100,
+                            "trend_keyword": "hekatron genius plus",
+                            "trend": {
+                                "recent_period": [
+                                    "2026-08",
+                                    "2026-10"
+                                ],
+                                "previous_period": [
+                                    "2026-05",
+                                    "2026-07"
+                                ],
+                                "recent_average": 3900,
+                                "previous_average": 2400,
+                                "change_pct": 62.5
+                            }
+                        }
+                    }
+                },
+                "comparison_status": "PILOT_DOSSIER_NOT_RELEASED",
+                "publish_allowed": false,
+                "selected_ids": [
+                    "ei650_standard",
+                    "abus_rwm150",
+                    "hekatron_genius_plus_edition"
+                ],
+                "unresolved": [],
+                "recommendations": [
+                    {
+                        "condition": "Nachts kein regelmäßiges Betriebsblinken gewünscht (nicht Brand- oder Störungsalarm abschalten)",
+                        "criterion": "night_status_led",
+                        "demand_signal": "night",
+                        "demand_scope": "standalone_smoke",
+                        "model_ids": [
+                            "ei650_standard",
+                            "hekatron_genius_plus_edition"
+                        ],
+                        "distinguishes": true,
+                        "reason_fact": false
+                    },
+                    {
+                        "condition": "Möglichst geringe Bauhöhe unter den verglichenen Modellen gewünscht",
+                        "criterion": "height_mm",
+                        "demand_signal": "size",
+                        "demand_scope": "standalone_smoke",
+                        "model_ids": [
+                            "abus_rwm150"
+                        ],
+                        "distinguishes": true,
+                        "reason_fact": 36,
+                        "relative_comparison": "min"
+                    }
+                ],
+                "affiliate_preview": {
+                    "contract": "PV_AFFILIATE_REQUIREMENTS_V1",
+                    "status": "PREVIEW_ONLY_NOT_BOUND",
+                    "requirements": [
+                        {
+                            "subject_id": "ei650_standard",
+                            "identifiers": [],
+                            "position": 1
+                        },
+                        {
+                            "subject_id": "abus_rwm150",
+                            "identifiers": [],
+                            "position": 2
+                        },
+                        {
+                            "subject_id": "hekatron_genius_plus_edition",
+                            "identifiers": [],
+                            "position": 3
+                        }
+                    ],
+                    "resolved_identity_count": 0,
+                    "publish_allowed": false
+                },
+                "criteria": {
+                    "battery": {
+                        "signal": "battery",
+                        "observed_volume": 170,
+                        "product_ids": [
+                            "ei650_standard",
+                            "abus_rwm150",
+                            "hekatron_genius_plus_edition"
+                        ],
+                        "missing_product_ids": []
+                    },
+                    "night_status_led": {
+                        "signal": "night",
+                        "observed_volume": 40,
+                        "product_ids": [
+                            "ei650_standard",
+                            "abus_rwm150",
+                            "hekatron_genius_plus_edition"
+                        ],
+                        "missing_product_ids": []
+                    },
+                    "height_mm": {
+                        "signal": "size",
+                        "observed_volume": 210,
+                        "product_ids": [
+                            "ei650_standard",
+                            "abus_rwm150",
+                            "hekatron_genius_plus_edition"
+                        ],
+                        "missing_product_ids": []
+                    },
+                    "app_readout": {
+                        "signal": "maintenance",
+                        "observed_volume": null,
+                        "product_ids": [
+                            "ei650_standard",
+                            "abus_rwm150",
+                            "hekatron_genius_plus_edition"
+                        ],
+                        "missing_product_ids": [
+                            "ei650_standard",
+                            "abus_rwm150"
+                        ]
+                    },
+                    "standard": {
+                        "signal": "comparison",
+                        "observed_volume": null,
+                        "product_ids": [
+                            "ei650_standard",
+                            "abus_rwm150",
+                            "hekatron_genius_plus_edition"
+                        ],
+                        "missing_product_ids": []
+                    }
+                },
+                "knowledge_checked_on": "2026-12-03"
+            },
+            "knowledge_reference": "Hab_Fachwissen_2026-12-03.json",
+            "editorial": {
+                "group": "Eigenständige Rauchwarnmelder",
+                "requested_article_type": "Produktvergleich",
+                "model_ids": [
+                    "ei650_standard",
+                    "abus_rwm150",
+                    "hekatron_genius_plus_edition"
+                ],
+                "summary_digest": "52081e63c27fb9addbb9de56459a092de9c1a4346e77b2a136ea95a7bbdb2698",
+                "source": "group_definitions / editable_import_template",
+                "blocking_reasons": [
+                    "EXACT_IDENTIFIERS_MISSING",
+                    "ORIGINAL_EDITORIAL_HANDOFF_NOT_VERIFIED"
+                ],
+                "handoff_allowed": false
+            }
+        },
+        "g_44b24e8af5cd92915c5a9a60": {
+            "group": "Vernetzte Wasserleckmelder",
+            "summary": {
+                "digest": "9a4fc96a4cf9fd7a2ec91ad615fd4af8188a0b99e47ba0d10caf888f8ba27718",
+                "signals": {
+                    "model_t300": {
+                        "type": "model",
+                        "volume": 140,
+                        "states": {
+                            "tapo t300": "MEASURED"
+                        }
+                    },
+                    "model_swd2": {
+                        "type": "model",
+                        "volume": null,
+                        "states": {
+                            "hmip swd 2": "NOT_RETURNED"
+                        }
+                    },
+                    "model_aqara_water": {
+                        "type": "model",
+                        "volume": 210,
+                        "states": {
+                            "aqara wassersensor": "MEASURED"
+                        }
+                    },
+                    "comparison": {
+                        "type": "comparison",
+                        "volume": null,
+                        "states": {
+                            "wassermelder smart home vergleich": "NOT_RETURNED"
+                        }
+                    },
+                    "app": {
+                        "type": "need",
+                        "volume": 210,
+                        "states": {
+                            "wassermelder mit app": "MEASURED"
+                        }
+                    },
+                    "local_alarm": {
+                        "type": "need",
+                        "volume": null,
+                        "states": {
+                            "wassermelder mit sirene": "NOT_RETURNED"
+                        }
+                    },
+                    "protection": {
+                        "type": "need",
+                        "volume": null,
+                        "states": {
+                            "wassermelder ip67": "NOT_RETURNED"
+                        }
+                    },
+                    "battery": {
+                        "type": "need",
+                        "volume": 10,
+                        "states": {
+                            "wassermelder batteriebetrieben": "MEASURED"
+                        }
+                    }
+                },
+                "market_sample": {
+                    "scope": "OBSERVED_MODEL_FAMILIES_ONLY_NOT_MARKET_SHARE",
+                    "candidate_count": 3,
+                    "measured_count": 2,
+                    "models": {
+                        "model_t300": {
+                            "volume": 140,
+                            "rank": 2,
+                            "relative_to_max_pct": 66.7,
+                            "trend_keyword": "tapo t300",
+                            "trend": {
+                                "recent_period": [
+                                    "2026-08",
+                                    "2026-10"
+                                ],
+                                "previous_period": [
+                                    "2026-05",
+                                    "2026-07"
+                                ],
+                                "recent_average": 163.33,
+                                "previous_average": 103.33,
+                                "change_pct": 58.1
+                            }
+                        },
+                        "model_swd2": {
+                            "volume": null,
+                            "rank": null,
+                            "relative_to_max_pct": null,
+                            "trend_keyword": null,
+                            "trend": null
+                        },
+                        "model_aqara_water": {
+                            "volume": 210,
+                            "rank": 1,
+                            "relative_to_max_pct": 100,
+                            "trend_keyword": "aqara wassersensor",
+                            "trend": {
+                                "recent_period": [
+                                    "2026-08",
+                                    "2026-10"
+                                ],
+                                "previous_period": [
+                                    "2026-05",
+                                    "2026-07"
+                                ],
+                                "recent_average": 196.67,
+                                "previous_average": 173.33,
+                                "change_pct": 13.5
+                            }
+                        }
+                    }
+                },
+                "comparison_status": "PILOT_DOSSIER_NOT_RELEASED",
+                "publish_allowed": false,
+                "selected_ids": [
+                    "tapo_t300",
+                    "aqara_water_family"
+                ],
+                "unresolved": {
+                    "hmip_swd2_160017a0": "IDENTITY_SCOPE_OR_DEMAND_UNRESOLVED"
+                },
+                "recommendations": [
+                    {
+                        "condition": "App-Warnung gewünscht und bereits kompatibler Tapo H100/H200 vorhanden (allgemeine App-Nachfrage, keine gemessene Hub-Präferenz)",
+                        "criterion": "app_hub",
+                        "demand_signal": "app",
+                        "demand_scope": "connected_water_leak",
+                        "model_ids": [
+                            "tapo_t300"
+                        ],
+                        "distinguishes": true,
+                        "reason_fact": "Tapo H100/H200 erforderlich"
+                    },
+                    {
+                        "condition": "App-Warnung gewünscht und bereits kompatibler Aqara Hub vorhanden (allgemeine App-Nachfrage, keine gemessene Hub-Präferenz)",
+                        "criterion": "app_hub",
+                        "demand_signal": "app",
+                        "demand_scope": "connected_water_leak",
+                        "model_ids": [
+                            "aqara_water_family"
+                        ],
+                        "distinguishes": true,
+                        "reason_fact": "Aqara Hub erforderlich"
+                    }
+                ],
+                "affiliate_preview": {
+                    "contract": "PV_AFFILIATE_REQUIREMENTS_V1",
+                    "status": "PREVIEW_ONLY_NOT_BOUND",
+                    "requirements": [
+                        {
+                            "subject_id": "tapo_t300",
+                            "identifiers": [],
+                            "position": 1
+                        },
+                        {
+                            "subject_id": "aqara_water_family",
+                            "identifiers": [],
+                            "position": 2
+                        }
+                    ],
+                    "resolved_identity_count": 0,
+                    "publish_allowed": false
+                },
+                "criteria": {
+                    "alarm_location": {
+                        "signal": "local_alarm",
+                        "observed_volume": null,
+                        "product_ids": [
+                            "tapo_t300",
+                            "aqara_water_family"
+                        ],
+                        "missing_product_ids": []
+                    },
+                    "protection": {
+                        "signal": "protection",
+                        "observed_volume": null,
+                        "product_ids": [
+                            "tapo_t300",
+                            "aqara_water_family"
+                        ],
+                        "missing_product_ids": []
+                    },
+                    "app_hub": {
+                        "signal": "app",
+                        "observed_volume": 210,
+                        "product_ids": [
+                            "tapo_t300",
+                            "aqara_water_family"
+                        ],
+                        "missing_product_ids": []
+                    },
+                    "battery": {
+                        "signal": "battery",
+                        "observed_volume": 10,
+                        "product_ids": [
+                            "tapo_t300",
+                            "aqara_water_family"
+                        ],
+                        "missing_product_ids": []
+                    }
+                },
+                "knowledge_checked_on": "2026-12-03"
+            },
+            "knowledge_reference": "Hab_Fachwissen_2026-12-03.json",
+            "editorial": {
+                "group": "Vernetzte Wasserleckmelder",
+                "requested_article_type": "Produktvergleich",
+                "model_ids": [
+                    "tapo_t300",
+                    "aqara_water_family"
+                ],
+                "summary_digest": "9a4fc96a4cf9fd7a2ec91ad615fd4af8188a0b99e47ba0d10caf888f8ba27718",
+                "source": "group_definitions / editable_import_template",
+                "blocking_reasons": [
+                    "EXACT_IDENTIFIERS_MISSING",
+                    "ORIGINAL_EDITORIAL_HANDOFF_NOT_VERIFIED"
+                ],
+                "handoff_allowed": false
+            }
+        }
+    }
+}

@@ -1,0 +1,18 @@
+PASS three manufacturer variants with positive family demand
+PASS included solar panel conditional result
+PASS no subscription all three, no artificial winner
+PASS replaceable storage condition
+PASS no incomparable battery-runtime winner
+PASS no publication without integration or offer proof
+PASS two-product comparison
+PASS unknown identity excluded
+PASS different use excluded
+PASS unmeasured model not treated as popular
+PASS missing evidence prevents unsupported recommendation
+PASS no demand signal no recommendation on that need
+PASS no duplicate family or variant multiplication
+PASS repeat identical comparison, no side effects
+PASS synthetic group size 4
+PASS synthetic group size 5
+PASS synthetic group size 6
+TOTAL 17 PASS
