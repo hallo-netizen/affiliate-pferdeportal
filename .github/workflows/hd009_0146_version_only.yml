@@ -1,0 +1,117 @@
+name: Hobby HD009 0.1.46 - version-only packaging
+on:
+  push:
+    branches:
+      - hobbyroom/hd009-0146-version-only-20261203
+    paths:
+      - .github/workflows/hd009_0146_version_only.yml
+permissions:
+  contents: write
+jobs:
+  version_only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-007-HOBBYREGISTER-CORE
+            scripts/hd009_0141_single_matcher_qa.py
+            scripts/hd009_0141_storage_qa.py
+            scripts/hd009_0141_compare_qa.py
+            scripts/hd009_0141_routing_qa.py
+            scripts/hd009_0141_refresh_qa.py
+          sparse-checkout-cone-mode: false
+      - name: Produce exact 0.1.42 candidate with only plugin version bumped to 0.1.46
+        run: |
+          set -euo pipefail
+          cat >/tmp/version_only.py <<'PY'
+          import hashlib,json,re
+          from pathlib import Path
+          from zipfile import ZipFile
+          base=Path('protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE')
+          source=base/'CANDIDATES/HOBBY_DEPOT_AFFILIATE_HD009_0.1.42_ARTIKELPRODUKTE_PRUEFKANDIDAT.zip'
+          target=base/'CANDIDATES/HOBBY_DEPOT_AFFILIATE_HD009_0.1.46_ARTIKELPRODUKTE_VERSION_FIX.zip'
+          report=base/'CANDIDATES/HD009_0146_VERSION_ONLY_REPORT.json'
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          assert sha(source.read_bytes())=='ad9dc8964397ac765343bbbc48c60096a8d16f6e78d3595ce85cfce53a00965d', 'original 0.1.42 ZIP mismatch'
+          main='affiliate-portal-router/hobby-depot-affiliate-router.php'
+          article='affiliate-portal-router/includes/trait-ppar-article-plans.php'
+          with ZipFile(source) as z:
+              assert z.testzip() is None
+              infos=z.infolist()
+              old={i.filename:z.read(i.filename) for i in infos}
+          assert len(infos)==41 and sum(x.endswith('.php') for x in old)==24
+          assert {x.split('/')[0] for x in old}=={'affiliate-portal-router'}
+          assert main in old and article in old
+          original=old[main].decode('utf-8')
+          updated,hits=re.subn(r'(?m)^([ \t]*\*[ \t]*Version:[ \t]*)0\.1\.42([ \t]*)$',r'\g<1>0.1.46\g<2>',original)
+          assert hits==1, ('expected exactly one WordPress plugin version header',hits)
+          assert 'Plugin Name:' in updated[:1000]
+          new=dict(old)
+          new[main]=updated.encode('utf-8')
+          changed=[p for p in old if old[p]!=new[p]]
+          assert changed==[main],changed
+          with ZipFile(target,'w') as z:
+              for i in infos:z.writestr(i,new[i.filename])
+          with ZipFile(target) as z:
+              assert z.testzip() is None and z.namelist()==[i.filename for i in infos]
+              assert all(z.read(p)==new[p] for p in old)
+              assert z.read(article)==old[article], 'article product selection changed'
+          result={'source':source.name,'source_sha256':sha(source.read_bytes()),'target':target.name,'target_sha256':sha(target.read_bytes()),'version_header':'0.1.46','changed_files':changed,'unchanged_files':40,'zip_entries':41,'php_files':24,'product_rendering_changed':False,'original_0_1_45_live_source_verified':False}
+          report.write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n')
+          print('VERSION_ONLY_SOURCE_ZIP_PASS',json.dumps(result))
+          PY
+          python3 /tmp/version_only.py
+      - name: PHP syntax all files and ZIP integrity
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from zipfile import ZipFile
+          import os,subprocess,tempfile
+          path='protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE/CANDIDATES/HOBBY_DEPOT_AFFILIATE_HD009_0.1.46_ARTIKELPRODUKTE_VERSION_FIX.zip'
+          with ZipFile(path) as z:
+              assert z.testzip() is None
+              with tempfile.TemporaryDirectory() as d:
+                  z.extractall(d)
+                  phps=[os.path.join(d,n) for n in z.namelist() if n.endswith('.php')]
+                  assert len(phps)==24
+                  for p in phps:subprocess.run(['php','-l',p],capture_output=True,check=True)
+                  print('PHP_24_OF_24_AND_ZIP_CRC_PASS')
+          PY
+      - name: Existing original product, storage, comparison, routing and refresh regression tests
+        run: |
+          set -euo pipefail
+          office=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS
+          candidate="$office/HD-009-AFFILIATE-ZENTRALE/CANDIDATES/HOBBY_DEPOT_AFFILIATE_HD009_0.1.46_ARTIKELPRODUKTE_VERSION_FIX.zip"
+          register="$office/HD-007-HOBBYREGISTER-CORE/CURRENT.zip"
+          python3 scripts/hd009_0141_single_matcher_qa.py "$candidate" /tmp/product_match_qa.php "$register"
+          php /tmp/product_match_qa.php
+          python3 scripts/hd009_0141_storage_qa.py "$candidate" /tmp/product_storage_qa.php "$register"
+          php /tmp/product_storage_qa.php
+          python3 scripts/hd009_0141_compare_qa.py "$candidate" /tmp/product_provider_qa.php
+          php /tmp/product_provider_qa.php
+          python3 scripts/hd009_0141_routing_qa.py "$candidate" /tmp/product_routing_qa.php
+          php /tmp/product_routing_qa.php
+          python3 scripts/hd009_0141_refresh_qa.py "$candidate" /tmp/product_refresh_qa.php
+          php /tmp/product_refresh_qa.php
+          echo ORIGINAL_FIVE_PROVIDER_REGRESSIONS_PASS
+      - name: Store tested ZIP and proof in original plugin office
+        run: |
+          set -euo pipefail
+          office=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$office/CANDIDATES/HOBBY_DEPOT_AFFILIATE_HD009_0.1.46_ARTIKELPRODUKTE_VERSION_FIX.zip" "$office/CANDIDATES/HD009_0146_VERSION_ONLY_REPORT.json"
+          git commit -m "Hobby Depot HD009 0.1.46: original 0.1.42 article products, version header only"
+          git push origin HEAD:"$GITHUB_REF_NAME"
+      - name: Publish direct downloadable plugin ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          office=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE
+          tag=hobby-hd009-0.1.46-article-products-version-only-20261203
+          gh release create "$tag" "$office/CANDIDATES/HOBBY_DEPOT_AFFILIATE_HD009_0.1.46_ARTIKELPRODUKTE_VERSION_FIX.zip" "$office/CANDIDATES/HD009_0146_VERSION_ONLY_REPORT.json" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_REF_NAME" --prerelease --title "Hobby Depot HD009 0.1.46 - versionskorrigierter 0.1.42 Artikelprodukte-Pruefkandidat" --notes "Versionskorrektur: einzig der WordPress-Plugin-Header wurde von 0.1.42 auf 0.1.46 geaendert. Alle 40 anderen Dateien sind aus dem bereits getesteten 0.1.42-Kandidaten unveraendert. Das installierte 0.1.45 wurde nicht aus WordPress ausgelesen; daher kein Beweis der Vollstaendigkeit gegenueber 0.1.45. WordPress-Livetest offen."
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json url,assets --jq '{url:.url,assets:[.assets[]|{name:.name,url:.url,size:.size}]}'
