@@ -1,0 +1,15 @@
+{
+  "source": "HOBBY_DEPOT_AFFILIATE_HD009_0.1.42_ARTIKELPRODUKTE_PRUEFKANDIDAT.zip",
+  "source_sha256": "ad9dc8964397ac765343bbbc48c60096a8d16f6e78d3595ce85cfce53a00965d",
+  "target": "HOBBY_DEPOT_AFFILIATE_HD009_0.1.46_ARTIKELPRODUKTE_VERSION_FIX.zip",
+  "target_sha256": "01992143030d256817514001f66f6436be6abe7deed9b45a7cd6ab51f6ee074f",
+  "version_header": "0.1.46",
+  "changed_files": [
+    "affiliate-portal-router/hobby-depot-affiliate-router.php"
+  ],
+  "unchanged_files": 40,
+  "zip_entries": 41,
+  "php_files": 24,
+  "product_rendering_changed": false,
+  "original_0_1_45_live_source_verified": false
+}
