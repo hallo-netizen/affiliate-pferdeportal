@@ -1,0 +1,213 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Die passende Pferde-OP-Versicherung auswählen",
+    "target_keyword": "op versicherung pferde",
+    "category": "pferde-op-versicherung-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "ee1af95333d6156fb85f5bc4acc12e665ec2baf8e81db7e6be21f3debcf80fb8"
+  },
+  "content_profile": {
+    "search_intent": "Grundlegende Auswahl einer Pferde-OP-Versicherung anhand der individuellen Bedürfnisse, des Leistungsumfangs, tariflicher Grenzen und Kosten; keine unbelegte allgemeine Testsiegerbehauptung. Abgrenzung von reinem Kostenvergleich und reiner Leistungsübersicht."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "Allianz – OP-Versicherung für Pferde",
+          "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/"
+        },
+        {
+          "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/"
+        }
+      ],
+      "claims": [
+        "Der Allianz OP-Schutz deckt medizinisch notwendige Operationen im tariflichen Umfang ab.",
+        "Die Vollversicherung unterscheidet sich vom reinen OP-Schutz durch Leistungen für notwendige Behandlungen ohne Operation.",
+        "Bei der Uelzener sind Jahresgrenzen von 15.000, 25.000 oder 50.000 Euro wählbar.",
+        "Eine Selbstbeteiligung kann den Beitrag senken.",
+        "Bei Vorerkrankungen können individuelle Leistungsausschlüsse vereinbart werden.",
+        "Die Uelzener nennt drei Tage Vorbehandlung und siebzehn Kalendertage Nachbehandlung.",
+        "Die Uelzener erstattet versicherte Kosten unabhängig vom GOT-Satz."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "op versicherung pferde",
+      "topic": "Die passende Pferde-OP-Versicherung auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-op-versicherung-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Die passende Pferde-OP-Versicherung auswählen",
+      "decision_criteria": [
+        "Versicherungsumfang",
+        "Erstattung und Jahresgrenze",
+        "Eigenanteil und Vorerkrankungen"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "Allianz – OP-Versicherung für Pferde",
+        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
+        "evidence_text": "Der Pferde OP-Schutz deckt die Kosten für medizinisch notwendige Operationen ab.",
+        "evidence_text_sha256": "29db57eb322a6b3012c2a4c8653f1b7c88740b1c16844e5274adc614c887096f",
+        "statement": "Der Allianz OP-Schutz deckt medizinisch notwendige Operationen im tariflichen Umfang ab.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_title": "Allianz – OP-Versicherung für Pferde",
+        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
+        "evidence_text": "auch die Kosten für notwendige Behandlungen ohne Operationen",
+        "evidence_text_sha256": "ac883e0615fb749ef8c4e097a8795ef75ebcefbdb40695730abd2433a3f7fee2",
+        "statement": "Die Vollversicherung unterscheidet sich vom reinen OP-Schutz durch Leistungen für notwendige Behandlungen ohne Operation.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "zwischen einer Erstattungshöhe von 15.000 €, 25.000 € oder 50.000 € pro Versicherungsjahr",
+        "evidence_text_sha256": "2ea8ec52ff91d6409af80d53a6a18553448661c9fb324166bde97ad82102feb9",
+        "statement": "Bei der Uelzener sind Jahresgrenzen von 15.000, 25.000 oder 50.000 Euro wählbar.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "Du kannst deinen Beitrag durch eine Selbstbeteiligung auch noch zusätzlich reduzieren.",
+        "evidence_text_sha256": "974443fcccc325079b66f21ffca98f3cdf2a55990e3f36159b90f959b468b9a4",
+        "statement": "Eine Selbstbeteiligung kann den Beitrag senken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "je nach Schwere und Umfang der Vorerkrankung wird mit dir ein individueller Ausschluss bestimmter Behandlungen vereinbart",
+        "evidence_text_sha256": "54ffd115594fc4f0778889f2fdc47cc47668cab1b3a35aee275af60f7d931e86",
+        "statement": "Bei Vorerkrankungen können individuelle Leistungsausschlüsse vereinbart werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F6": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "3 Tage Vor- und 17 Kalendertage Nachbehandlung",
+        "evidence_text_sha256": "224346299c82c116c7ea8037c4ce0ff311ed67fdd05c27f9e6b2df3497d90ccc",
+        "statement": "Die Uelzener nennt drei Tage Vorbehandlung und siebzehn Kalendertage Nachbehandlung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F7": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "Erstattung unabhängig vom GOT-Satz",
+        "evidence_text_sha256": "8fb4ccf2c6d044af02a6702419a6bfbb8857a3c7b2ff030cd50878de49505949",
+        "statement": "Die Uelzener erstattet versicherte Kosten unabhängig vom GOT-Satz.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "anchor": "Beratung Pferde-OP-Versicherung",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferde-op-versicherung-tarife-und-kosten/",
+        "anchor": "Tarife & Kosten Pferde-OP-Versicherung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/pferde-op-versicherung-tarife-und-kosten/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-op-versicherung-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Versicherung",
+      "OP",
+      "Pferd",
+      "Kosten",
+      "Leistung",
+      "Tarif",
+      "Selbstbeteiligung",
+      "GOT"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich durch erläuterte Kriterien, Beispiele und eine Handlungsliste beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Angaben wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
