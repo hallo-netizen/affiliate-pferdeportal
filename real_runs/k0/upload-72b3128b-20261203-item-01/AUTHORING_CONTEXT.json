@@ -1,0 +1,222 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Mash für Pferde mit Cushing passend zur Ration auswählen",
+    "target_keyword": "mash für cushing-pferde",
+    "category": "mash-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "36c4c0ad54b5c3748fc36ed16f6850f9bcf00a5bddb90f3de614562487ae3552"
+  },
+  "content_profile": {
+    "search_intent": "Mash für Pferde mit Cushing beziehungsweise PPID anhand der Zusammensetzung und der individuell fachlich abgestimmten Ration auswählen; Futterwahl statt Behandlung, abgegrenzt vom bestehenden Mineralfutterbeitrag zu Cushing."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "MSD Veterinary Manual – Hypertrichosis Associated With Adenomas of the Pars Intermedia in Horses",
+          "source_url": "https://www.msdvetmanual.com/endocrine-system/the-pituitary-gland/hypertrichosis-associated-with-adenomas-of-the-pars-intermedia-in-horses"
+        },
+        {
+          "source_title": "MSD Veterinary Manual – Equine Metabolic Syndrome",
+          "source_url": "https://www.msdvetmanual.com/metabolic-disorders/equine-metabolic-syndrome/overview-of-equine-metabolic-syndrome"
+        },
+        {
+          "source_title": "British Horse Society – Feeding horses",
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/"
+        },
+        {
+          "source_title": "British Horse Society – Understanding a feed bag",
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/understanding-a-feed-bag/"
+        }
+      ],
+      "claims": [
+        "Bei PPID kann eine Störung der Insulinregulation hinzukommen, die das Hufreherisiko erhöht.",
+        "Bei Pferden mit PPID sollte die Insulinregulation überprüft werden.",
+        "Nicht alle Pferde mit PPID sind insulinresistent.",
+        "Hochwertiges Raufutter bildet die Grundlage der Pferdeernährung.",
+        "Die Fütterung an Körpergewicht und Arbeitsleistung anpassen.",
+        "Futteränderungen schrittweise vornehmen.",
+        "Zucker- und Stärkeangaben können auf einer Futtermitteldeklaration fehlen."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "mash für cushing-pferde",
+      "topic": "Mash für Pferde mit Cushing passend zur Ration auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mash-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Mash für Pferde mit Cushing passend zur Ration auswählen",
+      "decision_criteria": [
+        "Insulinregulation",
+        "Zucker und Stärke",
+        "Energie und Ration"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "MSD Veterinary Manual – Hypertrichosis Associated With Adenomas of the Pars Intermedia in Horses",
+        "source_url": "https://www.msdvetmanual.com/endocrine-system/the-pituitary-gland/hypertrichosis-associated-with-adenomas-of-the-pars-intermedia-in-horses",
+        "evidence_text": "Horses with hypertrichosis should be tested for insulin dysregulation, which can accompany PPID and lead to laminitis.",
+        "evidence_text_sha256": "4c118fca95512dd9405e3f5d719aa2b86f09389e4f4886fad72d529e6c017706",
+        "statement": "Bei PPID kann eine Störung der Insulinregulation hinzukommen, die das Hufreherisiko erhöht.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_title": "MSD Veterinary Manual – Equine Metabolic Syndrome",
+        "source_url": "https://www.msdvetmanual.com/metabolic-disorders/equine-metabolic-syndrome/overview-of-equine-metabolic-syndrome",
+        "evidence_text": "any horse with PPID should be tested for ID",
+        "evidence_text_sha256": "856ca9f7065e6d38c047e5927fdf249f9fa5fce0187bff1d2b5cfb108b72139b",
+        "statement": "Bei Pferden mit PPID sollte die Insulinregulation überprüft werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_title": "MSD Veterinary Manual – Hypertrichosis Associated With Adenomas of the Pars Intermedia in Horses",
+        "source_url": "https://www.msdvetmanual.com/endocrine-system/the-pituitary-gland/hypertrichosis-associated-with-adenomas-of-the-pars-intermedia-in-horses",
+        "evidence_text": "some horses with PPID become insulin resistant and others do not",
+        "evidence_text_sha256": "10162fb9dc53283c82aa2761afa21b8a555d7ee6504d296915bbb95f2bd725ae",
+        "statement": "Nicht alle Pferde mit PPID sind insulinresistent.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_title": "British Horse Society – Feeding horses",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "evidence_text": "Feed good quality forage.",
+        "evidence_text_sha256": "7805445e2fd06a05a3d84b5d6b1ef8bc154094fb3ab67993c3d09dd3c766d74c",
+        "statement": "Hochwertiges Raufutter bildet die Grundlage der Pferdeernährung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_title": "British Horse Society – Feeding horses",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "evidence_text": "Feed according to bodyweight and workload.",
+        "evidence_text_sha256": "2d526a210e030dc22af6d2d3467179adaa67065a716afce717bef48fcf1d5ee7",
+        "statement": "Die Fütterung an Körpergewicht und Arbeitsleistung anpassen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F6": {
+        "source_title": "British Horse Society – Feeding horses",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "evidence_text": "Make changes to feed gradually",
+        "evidence_text_sha256": "9ab9e4b38448e3a33a9008e67f720ce32ea028973b9199ec3f3f7107f7299ac2",
+        "statement": "Futteränderungen schrittweise vornehmen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F7": {
+        "source_title": "British Horse Society – Understanding a feed bag",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/understanding-a-feed-bag/",
+        "evidence_text": "the decision to include levels of sugar or starch",
+        "evidence_text_sha256": "c276a8653ea326518b3e1059e5e3c8ca285c65dbfea69f46919a7c2d425fca81",
+        "statement": "Zucker- und Stärkeangaben können auf einer Futtermitteldeklaration fehlen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mash-beratung/",
+        "anchor": "Beratung Mash",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/mash-anwendung/",
+        "anchor": "Anwendung Mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mash-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/mash-anwendung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mash-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Mash",
+      "Cushing",
+      "PPID",
+      "Insulin",
+      "Zucker",
+      "Stärke",
+      "Futter",
+      "Ration",
+      "Raufutter"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich durch erläuterte Kriterien, Beispiele und eine Handlungsliste beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Angaben wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
