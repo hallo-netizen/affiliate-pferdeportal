@@ -59,6 +59,7 @@ function get_post_status($id){return ($GLOBALS['post_status']??'publish');}
 function expect($v,$msg){if(!$v){fwrite(STDERR,"FAIL ".$msg."\n");exit(2);}echo "PASS ".$msg."\n";}
 $GLOBALS['post_type']='post';$GLOBALS['post_status']='publish';
 class Portal_Affiliate_Router {
+    const ARTICLE_PLAN_META='_ppar_article_plan';
     public $enabled=true, $scope='other', $hybrid=true, $fresh=true, $plan=[], $legacy_html='', $ranking=[], $catalog=[], $rank_calls=0;
     public $banner_call_count=0, $amazon_fallback_count=0, $product_draw_count=0;
     public function is_enabled(){return $this->enabled;}
