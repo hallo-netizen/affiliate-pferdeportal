@@ -224,3 +224,35 @@ report.update({"php_source_replay":"PASS", "known_kiss_violation":"REPRODUCED: o
                "design_0205_legacy_markup_issue":"REPRODUCED: design's strict class check rejects real legacy card HTML",
                "replay_real_provider_feeds":False})
 print("EVIDENCE_JSON",json.dumps(report,ensure_ascii=False,sort_keys=True))
+
+
+# Assert the actual installable-format test candidate behaves like the in-memory KISS fix.
+import os
+candidate_path=os.environ.get("HAB_KISS_CANDIDATE","")
+if candidate_path:
+    from zipfile import ZipFile
+    candidate=Path(candidate_path)
+    assert candidate.is_file(),candidate
+    with ZipFile(candidate) as z:
+        assert z.testzip() is None
+        main_zip=z.read("affiliate-portal-router/affiliate-portal-router.php").decode()
+        article_zip=z.read("affiliate-portal-router/includes/trait-ppar-article-plans.php").decode()
+    candidate_slot=extract("    public function hab_bw_article_slot(","    public function hab_bw_area_slot(",main_zip)
+    candidate_render=extract("    private function article_plan_render_products(","    private function article_plan_apply_to_content(",article_zip)
+    candidate_build=extract("    private function article_plan_build(","    public function handle_article_plan_post_save(",article_zip)
+    assert candidate_build==build,"Original centralized article-product choice changed"
+    assert "ranked_campaigns_for_slot(" not in candidate_render, "Second decision still present"
+    assert "hb_amazon_article_fallback($post_id)" not in candidate_slot, "Generic Amazon search still in product slot"
+    assert candidate_slot.count("return '';")>=3
+    assert "article_plan_render_product_card_markup(" in candidate_render
+    actual_fixture=fixed_fixture.replace("SLOT_METHOD",candidate_slot).replace("RENDER_METHOD",candidate_render).replace("BUILD_METHOD",candidate_build)
+    with TemporaryDirectory() as d:
+        p=Path(d)/"hab_actual_candidate.php"
+        p.write_text(actual_fixture)
+        syntax=run(["php","-l",str(p)],capture_output=True,text=True)
+        assert syntax.returncode==0,syntax.stdout+syntax.stderr
+        qa=run(["php",str(p)],capture_output=True,text=True)
+        assert qa.returncode==0,qa.stdout+qa.stderr
+        print(qa.stdout)
+    print("CANDIDATE_REAL_ZIP_FULLCHAIN_PASS: original PHP build, persistent post meta, original provider card renderer; positive and negative")
+
