@@ -16,29 +16,21 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_title": "BGB § 833 Haftung des Tierhalters",
-          "source_url": "https://www.gesetze-im-internet.de/bgb/__833.html"
+          "source_url": "https://uelzener.de/pferd/pferde-haftpflichtversicherung/",
+          "source_title": "Uelzener – Pferdehaftpflicht"
         },
         {
-          "source_title": "Allianz – Pferdehaftpflichtversicherung",
-          "source_url": "https://www.allianz.de/recht-und-eigentum/pferdehaftpflichtversicherung/"
-        },
-        {
-          "source_title": "Allianz – OP-Versicherung für Pferde",
-          "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/"
-        },
-        {
-          "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
-          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/"
+          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+          "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung"
         }
       ],
       "claims": [
-        "Nach § 833 BGB haftet der Tierhalter grundsätzlich für den durch sein Tier verursachten Schaden.",
-        "Die Pferdehaftpflicht schützt im vereinbarten Umfang vor Ansprüchen Dritter.",
-        "Bei der Allianz sind unter anderem Reitbeteiligte und Fremdreiter mitversichert.",
-        "Mietsachschäden etwa an Boxen und Zäunen können von der Pferdehaftpflicht umfasst sein.",
-        "Bei der Haftpflicht ist eine ausreichend hohe Versicherungssumme wichtig.",
-        "Der Allianz OP-Schutz deckt medizinisch notwendige Operationen im tariflichen Umfang ab.",
+        "Für Schäden durch das Pferd besteht grundsätzlich eine Haftung des Tierhalters.",
+        "Die Pferdehaftpflicht übernimmt berechtigte Schadenersatzansprüche und wehrt unberechtigte Forderungen ab.",
+        "Fremd- und Gastreiter sind in allen Uelzener Haftpflichttarifen mitversichert.",
+        "Mietsachschäden an Stallungen, Reithallen, Offenställen und gemieteten Boxen können versichert sein.",
+        "Die Deckungssummen für Personen-, Sach- und Vermögensschäden sind wählbar.",
+        "Die OP-Versicherung erstattet Leistungen im Zusammenhang mit einer versicherten Operation.",
         "Bei der Uelzener sind Jahresgrenzen von 15.000, 25.000 oder 50.000 Euro wählbar."
       ],
       "fresh_research_reference_date": "2026-12-03"
@@ -67,66 +59,66 @@
     },
     "research_claims": {
       "F1": {
-        "source_title": "BGB § 833 Haftung des Tierhalters",
-        "source_url": "https://www.gesetze-im-internet.de/bgb/__833.html",
-        "evidence_text": "so ist derjenige, welcher das Tier hält, verpflichtet, dem Verletzten den daraus entstehenden Schaden zu ersetzen",
-        "evidence_text_sha256": "cd3bac1772e7f3496bdb3d2e52ae5f7aad43cfd0e1a193c050fcfa72af146c5e",
-        "statement": "Nach § 833 BGB haftet der Tierhalter grundsätzlich für den durch sein Tier verursachten Schaden.",
+        "source_title": "Uelzener – Pferdehaftpflicht",
+        "source_url": "https://uelzener.de/pferd/pferde-haftpflichtversicherung/",
+        "evidence_text": "nach § 833 BGB bist du als Tierhalter:in verpflichtet, für jegliche Schäden, die dein Pferd verursacht, zu haften",
+        "evidence_text_sha256": "5b5ea28d2316eaafc1accb33771c019b9286402863199bc6fdad503d88163f57",
+        "statement": "Für Schäden durch das Pferd besteht grundsätzlich eine Haftung des Tierhalters.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_title": "Allianz – Pferdehaftpflichtversicherung",
-        "source_url": "https://www.allianz.de/recht-und-eigentum/pferdehaftpflichtversicherung/",
-        "evidence_text": "Die Pferdehalter-Haftpflichtversicherung kommt für Schäden auf, die Ihr Pferd Dritten gegenüber verursacht.",
-        "evidence_text_sha256": "7d71b01bc0506aec647b6470910ebc14e24dd0c4abba1bf036625a00d67e77ef",
-        "statement": "Die Pferdehaftpflicht schützt im vereinbarten Umfang vor Ansprüchen Dritter.",
+        "source_title": "Uelzener – Pferdehaftpflicht",
+        "source_url": "https://uelzener.de/pferd/pferde-haftpflichtversicherung/",
+        "evidence_text": "Sie übernimmt die Kosten, die mit Schadenersatzansprüchen einhergehen, und wehrt unberechtigte Forderungen ab",
+        "evidence_text_sha256": "c9db88557c1b0821c685148e9c415b63c978c4d3a65930233d99e5a306aff3ae",
+        "statement": "Die Pferdehaftpflicht übernimmt berechtigte Schadenersatzansprüche und wehrt unberechtigte Forderungen ab.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_title": "Allianz – Pferdehaftpflichtversicherung",
-        "source_url": "https://www.allianz.de/recht-und-eigentum/pferdehaftpflichtversicherung/",
-        "evidence_text": "Reitbeteiligte, Hüter:innen, Gast- oder Fremdreiter:innen sind mitversichert.",
-        "evidence_text_sha256": "52a2367c5087b0aafccdb6fda54f6485d9102113e4a8eef6ce7da6534838ec3e",
-        "statement": "Bei der Allianz sind unter anderem Reitbeteiligte und Fremdreiter mitversichert.",
+        "source_title": "Uelzener – Pferdehaftpflicht",
+        "source_url": "https://uelzener.de/pferd/pferde-haftpflichtversicherung/",
+        "evidence_text": "Im Uelzener Pferdehaftpflichtschutz sind Fremd- und Gastreiter in allen Tarifen mitversichert.",
+        "evidence_text_sha256": "3f255947d10ad9c9e788e58562f82769119b14df64da2059227228738d480483",
+        "statement": "Fremd- und Gastreiter sind in allen Uelzener Haftpflichttarifen mitversichert.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F4": {
-        "source_title": "Allianz – Pferdehaftpflichtversicherung",
-        "source_url": "https://www.allianz.de/recht-und-eigentum/pferdehaftpflichtversicherung/",
-        "evidence_text": "zum Beispiel Stallungen, Pferdeboxen und Koppelzäunen",
-        "evidence_text_sha256": "280ebf27b63058a5dbb3706b31cc3e8185191a7448f837342cb7a24b82e0c434",
-        "statement": "Mietsachschäden etwa an Boxen und Zäunen können von der Pferdehaftpflicht umfasst sein.",
+        "source_title": "Uelzener – Pferdehaftpflicht",
+        "source_url": "https://uelzener.de/pferd/pferde-haftpflichtversicherung/",
+        "evidence_text": "Mietsachschäden an Stallungen, Reithallen, Offenställen sowie an gemieteten Boxen",
+        "evidence_text_sha256": "a8650ac07c421c30c065b0a53fa3d7295b59da7bc842036332129e2b635af490",
+        "statement": "Mietsachschäden an Stallungen, Reithallen, Offenställen und gemieteten Boxen können versichert sein.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F5": {
-        "source_title": "Allianz – Pferdehaftpflichtversicherung",
-        "source_url": "https://www.allianz.de/recht-und-eigentum/pferdehaftpflichtversicherung/",
-        "evidence_text": "Achten Sie auf eine hohe Versicherungssumme",
-        "evidence_text_sha256": "0d190d0d6a162a1cf238b4cf7993b55a6c9a91c9c8fd28ff71f7ccea7e4bb4b5",
-        "statement": "Bei der Haftpflicht ist eine ausreichend hohe Versicherungssumme wichtig.",
+        "source_title": "Uelzener – Pferdehaftpflicht",
+        "source_url": "https://uelzener.de/pferd/pferde-haftpflichtversicherung/",
+        "evidence_text": "Wählbare Deckungssummen für Personen-, Sach- und Vermögensschäden, die dein Pferd verursacht",
+        "evidence_text_sha256": "0ba14f7c2ae20165d0adecd23ff7ab6a501adeca6d9033da8457450860de5dd9",
+        "statement": "Die Deckungssummen für Personen-, Sach- und Vermögensschäden sind wählbar.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F6": {
-        "source_title": "Allianz – OP-Versicherung für Pferde",
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "evidence_text": "Der Pferde OP-Schutz deckt die Kosten für medizinisch notwendige Operationen ab.",
-        "evidence_text_sha256": "29db57eb322a6b3012c2a4c8653f1b7c88740b1c16844e5274adc614c887096f",
-        "statement": "Der Allianz OP-Schutz deckt medizinisch notwendige Operationen im tariflichen Umfang ab.",
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "In der OP-Versicherung werden Leistungen erstattet, die mit einer versicherten OP zusammenhängen.",
+        "evidence_text_sha256": "50915182ef604e8fe073ef2c5d9bf04539ecc3b548be3c307cd2eedea2c6dd85",
+        "statement": "Die OP-Versicherung erstattet Leistungen im Zusammenhang mit einer versicherten Operation.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
