@@ -1,0 +1,36 @@
+{
+  "version": "0.6.0",
+  "kind": "RESEARCH_WORKSPACE_OVERVIEW_INVENTORY_NOT_PRODUCTION_ARTICLE_RELEASE",
+  "zip": "Hab-und-Bewahr_Produktvergleich_0.6.0.zip",
+  "size_bytes": 46952,
+  "sha256": "d8a10da7e332831881f966add8ca3771990ef03294876c1ccd817cee91be04ac",
+  "previous": "0.5.0",
+  "tests": {
+    "workspace_regression": 88,
+    "overview_inventory": 45,
+    "total_assertions": 133,
+    "overlap": 3,
+    "live": false
+  },
+  "package_files": {
+    "produktvergleich-recherche/comparison.php": "bbed0940861c2610556f01c043524f87df473484042c160debed9d6e54d1d898",
+    "produktvergleich-recherche/data/analysis-summary.json": "db8766d69d28e36678157b2323c0e3f2f6bf977678837719abd253551ab98864",
+    "produktvergleich-recherche/data/camera-knowledge.json": "513f71f2070c1c9600b3e54bd095053f3b5c2e191be5f54c9d1ecababc57a5c9",
+    "produktvergleich-recherche/data/hab-group-knowledge.json": "7925dfc61d18856a1c13afed6edc5ee4f90eb48d5a838fbdc5edc6a20cc0d62e",
+    "produktvergleich-recherche/data/hab-group-profiles.json": "8f7bc76b921305426243f935fa54ec48b5726167dd81e1dd6eec263ae10e0a36",
+    "produktvergleich-recherche/data/market-profile.json": "955bf9e48a62ea403c142c372412f60f098fe7ddf4823f1566b8b1df5fc92e34",
+    "produktvergleich-recherche/demand.php": "9fcf4638f799e47e636eeb3952bd6f14c3c50a85557f653cc452a1c2d0e3187c",
+    "produktvergleich-recherche/identity.php": "299e951041e20190d3ffbe6f1389ca47ba9138aa12dcdf2094e5a18ce8908354",
+    "produktvergleich-recherche/inspection.php": "d3d52a766d550d0690d79d15e9ba46f9062c9d9ccdf9cda0349cb20f5e489f41",
+    "produktvergleich-recherche/produktvergleich-recherche.php": "65b9626416a884a48586922e11d37e8f7598d09cb2d84a2b88635a32a0358210",
+    "produktvergleich-recherche/workspace.php": "49301a7f249a2bbc8fbe500dacbd5d08f3f472e8df15cfcbba96aac661f7f44c"
+  },
+  "storage_extra_max_bytes": 1048576,
+  "inventory_max_bytes": 524288,
+  "inventory_max_entries": 10000,
+  "new_cost_usd": 0,
+  "other_plugins_modified": false,
+  "original_report_sha256": "c123525ed661fd71e380427cb6b62ad3180c04c5c9daf855c6fb9384651875b5",
+  "supplement_sha256": "d91650f23d6d12f9ec1efb3c462ca2d0ddf95c0954c9dbc6c90445c6d11301a7",
+  "live_workspace_input_sha256": "69a53c5fc962ff793c772c3678382b80d9535e838ec74a58f72caae07abe3564"
+}
