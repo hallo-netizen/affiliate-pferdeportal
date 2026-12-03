@@ -1,0 +1,38 @@
+{
+  "contract": "K0_RESEARCH_RETURN_V1",
+  "status": "REPAIR_REQUIRED",
+  "owner": "SAME_RESEARCH_OWNER",
+  "identity": {
+    "title": "Bietet die Basler eine OP-Versicherung für Pferde an?",
+    "target_keyword": "basler pferde op versicherung",
+    "category": "pferde-op-versicherung-faq",
+    "article_type": "FAQ",
+    "plan_slot": "10846119d65fb7f025c8efc19aafcb07122b24260c84aad9b35ec8213805217f"
+  },
+  "run_instance_id": "run:fcd97efefad8eb5fba34522c",
+  "return_to": "AUTHORING_CONTEXT.json",
+  "issues": [
+    {
+      "fact_id": "F1",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    },
+    {
+      "fact_id": "F2",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    },
+    {
+      "fact_id": "F3",
+      "reason": "ORIGINAL_SOURCE_EXCERPT_NOT_PROVEN"
+    },
+    {
+      "fact_id": "F4",
+      "reason": "ORIGINAL_SOURCE_EXCERPT_NOT_PROVEN"
+    },
+    {
+      "fact_id": "F6",
+      "reason": "ORIGINAL_SOURCE_EXCERPT_NOT_PROVEN"
+    }
+  ],
+  "next_action": "RESEARCH_AGAIN_OR_PROVE_ORIGINAL_SOURCE_AND_RESUBMIT_SAME_RUN",
+  "publish_allowed": false
+}
