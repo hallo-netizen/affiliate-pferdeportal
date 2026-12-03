@@ -1,0 +1,19 @@
+    meta=article.get("type_metadata") or {}
+    schema=type_rule.get("type_meta_schema",{})
+    required_meta=schema.get("required",[])
+    fields=schema.get("fields",{})
+    meta_find=[]
+    for name in required_meta:
+        if name not in meta:meta_find.append("missing:"+name)
+    for name,spec in fields.items():
+        if name not in meta:continue
+        val=meta[name]
+        if spec.get("type")=="list":
+            if (not isinstance(val,list) or
+                len(val)<spec.get("min_items",0) or
+                (spec.get("unique_items") and
+                 len(set(str(v) for v in val))!=len(val))):
+                meta_find.append("invalid:"+name)
+        elif spec.get("type")=="string":
+            if not isinstance(val,str) or len(val.strip())<spec.get("min_length",0):
+                meta_find.append("invalid:"+name)

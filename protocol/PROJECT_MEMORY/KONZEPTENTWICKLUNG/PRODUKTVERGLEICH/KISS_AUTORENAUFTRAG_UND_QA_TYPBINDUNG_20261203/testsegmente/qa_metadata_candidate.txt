@@ -1,0 +1,33 @@
+    if valid_type == "Produktvergleich":
+        # Same original type.metadata_schema owner; compare the manuscript's
+        # declared targets/criteria with the upstream result, not their merit.
+        # Do not run the generic schema decision a second time for this type.
+        packet = source_row.get("product_package")
+        meta_find = []
+        if not isinstance(packet, dict) or not isinstance(packet.get("products"), list) or not isinstance(packet.get("criteria"), dict):
+            meta_find.append("product_package_missing")
+        else:
+            expected_meta = {"comparison_targets":[m["name"] for m in packet["products"]],
+                             "comparison_criteria":list(packet["criteria"])}
+            if article.get("type_metadata") != expected_meta:
+                meta_find.append("product_metadata_differs_from_bound_package")
+    else:
+        meta=article.get("type_metadata") or {}
+        schema=type_rule.get("type_meta_schema",{})
+        required_meta=schema.get("required",[])
+        fields=schema.get("fields",{})
+        meta_find=[]
+        for name in required_meta:
+            if name not in meta:meta_find.append("missing:"+name)
+        for name,spec in fields.items():
+            if name not in meta:continue
+            val=meta[name]
+            if spec.get("type")=="list":
+                if (not isinstance(val,list) or
+                    len(val)<spec.get("min_items",0) or
+                    (spec.get("unique_items") and
+                     len(set(str(v) for v in val))!=len(val))):
+                    meta_find.append("invalid:"+name)
+            elif spec.get("type")=="string":
+                if not isinstance(val,str) or len(val.strip())<spec.get("min_length",0):
+                    meta_find.append("invalid:"+name)
