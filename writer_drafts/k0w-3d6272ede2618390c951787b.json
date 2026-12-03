@@ -9,7 +9,12 @@
     "exception_code": "",
     "rationale": "Die konkrete Fütterungsfrage lässt sich mit erklärenden Absätzen und einer Handlungsliste verständlich beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Kriterien wiederholen."
   },
-  "lt_authoritative_terms": [],
-  "revision_count": 2,
+  "lt_authoritative_terms": [
+    "Mash",
+    "Bergwiesen-Mash",
+    "marstall",
+    "Mash-Sorten"
+  ],
+  "revision_count": 3,
   "publish_allowed": false
 }
