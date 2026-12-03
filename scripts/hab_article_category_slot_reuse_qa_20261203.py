@@ -87,4 +87,70 @@ with TemporaryDirectory() as d:
     q=run(["php",str(p)],capture_output=True,text=True)
     print(q.stdout,q.stderr)
     assert q.returncode==0, "Original PHP placement regression failed"
+
+# End-to-end source of the ORIGINAL indexed campaign candidate pool:
+# in the old plugin category products never enter the post product candidates.
+# in the patched plugin the same one original pool includes both products.
+source_pool=find_method(origin,"ranked_campaign_candidate_pool")
+patched_pool=find_method(patched,"ranked_campaign_candidate_pool")
+assert source_pool==patched_pool,"The central candidate selection itself must remain byte-identical"
+pool_template=r'''<?php
+function sanitize_key($v){return preg_replace('/[^a-z0-9_\-]/','',strtolower((string)$v));}
+function passed($truth,$name){if(!$truth){fwrite(STDERR,"FAIL ".$name."\n");exit(2);}echo "PASS ".$name."\n";}
+class OldPool {
+    private function ranked_campaigns_request_cache_allowed(){return true;}
+    private function ranked_campaign_posts_snapshot(){return [(object)['ID'=>101],(object)['ID'=>102]];}
+    private function ranked_campaign_candidate_index($kind){return ['product_by_placement'=>[
+        'category_product'=>[0=>true],
+        'post_bottom_products'=>[1=>true]
+    ]];}
+    private function ranked_campaign_raw_records_snapshot(){return [0=>['stored'=>[]],1=>['stored'=>[]]];}
+    private function ranked_campaign_raw_target_keys($index,$stored){return [];}
+    private function ranked_campaign_from_post_cached($post){return ['post_id'=>$post->ID,
+        'creative_type'=>'product','placements'=>[(int)$post->ID===101?'category_product':'post_bottom_products']];}
+    private function affiliate_normalize_product_identifiers($v){return $v;}
+    __GET_OLD__
+    __POOL_METHOD_OLD__
+}
+class NewPool {
+    private function ranked_campaigns_request_cache_allowed(){return true;}
+    private function ranked_campaign_posts_snapshot(){return [(object)['ID'=>101],(object)['ID'=>102]];}
+    private function ranked_campaign_candidate_index($kind){return ['product_by_placement'=>[
+        'category_product'=>[0=>true],
+        'post_bottom_products'=>[1=>true]
+    ]];}
+    private function ranked_campaign_raw_records_snapshot(){return [0=>['stored'=>[]],1=>['stored'=>[]]];}
+    private function ranked_campaign_raw_target_keys($index,$stored){return [];}
+    private function ranked_campaign_from_post_cached($post){return ['post_id'=>$post->ID,
+        'creative_type'=>'product','placements'=>[(int)$post->ID===101?'category_product':'post_bottom_products']];}
+    private function affiliate_normalize_product_identifiers($v){return $v;}
+    __GET_NEW__
+    __POOL_METHOD_NEW__
+}
+$a=new OldPool();$b=new NewPool();
+$context=['post_type'=>'post'];
+$ids=function($rows){return array_map(static function($x){return (int)$x['post_id'];},$rows);};
+$oldResult=$a->ranked_campaign_candidate_pool('post_bottom_products','product','',false,[],$context);
+$newResult=$b->ranked_campaign_candidate_pool('post_bottom_products','product','',false,[],$context);
+passed($ids($oldResult)===[102],'REPRO old indexed candidate pool never sees the category product from an article');
+passed($ids($newResult)===[101,102],'KISS new ORIGINAL indexed pool sees the existing category product plus existing article product');
+$oldCategory=$a->ranked_campaign_candidate_pool('category_product_1','product','',false,[],$context);
+$newCategory=$b->ranked_campaign_candidate_pool('category_product_1','product','',false,[],$context);
+passed($ids($oldCategory)===$ids($newCategory) && $ids($newCategory)===[101],
+    'NEGATIVE original indexed category candidate decision is completely unchanged');
+passed(count($newResult)===count(array_unique($ids($newResult))),
+    'NEGATIVE shared candidate pool does not duplicate product identities');
+echo "REAL_INDEXED_CANDIDATE_POOL_ARTICLE_CATEGORY_REUSE_PASS\n";
+'''
+pool_script=(pool_template.replace("__GET_OLD__",get_old).replace("__GET_NEW__",get_new)
+    .replace("__POOL_METHOD_OLD__",source_pool).replace("__POOL_METHOD_NEW__",patched_pool))
+with TemporaryDirectory() as d:
+    p=Path(d)/"indexed_actual_hab_php.php"
+    p.write_text(pool_script)
+    lint=run(["php","-l",str(p)],capture_output=True,text=True)
+    assert lint.returncode==0,lint.stdout+lint.stderr
+    result=run(["php",str(p)],capture_output=True,text=True)
+    print(result.stdout,result.stderr)
+    assert result.returncode==0,"Original indexed candidate pool regression failed"
+
 print("PASS ONLY article product placement logic changed; category and banner stay identical")
