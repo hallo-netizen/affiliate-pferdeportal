@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Gibt es einen Testsieger bei OP Versicherungen für Pferde?",
+      "target_keyword": "pferde op versicherung testsieger",
+      "category": "pferde-op-versicherung-faq",
+      "article_type": "FAQ",
+      "plan_slot": "73afdd9e578c7daa4b876e65d7bc01eae6ab27648796cd8a081775161fb5a218"
+    }
+  ],
+  "batch_sha256": "a128950d6da3bc94ad57f0e9fad5bcc121cdcf0110063275f388bd330642a125"
+}

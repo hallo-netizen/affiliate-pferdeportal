@@ -1,0 +1,228 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 11,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Lohnt sich eine OP Versicherung für Pferde?",
+        "target_keyword": "Lohnt sich eine OP-Versicherung für Pferde?",
+        "category": "pferde-op-versicherung-beratung",
+        "article_type": "FAQ",
+        "plan_slot": "8a695fef28b46c25a118eb6ebd4d9d444b00bad5278a1e074b78b7454f5cb8bf"
+      },
+      {
+        "title": "Übernimmt die OP Versicherung für Pferde eine Kastration?",
+        "target_keyword": "pferde-op versicherung kastration",
+        "category": "pferde-op-versicherung-op-arten",
+        "article_type": "FAQ",
+        "plan_slot": "9fedafa59b5b1e0cb42d9f0c5ab4875d7b0d5038a0b951d15bb5aa249abad14a"
+      },
+      {
+        "title": "Welche OP Versicherungen für Pferde gibt es in Österreich?",
+        "target_keyword": "pferde op versicherung österreich",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "6378bf06840613b4653743101ddd1ee0844c5b6c59b4d2bd66d4bf535c4e36d3"
+      },
+      {
+        "title": "Bietet AGILA eine OP Versicherung für Pferde an?",
+        "target_keyword": "agila pferde op versicherung",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "7aed2664986c56e57c3f5dabc5d2cedb78cefb2e35197db014a6a9e1297c51c2"
+      },
+      {
+        "title": "OP Versicherungen für Pferde in Österreich im Vergleich",
+        "target_keyword": "pferde op versicherung österreich vergleich",
+        "category": "pferde-op-versicherung-tarife-und-kosten",
+        "article_type": "Vergleich",
+        "plan_slot": "a32ed6a5a3f56efd1a7ccdff4610c11adb5503ed030404cc624e8289a5e7ebe3"
+      },
+      {
+        "title": "Die besten OP Versicherungen für Pferde im Leistungsvergleich",
+        "target_keyword": "beste pferde op versicherung",
+        "category": "pferde-op-versicherung-tarife-und-kosten",
+        "article_type": "Vergleich",
+        "plan_slot": "aa52d00ae18ee1721ea69880e8fa4fc6c6a21c46dc3bbd73fae131b2647983f2"
+      },
+      {
+        "title": "Gibt es einen Testsieger bei OP Versicherungen für Pferde?",
+        "target_keyword": "pferde op versicherung testsieger",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "73afdd9e578c7daa4b876e65d7bc01eae6ab27648796cd8a081775161fb5a218"
+      },
+      {
+        "title": "Bietet Aeguron eine OP Versicherung für Pferde an?",
+        "target_keyword": "aeguron pferde-op-versicherung",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "b5c986a37207142023a7a420e6aaf2689ba3754d315470ab33f92fada5414493"
+      },
+      {
+        "title": "Bietet Die Bayerische eine OP Versicherung für Pferde an?",
+        "target_keyword": "die bayerische pferde op versicherung",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "9cd8c832afc9dbea72f46ff5ddaf581d59397c77f8a8167b37c1c9d54a6f25d9"
+      },
+      {
+        "title": "Bezahlt die OP Versicherung eine Szintigraphie beim Pferd?",
+        "target_keyword": "szintigraphie pferd op versicherung",
+        "category": "pferde-op-versicherung-op-arten",
+        "article_type": "FAQ",
+        "plan_slot": "d48b8060d46b7886e99665d8b448b24f2c5a203fb1cc1e5d10b6e6d07384e9ab"
+      },
+      {
+        "title": "Welche Altersbegrenzung gilt bei der OP Versicherung für Pferde?",
+        "target_keyword": "Gibt es eine Altersbegrenzung für die OP-Versicherung von Pferden?",
+        "category": "pferde-op-versicherung-leistungen",
+        "article_type": "FAQ",
+        "plan_slot": "3aba5ef491dd7356486b1758d6260b713aa71e7fce5a3fa7ea6d25ab4f2bb82a"
+      }
+    ],
+    "batch_sha256": "b8405e49d4bc5ac11679cb7e8f6b44f0f5bd129fff7545659dc1ae05a32e0219"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Lohnt sich eine OP Versicherung für Pferde?",
+        "target_keyword": "Lohnt sich eine OP-Versicherung für Pferde?",
+        "category": "pferde-op-versicherung-beratung",
+        "article_type": "FAQ",
+        "plan_slot": "8a695fef28b46c25a118eb6ebd4d9d444b00bad5278a1e074b78b7454f5cb8bf"
+      },
+      "order_id": "TXE-49b5863bb96fcb3e81cf5e1bb1353b9e",
+      "article_id": "article:33042da42feea81dfe414f66",
+      "search_intent": "Ob sich der Abschluss einer OP-Versicherung für Pferde im Verhältnis zu Operationsrisiko, Beiträgen und selbst finanzierbaren Kosten lohnt"
+    },
+    {
+      "metadata_binding": {
+        "title": "Übernimmt die OP Versicherung für Pferde eine Kastration?",
+        "target_keyword": "pferde-op versicherung kastration",
+        "category": "pferde-op-versicherung-op-arten",
+        "article_type": "FAQ",
+        "plan_slot": "9fedafa59b5b1e0cb42d9f0c5ab4875d7b0d5038a0b951d15bb5aa249abad14a"
+      },
+      "order_id": "TXE-59dd6db58892b0f5c6d4247bea7fd6ab",
+      "article_id": "article:3f1dddd4845f799359a34896",
+      "search_intent": "Ob eine Pferde-OP-Versicherung eine Kastration übernimmt, insbesondere abhängig vom Anlass und den Bedingungen des Tarifs"
+    },
+    {
+      "metadata_binding": {
+        "title": "Welche OP Versicherungen für Pferde gibt es in Österreich?",
+        "target_keyword": "pferde op versicherung österreich",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "6378bf06840613b4653743101ddd1ee0844c5b6c59b4d2bd66d4bf535c4e36d3"
+      },
+      "order_id": "TXE-31a503eb5da3010ece5ef8f706ce8210",
+      "article_id": "article:2a0a678bdf530c5db0b87978",
+      "search_intent": "Welche eigenständigen OP-Versicherungen für Pferde in Österreich erhältlich sind und für welche Pferde beziehungsweise Versicherungsnehmer sie zugänglich sind"
+    },
+    {
+      "metadata_binding": {
+        "title": "Bietet AGILA eine OP Versicherung für Pferde an?",
+        "target_keyword": "agila pferde op versicherung",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "7aed2664986c56e57c3f5dabc5d2cedb78cefb2e35197db014a6a9e1297c51c2"
+      },
+      "order_id": "TXE-842225a166262804b170f4e03700ff3b",
+      "article_id": "article:83e83f67e8ccfa74bafc70ec",
+      "search_intent": "Ob AGILA eine eigenständige OP-Versicherung für Pferde anbietet; die vorhandene AGILA-Seite betrifft Erfahrungsberichte zur Krankenversicherung, nicht diese konkrete OP-Angebotsfrage"
+    },
+    {
+      "metadata_binding": {
+        "title": "OP Versicherungen für Pferde in Österreich im Vergleich",
+        "target_keyword": "pferde op versicherung österreich vergleich",
+        "category": "pferde-op-versicherung-tarife-und-kosten",
+        "article_type": "Vergleich",
+        "plan_slot": "a32ed6a5a3f56efd1a7ccdff4610c11adb5503ed030404cc624e8289a5e7ebe3"
+      },
+      "order_id": "TXE-7a798567028811d483ae73ffe70b21d6",
+      "article_id": "article:d12c04fc00888a1c783d5e94",
+      "search_intent": "Vergleich tatsächlich verfügbarer Pferde-OP-Versicherungen in Österreich anhand vergleichbarer Vertragsleistungen, Kosten und Einschränkungen; eigenständig gegenüber der reinen Angebotsauskunft"
+    },
+    {
+      "metadata_binding": {
+        "title": "Die besten OP Versicherungen für Pferde im Leistungsvergleich",
+        "target_keyword": "beste pferde op versicherung",
+        "category": "pferde-op-versicherung-tarife-und-kosten",
+        "article_type": "Vergleich",
+        "plan_slot": "aa52d00ae18ee1721ea69880e8fa4fc6c6a21c46dc3bbd73fae131b2647983f2"
+      },
+      "order_id": "TXE-509427c5c5ae1f7a372078b99392dc26",
+      "article_id": "article:d1584165e3ba3d11f8a21e3f",
+      "search_intent": "Vergleich von Pferde-OP-Tarifen nach Leistungsumfang und Bedarf zur Beurteilung der besten Optionen; keine pauschale Siegerbehauptung und kein bloßer allgemeiner Auswahlratgeber"
+    },
+    {
+      "metadata_binding": {
+        "title": "Gibt es einen Testsieger bei OP Versicherungen für Pferde?",
+        "target_keyword": "pferde op versicherung testsieger",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "73afdd9e578c7daa4b876e65d7bc01eae6ab27648796cd8a081775161fb5a218"
+      },
+      "order_id": "TXE-f1f81413688d2af5489070a4c412ce23",
+      "article_id": "article:6b37c2f318f82f70c723ed52",
+      "search_intent": "Ob ein konkreter, belastbarer Testsieger für eigenständige Pferde-OP-Versicherungen aus veröffentlichten Tests ableitbar ist; gegenüber der bestehenden Warentest-Auskunft breiterer Fokus auf nachgewiesene Testsieger"
+    },
+    {
+      "metadata_binding": {
+        "title": "Bietet Aeguron eine OP Versicherung für Pferde an?",
+        "target_keyword": "aeguron pferde-op-versicherung",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "b5c986a37207142023a7a420e6aaf2689ba3754d315470ab33f92fada5414493"
+      },
+      "order_id": "TXE-a7751fa247c7b670df5216f010e5ecea",
+      "article_id": "article:881bbcb337810f05ac772d1a",
+      "search_intent": "Ob unter der Originalbezeichnung Aeguron eine Pferde-OP-Versicherung angeboten wird; Angebot und genaue Anbieteridentität in der späteren Artikelrecherche prüfen, ohne sie vorwegzunehmen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Bietet Die Bayerische eine OP Versicherung für Pferde an?",
+        "target_keyword": "die bayerische pferde op versicherung",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "9cd8c832afc9dbea72f46ff5ddaf581d59397c77f8a8167b37c1c9d54a6f25d9"
+      },
+      "order_id": "TXE-c0c6516a8d4e55afb861819bee404f5f",
+      "article_id": "article:8c747121bf8d004aed720697",
+      "search_intent": "Ob Die Bayerische eine eigenständige Pferde-OP-Versicherung anbietet und welche Art von OP-Schutz gegebenenfalls besteht"
+    },
+    {
+      "metadata_binding": {
+        "title": "Bezahlt die OP Versicherung eine Szintigraphie beim Pferd?",
+        "target_keyword": "szintigraphie pferd op versicherung",
+        "category": "pferde-op-versicherung-op-arten",
+        "article_type": "FAQ",
+        "plan_slot": "d48b8060d46b7886e99665d8b448b24f2c5a203fb1cc1e5d10b6e6d07384e9ab"
+      },
+      "order_id": "TXE-44b8a42959674eadc02e8250eb7cd95b",
+      "article_id": "article:05d5972a4dbe7e3d26cb71be",
+      "search_intent": "Ob eine Pferde-OP-Versicherung die Szintigraphie als diagnostische Maßnahme im Zusammenhang mit einem versicherten Eingriff erstattet und welche Vertragsgrenzen gelten"
+    },
+    {
+      "metadata_binding": {
+        "title": "Welche Altersbegrenzung gilt bei der OP Versicherung für Pferde?",
+        "target_keyword": "Gibt es eine Altersbegrenzung für die OP-Versicherung von Pferden?",
+        "category": "pferde-op-versicherung-leistungen",
+        "article_type": "FAQ",
+        "plan_slot": "3aba5ef491dd7356486b1758d6260b713aa71e7fce5a3fa7ea6d25ab4f2bb82a"
+      },
+      "order_id": "TXE-c0388446bd17bed0850e61d5386156be",
+      "article_id": "article:2707c8aa48d17260831a6012",
+      "search_intent": "Welche Altersgrenzen für den Abschluss und Fortbestand einer eigenständigen Pferde-OP-Versicherung gelten, abgegrenzt von der allgemeinen Krankenversicherung älterer Pferde"
+    }
+  ],
+  "manifest_sha256": "675546e35118da999eb77ebc7bcf16bdf5aa6bedd6ee49245fab7ecdb3f11027"
+}

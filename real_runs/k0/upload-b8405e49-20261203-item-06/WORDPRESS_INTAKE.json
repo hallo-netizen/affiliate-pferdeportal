@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Die besten OP Versicherungen für Pferde im Leistungsvergleich",
+      "target_keyword": "beste pferde op versicherung",
+      "category": "pferde-op-versicherung-tarife-und-kosten",
+      "article_type": "Vergleich",
+      "plan_slot": "aa52d00ae18ee1721ea69880e8fa4fc6c6a21c46dc3bbd73fae131b2647983f2"
+    }
+  ],
+  "batch_sha256": "47c34b384f49905876d0957eff43d61e4802827931f8e707af5761cc13678410"
+}

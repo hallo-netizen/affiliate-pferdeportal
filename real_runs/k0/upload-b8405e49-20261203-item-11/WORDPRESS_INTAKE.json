@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welche Altersbegrenzung gilt bei der OP Versicherung für Pferde?",
+      "target_keyword": "Gibt es eine Altersbegrenzung für die OP-Versicherung von Pferden?",
+      "category": "pferde-op-versicherung-leistungen",
+      "article_type": "FAQ",
+      "plan_slot": "3aba5ef491dd7356486b1758d6260b713aa71e7fce5a3fa7ea6d25ab4f2bb82a"
+    }
+  ],
+  "batch_sha256": "ce841530af08f905e65e192c4955a13d324ed2d19fb0489b0b26667ddf0ad872"
+}

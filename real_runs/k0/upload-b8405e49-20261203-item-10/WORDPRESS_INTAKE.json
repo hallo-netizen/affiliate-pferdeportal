@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Bezahlt die OP Versicherung eine Szintigraphie beim Pferd?",
+      "target_keyword": "szintigraphie pferd op versicherung",
+      "category": "pferde-op-versicherung-op-arten",
+      "article_type": "FAQ",
+      "plan_slot": "d48b8060d46b7886e99665d8b448b24f2c5a203fb1cc1e5d10b6e6d07384e9ab"
+    }
+  ],
+  "batch_sha256": "ccc32a0d6ee7ce9e761cd95155175ba9c7ab601d8e3a851f7dca8381d7e11135"
+}

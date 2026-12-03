@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welche OP Versicherungen für Pferde gibt es in Österreich?",
+      "target_keyword": "pferde op versicherung österreich",
+      "category": "pferde-op-versicherung-faq",
+      "article_type": "FAQ",
+      "plan_slot": "6378bf06840613b4653743101ddd1ee0844c5b6c59b4d2bd66d4bf535c4e36d3"
+    }
+  ],
+  "batch_sha256": "34ca94117a5e4aefc5fbb43ccf5c5273aae409853d417d98e7635fd1d817a797"
+}

@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "OP Versicherungen für Pferde in Österreich im Vergleich",
+      "target_keyword": "pferde op versicherung österreich vergleich",
+      "category": "pferde-op-versicherung-tarife-und-kosten",
+      "article_type": "Vergleich",
+      "plan_slot": "a32ed6a5a3f56efd1a7ccdff4610c11adb5503ed030404cc624e8289a5e7ebe3"
+    }
+  ],
+  "batch_sha256": "7d5083b697c6c96b25628c59696806cf81c64b23361e65d1213aed26a70889ca"
+}

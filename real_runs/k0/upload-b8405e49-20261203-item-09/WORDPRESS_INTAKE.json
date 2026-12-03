@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Bietet Die Bayerische eine OP Versicherung für Pferde an?",
+      "target_keyword": "die bayerische pferde op versicherung",
+      "category": "pferde-op-versicherung-faq",
+      "article_type": "FAQ",
+      "plan_slot": "9cd8c832afc9dbea72f46ff5ddaf581d59397c77f8a8167b37c1c9d54a6f25d9"
+    }
+  ],
+  "batch_sha256": "ee4bcce219df1b72bef47e0fe63654e507cd62c0603b9c82864f9b4f78486e0b"
+}

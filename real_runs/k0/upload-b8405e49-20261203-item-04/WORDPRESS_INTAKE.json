@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Bietet AGILA eine OP Versicherung für Pferde an?",
+      "target_keyword": "agila pferde op versicherung",
+      "category": "pferde-op-versicherung-faq",
+      "article_type": "FAQ",
+      "plan_slot": "7aed2664986c56e57c3f5dabc5d2cedb78cefb2e35197db014a6a9e1297c51c2"
+    }
+  ],
+  "batch_sha256": "cf6d6c6357f969d4c3006da7f09a2cc3446a42c30c86f04c6a66695f330030b7"
+}
