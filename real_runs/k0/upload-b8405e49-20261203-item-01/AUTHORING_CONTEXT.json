@@ -16,20 +16,16 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_title": "Allianz – Pferde-OP-Versicherung",
-          "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/"
+          "source_title": "CHECK24 – Pferde-OP-Versicherungsvergleich",
+          "source_url": "https://www.check24.de/pferde-op-versicherung/"
         },
         {
           "source_title": "Uelzener – Pferde-OP-Versicherung",
           "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/"
-        },
-        {
-          "source_title": "CHECK24 – Pferde-OP-Versicherungsvergleich",
-          "source_url": "https://www.check24.de/pferde-op-versicherung/"
         }
       ],
       "claims": [
-        "Die Allianz weist auf hohe vier- bis fünfstellige Tierarztrechnungen bei schweren Koliken oder plötzlichen Frakturen hin.",
+        "CHECK24 weist darauf hin, dass Operationen beim Pferd aufgrund seiner Größe teurer sein können als bei anderen Tieren.",
         "Die Uelzener bietet wählbare Jahresgrenzen von 15.000, 25.000 oder 50.000 Euro.",
         "Eine Selbstbeteiligung kann bei der Uelzener den Versicherungsbeitrag senken.",
         "Die Uelzener beschreibt den Schutz als Erstattung von Leistungen im Zusammenhang mit einer versicherten Operation.",
@@ -58,11 +54,11 @@
     },
     "research_claims": {
       "F1": {
-        "source_title": "Allianz – Pferde-OP-Versicherung",
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "evidence_text": "Eine schwere Kolik oder eine plötzliche Fraktur führen oft zu Tierarztrechnungen im hohen vier- oder sogar fünfstelligen Bereich.",
-        "evidence_text_sha256": "a1144285b7fcc2e6e735d8945287fecd402e9b14d4935a120dc141d599fff232",
-        "statement": "Die Allianz weist auf hohe vier- bis fünfstellige Tierarztrechnungen bei schweren Koliken oder plötzlichen Frakturen hin.",
+        "source_title": "CHECK24 – Pferde-OP-Versicherung",
+        "source_url": "https://www.check24.de/pferde-op-versicherung/",
+        "evidence_text": "Aufgrund der Größe des Tieres sind Operationen beim Pferd teurer als bei anderen Tieren.",
+        "evidence_text_sha256": "3cea4ac14b814f2b6a589db8c7478217dc3b10ee50f4d681b56e032398236ae2",
+        "statement": "CHECK24 weist darauf hin, dass Operationen beim Pferd aufgrund seiner Größe teurer sein können als bei anderen Tieren.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
