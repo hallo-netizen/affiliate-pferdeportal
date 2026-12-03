@@ -1,0 +1,223 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "AGROBS Alpengrün Mash 5 kg für Pferde nach Zusammensetzung auswählen",
+    "target_keyword": "agrobs alpengrün mash 5kg getreide und melassefrei für pferde",
+    "category": "mash-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "8c09817670993f2c31c497b2b365c93078e8cafcd9aee3c9aeda96d522a029a1"
+  },
+  "content_profile": {
+    "search_intent": "Das ausdrücklich genannte AGROBS Alpengrün Mash in der 5-kg-Packung nach Deklaration, getreide- und melassefreier Zusammensetzung, vorgesehener Fütterung und Packungsgröße beurteilen; genaue Produktdaten erst im nachfolgenden K0 recherchieren."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "AGROBS – AlpenGrün Mash, manufacturer declaration March 2026",
+          "source_url": "https://www.agrobs.de/en/alpengruen-mash-p3355/"
+        }
+      ],
+      "claims": [
+        "AGROBS AlpenGrün Mash ist laut Hersteller getreide-, melasse- und weizenkleiefrei.",
+        "Der Hersteller nennt einen 5-kg-Eimer, einen 15-kg-Papiersack und einen 5-kg-Papierbeutel.",
+        "Die Zusammensetzung enthält warmluftgetrocknete Wiesengräser und Kräuter.",
+        "Weitere Zutaten sind granulierter Leinkuchen, getrockneter Apfeltrester und Karotten.",
+        "Die Herstellerdeklaration von März 2026 nennt 2,50 Prozent Stärke und 9,70 Prozent Zucker.",
+        "Der Hersteller empfiehlt 80 bis 100 Gramm je 100 Kilogramm Soll-Körpergewicht.",
+        "Der Hersteller nennt ein Mischungsverhältnis von Mash zu Wasser von 1 zu 3 bis 1 zu 7.",
+        "Bei warmem Wasser empfiehlt der Hersteller etwa fünf bis zehn Minuten Quellzeit und lauwarmes Verfüttern."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "agrobs alpengrün mash 5kg getreide und melassefrei für pferde",
+      "topic": "AGROBS Alpengrün Mash 5 kg für Pferde nach Zusammensetzung auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mash-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "AGROBS Alpengrün Mash 5 kg für Pferde nach Zusammensetzung auswählen",
+      "decision_criteria": [
+        "Zusammensetzung",
+        "Deklarierte Nährstoffgehalte",
+        "Packungsgröße und Zubereitung"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "AGROBS – AlpenGrün Mash, manufacturer declaration March 2026",
+        "source_url": "https://www.agrobs.de/en/alpengruen-mash-p3355/",
+        "evidence_text": "free of grain and molasses, free of wheat bran, no artificial additives",
+        "evidence_text_sha256": "1ecdf57ed9614e2abe9b4ab86f88dc4e11e9ef7396772719d4a6249bd9ddce66",
+        "statement": "AGROBS AlpenGrün Mash ist laut Hersteller getreide-, melasse- und weizenkleiefrei.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_title": "AGROBS – AlpenGrün Mash, manufacturer declaration March 2026",
+        "source_url": "https://www.agrobs.de/en/alpengruen-mash-p3355/",
+        "evidence_text": "5 kg bucket 15 kg paper sack 5 kg paper bag",
+        "evidence_text_sha256": "dc9a1700ded7d1ad9da30f7c450462f9441e4decf3f830ea9fbbc32d54eaa7b9",
+        "statement": "Der Hersteller nennt einen 5-kg-Eimer, einen 15-kg-Papiersack und einen 5-kg-Papierbeutel.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_title": "AGROBS – AlpenGrün Mash, manufacturer declaration March 2026",
+        "source_url": "https://www.agrobs.de/en/alpengruen-mash-p3355/",
+        "evidence_text": "Meadow grasses and herbs (hot-air dried, ground and chopped)",
+        "evidence_text_sha256": "1235e8ce8126b4aa5bd02564fa02cc5c6a7b51e77d103fd393c7cffb144bae0c",
+        "statement": "Die Zusammensetzung enthält warmluftgetrocknete Wiesengräser und Kräuter.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_title": "AGROBS – AlpenGrün Mash, manufacturer declaration March 2026",
+        "source_url": "https://www.agrobs.de/en/alpengruen-mash-p3355/",
+        "evidence_text": "linseed cake (granulated), apple pomace (pressed, dried), carrots (dried)",
+        "evidence_text_sha256": "c5c234e8d961dfc41ca31a291610a07e6a45100a9aba3d8464796ee11b6326d6",
+        "statement": "Weitere Zutaten sind granulierter Leinkuchen, getrockneter Apfeltrester und Karotten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_title": "AGROBS – AlpenGrün Mash, manufacturer declaration March 2026",
+        "source_url": "https://www.agrobs.de/en/alpengruen-mash-p3355/",
+        "evidence_text": "Starch 2,50 % Crude fat 4.10 % Sugar 9.70 %",
+        "evidence_text_sha256": "87b7096cd352755bbe21b90c31c901afb4a3c78eeb52cd67a762f85536294eb0",
+        "statement": "Die Herstellerdeklaration von März 2026 nennt 2,50 Prozent Stärke und 9,70 Prozent Zucker.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F6": {
+        "source_title": "AGROBS – AlpenGrün Mash, manufacturer declaration March 2026",
+        "source_url": "https://www.agrobs.de/en/alpengruen-mash-p3355/",
+        "evidence_text": "80 to 100 g per 100 kg ideal body weight",
+        "evidence_text_sha256": "9c2dc1aa6812d643a04fbcf7d84eb6338de97e58a7e23aae1c867b60e75d5ef7",
+        "statement": "Der Hersteller empfiehlt 80 bis 100 Gramm je 100 Kilogramm Soll-Körpergewicht.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F7": {
+        "source_title": "AGROBS – AlpenGrün Mash, manufacturer declaration March 2026",
+        "source_url": "https://www.agrobs.de/en/alpengruen-mash-p3355/",
+        "evidence_text": "mixture ratio AlpenGrün Mash to water: 1:3 to 1:7",
+        "evidence_text_sha256": "6fb43c6c48e1ed7cca53c9aac7e92c1f34f892b2f0ac47e2a4a043f3bc32497f",
+        "statement": "Der Hersteller nennt ein Mischungsverhältnis von Mash zu Wasser von 1 zu 3 bis 1 zu 7.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F8": {
+        "source_title": "AGROBS – AlpenGrün Mash, manufacturer declaration March 2026",
+        "source_url": "https://www.agrobs.de/en/alpengruen-mash-p3355/",
+        "evidence_text": "soak approximately 5 to 10 min and feed lukewarm",
+        "evidence_text_sha256": "ac1e5539544c33a17f012e733f2a4644375746ef506e0d625ce13c48fa93bb51",
+        "statement": "Bei warmem Wasser empfiehlt der Hersteller etwa fünf bis zehn Minuten Quellzeit und lauwarmes Verfüttern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7",
+      "F8"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7",
+      "F8"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mash-beratung/",
+        "anchor": "Beratung Mash",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/mash-anwendung/",
+        "anchor": "Anwendung Mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mash-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/mash-anwendung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mash-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Mash",
+      "AlpenGrün",
+      "AGROBS",
+      "Zutaten",
+      "Stärke",
+      "Zucker",
+      "Wasser",
+      "Packung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die individuelle Futterauswahl und die praktische Verwendung werden anhand der Kriterien im Fließtext erläutert; eine zusätzliche Tabelle wiederholt die Angaben."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
