@@ -1,0 +1,177 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Übernimmt die OP Versicherung für Pferde eine Kastration?",
+    "target_keyword": "pferde-op versicherung kastration",
+    "category": "pferde-op-versicherung-op-arten",
+    "article_type": "FAQ",
+    "plan_slot": "9fedafa59b5b1e0cb42d9f0c5ab4875d7b0d5038a0b951d15bb5aa249abad14a"
+  },
+  "content_profile": {
+    "search_intent": "Ob eine Pferde-OP-Versicherung eine Kastration übernimmt, insbesondere abhängig vom Anlass und den Bedingungen des Tarifs"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "Uelzener – Pferde-OP-Versicherung",
+          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/"
+        },
+        {
+          "source_title": "GHV – Pferde-OP-Besondere Bedingungen 2025",
+          "source_url": "https://www.ghv-versicherung.de/wp-content/uploads/2025/01/Pferde-OP-Besondere-Bedingungen-2025-001.pdf"
+        }
+      ],
+      "claims": [
+        "Die Uelzener nennt einen einmaligen Zuschuss von 200 Euro zur Kastration oder Sterilisation.",
+        "Die GHV nennt Kastration und Sterilisation als Ausschlüsse, außer bei medizinischer Notwendigkeit.",
+        "Die Uelzener beschreibt den Schutz als Erstattung von Leistungen im Zusammenhang mit einer versicherten Operation.",
+        "Die Uelzener nennt drei Tage Vorbehandlung und siebzehn Kalendertage Nachbehandlung.",
+        "Bei der Uelzener beträgt die Wartezeit für Kolik- und Unfalloperationen fünf Tage."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "pferde-op versicherung kastration",
+      "topic": "Übernimmt die OP Versicherung für Pferde eine Kastration?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-op-versicherung-op-arten",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Übernimmt die OP Versicherung für Pferde eine Kastration?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "bezuschussen wir dies in der Pferde-OP- und Pferde-Krankenversicherung einmalig mit 200 €.",
+        "evidence_text_sha256": "826fd0d2e30f436041e7fdc41a179c6c9c726232edf5da4bdbdd7f7dfa20d00e",
+        "statement": "Die Uelzener nennt einen einmaligen Zuschuss von 200 Euro zur Kastration oder Sterilisation.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_title": "GHV – Pferde-OP-Besondere Bedingungen 2025",
+        "source_url": "https://www.ghv-versicherung.de/wp-content/uploads/2025/01/Pferde-OP-Besondere-Bedingungen-2025-001.pdf",
+        "evidence_text": "Kastration und Sterilisation, außer bei medizinischer Notwendigkeit",
+        "evidence_text_sha256": "61d94de1c69a962d8dd79558f95403b369be9a0d6d9114f227e894dc75cdff1f",
+        "statement": "Die GHV nennt Kastration und Sterilisation als Ausschlüsse, außer bei medizinischer Notwendigkeit.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "In der OP-Versicherung werden Leistungen erstattet, die mit einer versicherten OP zusammenhängen.",
+        "evidence_text_sha256": "50915182ef604e8fe073ef2c5d9bf04539ecc3b548be3c307cd2eedea2c6dd85",
+        "statement": "Die Uelzener beschreibt den Schutz als Erstattung von Leistungen im Zusammenhang mit einer versicherten Operation.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "3 Tage Vor- und 17 Kalendertage Nachbehandlung",
+        "evidence_text_sha256": "224346299c82c116c7ea8037c4ce0ff311ed67fdd05c27f9e6b2df3497d90ccc",
+        "statement": "Die Uelzener nennt drei Tage Vorbehandlung und siebzehn Kalendertage Nachbehandlung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "Die Wartezeit für Operationen aufgrund von Koliken und Unfällen beträgt 5 Tage ab Versicherungsbeginn.",
+        "evidence_text_sha256": "e4f983dc2b97fd09de83a8d5e14a06e6c95f94f21e58673cc282f50adbb2ff15",
+        "statement": "Bei der Uelzener beträgt die Wartezeit für Kolik- und Unfalloperationen fünf Tage.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-op-versicherung-op-arten/",
+        "anchor": "OP-Arten & Kostenübernahme Pferde-OP-Versicherung",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "anchor": "Beratung Pferde-OP-Versicherung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-op-versicherung-op-arten/",
+        "active": true
+      },
+      {
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-op-versicherung-op-arten",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Kastration",
+      "Versicherung",
+      "Kosten",
+      "medizinisch",
+      "Pferd"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich mit einer Erläuterung und einer gezielten Prüfliste beantworten; eine zusätzliche Matrix würde Bedingungen zu stark vereinfachen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
