@@ -20,13 +20,13 @@
           "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/"
         },
         {
-          "source_title": "GHV – Pferde-OP-Besondere Bedingungen 2025",
-          "source_url": "https://www.ghv-versicherung.de/wp-content/uploads/2025/01/Pferde-OP-Besondere-Bedingungen-2025-001.pdf"
+          "source_title": "Die Bayerische – Pferde-OP-Versicherung",
+          "source_url": "https://www.diebayerische.de/tierversicherungen/pferde-op-versicherung/"
         }
       ],
       "claims": [
         "Die Uelzener nennt einen einmaligen Zuschuss von 200 Euro zur Kastration oder Sterilisation.",
-        "Die GHV nennt Kastration und Sterilisation als Ausschlüsse, außer bei medizinischer Notwendigkeit.",
+        "Die Bayerische nennt für Kastrationen eine besondere Wartezeit von sechs Monaten.",
         "Die Uelzener beschreibt den Schutz als Erstattung von Leistungen im Zusammenhang mit einer versicherten Operation.",
         "Die Uelzener nennt drei Tage Vorbehandlung und siebzehn Kalendertage Nachbehandlung.",
         "Bei der Uelzener beträgt die Wartezeit für Kolik- und Unfalloperationen fünf Tage."
@@ -63,11 +63,11 @@
         ]
       },
       "F2": {
-        "source_title": "GHV – Pferde-OP-Besondere Bedingungen 2025",
-        "source_url": "https://www.ghv-versicherung.de/wp-content/uploads/2025/01/Pferde-OP-Besondere-Bedingungen-2025-001.pdf",
-        "evidence_text": "Kastration und Sterilisation, außer bei medizinischer Notwendigkeit",
-        "evidence_text_sha256": "61d94de1c69a962d8dd79558f95403b369be9a0d6d9114f227e894dc75cdff1f",
-        "statement": "Die GHV nennt Kastration und Sterilisation als Ausschlüsse, außer bei medizinischer Notwendigkeit.",
+        "source_title": "Die Bayerische – Pferde-OP-Versicherung",
+        "source_url": "https://www.diebayerische.de/tierversicherungen/pferde-op-versicherung/",
+        "evidence_text": "von sechs Monaten bei Kastration.",
+        "evidence_text_sha256": "e58d86904d2e0fc16ad255d7191975105fe7204eed027ae3e91735be35f2b911",
+        "statement": "Die Bayerische nennt für Kastrationen eine besondere Wartezeit von sechs Monaten.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
