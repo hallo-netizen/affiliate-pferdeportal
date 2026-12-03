@@ -16,20 +16,20 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
-          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/"
+          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+          "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung"
         },
         {
-          "source_title": "Allianz – OP-Versicherung für Pferde",
-          "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/"
+          "source_url": "https://www.ghv-versicherung.de/pferd/pferde-op-versicherung",
+          "source_title": "GHV – Pferde-OP-Versicherung"
         }
       ],
       "claims": [
         "Bei der Uelzener gelten für Kolik- und Unfalloperationen fünf Tage Wartezeit.",
         "Bei der Uelzener gelten für krankheitsbedingte Operationen zwei Monate Wartezeit.",
         "Für bestimmte besondere Operationen, unbekannte vorvertragliche Erkrankungen und Fehlentwicklungen gilt bei der Uelzener ein Jahr Wartezeit.",
-        "Bei der Allianz entfällt die Wartezeit für Unfälle.",
-        "Bei der Allianz gelten drei Monate Wartezeit für Krankheiten und fünf Tage für Kolik.",
+        "Bei der GHV sind Unfälle von der Wartezeit ausgenommen.",
+        "Bei der GHV beträgt die Wartezeit für Koliken sieben Tage.",
         "Bei nahtlosem Versicherungswechsel rechnet die Uelzener Wartezeiten für bereits versicherte Leistungen an.",
         "Für neu hinzukommende Risiken bleibt bei der Uelzener die Wartezeit bestehen."
       ],
@@ -87,22 +87,22 @@
         ]
       },
       "F4": {
-        "source_title": "Allianz – OP-Versicherung für Pferde",
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "evidence_text": "Bei Unfällen gibt es keine Wartezeit, der Versicherungsschutz beginnt sofort.",
-        "evidence_text_sha256": "349427fd2558b0469054999982ff732b9337c15be2e00cbef856ff9f5954e500",
-        "statement": "Bei der Allianz entfällt die Wartezeit für Unfälle.",
+        "source_title": "GHV – Pferde-OP-Versicherung",
+        "source_url": "https://www.ghv-versicherung.de/pferd/pferde-op-versicherung",
+        "evidence_text": "Davon ausgenommen sind Unfälle, die Operationen erfordern.",
+        "evidence_text_sha256": "b8a2ac42cd3633b98fc764557d9d752e2e4703f082d476e90c5627e8c39861d8",
+        "statement": "Bei der GHV sind Unfälle von der Wartezeit ausgenommen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F5": {
-        "source_title": "Allianz – OP-Versicherung für Pferde",
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "evidence_text": "Für Krankheiten gilt eine Wartezeit von drei Monaten. Für Kolik gilt eine Wartezeit von 5 Tagen.",
-        "evidence_text_sha256": "70e5362055e871d0c59bbff9ea163f3a9d1e75e777e517d4176ab6f3e27e0bb6",
-        "statement": "Bei der Allianz gelten drei Monate Wartezeit für Krankheiten und fünf Tage für Kolik.",
+        "source_title": "GHV – Pferde-OP-Versicherung",
+        "source_url": "https://www.ghv-versicherung.de/pferd/pferde-op-versicherung",
+        "evidence_text": "Bei Koliken gilt eine Wartezeit von 7 Tagen.",
+        "evidence_text_sha256": "57e20df60de8cecc8e4a52ad3aaabe6fbd356d7fd36eaaea5a7f802b000fba9f",
+        "statement": "Bei der GHV beträgt die Wartezeit für Koliken sieben Tage.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
