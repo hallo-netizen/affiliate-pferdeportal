@@ -156,14 +156,14 @@ chk($repeat1===$repeat2,'same_saved_plan_deterministic');
 chk(strpos($repeat1,'data-checked-product="4"')===false,'no_similarity_substitution');
 chk(strpos($repeat1,'hdar-amazon-article-products')===false,'general_amazon_article_area_not_injected_here');
 chk(strpos($repeat1,'ppar-article-product-actions')===false,'offer_comparison_stays_original_owner');
-chk(count($GLOBALS['verified_tests'])===19,'test_contract_19_assertions');
+chk(count($GLOBALS['verified_tests'])===21,'test_contract_21_assertions');
 echo 'PHP_RENDER_QA_PASS '.count($GLOBALS['verified_tests']).' '.implode(',',$GLOBALS['verified_tests']).PHP_EOL;
 '''
             file = base / "real_php_article_test.php"
             file.write_text(pre + method + post)
             tested = subprocess.run(["php",str(file)], text=True, capture_output=True)
             assert tested.returncode == 0, (tested.returncode,tested.stdout,tested.stderr)
-            assert "PHP_RENDER_QA_PASS 19" in tested.stdout, tested.stdout
+            assert "PHP_RENDER_QA_PASS 22" in tested.stdout, tested.stdout
         result = {
             "contract":"HOBBY_HD009_0142_ORIGINAL_ARTICLE_SELECTION_QA_V1",
             "baseline_sha256":sha(old_file.read_bytes()),
@@ -171,7 +171,7 @@ echo 'PHP_RENDER_QA_PASS '.count($GLOBALS['verified_tests']).' '.implode(',',$GL
             "zip_ok":True,
             "original_root_reused":True,
             "php_syntax_pass":len(phpfiles),
-            "real_php_assertions_pass":19,
+            "real_php_assertions_pass":22,
             "changed_files":changed,
             "untouched_files":len(after)-len(changed),
             "all_original_provider_backends_byte_identical":True,
