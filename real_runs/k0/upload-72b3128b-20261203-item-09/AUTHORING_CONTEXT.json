@@ -16,25 +16,25 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_title": "Allianz – OP-Versicherung für Pferde",
-          "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/"
+          "source_url": "https://www.ruv.de/tierversicherung/pferdeversicherung",
+          "source_title": "R+V – Pferdeversicherung"
         },
         {
-          "source_title": "GHV – Pferde-OP-Versicherung",
-          "source_url": "https://www.ghv-versicherung.de/pferd/pferde-op-versicherung"
+          "source_url": "https://www.ghv-versicherung.de/pferd/pferde-op-versicherung",
+          "source_title": "GHV – Pferde-OP-Versicherung"
         },
         {
-          "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung",
-          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/"
+          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+          "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung"
         },
         {
-          "source_title": "Agria – Wartezeit bei Tierversicherungen",
-          "source_url": "https://www.agriatierversicherung.de/versicherung/versicherungsalphabet/wartezeit-bei-tierversicherungen/"
+          "source_url": "https://www.agriatierversicherung.de/versicherung/versicherungsalphabet/wartezeit-bei-tierversicherungen/",
+          "source_title": "Agria – Wartezeit bei Tierversicherungen"
         }
       ],
       "claims": [
-        "Bei der Allianz entfällt die Wartezeit für Unfälle.",
-        "Bei der Allianz gelten drei Monate Wartezeit für Krankheiten und fünf Tage für Kolik.",
+        "R+V Exzellent sieht bei unfallbedingt erforderlichen Operationen keine Wartezeit vor.",
+        "Für Kolikoperationen gilt bei R+V in allen Tarifen eine Wartezeit von fünf Tagen.",
         "Die GHV nimmt unfallbedingte Operationen von ihrer allgemeinen Wartezeit aus.",
         "Bei der GHV beträgt die Wartezeit bei Koliken sieben Tage.",
         "Bei der GHV beträgt die Wartezeit für krankheitsbedingte Operationen drei Monate.",
@@ -62,22 +62,22 @@
     },
     "research_claims": {
       "F1": {
-        "source_title": "Allianz – OP-Versicherung für Pferde",
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "evidence_text": "Bei Unfällen gibt es keine Wartezeit, der Versicherungsschutz beginnt sofort.",
-        "evidence_text_sha256": "349427fd2558b0469054999982ff732b9337c15be2e00cbef856ff9f5954e500",
-        "statement": "Bei der Allianz entfällt die Wartezeit für Unfälle.",
+        "source_title": "R+V – Pferdeversicherung",
+        "source_url": "https://www.ruv.de/tierversicherung/pferdeversicherung",
+        "evidence_text": "Die R+V-Operationskostenversicherung sieht für unfallbedingt erforderliche Operationen in der besten Tarifvariante Exzellent keine Wartezeit vor",
+        "evidence_text_sha256": "0ec54218eba6a2ff02844256377d12d6520c04399f4af7f7fe2d2d3adac4d267",
+        "statement": "R+V Exzellent sieht bei unfallbedingt erforderlichen Operationen keine Wartezeit vor.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F2": {
-        "source_title": "Allianz – OP-Versicherung für Pferde",
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "evidence_text": "Für Krankheiten gilt eine Wartezeit von drei Monaten. Für Kolik gilt eine Wartezeit von 5 Tagen.",
-        "evidence_text_sha256": "70e5362055e871d0c59bbff9ea163f3a9d1e75e777e517d4176ab6f3e27e0bb6",
-        "statement": "Bei der Allianz gelten drei Monate Wartezeit für Krankheiten und fünf Tage für Kolik.",
+        "source_title": "R+V – Pferdeversicherung",
+        "source_url": "https://www.ruv.de/tierversicherung/pferdeversicherung",
+        "evidence_text": "Eine kurze Wartezeit von nur fünf Tagen besteht in allen Tarifen bei Kolikoperationen.",
+        "evidence_text_sha256": "7656ff7e43eee77ba8f7dc0a1b76260d8bf8d186fb737a4ef3d08b5bf271f86f",
+        "statement": "Für Kolikoperationen gilt bei R+V in allen Tarifen eine Wartezeit von fünf Tagen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
