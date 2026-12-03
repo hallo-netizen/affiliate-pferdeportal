@@ -18,6 +18,9 @@ AUTHORING_CONTEXT_CONTRACT='K0_AUTHORING_CONTEXT_V1'
 # Official institutions/providers are intentionally curated, never inferred
 # from arbitrary self-declared source labels, domains ending in .org, or blogs.
 K0_OFFICIAL_SOURCE_HOSTS = frozenset({
+    'bundestieraerztekammer.de', # Original Bundestieraerztekammer GOT Merkblatt, official imprint VR 30048 B, verified 2026-12-03
+    'baloise.com', # Original corporate 2022 brand announcement, verified 2026-12-03
+    'helvetia-baloise.com', # Original merged insurance group's 2026 corporate announcement, verified 2026-12-03
     'knott-anhaenger-shop.de', # Manufacturer KNOTT GmbH, official shop imprint, verified 2026-12-02
     'humbaur.com', # Manufacturer Humbaur GmbH, official imprint, verified 2026-12-02
     'cheval-liberte.com', # Manufacturer Cheval Liberté, official corporate website, verified 2026-12-02
@@ -78,7 +81,7 @@ K0_OWN_PORTAL_SOURCE_HOSTS = frozenset({
 # One verified association document is published from its own dedicated
 # cloud bucket; never allow the whole shared hosting provider.
 K0_OFFICIAL_HOSTED_PATHS = {
-    'www.ipzv-versicherungen.de': ('/_files/ugd/71ecd4_2249764e4db04c52b7d9ead7bab91400.pdf',), # Original Baloise ABPO 2022 BAS 8266 09.25; verified cover, registered tied representative Schuetz & Thies HRA 203913, D-GECU-HRX7K-07, 2026-12-03
+    'www.ipzv-versicherungen.de': ('/_files/ugd/71ecd4_2249764e4db04c52b7d9ead7bab91400.pdf', '/pferde-op-versicherung'), # Original Baloise ABPO 2022 BAS 8266 09.25; verified cover, registered tied representative Schuetz & Thies HRA 203913, D-GECU-HRX7K-07, 2026-12-03
     'pub-mediabox-storage.rxweb-prd.com': ('/exhibitor/document/exh-c4a8b5b9-209b-4b92-af21-812f8708abdb/94700e4b-51f3-4f15-a329-5d6db694a499.pdf',), # Sirius manufacturer catalogue hosted by trade fair, verified pages 16, 42, 48
     'www.weijer.nl': ('/cms/pdf/Brochure%20Sirius%20Paardentrailers%202024_v5-Weijer_logo_verkleind.pdf',), # exact Sirius manufacturer catalogue hosted by named distributor; cover and pp. 16, 40, 46 visually verified 2026-12-02
     'storage.googleapis.com': ('/worldhorsewelfare-cloud/',),
