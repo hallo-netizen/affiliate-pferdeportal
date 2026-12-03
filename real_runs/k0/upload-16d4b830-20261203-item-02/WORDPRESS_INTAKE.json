@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Mash für Pferde mit Magengeschwüren passend zur Ration auswählen",
+      "target_keyword": "mash magengeschwür pferd",
+      "category": "mash-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "51c171821e4083f3202d266b88319a8887b285b69ddd66deeea90bba02b9a915"
+    }
+  ],
+  "batch_sha256": "e5536957346548620eebe2c8fb6fc988a183183d5f5da35ae3234437dde7e089"
+}

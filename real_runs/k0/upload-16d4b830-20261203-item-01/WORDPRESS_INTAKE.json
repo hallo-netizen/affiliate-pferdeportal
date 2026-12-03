@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Mash für Pferde mit PSSM bedarfsgerecht auswählen",
+      "target_keyword": "mash für pssm pferde",
+      "category": "mash-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "200c5a5591df046b54f54034d4d7aac1ce8dc60b03a156d33ae59d20ae2eb349"
+    }
+  ],
+  "batch_sha256": "8b33f7225280ecb714d6d7d366f6d08c867f33b676723dd5a46c9b73f7ecbd81"
+}

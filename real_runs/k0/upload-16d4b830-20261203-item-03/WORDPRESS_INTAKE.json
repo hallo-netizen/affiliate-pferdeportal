@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "AGROBS Alpengrün Mash 5 kg für Pferde nach Zusammensetzung auswählen",
+      "target_keyword": "agrobs alpengrün mash 5kg getreide und melassefrei für pferde",
+      "category": "mash-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "8c09817670993f2c31c497b2b365c93078e8cafcd9aee3c9aeda96d522a029a1"
+    }
+  ],
+  "batch_sha256": "c44d51249cf94dca717e38dafca15dfaf4871e9fa5ded82f0e5c83863edd7307"
+}

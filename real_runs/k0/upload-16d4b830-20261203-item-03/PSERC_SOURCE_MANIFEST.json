@@ -1,0 +1,76 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 3,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Mash für Pferde mit PSSM bedarfsgerecht auswählen",
+        "target_keyword": "mash für pssm pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "200c5a5591df046b54f54034d4d7aac1ce8dc60b03a156d33ae59d20ae2eb349"
+      },
+      {
+        "title": "Mash für Pferde mit Magengeschwüren passend zur Ration auswählen",
+        "target_keyword": "mash magengeschwür pferd",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "51c171821e4083f3202d266b88319a8887b285b69ddd66deeea90bba02b9a915"
+      },
+      {
+        "title": "AGROBS Alpengrün Mash 5 kg für Pferde nach Zusammensetzung auswählen",
+        "target_keyword": "agrobs alpengrün mash 5kg getreide und melassefrei für pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "8c09817670993f2c31c497b2b365c93078e8cafcd9aee3c9aeda96d522a029a1"
+      }
+    ],
+    "batch_sha256": "16d4b830ceb36434a855d7d6474dbebc99dc9b7ffbbca1827c2cd8246891089e"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Mash für Pferde mit PSSM bedarfsgerecht auswählen",
+        "target_keyword": "mash für pssm pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "200c5a5591df046b54f54034d4d7aac1ce8dc60b03a156d33ae59d20ae2eb349"
+      },
+      "order_id": "TXE-07f57d5ae97e2b42d17f5c3ca7d2f20c",
+      "article_id": "article:e6cf5668cb22bc8cfb455c6d",
+      "search_intent": "Mash für Pferde mit PSSM anhand der Zusammensetzung und Eignung für die individuell fachlich abgestimmte Ration auswählen; Futterwahl statt Behandlung, abgegrenzt von vorhandenem Mineralfutter für PSSM und PSSM2."
+    },
+    {
+      "metadata_binding": {
+        "title": "Mash für Pferde mit Magengeschwüren passend zur Ration auswählen",
+        "target_keyword": "mash magengeschwür pferd",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "51c171821e4083f3202d266b88319a8887b285b69ddd66deeea90bba02b9a915"
+      },
+      "order_id": "TXE-ad503192a47153cd5700c984c879d0fd",
+      "article_id": "article:c0f1dc943a01597454c8703b",
+      "search_intent": "Mash bei diagnostizierten Magengeschwüren des Pferdes anhand der tierärztlich abgestimmten Ration und konkreter Rezepturen beurteilen, Grenzen der Futterwahl erklären; keine Behandlung oder Heilversprechen. Spezifische Erkrankung statt allgemeiner Magenprobleme oder Darmverdauung."
+    },
+    {
+      "metadata_binding": {
+        "title": "AGROBS Alpengrün Mash 5 kg für Pferde nach Zusammensetzung auswählen",
+        "target_keyword": "agrobs alpengrün mash 5kg getreide und melassefrei für pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "8c09817670993f2c31c497b2b365c93078e8cafcd9aee3c9aeda96d522a029a1"
+      },
+      "order_id": "TXE-07a607dd2fe0203f3528969b12470ddb",
+      "article_id": "article:64fbde2906cbb4e145f8ebe3",
+      "search_intent": "Das ausdrücklich genannte AGROBS Alpengrün Mash in der 5-kg-Packung nach Deklaration, getreide- und melassefreier Zusammensetzung, vorgesehener Fütterung und Packungsgröße beurteilen; genaue Produktdaten erst im nachfolgenden K0 recherchieren."
+    }
+  ],
+  "manifest_sha256": "d61f606243132f521d8ec5dddc3d900b2a9dcfa0d79cbce4f52b7d422536b50b"
+}
