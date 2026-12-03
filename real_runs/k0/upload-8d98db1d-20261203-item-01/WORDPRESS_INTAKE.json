@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Was ist Mash als Pferdefutter?",
+      "target_keyword": "mash pferde",
+      "category": "mash-faq",
+      "article_type": "FAQ",
+      "plan_slot": "39eb325776716ad587448d3dc16c7b0dca4a53cfb69844b7736a625e8a2eb061"
+    }
+  ],
+  "batch_sha256": "0568644d82febd49ada657d4f73733272734f0831f3505d0a647230272dff233"
+}

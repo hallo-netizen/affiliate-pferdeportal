@@ -1,0 +1,228 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 11,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Was ist Mash als Pferdefutter?",
+        "target_keyword": "mash pferde",
+        "category": "mash-faq",
+        "article_type": "FAQ",
+        "plan_slot": "39eb325776716ad587448d3dc16c7b0dca4a53cfb69844b7736a625e8a2eb061"
+      },
+      {
+        "title": "Apfel-Mash für Pferde anhand der Zusammensetzung auswählen",
+        "target_keyword": "apfel mash für pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "f554254dccd18ef8b70cfd802a88f33576784738b127b613ba05088af5d3c8ce"
+      },
+      {
+        "title": "Mash für Pferde nach eigenen Rezepten zubereiten",
+        "target_keyword": "mash rezepte für pferde",
+        "category": "mash-anwendung",
+        "article_type": "Pflege",
+        "plan_slot": "7ed77bf68d63e87e6ae74dd2b01c391c4d96a13057f937bd4d4fb7d701323ed1"
+      },
+      {
+        "title": "Mash für Pferde mit Hufrehe bedarfsgerecht auswählen",
+        "target_keyword": "mash für pferde mit hufrehe",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "c56f9040013fd41f57aaa35e7d12ab463d6aea5764a3632038f3491137a6551a"
+      },
+      {
+        "title": "Mash von St Hippolyt für Pferde nach Zusammensetzung auswählen",
+        "target_keyword": "mash pferde st hippolyt",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "990626625b72825e7f82b7c1c7393e9bacb8a2ced3fee67ec858ad718990bc1a"
+      },
+      {
+        "title": "Das passende Mash für das eigene Pferd auswählen",
+        "target_keyword": "bestes mash für pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "7d54e3d5c91dc8648fd97512c4395b4daf8cc69f42f0ed42c5d3303407034721"
+      },
+      {
+        "title": "Mash für leichtfuttrige und übergewichtige Pferde auswählen",
+        "target_keyword": "mash für leichtfuttrige pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "f4659f08937aaa421ded2ea683b31c4e928ef334897fd9ecf064d4db11c58530"
+      },
+      {
+        "title": "Pferdekuchen aus Mash selbst zubereiten",
+        "target_keyword": "pferde kuchen aus mash",
+        "category": "mash-anwendung",
+        "article_type": "Pflege",
+        "plan_slot": "1249ea7839040a6eb85b3b0cdb5191914b50f6aa5b22f73ecfc173fc9662dc3a"
+      },
+      {
+        "title": "Welche Rolle spielt Mash für die Magen-Darm-Verdauung von Pferden?",
+        "target_keyword": "mash pferd magen darm",
+        "category": "mash-faq",
+        "article_type": "FAQ",
+        "plan_slot": "5c2a5690e8f999b1aaa90ba89528b160197251bb1b7c3dac20163a515f2602f6"
+      },
+      {
+        "title": "Natürliches Mash für Pferde anhand der Zutaten beurteilen",
+        "target_keyword": "natürliches mash für pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "a8f9f32ce3c4ebe9b1f685fe2d4d556f048d6e5d8621d794bbc0a9bb266126fc"
+      },
+      {
+        "title": "Getreidefreies Mash für Pferde passend zur Ration auswählen",
+        "target_keyword": "mash pferde getreidefrei",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "357e806e476b60ba55def28649c8035023b5ffbe9acc7f09e569ce555b5f5f6f"
+      }
+    ],
+    "batch_sha256": "8d98db1dacd8eef41cb8796e291c0d8b253d6df997e7e9f955ec7a115f466ac7"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Was ist Mash als Pferdefutter?",
+        "target_keyword": "mash pferde",
+        "category": "mash-faq",
+        "article_type": "FAQ",
+        "plan_slot": "39eb325776716ad587448d3dc16c7b0dca4a53cfb69844b7736a625e8a2eb061"
+      },
+      "order_id": "TXE-37328db09f4c1ce116396347adfb615a",
+      "article_id": "article:8c3eb1e1169be74499b40353",
+      "search_intent": "Grundlagen zu Mash als Pferdefutter: erklären, was Mash ist, welche Arten und typischen Bestandteile es gibt und welche Aufgabe es in der Gesamtration hat; keine isolierte Zubereitungsanleitung."
+    },
+    {
+      "metadata_binding": {
+        "title": "Apfel-Mash für Pferde anhand der Zusammensetzung auswählen",
+        "target_keyword": "apfel mash für pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "f554254dccd18ef8b70cfd802a88f33576784738b127b613ba05088af5d3c8ce"
+      },
+      "order_id": "TXE-23d5c10c49d1a0aa2482934e9b9475b8",
+      "article_id": "article:dc150b083755cb445c626d46",
+      "search_intent": "Apfelhaltiges Mash anhand von Apfelbestandteilen, Deklaration, Nährwerten und Eignung für die jeweilige Pferderation auswählen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Mash für Pferde nach eigenen Rezepten zubereiten",
+        "target_keyword": "mash rezepte für pferde",
+        "category": "mash-anwendung",
+        "article_type": "Pflege",
+        "plan_slot": "7ed77bf68d63e87e6ae74dd2b01c391c4d96a13057f937bd4d4fb7d701323ed1"
+      },
+      "order_id": "TXE-b3c20c6bcd8f90f790ad2493acadd9fb",
+      "article_id": "article:ee7cca9ca3f5fc4afca586f1",
+      "search_intent": "Mash für Pferde aus einzelnen Zutaten selbst zubereiten: geeignete Rezeptvarianten und sichere Zusammenstellung erklären; keine bloße Anleitung zum Anrühren eines Fertigprodukts."
+    },
+    {
+      "metadata_binding": {
+        "title": "Mash für Pferde mit Hufrehe bedarfsgerecht auswählen",
+        "target_keyword": "mash für pferde mit hufrehe",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "c56f9040013fd41f57aaa35e7d12ab463d6aea5764a3632038f3491137a6551a"
+      },
+      "order_id": "TXE-6345c80deffc8cb48e5e6b843ef47aec",
+      "article_id": "article:0b99bbc4a1c3a7cd3a67a693",
+      "search_intent": "Mash für Pferde mit Hufrehe anhand der Eignung für die tierärztlich abgestimmte Ration, insbesondere Zucker, Stärke und Energie, auswählen; keine Behandlungsempfehlung."
+    },
+    {
+      "metadata_binding": {
+        "title": "Mash von St Hippolyt für Pferde nach Zusammensetzung auswählen",
+        "target_keyword": "mash pferde st hippolyt",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "990626625b72825e7f82b7c1c7393e9bacb8a2ced3fee67ec858ad718990bc1a"
+      },
+      "order_id": "TXE-6e8cbc8b847a63686c5473719b546bea",
+      "article_id": "article:31a2923ab3218b40c0b689bd",
+      "search_intent": "Das Mash-Angebot der ausdrücklich genannten Marke St. Hippolyt anhand der tatsächlich nachweisbaren Rezepturen, Deklarationen und Fütterungshinweise einordnen; Produktdaten erst in K0 recherchieren."
+    },
+    {
+      "metadata_binding": {
+        "title": "Das passende Mash für das eigene Pferd auswählen",
+        "target_keyword": "bestes mash für pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "7d54e3d5c91dc8648fd97512c4395b4daf8cc69f42f0ed42c5d3303407034721"
+      },
+      "order_id": "TXE-52b01a9f8daa528857ca8c61a567e277",
+      "article_id": "article:f21605bc073dfad0eafa3083",
+      "search_intent": "Geeignetes Mash für Pferde anhand der jeweiligen Fütterungsaufgabe, Zusammensetzung, Nährstoffangaben und Zubereitung auswählen; keine unbelegte allgemeine Testsiegerbehauptung."
+    },
+    {
+      "metadata_binding": {
+        "title": "Mash für leichtfuttrige und übergewichtige Pferde auswählen",
+        "target_keyword": "mash für leichtfuttrige pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "f4659f08937aaa421ded2ea683b31c4e928ef334897fd9ecf064d4db11c58530"
+      },
+      "order_id": "TXE-5fef8d60ee50441c00a4329544d6c40e",
+      "article_id": "article:09d72f4e7790f9cc67584515",
+      "search_intent": "Mash für leichtfuttrige und übergewichtige Pferde anhand von Energie, Zucker, Stärke und der bedarfsgerechten Gesamtportion auswählen; Gewichtszunahme vermeiden beziehungsweise Gewichtsmanagement berücksichtigen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Pferdekuchen aus Mash selbst zubereiten",
+        "target_keyword": "pferde kuchen aus mash",
+        "category": "mash-anwendung",
+        "article_type": "Pflege",
+        "plan_slot": "1249ea7839040a6eb85b3b0cdb5191914b50f6aa5b22f73ecfc173fc9662dc3a"
+      },
+      "order_id": "TXE-7f8268efef146f6a507992ef7f8bf147",
+      "article_id": "article:c88897405f4f67fa524c85f4",
+      "search_intent": "Einen Pferdekuchen aus Mash als gelegentliche Belohnung selbst zubereiten; geeignete Zutaten, Zubereitung, Portionierung und sichere Fütterung beachten. Abgrenzung zu normalen Mashmahlzeiten."
+    },
+    {
+      "metadata_binding": {
+        "title": "Welche Rolle spielt Mash für die Magen-Darm-Verdauung von Pferden?",
+        "target_keyword": "mash pferd magen darm",
+        "category": "mash-faq",
+        "article_type": "FAQ",
+        "plan_slot": "5c2a5690e8f999b1aaa90ba89528b160197251bb1b7c3dac20163a515f2602f6"
+      },
+      "order_id": "TXE-d910fce7e043f5833ca086560692415a",
+      "article_id": "article:5a1f0b3f25d22e76963426f0",
+      "search_intent": "Die Rolle von Mash für die Verdauung im Magen und Darm einordnen, mit Schwerpunkt auf Darmverdauung, Futterumstellung und Grenzen der Wirkung; nicht erneut ausschließlich die Eignung bei Magenproblemen behandeln."
+    },
+    {
+      "metadata_binding": {
+        "title": "Natürliches Mash für Pferde anhand der Zutaten beurteilen",
+        "target_keyword": "natürliches mash für pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "a8f9f32ce3c4ebe9b1f685fe2d4d556f048d6e5d8621d794bbc0a9bb266126fc"
+      },
+      "order_id": "TXE-cf68caca7a23cca969260cf402f28292",
+      "article_id": "article:897cdb720ea462a83e726f5a",
+      "search_intent": "Als natürlich bezeichnetes Mash anhand nachvollziehbarer Zutaten, Verarbeitungsgrad und Deklaration einordnen; natürliche Zusammensetzung nicht mit pauschalen Gesundheitsversprechen gleichsetzen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Getreidefreies Mash für Pferde passend zur Ration auswählen",
+        "target_keyword": "mash pferde getreidefrei",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "357e806e476b60ba55def28649c8035023b5ffbe9acc7f09e569ce555b5f5f6f"
+      },
+      "order_id": "TXE-372f498cd2f7c56834d317852426fe2b",
+      "article_id": "article:99aba003c932515b950a267f",
+      "search_intent": "Getreidefreies Mash für Pferde anhand der tatsächlichen Zutaten, Alternativen zu Getreide, Nährstoffangaben und individuellen Fütterungsaufgabe auswählen; von bloß zuckerarmem Mash abgrenzen."
+    }
+  ],
+  "manifest_sha256": "465cebdd6c1b4144c47ffbdaefcd58755d604daed81625e7912f3b0104a80c6f"
+}

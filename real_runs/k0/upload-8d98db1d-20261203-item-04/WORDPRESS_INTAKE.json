@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Mash für Pferde mit Hufrehe bedarfsgerecht auswählen",
+      "target_keyword": "mash für pferde mit hufrehe",
+      "category": "mash-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "c56f9040013fd41f57aaa35e7d12ab463d6aea5764a3632038f3491137a6551a"
+    }
+  ],
+  "batch_sha256": "35dbb1aefe5fee74ff6793dd905561fcb234e41564819a2f07cc714b36ef7391"
+}

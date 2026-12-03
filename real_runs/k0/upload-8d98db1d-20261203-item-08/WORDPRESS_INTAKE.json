@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Pferdekuchen aus Mash selbst zubereiten",
+      "target_keyword": "pferde kuchen aus mash",
+      "category": "mash-anwendung",
+      "article_type": "Pflege",
+      "plan_slot": "1249ea7839040a6eb85b3b0cdb5191914b50f6aa5b22f73ecfc173fc9662dc3a"
+    }
+  ],
+  "batch_sha256": "8721881b2d3506f4476e5cef374175a472c2fa655f67e8c78e29e9638e63aa24"
+}

@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Mash von St Hippolyt für Pferde nach Zusammensetzung auswählen",
+      "target_keyword": "mash pferde st hippolyt",
+      "category": "mash-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "990626625b72825e7f82b7c1c7393e9bacb8a2ced3fee67ec858ad718990bc1a"
+    }
+  ],
+  "batch_sha256": "53063ee6cf70267fd9c4814c1afa7c758b81fa087778398038d66c623b5f91bd"
+}

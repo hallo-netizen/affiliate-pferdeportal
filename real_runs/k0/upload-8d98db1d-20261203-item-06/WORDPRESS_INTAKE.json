@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Das passende Mash für das eigene Pferd auswählen",
+      "target_keyword": "bestes mash für pferde",
+      "category": "mash-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "7d54e3d5c91dc8648fd97512c4395b4daf8cc69f42f0ed42c5d3303407034721"
+    }
+  ],
+  "batch_sha256": "a0c5358989ce88260ce1c0006aedfaeb2573c54dae9b6c4048816e6cbb654d94"
+}

@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Getreidefreies Mash für Pferde passend zur Ration auswählen",
+      "target_keyword": "mash pferde getreidefrei",
+      "category": "mash-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "357e806e476b60ba55def28649c8035023b5ffbe9acc7f09e569ce555b5f5f6f"
+    }
+  ],
+  "batch_sha256": "b7be637dea1392e25bf3a1268fc07bb0efd94e8f3e90cc9463d899902e99c512"
+}

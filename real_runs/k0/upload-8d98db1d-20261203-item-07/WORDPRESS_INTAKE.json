@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Mash für leichtfuttrige und übergewichtige Pferde auswählen",
+      "target_keyword": "mash für leichtfuttrige pferde",
+      "category": "mash-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "f4659f08937aaa421ded2ea683b31c4e928ef334897fd9ecf064d4db11c58530"
+    }
+  ],
+  "batch_sha256": "25ace8fe2fe85a6605f9543d356358e1f7bbadd8974d3488de0a82923e0ec032"
+}

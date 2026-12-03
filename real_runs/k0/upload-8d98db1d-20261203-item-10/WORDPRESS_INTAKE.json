@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Natürliches Mash für Pferde anhand der Zutaten beurteilen",
+      "target_keyword": "natürliches mash für pferde",
+      "category": "mash-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "a8f9f32ce3c4ebe9b1f685fe2d4d556f048d6e5d8621d794bbc0a9bb266126fc"
+    }
+  ],
+  "batch_sha256": "6bcd3e34a74f54aeba416cc266547d8c5c19a4ad4a8b9165cc5dd35a20f0cba9"
+}

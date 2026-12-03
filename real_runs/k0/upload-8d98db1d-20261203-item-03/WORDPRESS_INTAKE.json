@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Mash für Pferde nach eigenen Rezepten zubereiten",
+      "target_keyword": "mash rezepte für pferde",
+      "category": "mash-anwendung",
+      "article_type": "Pflege",
+      "plan_slot": "7ed77bf68d63e87e6ae74dd2b01c391c4d96a13057f937bd4d4fb7d701323ed1"
+    }
+  ],
+  "batch_sha256": "2ee772c1909a269c199a0be6f40595d9cc4cc250619f4ece95351db48909d7c6"
+}

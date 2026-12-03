@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welche Rolle spielt Mash für die Magen-Darm-Verdauung von Pferden?",
+      "target_keyword": "mash pferd magen darm",
+      "category": "mash-faq",
+      "article_type": "FAQ",
+      "plan_slot": "5c2a5690e8f999b1aaa90ba89528b160197251bb1b7c3dac20163a515f2602f6"
+    }
+  ],
+  "batch_sha256": "f1c03ab65330c5f3520f6fb448774e84dc7941a193bb05dd360cbd8fd899604e"
+}
