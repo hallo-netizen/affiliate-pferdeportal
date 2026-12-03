@@ -9,7 +9,12 @@
     "exception_code": "",
     "rationale": "Die konkrete Frage lässt sich durch erläuterte Kriterien, Beispiele und eine Handlungsliste beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Angaben wiederholen."
   },
-  "lt_authoritative_terms": [],
-  "revision_count": 2,
+  "lt_authoritative_terms": [
+    "Longe",
+    "Hilfengebung",
+    "Longiereinheit",
+    "Longierpeitschen"
+  ],
+  "revision_count": 3,
   "publish_allowed": false
 }
