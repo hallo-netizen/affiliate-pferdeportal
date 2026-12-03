@@ -1,0 +1,208 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie reagiert man auf das Ziehen nach außen beim Longieren?",
+    "target_keyword": "Was tun, wenn das Pferd beim Longieren nach außen zieht?",
+    "category": "ausbildung-reitweisen",
+    "article_type": "FAQ",
+    "plan_slot": "1663b6eea28f3715540561827ee0bf99d0d9483efb81c792cae8c65c153e3517"
+  },
+  "content_profile": {
+    "search_intent": "Erklären, wie man reagiert, wenn ein Pferd beim Longieren nach außen zieht; konkrete Ursachen und sichere Korrekturmöglichkeiten dieser Situation statt allgemeiner Longierfehler."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "British Horse Society – Stage 2 Lunge Syllabus",
+          "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-2/stage-2-lunge-syllabus/"
+        },
+        {
+          "source_title": "British Horse Society – Stage 3 Lunge Syllabus",
+          "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-3/stage-3-lunge-syllabus/"
+        }
+      ],
+      "claims": [
+        "Ziehen nach außen, Hereindrehen und fehlendes Vorwärtsgehen sind bekannte Longierprobleme.",
+        "Frische und Aufregung des Pferdes können das Longieren beeinflussen.",
+        "Boden und Wetter beeinflussen die Longierarbeit.",
+        "Eine unpassende Körperposition kann Longierprobleme verursachen.",
+        "Ein zu kleiner Zirkel gehört zu den Longierproblemen.",
+        "Die Länge der Longe gehört zur sicheren Kontrolle.",
+        "Gleichgewicht, Tempo und angemessenes Vorwärtsgehen des Pferdes beachten."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Was tun, wenn das Pferd beim Longieren nach außen zieht?",
+      "topic": "Wie reagiert man auf das Ziehen nach außen beim Longieren?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "ausbildung-reitweisen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wie reagiert man auf das Ziehen nach außen beim Longieren?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "British Horse Society – Stage 2 Lunge Syllabus",
+        "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-2/stage-2-lunge-syllabus/",
+        "evidence_text": "Horse behaviour, for example; pulling away, turning in, unwilling to go forwards",
+        "evidence_text_sha256": "4a7dbb2f933a38a4feb489bdd4770f60c0b4cf33f8f85a77ac679573e515a190",
+        "statement": "Ziehen nach außen, Hereindrehen und fehlendes Vorwärtsgehen sind bekannte Longierprobleme.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_title": "British Horse Society – Stage 2 Lunge Syllabus",
+        "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-2/stage-2-lunge-syllabus/",
+        "evidence_text": "Horse is fresh and excitable",
+        "evidence_text_sha256": "1427eb3b4992ab10fa8026838681a5319e21d3920e1028e8764662835facb208",
+        "statement": "Frische und Aufregung des Pferdes können das Longieren beeinflussen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_title": "British Horse Society – Stage 2 Lunge Syllabus",
+        "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-2/stage-2-lunge-syllabus/",
+        "evidence_text": "Surface and weather conditions",
+        "evidence_text_sha256": "873158b11040f520b77b9f277de0b54c3c1abd8083ec277be9aef528beba3f2f",
+        "statement": "Boden und Wetter beeinflussen die Longierarbeit.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_title": "British Horse Society – Stage 2 Lunge Syllabus",
+        "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-2/stage-2-lunge-syllabus/",
+        "evidence_text": "Inappropriate body position",
+        "evidence_text_sha256": "8427771d89e9f8d15c462cae087c9a0bdb0d6d3623b4025b29e8d56b4f38a65b",
+        "statement": "Eine unpassende Körperposition kann Longierprobleme verursachen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_title": "British Horse Society – Stage 2 Lunge Syllabus",
+        "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-2/stage-2-lunge-syllabus/",
+        "evidence_text": "Circle too small",
+        "evidence_text_sha256": "14bbdbe94aa51879b67d2f59dfa9364c831e93494a4c53c47590d7359c9239e7",
+        "statement": "Ein zu kleiner Zirkel gehört zu den Longierproblemen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_title": "British Horse Society – Stage 3 Lunge Syllabus",
+        "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-3/stage-3-lunge-syllabus/",
+        "evidence_text": "Length of lunge line",
+        "evidence_text_sha256": "6f38e7914f3b187f162261375a304f3f3c35d3a13e7569457a1cca9c1c2e8cb6",
+        "statement": "Die Länge der Longe gehört zur sicheren Kontrolle.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F7": {
+        "source_title": "British Horse Society – Stage 2 Lunge Syllabus",
+        "source_url": "https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/stage-2/stage-2-lunge-syllabus/",
+        "evidence_text": "Balancing, tempo and appropriate forwardness of the horse",
+        "evidence_text_sha256": "3021b1bfd8d61ecb04df6d89573b6da3b3c899c47432142662593bc03b4ee4a1",
+        "statement": "Gleichgewicht, Tempo und angemessenes Vorwärtsgehen des Pferdes beachten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/ausbildung-reitweisen/",
+        "anchor": "Ausbildung & Reitweisen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/longierpeitschen-faq/",
+        "anchor": "FAQ Longierpeitschen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/ausbildung-reitweisen/",
+        "active": true
+      },
+      {
+        "href": "/category/longierpeitschen-faq/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "ausbildung-reitweisen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Longieren",
+      "Pferd",
+      "Ziehen",
+      "außen",
+      "Körperposition",
+      "Zirkel",
+      "Longe",
+      "Tempo"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich durch erläuterte Kriterien, Beispiele und eine Handlungsliste beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Angaben wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
