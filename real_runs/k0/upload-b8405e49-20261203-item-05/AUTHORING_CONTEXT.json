@@ -1,0 +1,274 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "OP Versicherungen für Pferde in Österreich im Vergleich",
+    "target_keyword": "pferde op versicherung österreich vergleich",
+    "category": "pferde-op-versicherung-tarife-und-kosten",
+    "article_type": "Vergleich",
+    "plan_slot": "a32ed6a5a3f56efd1a7ccdff4610c11adb5503ed030404cc624e8289a5e7ebe3"
+  },
+  "content_profile": {
+    "search_intent": "Vergleich tatsächlich verfügbarer Pferde-OP-Versicherungen in Österreich anhand vergleichbarer Vertragsleistungen, Kosten und Einschränkungen; eigenständig gegenüber der reinen Angebotsauskunft"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "Österreichische Hagelversicherung – Pferdeversicherung",
+          "source_url": "https://www.hagel.at/versicherung/tierhaltung/pferdeversicherung/"
+        },
+        {
+          "source_title": "Österreichische Hagelversicherung – Krankenversicherung",
+          "source_url": "https://www.hagel.at/krankenversicherung/"
+        }
+      ],
+      "claims": [
+        "Die Österreichische Hagelversicherung bietet die Varianten Kolik, Bronze, Silber und Gold an.",
+        "Die Variante Kolik erfasst nur Kolikoperationen bis 7.500 Euro pro Jahr.",
+        "Bronze bietet laut Produktbeschreibung Operationsschutz einschließlich Kolikoperationen bis 7.500 Euro jährlich.",
+        "Silber bietet laut Produktbeschreibung Operationsschutz einschließlich Kolikoperationen bis 15.000 Euro jährlich.",
+        "Gold bietet laut Produktbeschreibung Operationsschutz einschließlich Kolikoperationen ohne Jahresobergrenze.",
+        "Bei Kolik, Bronze und Silber nennt die Hagelversicherung 500 Euro Mindestschaden und zehn Prozent Selbstbehalt; bei Gold entfallen diese.",
+        "Die Hagelversicherung nennt ab 2026 einen Vorbehandlungszeitraum von zwei Tagen.",
+        "Die Hagelversicherung nennt Nachsorge bis zum zwanzigsten Tag nach der Operation."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "Vergleich",
+      "target_keyword": "pferde op versicherung österreich vergleich",
+      "topic": "OP Versicherungen für Pferde in Österreich im Vergleich",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-op-versicherung-tarife-und-kosten",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "comparison_targets": [
+        "Kolik",
+        "Bronze",
+        "Silber",
+        "Gold"
+      ],
+      "comparison_criteria": [
+        "Operationsumfang",
+        "Jahresgrenze",
+        "Selbstbehalt",
+        "Nachbehandlung"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "Österreichische Hagelversicherung – Pferdeversicherung",
+        "source_url": "https://www.hagel.at/versicherung/tierhaltung/pferdeversicherung/",
+        "evidence_text": "Bei der Operationskostenversicherung können Sie zwischen den vier Varianten Kolik, Bronze, Silber und Gold wählen.",
+        "evidence_text_sha256": "990543ee7af69a0263f0ad60b5a07d16006b270c8fbdd6680ea8b8f430f695b3",
+        "statement": "Die Österreichische Hagelversicherung bietet die Varianten Kolik, Bronze, Silber und Gold an.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F2": {
+        "source_title": "Österreichische Hagelversicherung – Pferdeversicherung",
+        "source_url": "https://www.hagel.at/versicherung/tierhaltung/pferdeversicherung/",
+        "evidence_text": "Versichert sind ausschließlich Operationen (OP) infolge von Koliken mit einer Entschädigung von maximal 7.500 Euro pro Jahr.",
+        "evidence_text_sha256": "182230b41b9712c84aa8e9467f2c099470bc8be8adcfe13f20ccf1a4cd07dd1f",
+        "statement": "Die Variante Kolik erfasst nur Kolikoperationen bis 7.500 Euro pro Jahr.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F3": {
+        "source_title": "Österreichische Hagelversicherung – Pferdeversicherung",
+        "source_url": "https://www.hagel.at/versicherung/tierhaltung/pferdeversicherung/",
+        "evidence_text": "Variante Bronze: Versichert sind alle Operationen (inkl. Kolik-OP) mit einer Entschädigung von maximal 7.500 Euro pro Jahr.",
+        "evidence_text_sha256": "a4a252dc1f8792907017abdf76f6d9b808b5ba9b144b6c0c62428a05c62b623e",
+        "statement": "Bronze bietet laut Produktbeschreibung Operationsschutz einschließlich Kolikoperationen bis 7.500 Euro jährlich.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F4": {
+        "source_title": "Österreichische Hagelversicherung – Pferdeversicherung",
+        "source_url": "https://www.hagel.at/versicherung/tierhaltung/pferdeversicherung/",
+        "evidence_text": "Variante Silber: Versichert sind alle Operationen (inkl. Kolik-OP) mit einer Entschädigung von maximal 15.000 Euro pro Jahr.",
+        "evidence_text_sha256": "1b5a4a56ce34978ea0cd173da607a1f042cbe8183762b454449ba8af09b792f8",
+        "statement": "Silber bietet laut Produktbeschreibung Operationsschutz einschließlich Kolikoperationen bis 15.000 Euro jährlich.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F5": {
+        "source_title": "Österreichische Hagelversicherung – Pferdeversicherung",
+        "source_url": "https://www.hagel.at/versicherung/tierhaltung/pferdeversicherung/",
+        "evidence_text": "Variante Gold: Versichert sind alle Operationen (inkl. Kolik-OP) mit unlimitierter Jahreshöchstentschädigung.",
+        "evidence_text_sha256": "9cc78f26d70ebf44af54e753bc09b917a0781317d666e2ba5b482a670d4748e5",
+        "statement": "Gold bietet laut Produktbeschreibung Operationsschutz einschließlich Kolikoperationen ohne Jahresobergrenze.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F6": {
+        "source_title": "Österreichische Hagelversicherung – Krankenversicherung",
+        "source_url": "https://www.hagel.at/krankenversicherung/",
+        "evidence_text": "ein Mindestschaden von 500 Euro und ein Selbstbehalt von 10 Prozent",
+        "evidence_text_sha256": "441437e34cfbba181c40a30fab4ae3858d24496218d084192e14658b63a8d6e0",
+        "statement": "Bei Kolik, Bronze und Silber nennt die Hagelversicherung 500 Euro Mindestschaden und zehn Prozent Selbstbehalt; bei Gold entfallen diese.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F7": {
+        "source_title": "Österreichische Hagelversicherung – Pferdeversicherung",
+        "source_url": "https://www.hagel.at/versicherung/tierhaltung/pferdeversicherung/",
+        "evidence_text": "zwei Tage vor der Operation",
+        "evidence_text_sha256": "3931bbcd3f5fd05dc97bef1f28b0a7a285337bb12cf296f32ac3cd154f415516",
+        "statement": "Die Hagelversicherung nennt ab 2026 einen Vorbehandlungszeitraum von zwei Tagen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F8": {
+        "source_title": "Österreichische Hagelversicherung – Pferdeversicherung",
+        "source_url": "https://www.hagel.at/versicherung/tierhaltung/pferdeversicherung/",
+        "evidence_text": "bis zum 20. Tag nach der Operation",
+        "evidence_text_sha256": "d64cac4d9f83d7db5e1263aee67dd46646f56821c77ace0e9b76e57e582c1037",
+        "statement": "Die Hagelversicherung nennt Nachsorge bis zum zwanzigsten Tag nach der Operation.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7",
+      "F8"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7",
+      "F8"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-op-versicherung-tarife-und-kosten/",
+        "anchor": "Tarife & Kosten Pferde-OP-Versicherung",
+        "block": "comparison"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "anchor": "Beratung Pferde-OP-Versicherung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-op-versicherung-tarife-und-kosten/",
+        "active": true
+      },
+      {
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-op-versicherung-tarife-und-kosten",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Österreich",
+      "Hagel",
+      "Kolik",
+      "Bronze",
+      "Silber",
+      "Gold",
+      "Tarif"
+    ],
+    "comparison_source_bindings": [
+      {
+        "source_label": "Kolik",
+        "nearest_option_heading": "Kolik",
+        "source_url": "https://www.hagel.at/versicherung/tierhaltung/pferdeversicherung/"
+      },
+      {
+        "source_label": "Bronze",
+        "nearest_option_heading": "Bronze",
+        "source_url": "https://www.hagel.at/versicherung/tierhaltung/pferdeversicherung/"
+      },
+      {
+        "source_label": "Silber",
+        "nearest_option_heading": "Silber",
+        "source_url": "https://www.hagel.at/versicherung/tierhaltung/pferdeversicherung/"
+      },
+      {
+        "source_label": "Gold",
+        "nearest_option_heading": "Gold",
+        "source_url": "https://www.hagel.at/versicherung/tierhaltung/pferdeversicherung/"
+      }
+    ],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "INCLUDE_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Gegenüberstellung zeigt Unterschiede zwischen den konkret belegten Tarifleistungen auf einen Blick.",
+      "reader_question": "pferde op versicherung österreich vergleich",
+      "reader_benefit": "Der Leser erkennt unmittelbar die Unterschiede bei Leistungsumfang und Erstattungsgrenzen der verfügbaren Tarife.",
+      "why_not_prose": "Die nebeneinander angeordneten Tarifangaben erlauben eine unmittelbare Gegenüberstellung mehrerer Kriterien.",
+      "comparison_axes": [
+        "Operationsumfang",
+        "Jahresgrenze",
+        "Selbstbehalt",
+        "Nachbehandlung"
+      ],
+      "source_fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8"
+      ]
+    },
+    "semantic_rule_results": {
+      "table.value_required_if_present": "PASS"
+    },
+    "table_multiword_exceptions": [],
+    "expected_list_name": "advantages"
+  },
+  "publish_allowed": false
+}
