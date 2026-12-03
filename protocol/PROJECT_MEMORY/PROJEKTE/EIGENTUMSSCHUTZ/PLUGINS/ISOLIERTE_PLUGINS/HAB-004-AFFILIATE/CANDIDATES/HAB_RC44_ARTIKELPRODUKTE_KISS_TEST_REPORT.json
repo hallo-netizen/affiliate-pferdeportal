@@ -1,0 +1,22 @@
+{
+  "scope": "HAB only; article products, not category products or general Amazon banner",
+  "baseline_version": "0.1.41-rc44",
+  "installed_version_claimed": "0.1.43-rc46",
+  "baseline_sha256": "2a9701c465fdf4ac1830a6b02b9329f5613337587c65379f09be94c20b00e681",
+  "candidate_sha256": "ee674d12a99796f5fe99f0979fd0eb5d7770a263aca3c2298b0e7d38c151b249",
+  "changed_files": [
+    "affiliate-portal-router/affiliate-portal-router.php",
+    "affiliate-portal-router/includes/trait-ppar-article-plans.php"
+  ],
+  "unchanged_files": 34,
+  "zip_members": 36,
+  "php_files": 25,
+  "no_runtime_rerank": true,
+  "no_generic_search_as_article_product": true,
+  "provider_matching_engine_unchanged": true,
+  "category_placements_unchanged": true,
+  "general_amazon_banner_unchanged": true,
+  "source_rc46_available": false,
+  "install_approved": false,
+  "status": "TEST ONLY: DO NOT INSTALL ON LIVE RC46"
+}
