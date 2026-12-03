@@ -1,0 +1,197 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Bietet die Basler eine OP-Versicherung für Pferde an?",
+    "target_keyword": "basler pferde op versicherung",
+    "category": "pferde-op-versicherung-faq",
+    "article_type": "FAQ",
+    "plan_slot": "10846119d65fb7f025c8efc19aafcb07122b24260c84aad9b35ec8213805217f"
+  },
+  "content_profile": {
+    "search_intent": "Prüfen, ob unter der ausdrücklich gesuchten Bezeichnung Basler eine OP-Versicherung für Pferde angeboten wird beziehungsweise angeboten wurde und welcher Schutz gegebenenfalls erhältlich ist; Anbieterbezug erhalten, tatsächliches Angebot erst in K0 recherchieren."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "Helvetia – Geschichte",
+          "source_url": "https://www.helvetia.de/de/ueber-uns/geschichte.html"
+        },
+        {
+          "source_title": "Helvetia Deutschland – Überblick",
+          "source_url": "https://www.helvetia.de/de/ueber-uns/ueberblick.html"
+        },
+        {
+          "source_title": "Baloise – Allgemeine Bedingungen für den Pferde-OP-Schutz (ABPO 2022), BAS 8266 09.25",
+          "source_url": "https://www.ipzv-versicherungen.de/_files/ugd/71ecd4_2249764e4db04c52b7d9ead7bab91400.pdf"
+        }
+      ],
+      "claims": [
+        "Aus der Marke Basler wurde in Deutschland im Jahr 2022 Baloise.",
+        "Seit Mai 2026 treten Baloise und Helvetia in Deutschland gemeinsam unter der Marke Helvetia auf.",
+        "Die Originalbedingungen des Baloise Pferde-OP-Schutzes nennen die Tarife Basis, Premium und Premium Plus.",
+        "Nach den Baloise-Bedingungen müssen Operationen medizinisch notwendig und angemessen sein.",
+        "Die Baloise-Bedingungen sehen einen Wartezeitentfall bei einem Unfall vor.",
+        "Baloise schließt Folgen von bei Vertragsabschluss bestehenden Krankheiten und Mängeln aus."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "basler pferde op versicherung",
+      "topic": "Bietet die Basler eine OP-Versicherung für Pferde an?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-op-versicherung-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Bietet die Basler eine OP-Versicherung für Pferde an?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "Helvetia – Geschichte",
+        "source_url": "https://www.helvetia.de/de/ueber-uns/geschichte.html",
+        "evidence_text": "Aus Basler wird Baloise.",
+        "evidence_text_sha256": "d1636fae7963e2fe0620b199983e1aa3d8707fd40063866efabfcd668e2197b2",
+        "statement": "Aus der Marke Basler wurde in Deutschland im Jahr 2022 Baloise.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_title": "Helvetia Deutschland – Überblick",
+        "source_url": "https://www.helvetia.de/de/ueber-uns/ueberblick.html",
+        "evidence_text": "in Deutschland treten Baloise und Helvetia seit dem 5. Mai 2026 unter der gemeinsamen Marke Helvetia auf",
+        "evidence_text_sha256": "02d84843b9a2c36049594ca26e5bd6466cc9036e42e73bfbb741ce7672c325f6",
+        "statement": "Seit Mai 2026 treten Baloise und Helvetia in Deutschland gemeinsam unter der Marke Helvetia auf.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_title": "Baloise – Allgemeine Bedingungen für den Pferde-OP-Schutz (ABPO 2022), BAS 8266 09.25",
+        "source_url": "https://www.ipzv-versicherungen.de/_files/ugd/71ecd4_2249764e4db04c52b7d9ead7bab91400.pdf",
+        "evidence_text": "für den Pferde-OP-Schutz (ABPO 2022) Tarife Basis, Premium und Premium Plus",
+        "evidence_text_sha256": "779412c8d0f483d48372729c0b5da9985f3e5a26e3a6d3406fdc04c1b46c5704",
+        "statement": "Die Originalbedingungen des Baloise Pferde-OP-Schutzes nennen die Tarife Basis, Premium und Premium Plus.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_title": "Baloise – Allgemeine Bedingungen für den Pferde-OP-Schutz (ABPO 2022), BAS 8266 09.25",
+        "source_url": "https://www.ipzv-versicherungen.de/_files/ugd/71ecd4_2249764e4db04c52b7d9ead7bab91400.pdf",
+        "evidence_text": "Die durchgeführten Operationen und Behandlungen müssen medizinisch notwendig, angemessen und für die jeweilige Erkrankung oder Unfallfolge geeignet sein.",
+        "evidence_text_sha256": "a018371f6200d9219094abffae4d3380594b2fdf64f9f5162622fb708fd89038",
+        "statement": "Nach den Baloise-Bedingungen müssen Operationen medizinisch notwendig und angemessen sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_title": "Baloise – Allgemeine Bedingungen für den Pferde-OP-Schutz (ABPO 2022), BAS 8266 09.25",
+        "source_url": "https://www.ipzv-versicherungen.de/_files/ugd/71ecd4_2249764e4db04c52b7d9ead7bab91400.pdf",
+        "evidence_text": "Die Wartezeiten entfallen bei einem Unfall.",
+        "evidence_text_sha256": "95f0b9bc1a4a0f25e14aa86997923c4e477dbcbe8c1b728ebe4b2cc843398aef",
+        "statement": "Die Baloise-Bedingungen sehen einen Wartezeitentfall bei einem Unfall vor.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_title": "Baloise – Allgemeine Bedingungen für den Pferde-OP-Schutz (ABPO 2022), BAS 8266 09.25",
+        "source_url": "https://www.ipzv-versicherungen.de/_files/ugd/71ecd4_2249764e4db04c52b7d9ead7bab91400.pdf",
+        "evidence_text": "Folgen von Mängeln und Krankheiten, die bei Abschluss der Versicherung bestehen",
+        "evidence_text_sha256": "ba34045ac3c9879aa29c5cb5a176fcda75fdec15c286fdd8f2026a80f0206a28",
+        "statement": "Baloise schließt Folgen von bei Vertragsabschluss bestehenden Krankheiten und Mängeln aus.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-op-versicherung-faq/",
+        "anchor": "FAQ Pferde-OP-Versicherung",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "anchor": "Beratung Pferde-OP-Versicherung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-op-versicherung-faq/",
+        "active": true
+      },
+      {
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-op-versicherung-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Basler",
+      "Baloise",
+      "Helvetia",
+      "Pferd",
+      "Versicherung",
+      "Tarif",
+      "OP"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich durch erläuterte Kriterien, Beispiele und eine Handlungsliste beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Angaben wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
