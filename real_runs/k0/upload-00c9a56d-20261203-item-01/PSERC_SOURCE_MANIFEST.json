@@ -1,0 +1,38 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 1,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Wie füttert man ein altes Pferd mit Untergewicht auf?",
+        "target_keyword": "Wie füttere ich alte, dünne Pferde auf?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "c7709b376c59d29b0b8cfa6b3e30998826190c813798577d403d8c1137f9c9c1"
+      }
+    ],
+    "batch_sha256": "00c9a56d37536488b1334ee665d79a1ddbc46ff25d4cf63f5c433f3ac54604b1"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Wie füttert man ein altes Pferd mit Untergewicht auf?",
+        "target_keyword": "Wie füttere ich alte, dünne Pferde auf?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "c7709b376c59d29b0b8cfa6b3e30998826190c813798577d403d8c1137f9c9c1"
+      },
+      "order_id": "TXE-2ead77c90806233fc0509851d8cac4db",
+      "article_id": "article:b0e062decaad31cda72f88cb",
+      "search_intent": "Ein altes untergewichtiges Pferd durch eine ganzheitliche, schrittweise Anpassung der Gesamtration wieder auf ein angemessenes Gewicht bringen; Ursachen, Kauvermögen, Raufutter, Energieversorgung und Verlaufskontrolle berücksichtigen, nicht lediglich Seniorenfutter oder Mash auswählen."
+    }
+  ],
+  "manifest_sha256": "8c66384249f588df7013ce90e957fc04bb8361871b8c922063a89ef61bc0277d"
+}
