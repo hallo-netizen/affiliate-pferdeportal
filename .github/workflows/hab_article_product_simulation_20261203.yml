@@ -1,0 +1,55 @@
+name: HAB article products – original source diagnostic (no plugin release)
+on:
+  push:
+    branches:
+      - hab-simulation-article-products-20261203
+    paths:
+      - .github/workflows/hab_article_product_simulation_20261203.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect_real_hab_affiliate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE
+          sparse-checkout-cone-mode: false
+      - name: Read original HAB plugin and trace exact WordPress integration
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from zipfile import ZipFile
+          from pathlib import Path
+          import re,json,hashlib,subprocess,tempfile
+          zpath=Path('protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE/HAB_AFFILIATE_RC44_0.1.41-rc44.zip')
+          assert zpath.is_file(),str(zpath)
+          with ZipFile(zpath) as z:
+              assert z.testzip() is None
+              names=z.namelist()
+              print('SOURCE_ZIP',zpath.name,'SHA256',hashlib.sha256(zpath.read_bytes()).hexdigest(),'FILES',len(names))
+              main=[n for n in names if n.endswith('/affiliate-portal-router.php')][0]
+              php={n:z.read(n).decode('utf-8-sig',errors='replace') for n in names if n.endswith('.php')}
+              root=php[main]
+              for term in ['hbdp_article_product_cards_html','hab_bw_article_slot','article_plan_build','article_plan_render_products','post_bottom_products','product_campaign_ids','hbdp_article_auto_banner_html']:
+                  hits=[(n,t.count(term)) for n,t in php.items() if term in t]
+                  print('EXACT_SYMBOL',term,json.dumps(hits,ensure_ascii=False))
+              for n,t in php.items():
+                  for term in ['function hab_bw_article_slot','add_filter(\'hbdp_article_product_cards_html\'','add_filter( "hbdp_article_product_cards_html"','function article_plan_render_products']:
+                      if term in t:
+                          for m in re.finditer(re.escape(term),t):
+                              print('METHOD_EXCERPT',n,term,'OFFSET',m.start(),'TEXT',repr(t[max(0,m.start()-250):m.start()+3600]))
+              with tempfile.TemporaryDirectory() as d:
+                  z.extractall(d)
+                  phps=[Path(d)/n for n in php]
+                  fails=[]
+                  for p in phps:
+                      r=subprocess.run(['php','-l',str(p)],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
+                      if r.returncode:fails.append([str(p),r.stdout[:300]])
+                  assert not fails, fails
+                  print('PASS_PHP_LINT',len(phps),'of',len(phps))
+              print('PASS_ZIP_CRC',len(names),'of',len(names))
+          PY
