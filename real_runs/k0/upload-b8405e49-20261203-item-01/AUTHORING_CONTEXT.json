@@ -1,0 +1,209 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Lohnt sich eine OP Versicherung für Pferde?",
+    "target_keyword": "Lohnt sich eine OP-Versicherung für Pferde?",
+    "category": "pferde-op-versicherung-beratung",
+    "article_type": "FAQ",
+    "plan_slot": "8a695fef28b46c25a118eb6ebd4d9d444b00bad5278a1e074b78b7454f5cb8bf"
+  },
+  "content_profile": {
+    "search_intent": "Ob sich der Abschluss einer OP-Versicherung für Pferde im Verhältnis zu Operationsrisiko, Beiträgen und selbst finanzierbaren Kosten lohnt"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "Allianz – Pferde-OP-Versicherung",
+          "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/"
+        },
+        {
+          "source_title": "Uelzener – Pferde-OP-Versicherung",
+          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/"
+        },
+        {
+          "source_title": "CHECK24 – Pferde-OP-Versicherungsvergleich",
+          "source_url": "https://www.check24.de/pferde-op-versicherung/"
+        }
+      ],
+      "claims": [
+        "Die Allianz weist auf hohe vier- bis fünfstellige Tierarztrechnungen bei schweren Koliken oder plötzlichen Frakturen hin.",
+        "Die Uelzener bietet wählbare Jahresgrenzen von 15.000, 25.000 oder 50.000 Euro.",
+        "Eine Selbstbeteiligung kann bei der Uelzener den Versicherungsbeitrag senken.",
+        "Die Uelzener beschreibt den Schutz als Erstattung von Leistungen im Zusammenhang mit einer versicherten Operation.",
+        "Bei der Uelzener beträgt die Wartezeit für Kolik- und Unfalloperationen fünf Tage.",
+        "CHECK24 unterscheidet die jährliche Leistungsgrenze von der Grenze je Operation.",
+        "Vorerkrankungen können laut CHECK24 beim Pferde-OP-Schutz zu Ausschlüssen führen."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Lohnt sich eine OP-Versicherung für Pferde?",
+      "topic": "Lohnt sich eine OP Versicherung für Pferde?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-op-versicherung-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Lohnt sich eine OP Versicherung für Pferde?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "Allianz – Pferde-OP-Versicherung",
+        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
+        "evidence_text": "Eine schwere Kolik oder eine plötzliche Fraktur führen oft zu Tierarztrechnungen im hohen vier- oder sogar fünfstelligen Bereich.",
+        "evidence_text_sha256": "a1144285b7fcc2e6e735d8945287fecd402e9b14d4935a120dc141d599fff232",
+        "statement": "Die Allianz weist auf hohe vier- bis fünfstellige Tierarztrechnungen bei schweren Koliken oder plötzlichen Frakturen hin.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "zwischen einer Erstattungshöhe von 15.000 €, 25.000 € oder 50.000 € pro Versicherungsjahr",
+        "evidence_text_sha256": "2ea8ec52ff91d6409af80d53a6a18553448661c9fb324166bde97ad82102feb9",
+        "statement": "Die Uelzener bietet wählbare Jahresgrenzen von 15.000, 25.000 oder 50.000 Euro.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "Du kannst deinen Beitrag durch eine Selbstbeteiligung auch noch zusätzlich reduzieren.",
+        "evidence_text_sha256": "974443fcccc325079b66f21ffca98f3cdf2a55990e3f36159b90f959b468b9a4",
+        "statement": "Eine Selbstbeteiligung kann bei der Uelzener den Versicherungsbeitrag senken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "In der OP-Versicherung werden Leistungen erstattet, die mit einer versicherten OP zusammenhängen.",
+        "evidence_text_sha256": "50915182ef604e8fe073ef2c5d9bf04539ecc3b548be3c307cd2eedea2c6dd85",
+        "statement": "Die Uelzener beschreibt den Schutz als Erstattung von Leistungen im Zusammenhang mit einer versicherten Operation.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "Die Wartezeit für Operationen aufgrund von Koliken und Unfällen beträgt 5 Tage ab Versicherungsbeginn.",
+        "evidence_text_sha256": "e4f983dc2b97fd09de83a8d5e14a06e6c95f94f21e58673cc282f50adbb2ff15",
+        "statement": "Bei der Uelzener beträgt die Wartezeit für Kolik- und Unfalloperationen fünf Tage.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_title": "CHECK24 – Pferde-OP-Versicherungsvergleich",
+        "source_url": "https://www.check24.de/pferde-op-versicherung/",
+        "evidence_text": "Unterschied zwischen der jährlichen Höchstleistungsgrenze und der Höchstleistungsgrenze pro Operation",
+        "evidence_text_sha256": "70a271c512310b3e641a0afbdd1d668c954bdb43ab4d2a613eb95b8909fdff34",
+        "statement": "CHECK24 unterscheidet die jährliche Leistungsgrenze von der Grenze je Operation.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F7": {
+        "source_title": "CHECK24 – Pferde-OP-Versicherungsvergleich",
+        "source_url": "https://www.check24.de/pferde-op-versicherung/",
+        "evidence_text": "Hierzu zählen vor allem Vorerkrankungen des Pferdes.",
+        "evidence_text_sha256": "0a0109045e13d7baf33b700b29e3fff855a21d52f8f00637aad109f258c67827",
+        "statement": "Vorerkrankungen können laut CHECK24 beim Pferde-OP-Schutz zu Ausschlüssen führen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "anchor": "Beratung Pferde-OP-Versicherung",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferde-op-versicherung-leistungen/",
+        "anchor": "Leistungen & Bedingungen Pferde-OP-Versicherung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/pferde-op-versicherung-leistungen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-op-versicherung-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "OP",
+      "Versicherung",
+      "Kosten",
+      "Rücklagen",
+      "Pferd"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich mit einer Erläuterung und einer gezielten Prüfliste beantworten; eine zusätzliche Matrix würde Bedingungen zu stark vereinfachen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
