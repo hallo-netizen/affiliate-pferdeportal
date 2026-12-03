@@ -16,25 +16,29 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_title": "UC Davis – Polysaccharide Storage Myopathy",
-          "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/polysaccharide-storage-myopathy-pssm"
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Feeding the Sick Horse and Other Equids"
         },
         {
-          "source_title": "MSD Veterinary Manual – Exertional Myopathies in Horses",
-          "source_url": "https://www.msdvetmanual.com/musculoskeletal-system/myopathies-in-horses/exertional-myopathies-in-horses"
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/polysaccharide-storage-myopathy-pssm",
+          "source_title": "University of Minnesota Extension – PSSM in horses"
         },
         {
-          "source_title": "British Horse Society – Feeding horses",
-          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/"
+          "source_url": "https://www.msdvetmanual.com/musculoskeletal-system/myopathies-in-horses/exertional-myopathies-in-horses",
+          "source_title": "MSD Veterinary Manual – Exertional Myopathies in Horses"
+        },
+        {
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+          "source_title": "British Horse Society – Feeding horses"
         }
       ],
       "claims": [
-        "Bei PSSM ist die Begrenzung nichtstruktureller Kohlenhydrate in der Ration wichtig.",
-        "Für viele Pferde mit PSSM reichen kohlenhydratarmes Grasheu und ein bedarfsgerechtes Ergänzungsfutter aus.",
-        "Bei zusätzlichem Energiebedarf kommen kohlenhydratarme oder fettreichere Futtermittel infrage.",
+        "Bei PSSM Typ 1 ist eine strenge Begrenzung nichtstruktureller Kohlenhydrate in der Ration erforderlich.",
+        "Bei PSSM auch den Zuckergehalt des Raufutters berücksichtigen.",
+        "Fett kann bei PSSM als alternative Energiequelle dienen.",
         "Vor einer energiereicheren Fütterung bei PSSM den Energiebedarf beurteilen.",
-        "Für PSSM2 liegen weniger wissenschaftliche Erkenntnisse zur Fütterung und Betreuung vor als für PSSM1.",
-        "Eine ausreichende Versorgung mit hochwertigem Protein ist bei der Rationsplanung zu berücksichtigen.",
+        "Bei PSSM Typ 2 kann eine weniger strenge Begrenzung nichtstruktureller Kohlenhydrate erforderlich sein.",
+        "Die Ration bei PSSM mit einer fachkundigen Fütterungsberatung am individuellen Bedarf ausrichten.",
         "Futteränderungen schrittweise vornehmen."
       ],
       "fresh_research_reference_date": "2026-12-03"
@@ -58,38 +62,38 @@
       "decision_criteria": [
         "Diagnose und Futterplan",
         "Kohlenhydrate und Energie",
-        "Portion und Protein"
+        "Individuelle Portionsgröße"
       ]
     },
     "research_claims": {
       "F1": {
-        "source_title": "UC Davis – Polysaccharide Storage Myopathy",
-        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/polysaccharide-storage-myopathy-pssm",
-        "evidence_text": "Dietary nonstructural carbohydrate (NSC) intake in affected horses should be limited",
-        "evidence_text_sha256": "25cc4e00a5ef101c03d30ee6ce3297bcbe338f7eb9a12b8e97308dfa35c8aaf2",
-        "statement": "Bei PSSM ist die Begrenzung nichtstruktureller Kohlenhydrate in der Ration wichtig.",
+        "source_title": "MSD Veterinary Manual – Feeding the Sick Horse and Other Equids",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids",
+        "evidence_text": "Dietary management of PSSM type 1 requires a strict limitation of NSCs",
+        "evidence_text_sha256": "3fd80587d06561d2efcce05bbc2a72cec7e5926bd5dbdfac7609f753d65f332b",
+        "statement": "Bei PSSM Typ 1 ist eine strenge Begrenzung nichtstruktureller Kohlenhydrate in der Ration erforderlich.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_title": "UC Davis – Polysaccharide Storage Myopathy",
-        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/polysaccharide-storage-myopathy-pssm",
-        "evidence_text": "a low-NSC grass hay and a good-quality ration balancer is usually sufficient",
-        "evidence_text_sha256": "7af3f6e0e0921d93c923d53bf745579caae5c5fe82b9963f52c32204fc3f1148",
-        "statement": "Für viele Pferde mit PSSM reichen kohlenhydratarmes Grasheu und ein bedarfsgerechtes Ergänzungsfutter aus.",
+        "source_title": "University of Minnesota Extension – PSSM in horses",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/polysaccharide-storage-myopathy-pssm",
+        "evidence_text": "be aware of the sugar content in your PSSM horse’s forage",
+        "evidence_text_sha256": "f5fbb15f7980e86d2a0045b32bee04a901b21aee4f8d0012617992ec500107e2",
+        "statement": "Bei PSSM auch den Zuckergehalt des Raufutters berücksichtigen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_title": "UC Davis – Polysaccharide Storage Myopathy",
-        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/polysaccharide-storage-myopathy-pssm",
-        "evidence_text": "If additional calories are needed, a low-NSC and/or high fat feed source should be incorporated",
-        "evidence_text_sha256": "d7a8476be0b14cd85d42d28e9eadcbe6760bf068ea1f515f8a96a75a1f7a0e0d",
-        "statement": "Bei zusätzlichem Energiebedarf kommen kohlenhydratarme oder fettreichere Futtermittel infrage.",
+        "source_title": "University of Minnesota Extension – PSSM in horses",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/polysaccharide-storage-myopathy-pssm",
+        "evidence_text": "Fat can be a great alternative",
+        "evidence_text_sha256": "6ac88d20c58078f5b8e2ddd8748a07256e03e6ed6e3a7456b48c7a659a53f523",
+        "statement": "Fett kann bei PSSM als alternative Energiequelle dienen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
@@ -107,22 +111,22 @@
         ]
       },
       "F5": {
-        "source_title": "UC Davis – Polysaccharide Storage Myopathy",
-        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/polysaccharide-storage-myopathy-pssm",
-        "evidence_text": "There is less evidence-based data available regarding management of horses with PSSM2",
-        "evidence_text_sha256": "58bfe4fbcc56beb43d6bf49c5601d3d9d0cb20545e79f5902d77214435953ea5",
-        "statement": "Für PSSM2 liegen weniger wissenschaftliche Erkenntnisse zur Fütterung und Betreuung vor als für PSSM1.",
+        "source_title": "MSD Veterinary Manual – Feeding the Sick Horse and Other Equids",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids",
+        "evidence_text": "For PSSM type 2, NSC restriction may not need to be as strict.",
+        "evidence_text_sha256": "eb86bbfc1af139773875b2e602ae59d70baf3a3912b32489852e3670a5e1fc3b",
+        "statement": "Bei PSSM Typ 2 kann eine weniger strenge Begrenzung nichtstruktureller Kohlenhydrate erforderlich sein.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F6": {
-        "source_title": "UC Davis – Polysaccharide Storage Myopathy",
-        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/polysaccharide-storage-myopathy-pssm",
-        "evidence_text": "Ensuring an adequate source of quality protein in the diet appears to be important",
-        "evidence_text_sha256": "8b7a1964dfe7fc6b3abbb4b5c8bcf6ade8cba23ee55a6da3f0df8ccc65532e38",
-        "statement": "Eine ausreichende Versorgung mit hochwertigem Protein ist bei der Rationsplanung zu berücksichtigen.",
+        "source_title": "University of Minnesota Extension – PSSM in horses",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/polysaccharide-storage-myopathy-pssm",
+        "evidence_text": "Work with a professional nutritionist to make sure your horse’s diet meets their needs.",
+        "evidence_text_sha256": "c911664cd7b564a865cd22b2c96155d9718d4c1ebc6b52706cf7e873ef34e683",
+        "statement": "Die Ration bei PSSM mit einer fachkundigen Fütterungsberatung am individuellen Bedarf ausrichten.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
@@ -199,8 +203,7 @@
       "Stärke",
       "Futter",
       "Ration",
-      "Energie",
-      "Protein"
+      "Energie"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
