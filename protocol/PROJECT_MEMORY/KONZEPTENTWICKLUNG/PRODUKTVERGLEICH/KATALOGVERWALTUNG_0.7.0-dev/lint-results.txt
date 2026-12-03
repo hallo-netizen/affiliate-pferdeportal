@@ -1,0 +1,6 @@
+No syntax errors detected in produktvergleich-recherche/produktvergleich-recherche.php
+No syntax errors detected in produktvergleich-recherche/identity.php
+No syntax errors detected in produktvergleich-recherche/workspace.php
+No syntax errors detected in produktvergleich-recherche/inspection.php
+No syntax errors detected in produktvergleich-recherche/comparison.php
+No syntax errors detected in produktvergleich-recherche/demand.php

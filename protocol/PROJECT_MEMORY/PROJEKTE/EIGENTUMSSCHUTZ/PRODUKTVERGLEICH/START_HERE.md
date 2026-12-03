@@ -45,3 +45,6 @@ Vier Gruppen, drei neue in einem gemeinsamen Abruf, 22 neue Begriffe (geschätzt
 
 ## Recherchekatalog 03.12.2026 – aktueller Folgestand
 [Quellen, Startpaket und Prüfungen](RECHERCHEKATALOG_2026-12-03/). 126 Produktgruppenvorschläge einschließlich vier vorhandener, 228 physische Themenbereiche mit mindestens einem Ansatz, 59 offen. 53 lokale Prüfbehauptungen. Erste 12 neue Gruppen als Daten getestet, keine neue ZIP oder Kosten; 0.6.0 bleibt installiert. Automatische Übernahme aus Katalog und tatsächliche Eignungs-/Nachfrageprüfung offen. Vollständiger Katalog und Arbeitsarchiv in /Eigentumsschutz/Produktvergleichsbüro/. Zielvertrag unverändert.
+
+## Interner Katalog-Folgestand 0.7.0-dev
+[Quellcode, Manifest und Prüfungen](../../../KONZEPTENTWICKLUNG/PRODUKTVERGLEICH/KATALOGVERWALTUNG_0.7.0-dev/). 122 neue Vorschläge in begrenzter Katalogverwaltung, 244 Suchbegriffe in fünf simulierten Abrufen, 256 lokale Prüfbehauptungen, keine neuen realen Kosten. Installierter Stand 0.6.0 unverändert, Entwicklungsstand noch nicht zur Installation freigegeben. Modell-/Faktenprüfung und Original-Redaktionsübergabe offen. Zielvertrag bindend.

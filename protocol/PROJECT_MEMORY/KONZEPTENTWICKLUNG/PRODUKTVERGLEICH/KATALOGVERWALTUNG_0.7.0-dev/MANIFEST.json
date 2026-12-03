@@ -1,0 +1,44 @@
+{
+  "version": "0.7.0-dev",
+  "status": "INTERNAL_NOT_INSTALLATION_RELEASE",
+  "previous": "0.6.0",
+  "source_report_sha256": "57ec5295aae4369c2d51c15eac0d87fa6ca9793397b5b30ef9436ee87e29f3e0",
+  "source_catalog_sha256": "34b721576c44d073ec21663baa30c65b90820ebcd0dbf9bc6e18124dae577945",
+  "tests": {
+    "catalog": 123,
+    "workspace_regression": 88,
+    "overview_regression": 45,
+    "total_assertions": 256,
+    "live": false
+  },
+  "simulated_first_screen": {
+    "terms": 244,
+    "requests": 5,
+    "estimated_cost_usd": 0.08928,
+    "workspace_bytes": 622684
+  },
+  "actual_new_cost_usd": 0,
+  "other_plugins_modified": false,
+  "files": {
+    "README.md": "6d87db16c614f2b1ed8ed5c49c280f28ff47808bea699e7456591a5ad35222a6",
+    "catalog-results.txt": "59e7fd747533183102638093dd8c1e638d7d677fde56362ec07f8f4c17e701e0",
+    "catalog-test.php": "e1b05f0d8d0b25ca2fb5783f295fabe54b84ed2e4fd11626fe6ec8e8e954d965",
+    "lint-results.txt": "69ca112bd94c05ef9003a1fbaebfe521bf291d131f14c3715b3c5dee834f3b23",
+    "original/workspace-test.php": "35349e60b047bf1227b133aaecbb256f430ce87f1d7b6809c35bfbc28cd73f35",
+    "overview-regression.txt": "8afcc1f6901743063ea1133fc40eb412a5479328dc684b5efe8849bd80947992",
+    "overview-test.php": "58b1df541895db2164fb7b64083e750e92a23026f6fb0933301587426d21368d",
+    "produktvergleich-recherche/comparison.php": "bbed0940861c2610556f01c043524f87df473484042c160debed9d6e54d1d898",
+    "produktvergleich-recherche/data/analysis-summary.json": "db8766d69d28e36678157b2323c0e3f2f6bf977678837719abd253551ab98864",
+    "produktvergleich-recherche/data/camera-knowledge.json": "513f71f2070c1c9600b3e54bd095053f3b5c2e191be5f54c9d1ecababc57a5c9",
+    "produktvergleich-recherche/data/hab-group-knowledge.json": "7925dfc61d18856a1c13afed6edc5ee4f90eb48d5a838fbdc5edc6a20cc0d62e",
+    "produktvergleich-recherche/data/hab-group-profiles.json": "8f7bc76b921305426243f935fa54ec48b5726167dd81e1dd6eec263ae10e0a36",
+    "produktvergleich-recherche/data/hab-topic-catalog.json": "95edfa65de32b41e7c28504dc46d0fd30c462216662771902893f9e1642d9285",
+    "produktvergleich-recherche/data/market-profile.json": "955bf9e48a62ea403c142c372412f60f098fe7ddf4823f1566b8b1df5fc92e34",
+    "produktvergleich-recherche/demand.php": "9fcf4638f799e47e636eeb3952bd6f14c3c50a85557f653cc452a1c2d0e3187c",
+    "produktvergleich-recherche/identity.php": "299e951041e20190d3ffbe6f1389ca47ba9138aa12dcdf2094e5a18ce8908354",
+    "produktvergleich-recherche/inspection.php": "5f249db59f2b1ea76017539bb1eb548dc42c344112d46d0f76a3e5cd8f250f6c",
+    "produktvergleich-recherche/produktvergleich-recherche.php": "2acb8c2f5443c5ba3e31994e053b414d3d9bd9ee3cc20dff72f97c9ae5eee8dc",
+    "produktvergleich-recherche/workspace.php": "ba5154d68204b46747fc6330fc58d22fa0c3c427b49123c37989bdc0d34767a7",
+    "workspace-regression.txt": "5b03a2c69a598b448e47ed22ff96a09f23ff208bb62ff15f1ee64830057e1786"
+  }
+}

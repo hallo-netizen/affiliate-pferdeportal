@@ -1,0 +1,380 @@
+{
+  "Eigenständige Rauchwarnmelder": {
+    "knowledge": {
+      "group": "Eigenständige Rauchwarnmelder",
+      "checked_on": "2026-12-02",
+      "scope": "Herstellerkandidaten; noch keine gemessene Nachfrage oder bestätigte Affiliate-Angebote. Keine Sicherheits- oder Praxisbewertung. Suchphrasen sind Modellfamilien; genaue Handelsidentität und Nutzungsebene bleiben getrennt.",
+      "products": [
+        {
+          "id": "ei650_standard",
+          "name": "Ei Electronics Ei650",
+          "group": "Eigenständige Rauchwarnmelder",
+          "identity_state": "MANUFACTURER_VARIANT_DOCUMENTED",
+          "demand_signal": "model_ei650",
+          "offer_state": "NOT_VERIFIED",
+          "sources": {
+            "manufacturer": "https://www.eielectronics.de/produkte/ei650"
+          },
+          "facts": {
+            "battery": {
+              "value": "fest eingebaut, Herstellerangabe mindestens 10 Jahre",
+              "source": "manufacturer"
+            },
+            "height_mm": {
+              "value": 50,
+              "source": "manufacturer"
+            },
+            "night_behavior": {
+              "value": "kein LED-Blinken",
+              "source": "manufacturer"
+            },
+            "standard": {
+              "value": "EN 14604, Q-Label laut Hersteller",
+              "source": "manufacturer"
+            }
+          },
+          "market_evidence": {
+            "state": "UNKNOWN",
+            "note": "Herstellerfamilie dokumentiert; Handelsstatus des exakten Pakets offen."
+          }
+        },
+        {
+          "id": "abus_rwm150",
+          "name": "ABUS RWM150",
+          "group": "Eigenständige Rauchwarnmelder",
+          "identity_state": "MANUFACTURER_VARIANT_DOCUMENTED",
+          "demand_signal": "model_abus150",
+          "offer_state": "NOT_VERIFIED",
+          "sources": {
+            "manufacturer": "https://www.abus.com/de/Privat/Brandschutz-Gefahrenmelder/Brandschutz/Rauchwarnmelder/Rauchmelder/RWM150"
+          },
+          "facts": {
+            "battery": {
+              "value": "fest eingebaut, Herstellerangabe bis 10 Jahre",
+              "source": "manufacturer"
+            },
+            "height_mm": {
+              "value": 36,
+              "source": "manufacturer"
+            },
+            "standard": {
+              "value": "DIN EN 14604, VdS 3131 laut Hersteller",
+              "source": "manufacturer"
+            }
+          },
+          "market_evidence": {
+            "state": "UNKNOWN",
+            "note": "Herstellerfamilie dokumentiert; Handelsstatus des exakten Pakets offen."
+          }
+        },
+        {
+          "id": "hekatron_genius_plus_edition",
+          "name": "Hekatron Genius Plus Edition",
+          "group": "Eigenständige Rauchwarnmelder",
+          "identity_state": "MANUFACTURER_VARIANT_DOCUMENTED",
+          "demand_signal": "model_genius",
+          "offer_state": "NOT_VERIFIED",
+          "sources": {
+            "manufacturer": "https://www.hekatron-brandschutz.de/produkte/rauchmelder/produkte/genius-plus"
+          },
+          "facts": {
+            "night_behavior": {
+              "value": "nächtliche Unterdrückung von Störungsmeldungen laut Hersteller; Brandalarm bleibt aktiv",
+              "source": "manufacturer"
+            },
+            "app_readout": {
+              "value": true,
+              "source": "manufacturer"
+            },
+            "battery": {
+              "value": "fest eingebaut; Hersteller bezeichnet Gerät als 10-Jahres-Melder",
+              "source": "manufacturer"
+            },
+            "standard": {
+              "value": "VdS und Q-Label laut Hersteller",
+              "source": "manufacturer"
+            }
+          },
+          "market_evidence": {
+            "state": "UNKNOWN",
+            "note": "Herstellerfamilie dokumentiert; Handelsstatus des exakten Pakets offen."
+          }
+        }
+      ]
+    },
+    "criteria": [
+      {
+        "fact": "battery",
+        "signal": "battery",
+        "preferences": []
+      },
+      {
+        "fact": "night_behavior",
+        "signal": "night",
+        "preferences": []
+      },
+      {
+        "fact": "height_mm",
+        "signal": "size",
+        "preferences": []
+      },
+      {
+        "fact": "app_readout",
+        "signal": "maintenance",
+        "preferences": []
+      },
+      {
+        "fact": "standard",
+        "signal": "comparison",
+        "preferences": []
+      }
+    ]
+  },
+  "Vernetzte Wasserleckmelder": {
+    "knowledge": {
+      "group": "Vernetzte Wasserleckmelder",
+      "checked_on": "2026-12-02",
+      "scope": "Herstellerkandidaten; noch keine gemessene Nachfrage oder bestätigte Affiliate-Angebote. Keine Sicherheits- oder Praxisbewertung. Suchphrasen sind Modellfamilien; genaue Handelsidentität und Nutzungsebene bleiben getrennt.",
+      "products": [
+        {
+          "id": "tapo_t300",
+          "name": "Tapo T300",
+          "group": "Vernetzte Wasserleckmelder",
+          "identity_state": "MANUFACTURER_VARIANT_DOCUMENTED",
+          "demand_signal": "model_t300",
+          "offer_state": "NOT_VERIFIED",
+          "sources": {
+            "manufacturer": "https://www.tp-link.com/de/smart-home/smart-sensor/tapo-t300/"
+          },
+          "facts": {
+            "protection": {
+              "value": "IP67",
+              "source": "manufacturer"
+            },
+            "alarm_location": {
+              "value": "integrierte Sirene",
+              "source": "manufacturer"
+            },
+            "app_hub": {
+              "value": "Tapo Hub erforderlich",
+              "source": "manufacturer"
+            },
+            "battery": {
+              "value": "Herstellerangabe mindestens 1 Jahr",
+              "source": "manufacturer"
+            }
+          },
+          "market_evidence": {
+            "state": "UNKNOWN",
+            "note": "Herstellerfamilie dokumentiert; Handelsstatus des exakten Pakets offen."
+          }
+        },
+        {
+          "id": "hmip_swd2_160017a0",
+          "name": "Homematic IP HmIP-SWD-2 (160017A0)",
+          "group": "Vernetzte Wasserleckmelder",
+          "identity_state": "MANUFACTURER_VARIANT_DOCUMENTED",
+          "demand_signal": "model_swd2",
+          "offer_state": "NOT_VERIFIED",
+          "sources": {
+            "manufacturer": "https://homematic-ip.com/de/produkt/wassersensor"
+          },
+          "facts": {
+            "protection": {
+              "value": "IP44",
+              "source": "manufacturer"
+            },
+            "alarm_location": {
+              "value": "integrierte Sirene",
+              "source": "manufacturer"
+            },
+            "battery": {
+              "value": "Herstellerangabe typisch 5 Jahre",
+              "source": "manufacturer"
+            }
+          },
+          "market_evidence": {
+            "state": "CURRENT",
+            "note": "Hersteller-Produktseite mit Bestellinformationen; keine Lagerbestandsprüfung.",
+            "source_kind": "MANUFACTURER",
+            "source": "manufacturer",
+            "checked_on": "2026-12-02"
+          },
+          "trade_evidence": [
+            {
+              "type": "EAN",
+              "value": "4047976600175",
+              "status": "VERIFIED_EXACT_PACKAGE",
+              "scope": "EXACT_PACKAGE",
+              "product_id": "hmip_swd2_160017a0",
+              "source_kind": "MANUFACTURER",
+              "source": "manufacturer",
+              "checked_on": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "aqara_water_family",
+          "name": "Aqara Water Leak Sensor",
+          "group": "Vernetzte Wasserleckmelder",
+          "identity_state": "MODEL_FAMILY_DOCUMENTED",
+          "demand_signal": "model_aqara_water",
+          "offer_state": "NOT_VERIFIED",
+          "sources": {
+            "manufacturer": "https://www.aqara.com/de/product/water-sensor/"
+          },
+          "facts": {
+            "protection": {
+              "value": "IP67",
+              "source": "manufacturer"
+            },
+            "alarm_location": {
+              "value": "Alarm über Hub dokumentiert",
+              "source": "manufacturer"
+            },
+            "app_hub": {
+              "value": "Aqara Hub erforderlich",
+              "source": "manufacturer"
+            },
+            "battery": {
+              "value": "Herstellerangabe über 2 Jahre bei normaler Nutzung",
+              "source": "manufacturer"
+            }
+          },
+          "market_evidence": {
+            "state": "UNKNOWN",
+            "note": "Herstellerfamilie dokumentiert; Handelsstatus des exakten Pakets offen."
+          }
+        }
+      ]
+    },
+    "criteria": [
+      {
+        "fact": "alarm_location",
+        "signal": "local_alarm",
+        "preferences": [
+          {
+            "condition": "Integrierte Sirene ausdrücklich gewünscht",
+            "equals": "integrierte Sirene"
+          }
+        ]
+      },
+      {
+        "fact": "protection",
+        "signal": "protection",
+        "preferences": [
+          {
+            "condition": "IP67 laut Hersteller gewünscht",
+            "equals": "IP67"
+          }
+        ]
+      },
+      {
+        "fact": "app_hub",
+        "signal": "app",
+        "preferences": []
+      },
+      {
+        "fact": "battery",
+        "signal": "battery",
+        "preferences": []
+      }
+    ]
+  },
+  "Mechanische Paketempfangsboxen": {
+    "knowledge": {
+      "group": "Mechanische Paketempfangsboxen",
+      "checked_on": "2026-12-02",
+      "scope": "Herstellerkandidaten; noch keine gemessene Nachfrage oder bestätigte Affiliate-Angebote. Keine Sicherheits- oder Praxisbewertung. Suchphrasen sind Modellfamilien; genaue Handelsidentität und Nutzungsebene bleiben getrennt.",
+      "products": [
+        {
+          "id": "eboxx_e634_s_w",
+          "name": "Burg-Wächter eBoxx E 634 S W",
+          "group": "Mechanische Paketempfangsboxen",
+          "identity_state": "MANUFACTURER_VARIANT_DOCUMENTED",
+          "demand_signal": "model_eboxx",
+          "offer_state": "NOT_VERIFIED",
+          "sources": {
+            "manufacturer": "https://burg.biz/products/eboxx-e-634-s-w"
+          },
+          "facts": {
+            "volume_l": {
+              "value": 98,
+              "source": "manufacturer"
+            },
+            "mounting": {
+              "value": "Wand oder Boden",
+              "source": "manufacturer"
+            },
+            "closing": {
+              "value": "mechanisch",
+              "source": "manufacturer"
+            },
+            "weather": {
+              "value": "Hersteller empfiehlt geschützten Standort",
+              "source": "manufacturer"
+            }
+          },
+          "market_evidence": {
+            "state": "UNKNOWN",
+            "note": "Herstellerfamilie dokumentiert; Handelsstatus des exakten Pakets offen."
+          },
+          "trade_evidence": [
+            {
+              "type": "EAN",
+              "value": "4003482377109",
+              "status": "VERIFIED_EXACT_PACKAGE",
+              "scope": "EXACT_PACKAGE",
+              "product_id": "eboxx_e634_s_w",
+              "source_kind": "MANUFACTURER",
+              "source": "manufacturer",
+              "checked_on": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "biohort_parcel_family",
+          "name": "Biohort Paket-Box",
+          "group": "Mechanische Paketempfangsboxen",
+          "identity_state": "MODEL_FAMILY_DOCUMENTED",
+          "demand_signal": "model_biohort",
+          "offer_state": "NOT_VERIFIED",
+          "sources": {
+            "manufacturer": "https://www.biohort.com/de-de/p/paket-box"
+          },
+          "facts": {
+            "delivery": {
+              "value": "zerlegt geliefert",
+              "source": "manufacturer"
+            },
+            "weather": {
+              "value": "Herstellerangabe schlagregendicht",
+              "source": "manufacturer"
+            }
+          },
+          "market_evidence": {
+            "state": "UNKNOWN",
+            "note": "Herstellerfamilie dokumentiert; Handelsstatus des exakten Pakets offen."
+          }
+        }
+      ]
+    },
+    "criteria": [
+      {
+        "fact": "closing",
+        "signal": "mechanical",
+        "preferences": []
+      },
+      {
+        "fact": "volume_l",
+        "signal": "size",
+        "preferences": []
+      },
+      {
+        "fact": "weather",
+        "signal": "weather",
+        "preferences": []
+      }
+    ]
+  }
+}
