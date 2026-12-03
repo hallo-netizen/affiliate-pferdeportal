@@ -1,0 +1,216 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Mash für Pferde mit Magengeschwüren passend zur Ration auswählen",
+    "target_keyword": "mash magengeschwür pferd",
+    "category": "mash-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "51c171821e4083f3202d266b88319a8887b285b69ddd66deeea90bba02b9a915"
+  },
+  "content_profile": {
+    "search_intent": "Mash bei diagnostizierten Magengeschwüren des Pferdes anhand der tierärztlich abgestimmten Ration und konkreter Rezepturen beurteilen, Grenzen der Futterwahl erklären; keine Behandlung oder Heilversprechen. Spezifische Erkrankung statt allgemeiner Magenprobleme oder Darmverdauung."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "MSD Veterinary Manual – Feeding the Sick Horse and Other Equids",
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids"
+        },
+        {
+          "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses",
+          "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses"
+        },
+        {
+          "source_title": "British Horse Society – Feeding horses",
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/"
+        }
+      ],
+      "claims": [
+        "Magengeschwüre beim Pferd umfassen Erkrankungen der drüsenlosen und der drüsenhaltigen Magenschleimhaut.",
+        "Bei Magengeschwüren längere Fresspausen vermeiden und Raufutter möglichst durchgehend anbieten.",
+        "Falls Kraftfutter benötigt wird, kohlenhydratarme bis mäßig kohlenhydratreiche Mischungen in kleinen Mahlzeiten entsprechend dem Bedarf einplanen.",
+        "Die Behandlung von Magengeschwüren wird tierärztlich festgelegt.",
+        "Für spezifische Fütterungsempfehlungen bei Erkrankungen der drüsenhaltigen Magenschleimhaut gibt es begrenzte wissenschaftliche Belege.",
+        "Futteränderungen schrittweise vornehmen.",
+        "Kraftfutter bei Magengeschwüren sparsam einsetzen, bei Bedarf zur Erhaltung der Körperkondition."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "mash magengeschwür pferd",
+      "topic": "Mash für Pferde mit Magengeschwüren passend zur Ration auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mash-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Mash für Pferde mit Magengeschwüren passend zur Ration auswählen",
+      "decision_criteria": [
+        "Raufutterversorgung",
+        "Zusammensetzung und Portionsgröße",
+        "Tierärztlich abgestimmter Futterplan"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "MSD Veterinary Manual – Feeding the Sick Horse and Other Equids",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids",
+        "evidence_text": "EGUS encompasses both equine squamous gastric disease (ESGD) and equine glandular gastric disease (EGGD)",
+        "evidence_text_sha256": "1c8f23c4579039d03352042e4c45c7068712a633e843527575e976df2356a720",
+        "statement": "Magengeschwüre beim Pferd umfassen Erkrankungen der drüsenlosen und der drüsenhaltigen Magenschleimhaut.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_title": "MSD Veterinary Manual – Feeding the Sick Horse and Other Equids",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids",
+        "evidence_text": "not exceeding 4 hours without access to forage",
+        "evidence_text_sha256": "fc1bde15ca84eb5742ddbc87a502291d77fa442417b357c045c040f2db5a79d8",
+        "statement": "Bei Magengeschwüren längere Fresspausen vermeiden und Raufutter möglichst durchgehend anbieten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_title": "MSD Veterinary Manual – Feeding the Sick Horse and Other Equids",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids",
+        "evidence_text": "Concentrates with low-moderate NSC content can be fed in multiple small meals per individual needs",
+        "evidence_text_sha256": "097055cb5772dc4bb446498fe91c4928ea8ed401dc78e8f35e74e5789d5dffa0",
+        "statement": "Falls Kraftfutter benötigt wird, kohlenhydratarme bis mäßig kohlenhydratreiche Mischungen in kleinen Mahlzeiten entsprechend dem Bedarf einplanen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses",
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+        "evidence_text": "To treat ulcers in your horse, the veterinarian will consider",
+        "evidence_text_sha256": "92166dfda123fc53d34927bb48b5fef10536e0be93f2ceeb059eb992cd40efc8",
+        "statement": "Die Behandlung von Magengeschwüren wird tierärztlich festgelegt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_title": "MSD Veterinary Manual – Feeding the Sick Horse and Other Equids",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids",
+        "evidence_text": "Little scientific evidence exists to describe specific dietary recommendations for EGGD",
+        "evidence_text_sha256": "8c0327a1b149f451087f59747ab3a071d16cf95c87cb709f817101e557704da0",
+        "statement": "Für spezifische Fütterungsempfehlungen bei Erkrankungen der drüsenhaltigen Magenschleimhaut gibt es begrenzte wissenschaftliche Belege.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F6": {
+        "source_title": "British Horse Society – Feeding horses",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "evidence_text": "Make changes to feed gradually",
+        "evidence_text_sha256": "9ab9e4b38448e3a33a9008e67f720ce32ea028973b9199ec3f3f7107f7299ac2",
+        "statement": "Futteränderungen schrittweise vornehmen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F7": {
+        "source_title": "MSD Veterinary Manual – Feeding the Sick Horse and Other Equids",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-the-sick-horse-and-other-equids",
+        "evidence_text": "concentrate feeds should be used sparingly but may be necessary for maintaining condition",
+        "evidence_text_sha256": "6cac2c16a0e2481eb5f2e78f52d9e7e62a430f0e6637d983637faa31657298af",
+        "statement": "Kraftfutter bei Magengeschwüren sparsam einsetzen, bei Bedarf zur Erhaltung der Körperkondition.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mash-beratung/",
+        "anchor": "Beratung Mash",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/mash-anwendung/",
+        "anchor": "Anwendung Mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mash-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/mash-anwendung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mash-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Mash",
+      "Magengeschwüre",
+      "Magen",
+      "Raufutter",
+      "Futter",
+      "Ration",
+      "Kohlenhydrate"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die individuelle Futterauswahl und die praktische Verwendung werden anhand der Kriterien im Fließtext erläutert; eine zusätzliche Tabelle wiederholt die Angaben."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
