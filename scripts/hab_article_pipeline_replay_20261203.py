@@ -26,7 +26,7 @@ def extract(start, next_start, text):
 slot = extract("    public function hab_bw_article_slot(", "    public function hab_bw_area_slot(", main)
 render = extract("    private function article_plan_render_products(", "    private function article_plan_apply_to_content(", trait)
 assert "article_plan_render_products(" in slot and "hb_amazon_article_fallback(" in slot
-assert "ranked_campaigns_for_slot(" in render and "article_plan_product_quality_report(" in render
+assert "ranked_campaigns_for_slot(" in render and "article_product_quality_report(" in render
 assert "add_filter('hbdp_article_product_cards_html'" in bridge
 assert "function article_products(" in bridge
 assert "ppar-article-product-block" in render and "ppar-article-product-card" in render
