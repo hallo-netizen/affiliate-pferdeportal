@@ -16,17 +16,13 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-          "source_title": "Allianz – OP-Versicherung für Pferde"
-        },
-        {
           "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
           "source_title": "Uelzener – Pferde-OP-Versicherung und Kolik-Versicherung"
         }
       ],
       "claims": [
-        "Der Allianz OP-Schutz deckt medizinisch notwendige Operationen im tariflichen Umfang ab.",
-        "Die Vollversicherung unterscheidet sich vom reinen OP-Schutz durch Leistungen für notwendige Behandlungen ohne Operation.",
+        "Die OP-Versicherung erstattet Leistungen im Zusammenhang mit einer versicherten Operation.",
+        "Eine Pferdekrankenversicherung umfasst darüber hinaus notwendige ambulante und stationäre Behandlungen.",
         "Die Uelzener nennt drei Tage Vorbehandlung und siebzehn Kalendertage Nachbehandlung.",
         "Klinikunterbringung einschließlich Futter ist bei der Uelzener bis zur gewählten Grenze enthalten.",
         "Medizinisch notwendige bildgebende Diagnostik im versicherten Operationszeitraum kann erstattet werden.",
@@ -55,22 +51,22 @@
     },
     "research_claims": {
       "F1": {
-        "source_title": "Allianz – OP-Versicherung für Pferde",
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "evidence_text": "Der Pferde OP-Schutz deckt die Kosten für medizinisch notwendige Operationen ab.",
-        "evidence_text_sha256": "29db57eb322a6b3012c2a4c8653f1b7c88740b1c16844e5274adc614c887096f",
-        "statement": "Der Allianz OP-Schutz deckt medizinisch notwendige Operationen im tariflichen Umfang ab.",
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "In der OP-Versicherung werden Leistungen erstattet, die mit einer versicherten OP zusammenhängen.",
+        "evidence_text_sha256": "50915182ef604e8fe073ef2c5d9bf04539ecc3b548be3c307cd2eedea2c6dd85",
+        "statement": "Die OP-Versicherung erstattet Leistungen im Zusammenhang mit einer versicherten Operation.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F2": {
-        "source_title": "Allianz – OP-Versicherung für Pferde",
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "evidence_text": "auch die Kosten für notwendige Behandlungen ohne Operationen",
-        "evidence_text_sha256": "ac883e0615fb749ef8c4e097a8795ef75ebcefbdb40695730abd2433a3f7fee2",
-        "statement": "Die Vollversicherung unterscheidet sich vom reinen OP-Schutz durch Leistungen für notwendige Behandlungen ohne Operation.",
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "die sämtliche Leistungen der OP-Versicherung umfasst und zusätzlich alle anderen notwendigen medizinischen Behandlungen (ambulant und stationär) abdeckt.",
+        "evidence_text_sha256": "e99a06781e7172909dd6d25f40ac0b50f3e664cabfc526ecaf3584eea957d2c6",
+        "statement": "Eine Pferdekrankenversicherung umfasst darüber hinaus notwendige ambulante und stationäre Behandlungen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
