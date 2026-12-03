@@ -29,10 +29,10 @@
         }
       ],
       "claims": [
-        "Die DFSI-Studie 2026 führt die Uelzener in der Bewertung der Pferde-OP-Tarife.",
-        "Die DFSI-Gesamtwertung gewichtet die Leistungsmerkmale mit 75 Prozent.",
-        "Die DFSI-Gesamtwertung gewichtet Prämien mit 25 Prozent.",
-        "Die DFSI-Gesamtwertung führt die Uelzener Pferde-OP-Versicherung #2024 mit 96,6 Prozent.",
+        "Die DFSI-Studie 2026 kombiniert für Pferde-OP-Tarife Leistungsumfang und Prämie.",
+        "Die Leistungsmerkmale werden mit 75 Prozent gewichtet.",
+        "Die Prämienbewertung macht 25 Prozent aus.",
+        "Die DFSI-Tabelle weist für die Uelzener Pferde-OP-Versicherung #2024 96,6 Prozent aus.",
         "CHECK24 gibt für seinen Pferde-OP-Versicherungsvergleich eine Marktabdeckung von 33 Prozent an.",
         "CHECK24 unterscheidet die jährliche Leistungsgrenze von der Grenze je Operation.",
         "Vorerkrankungen können laut CHECK24 beim Pferde-OP-Schutz zu Ausschlüssen führen."
@@ -60,9 +60,9 @@
       "F1": {
         "source_title": "DFSI – Die besten Tierkrankenversicherungen 2026",
         "source_url": "https://www.dfsi-institut.de/studie/163/die-besten-tierkrankenversicherungen-2026",
-        "evidence_text": "Uelzener",
-        "evidence_text_sha256": "8de3fdb615647713633f986f36c98d1cffc6cba52af372b5793f39674dec460d",
-        "statement": "Die DFSI-Studie 2026 führt die Uelzener in der Bewertung der Pferde-OP-Tarife.",
+        "evidence_text": "Die Gesamtbewertung der Pferde-OP-Versicherung verbindet den ermittelten Leistungsumfang mit dem Prämienvergleich.",
+        "evidence_text_sha256": "62a92f110b6317511c09bd2148dbf2c47bf8b7c59e454221093af69c8f1d84b8",
+        "statement": "Die DFSI-Studie 2026 kombiniert für Pferde-OP-Tarife Leistungsumfang und Prämie.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -71,9 +71,9 @@
       "F2": {
         "source_title": "DFSI – Die besten Tierkrankenversicherungen 2026",
         "source_url": "https://www.dfsi-institut.de/studie/163/die-besten-tierkrankenversicherungen-2026",
-        "evidence_text": "Bewertung Leistungsmerkmale (Gewichtung 75%)",
-        "evidence_text_sha256": "c1e5490849401ebed888db0d0ee8cf0f0821552891d8f61963bca6957e03398e",
-        "statement": "Die DFSI-Gesamtwertung gewichtet die Leistungsmerkmale mit 75 Prozent.",
+        "evidence_text": "In die Gesamtbewertung gehen die Leistungsmerkmale mit einem Gewicht von 75 Prozent ein.",
+        "evidence_text_sha256": "47050da258c3bc98d3cd398cced3ec49d0f307aa4ab6b421691f20f5746c100b",
+        "statement": "Die Leistungsmerkmale werden mit 75 Prozent gewichtet.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -82,9 +82,9 @@
       "F3": {
         "source_title": "DFSI – Die besten Tierkrankenversicherungen 2026",
         "source_url": "https://www.dfsi-institut.de/studie/163/die-besten-tierkrankenversicherungen-2026",
-        "evidence_text": "Bewertung Prämienhöhe (Gewichtung 25%)",
-        "evidence_text_sha256": "badca59d0271bc8f0ed1a0be88ac7a5c730294b1a13abd07c88d2953532e32f6",
-        "statement": "Die DFSI-Gesamtwertung gewichtet Prämien mit 25 Prozent.",
+        "evidence_text": "Die Prämienbewertung macht die verbleibenden 25 Prozent aus.",
+        "evidence_text_sha256": "67ed5bae0ce2c316969c7c52568ec8fbd3f93ef8b1a18b5aaee963be17fea6fd",
+        "statement": "Die Prämienbewertung macht 25 Prozent aus.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -93,9 +93,9 @@
       "F4": {
         "source_title": "DFSI – Die besten Tierkrankenversicherungen 2026",
         "source_url": "https://www.dfsi-institut.de/studie/163/die-besten-tierkrankenversicherungen-2026",
-        "evidence_text": "96,6%",
-        "evidence_text_sha256": "895161439c220f004a9a680696a4cabb60dcfbbf1c85d300429e2f1e333b7df6",
-        "statement": "Die DFSI-Gesamtwertung führt die Uelzener Pferde-OP-Versicherung #2024 mit 96,6 Prozent.",
+        "evidence_text": "Uelzener Pferde-OP-Versicherung #2024 96,6%",
+        "evidence_text_sha256": "bd3a202b3571618dea8be53413bc77224502e172dfac0fc68ffd773d4dda02f1",
+        "statement": "Die DFSI-Tabelle weist für die Uelzener Pferde-OP-Versicherung #2024 96,6 Prozent aus.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
