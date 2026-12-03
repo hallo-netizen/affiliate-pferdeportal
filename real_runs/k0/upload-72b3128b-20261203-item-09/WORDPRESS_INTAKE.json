@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Gibt es eine Pferde-OP-Versicherung ohne Wartezeit?",
+      "target_keyword": "pferde op-versicherung ohne wartezeit",
+      "category": "pferde-op-versicherung-leistungen",
+      "article_type": "FAQ",
+      "plan_slot": "02db979cc68b2795b1ea77c6e98c7a568f7ea69d8eee2abebb04eaf2f61143bc"
+    }
+  ],
+  "batch_sha256": "fd30870bf52a3e72354c129e115d85be852c423c1a5a3abb854fc8b1fe4c4c12"
+}

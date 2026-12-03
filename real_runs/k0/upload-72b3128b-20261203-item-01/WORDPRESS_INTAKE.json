@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Mash für Pferde mit Cushing passend zur Ration auswählen",
+      "target_keyword": "mash für cushing-pferde",
+      "category": "mash-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "36c4c0ad54b5c3748fc36ed16f6850f9bcf00a5bddb90f3de614562487ae3552"
+    }
+  ],
+  "batch_sha256": "6cf9ba06fa348d62bb20c38dfef3ace56207a09f9d109bc4ad3307700b2681d5"
+}

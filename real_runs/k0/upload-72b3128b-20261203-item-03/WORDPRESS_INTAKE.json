@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie reagiert man auf das Ziehen nach außen beim Longieren?",
+      "target_keyword": "Was tun, wenn das Pferd beim Longieren nach außen zieht?",
+      "category": "ausbildung-reitweisen",
+      "article_type": "FAQ",
+      "plan_slot": "1663b6eea28f3715540561827ee0bf99d0d9483efb81c792cae8c65c153e3517"
+    }
+  ],
+  "batch_sha256": "91291b20f7ef2901277d6601c24ec6386a07f3afbb7e6c5aafd5eea8629f32b2"
+}

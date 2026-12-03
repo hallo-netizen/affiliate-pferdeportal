@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welche Wartezeiten gelten bei einer Pferde-OP-Versicherung?",
+      "target_keyword": "pferde op versicherung wartezeit",
+      "category": "pferde-op-versicherung-leistungen",
+      "article_type": "FAQ",
+      "plan_slot": "13768981ecb88a252c232d0a4ce9fa3a2c2092e93382b37073062ddd44fc4719"
+    }
+  ],
+  "batch_sha256": "cef1e2eb639a2f582bdec6310207fa796d3e82721966c96313cc32ccefb534f6"
+}

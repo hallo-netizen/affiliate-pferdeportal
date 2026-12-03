@@ -1,0 +1,266 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 13,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Mash für Pferde mit Cushing passend zur Ration auswählen",
+        "target_keyword": "mash für cushing-pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "36c4c0ad54b5c3748fc36ed16f6850f9bcf00a5bddb90f3de614562487ae3552"
+      },
+      {
+        "title": "Ein Pferd als Anfänger richtig longieren",
+        "target_keyword": "Wie longiert man ein Pferd als Anfänger richtig?",
+        "category": "ausbildung-reitweisen",
+        "article_type": "Pflege",
+        "plan_slot": "88fcd101607bbb4dfa57117e8b0b64578959b123c4aca7725af19ff41c7b1bd2"
+      },
+      {
+        "title": "Wie reagiert man auf das Ziehen nach außen beim Longieren?",
+        "target_keyword": "Was tun, wenn das Pferd beim Longieren nach außen zieht?",
+        "category": "ausbildung-reitweisen",
+        "article_type": "FAQ",
+        "plan_slot": "1663b6eea28f3715540561827ee0bf99d0d9483efb81c792cae8c65c153e3517"
+      },
+      {
+        "title": "Ein Pferd ruhig und sicher begrüßen",
+        "target_keyword": "Wie begrüßt man ein Pferd richtig?",
+        "category": "pferde-verstehen",
+        "article_type": "Pflege",
+        "plan_slot": "67b3b2933a0232455952f66f80ac3124906ec7309f90c33e8324a2977cada827"
+      },
+      {
+        "title": "Welche Körpersprache ist beim Longieren wichtig?",
+        "target_keyword": "Welche Körpersprache wird beim Longieren wichtig?",
+        "category": "ausbildung-reitweisen",
+        "article_type": "FAQ",
+        "plan_slot": "f548b65848bf172bd2773b36efd8575fc5882ad7856d2d7f9f1bf4fb4319d852"
+      },
+      {
+        "title": "Was kostet eine Kolikoperation beim Pferd im Jahr 2026?",
+        "target_keyword": "Wie hoch sind die Kosten für eine Kolik-OP bei Pferden im Jahr 2026?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "4e4db3c18ad27979560eb47304d1d2d33030de885ce13531109335cf3da21008"
+      },
+      {
+        "title": "Die passende Pferde-OP-Versicherung auswählen",
+        "target_keyword": "op versicherung pferde",
+        "category": "pferde-op-versicherung-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "ee1af95333d6156fb85f5bc4acc12e665ec2baf8e81db7e6be21f3debcf80fb8"
+      },
+      {
+        "title": "Welche Wartezeiten gelten bei einer Pferde-OP-Versicherung?",
+        "target_keyword": "pferde op versicherung wartezeit",
+        "category": "pferde-op-versicherung-leistungen",
+        "article_type": "FAQ",
+        "plan_slot": "13768981ecb88a252c232d0a4ce9fa3a2c2092e93382b37073062ddd44fc4719"
+      },
+      {
+        "title": "Gibt es eine Pferde-OP-Versicherung ohne Wartezeit?",
+        "target_keyword": "pferde op-versicherung ohne wartezeit",
+        "category": "pferde-op-versicherung-leistungen",
+        "article_type": "FAQ",
+        "plan_slot": "02db979cc68b2795b1ea77c6e98c7a568f7ea69d8eee2abebb04eaf2f61143bc"
+      },
+      {
+        "title": "Pferde-OP-Versicherungen mit vierfachem GOT-Satz beurteilen",
+        "target_keyword": "pferde-op-versicherung 4-facher satz",
+        "category": "pferde-op-versicherung-leistungen",
+        "article_type": "Beratung",
+        "plan_slot": "d682a584aeb7470373ca093d50f5b18b6787094fb97cda264a44edbeb6d9c500"
+      },
+      {
+        "title": "Bietet die Basler eine OP-Versicherung für Pferde an?",
+        "target_keyword": "basler pferde op versicherung",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "10846119d65fb7f025c8efc19aafcb07122b24260c84aad9b35ec8213805217f"
+      },
+      {
+        "title": "Pferdehaftpflicht und OP-Versicherung sinnvoll kombinieren",
+        "target_keyword": "pferde-haftpflicht und op-versicherung",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "26c69af045244c9d4cf1f3a55aec07c326dfba5eb1378158b96417b9b99b66d0"
+      },
+      {
+        "title": "Was übernimmt eine Pferde-OP-Versicherung?",
+        "target_keyword": "Was übernimmt eine Pferde-OP-Versicherung?",
+        "category": "pferde-op-versicherung-leistungen",
+        "article_type": "FAQ",
+        "plan_slot": "e923e4ea651e325f937866c49fbb5d0e3833517069c83026b74365a5e28fbdd5"
+      }
+    ],
+    "batch_sha256": "72b3128bc7ddd52b4304ce98a5aa5d0cb20b530dccef47cef62d04af52343b39"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Mash für Pferde mit Cushing passend zur Ration auswählen",
+        "target_keyword": "mash für cushing-pferde",
+        "category": "mash-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "36c4c0ad54b5c3748fc36ed16f6850f9bcf00a5bddb90f3de614562487ae3552"
+      },
+      "order_id": "TXE-2d3f7e62a36c8a15e74e22e28ab1c3af",
+      "article_id": "article:f3ce42b247896ec83d47fd25",
+      "search_intent": "Mash für Pferde mit Cushing beziehungsweise PPID anhand der Zusammensetzung und der individuell fachlich abgestimmten Ration auswählen; Futterwahl statt Behandlung, abgegrenzt vom bestehenden Mineralfutterbeitrag zu Cushing."
+    },
+    {
+      "metadata_binding": {
+        "title": "Ein Pferd als Anfänger richtig longieren",
+        "target_keyword": "Wie longiert man ein Pferd als Anfänger richtig?",
+        "category": "ausbildung-reitweisen",
+        "article_type": "Pflege",
+        "plan_slot": "88fcd101607bbb4dfa57117e8b0b64578959b123c4aca7725af19ff41c7b1bd2"
+      },
+      "order_id": "TXE-b1801b54627c74b19db43b9d5c219575",
+      "article_id": "article:4e9349ece587e370c23fc3b2",
+      "search_intent": "Anfängern das richtige und sichere Longieren eines Pferdes von der Vorbereitung über die ersten Signale bis zum Beenden einer einfachen Einheit erklären; nicht nur Kappzaum, Standort oder Hinausschicken behandeln."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie reagiert man auf das Ziehen nach außen beim Longieren?",
+        "target_keyword": "Was tun, wenn das Pferd beim Longieren nach außen zieht?",
+        "category": "ausbildung-reitweisen",
+        "article_type": "FAQ",
+        "plan_slot": "1663b6eea28f3715540561827ee0bf99d0d9483efb81c792cae8c65c153e3517"
+      },
+      "order_id": "TXE-decb292405db9f9cf9da960934992b04",
+      "article_id": "article:6d7d71bfb928de5016ba3b26",
+      "search_intent": "Erklären, wie man reagiert, wenn ein Pferd beim Longieren nach außen zieht; konkrete Ursachen und sichere Korrekturmöglichkeiten dieser Situation statt allgemeiner Longierfehler."
+    },
+    {
+      "metadata_binding": {
+        "title": "Ein Pferd ruhig und sicher begrüßen",
+        "target_keyword": "Wie begrüßt man ein Pferd richtig?",
+        "category": "pferde-verstehen",
+        "article_type": "Pflege",
+        "plan_slot": "67b3b2933a0232455952f66f80ac3124906ec7309f90c33e8324a2977cada827"
+      },
+      "order_id": "TXE-8b1d0beef71fa43d53f9e3119b22e00a",
+      "article_id": "article:a169b83e91a67bcf61274e6b",
+      "search_intent": "Ein Pferd bei der ersten Annäherung oder im täglichen Umgang ruhig und sicher begrüßen und seine Reaktion respektieren; konkrete Handlung beim Kontaktaufbau statt allgemeiner Anzeichen von Zuneigung."
+    },
+    {
+      "metadata_binding": {
+        "title": "Welche Körpersprache ist beim Longieren wichtig?",
+        "target_keyword": "Welche Körpersprache wird beim Longieren wichtig?",
+        "category": "ausbildung-reitweisen",
+        "article_type": "FAQ",
+        "plan_slot": "f548b65848bf172bd2773b36efd8575fc5882ad7856d2d7f9f1bf4fb4319d852"
+      },
+      "order_id": "TXE-59ed12827e5dfdd893ae061a2479dab5",
+      "article_id": "article:4c0ec37a63181e364d8d52b6",
+      "search_intent": "Die beim Longieren wichtigen Körpersignale der longierenden Person und die Reaktionen des Pferdes erklären; Schwerpunkt Verständigung, Richtung, Tempo und Druckentlastung statt ausschließlich Standort."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was kostet eine Kolikoperation beim Pferd im Jahr 2026?",
+        "target_keyword": "Wie hoch sind die Kosten für eine Kolik-OP bei Pferden im Jahr 2026?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "4e4db3c18ad27979560eb47304d1d2d33030de885ce13531109335cf3da21008"
+      },
+      "order_id": "TXE-7cd748da76e48e86de1a863d2db154bd",
+      "article_id": "article:3ba96fa2232c7c43c726cb97",
+      "search_intent": "Die Kosten einer Kolikoperation beim Pferd in Deutschland im Jahr 2026 anhand nachweisbarer aktueller Kostenangaben, Rechnungsbestandteile und unterschiedlicher Verläufe einordnen; spezifischer Jahres- und Operationsbezug statt allgemeiner teuerster Operation."
+    },
+    {
+      "metadata_binding": {
+        "title": "Die passende Pferde-OP-Versicherung auswählen",
+        "target_keyword": "op versicherung pferde",
+        "category": "pferde-op-versicherung-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "ee1af95333d6156fb85f5bc4acc12e665ec2baf8e81db7e6be21f3debcf80fb8"
+      },
+      "order_id": "TXE-4d2418f59b53942194809d7d549d6977",
+      "article_id": "article:f5408447631f836fc00923d6",
+      "search_intent": "Grundlegende Auswahl einer Pferde-OP-Versicherung anhand der individuellen Bedürfnisse, des Leistungsumfangs, tariflicher Grenzen und Kosten; keine unbelegte allgemeine Testsiegerbehauptung. Abgrenzung von reinem Kostenvergleich und reiner Leistungsübersicht."
+    },
+    {
+      "metadata_binding": {
+        "title": "Welche Wartezeiten gelten bei einer Pferde-OP-Versicherung?",
+        "target_keyword": "pferde op versicherung wartezeit",
+        "category": "pferde-op-versicherung-leistungen",
+        "article_type": "FAQ",
+        "plan_slot": "13768981ecb88a252c232d0a4ce9fa3a2c2092e93382b37073062ddd44fc4719"
+      },
+      "order_id": "TXE-19490667bf4f2598320a78f09a41b5c6",
+      "article_id": "article:61370f11e0ebbc8fb6b03ce7",
+      "search_intent": "Erklären, welche Wartezeiten bei Pferde-OP-Versicherungen üblich beziehungsweise tarifabhängig sind und ab welchem Zeitpunkt welcher Schutz gilt; besondere Fristen nach Operationsgrund berücksichtigen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Gibt es eine Pferde-OP-Versicherung ohne Wartezeit?",
+        "target_keyword": "pferde op-versicherung ohne wartezeit",
+        "category": "pferde-op-versicherung-leistungen",
+        "article_type": "FAQ",
+        "plan_slot": "02db979cc68b2795b1ea77c6e98c7a568f7ea69d8eee2abebb04eaf2f61143bc"
+      },
+      "order_id": "TXE-3432291d87255423bfa19c73602ca6cf",
+      "article_id": "article:b0f1707a0cd8e671cc8209cc",
+      "search_intent": "Prüfen, ob Pferde-OP-Versicherungen ausdrücklich ohne Wartezeit erhältlich sind und unter welchen konkreten Bedingungen oder Ausnahmen sofortiger Schutz besteht; Fokus auf tatsächlich sofort wirksame Tarife statt allgemeiner Dauer der Wartezeit."
+    },
+    {
+      "metadata_binding": {
+        "title": "Pferde-OP-Versicherungen mit vierfachem GOT-Satz beurteilen",
+        "target_keyword": "pferde-op-versicherung 4-facher satz",
+        "category": "pferde-op-versicherung-leistungen",
+        "article_type": "Beratung",
+        "plan_slot": "d682a584aeb7470373ca093d50f5b18b6787094fb97cda264a44edbeb6d9c500"
+      },
+      "order_id": "TXE-ab8702cd79771da4fadf89dced235c16",
+      "article_id": "article:319c0c454c6dff7be187110c",
+      "search_intent": "Eine Pferde-OP-Versicherung mit Erstattung bis zum vierfachen Satz der Gebührenordnung für Tierärzte beurteilen; den konkreten Erstattungsumfang und tarifliche Grenzen berücksichtigen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Bietet die Basler eine OP-Versicherung für Pferde an?",
+        "target_keyword": "basler pferde op versicherung",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "10846119d65fb7f025c8efc19aafcb07122b24260c84aad9b35ec8213805217f"
+      },
+      "order_id": "TXE-01ce9a5bbb4aa4304887300361e4de28",
+      "article_id": "article:2566802142a9e9c1ea526a81",
+      "search_intent": "Prüfen, ob unter der ausdrücklich gesuchten Bezeichnung Basler eine OP-Versicherung für Pferde angeboten wird beziehungsweise angeboten wurde und welcher Schutz gegebenenfalls erhältlich ist; Anbieterbezug erhalten, tatsächliches Angebot erst in K0 recherchieren."
+    },
+    {
+      "metadata_binding": {
+        "title": "Pferdehaftpflicht und OP-Versicherung sinnvoll kombinieren",
+        "target_keyword": "pferde-haftpflicht und op-versicherung",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "26c69af045244c9d4cf1f3a55aec07c326dfba5eb1378158b96417b9b99b66d0"
+      },
+      "order_id": "TXE-982a2ea4f4990bc25f0b25ae294c41c0",
+      "article_id": "article:c60a078f5f56f841d2ea3e73",
+      "search_intent": "Pferdehaftpflicht und OP-Versicherung nach ihren unterschiedlichen Aufgaben einordnen und klären, wie sich beide Schutzarten sinnvoll ergänzen; mögliche Kombination oder getrennte Verträge beurteilen, nicht bloß Beiträge vergleichen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was übernimmt eine Pferde-OP-Versicherung?",
+        "target_keyword": "Was übernimmt eine Pferde-OP-Versicherung?",
+        "category": "pferde-op-versicherung-leistungen",
+        "article_type": "FAQ",
+        "plan_slot": "e923e4ea651e325f937866c49fbb5d0e3833517069c83026b74365a5e28fbdd5"
+      },
+      "order_id": "TXE-8fcc77b1c2694388f49a47328121591d",
+      "article_id": "article:86c24c2a4519e90382b9c022",
+      "search_intent": "Erklären, welche Kosten und Leistungen eine Pferde-OP-Versicherung typischerweise übernimmt und welche tariflichen Begrenzungen, Ausschlüsse und Voraussetzungen gelten; reine Leistungsübersicht, abgegrenzt vom allgemeinen Auswahlratgeber."
+    }
+  ],
+  "manifest_sha256": "82ae098a67e533b81b9e8f0e63aedb2190924280069b746e4e343954795119e5"
+}

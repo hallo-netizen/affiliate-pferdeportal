@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Pferdehaftpflicht und OP-Versicherung sinnvoll kombinieren",
+      "target_keyword": "pferde-haftpflicht und op-versicherung",
+      "category": "recht-finanzen-organisation",
+      "article_type": "Beratung",
+      "plan_slot": "26c69af045244c9d4cf1f3a55aec07c326dfba5eb1378158b96417b9b99b66d0"
+    }
+  ],
+  "batch_sha256": "870fca6b81b959eb411345fca4a9864b18e68e5711a77e2c2b9c5248031dc65f"
+}

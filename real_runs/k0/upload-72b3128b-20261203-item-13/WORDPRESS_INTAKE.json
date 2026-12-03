@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Was übernimmt eine Pferde-OP-Versicherung?",
+      "target_keyword": "Was übernimmt eine Pferde-OP-Versicherung?",
+      "category": "pferde-op-versicherung-leistungen",
+      "article_type": "FAQ",
+      "plan_slot": "e923e4ea651e325f937866c49fbb5d0e3833517069c83026b74365a5e28fbdd5"
+    }
+  ],
+  "batch_sha256": "8beec0a862d99e47d7240254b9eb776a1fab61a315dffa4df1bac98ce8de9204"
+}

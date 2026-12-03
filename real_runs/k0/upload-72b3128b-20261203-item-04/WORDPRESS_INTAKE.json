@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Ein Pferd ruhig und sicher begrüßen",
+      "target_keyword": "Wie begrüßt man ein Pferd richtig?",
+      "category": "pferde-verstehen",
+      "article_type": "Pflege",
+      "plan_slot": "67b3b2933a0232455952f66f80ac3124906ec7309f90c33e8324a2977cada827"
+    }
+  ],
+  "batch_sha256": "3e304d589ca660dcc21bc11843c3d38a322ac369c7f5374cee0768edd6eb59ae"
+}

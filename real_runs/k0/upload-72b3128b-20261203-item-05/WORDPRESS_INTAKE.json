@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welche Körpersprache ist beim Longieren wichtig?",
+      "target_keyword": "Welche Körpersprache wird beim Longieren wichtig?",
+      "category": "ausbildung-reitweisen",
+      "article_type": "FAQ",
+      "plan_slot": "f548b65848bf172bd2773b36efd8575fc5882ad7856d2d7f9f1bf4fb4319d852"
+    }
+  ],
+  "batch_sha256": "dd5acaf8f5242a70109fbf922f720428716851da3db2976609b43381a798c4b3"
+}

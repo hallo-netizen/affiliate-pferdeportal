@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Was kostet eine Kolikoperation beim Pferd im Jahr 2026?",
+      "target_keyword": "Wie hoch sind die Kosten für eine Kolik-OP bei Pferden im Jahr 2026?",
+      "category": "pferdegesundheit-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "4e4db3c18ad27979560eb47304d1d2d33030de885ce13531109335cf3da21008"
+    }
+  ],
+  "batch_sha256": "036bcefa3f28916b865decbfb2dd01383a0c1e234f8d13eea3f7b57a2528f5f4"
+}
