@@ -6,9 +6,10 @@ on:
     paths:
       - .github/workflows/hab_article_product_simulation_20261203.yml
       - scripts/hab_article_pipeline_replay_20261203.py
+      - scripts/hab_rc44_kiss_candidate_build_20261203.py
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   inspect_real_hab_affiliate:
     runs-on: ubuntu-latest
@@ -20,6 +21,7 @@ jobs:
             protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE
             protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/AFFILIATE/IMPLEMENTIERUNG_FULL_CARDS_20261112/qa_buttons.py
             scripts/hab_article_pipeline_replay_20261203.py
+            scripts/hab_rc44_kiss_candidate_build_20261203.py
           sparse-checkout-cone-mode: false
       - name: Read original HAB plugin and trace exact WordPress integration
         run: |
@@ -64,3 +66,48 @@ jobs:
         run: |
           set -euo pipefail
           python3 protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/AFFILIATE/IMPLEMENTIERUNG_FULL_CARDS_20261112/qa_buttons.py
+
+      - name: Build KISS test ZIP from exact original HAB RC44 (never auto-install)
+        run: |
+          set -euo pipefail
+          python3 scripts/hab_rc44_kiss_candidate_build_20261203.py
+      - name: Replay REAL test candidate ZIP with original HAB selection, storage, rendering and negatives
+        env:
+          HAB_KISS_CANDIDATE: protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE/CANDIDATES/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_KISS_NUR_TEST.zip
+        run: |
+          set -euo pipefail
+          python3 scripts/hab_article_pipeline_replay_20261203.py | grep -E 'PASS |CANDIDATE_REAL_ZIP_FULLCHAIN_PASS|ALL KISS'
+      - name: Verify unchanged Amazon Idealo eBay original provider methods against actual candidate ZIP
+        run: |
+          set -euo pipefail
+          original=protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/AFFILIATE/IMPLEMENTIERUNG_FULL_CARDS_20261112/qa_buttons.py
+          sed 's@HAB-004-AFFILIATE/CURRENT.zip@HAB-004-AFFILIATE/CANDIDATES/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_KISS_NUR_TEST.zip@g' "$original" > /tmp/hab_candidate_provider_qa.py
+          python3 /tmp/hab_candidate_provider_qa.py
+      - name: Lint every PHP source in TEST candidate ZIP and check ZIP CRC
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from zipfile import ZipFile
+          from pathlib import Path
+          import tempfile,subprocess
+          p=Path('protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE/CANDIDATES/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_KISS_NUR_TEST.zip')
+          with ZipFile(p) as z:
+              assert z.testzip() is None
+              with tempfile.TemporaryDirectory() as d:
+                  z.extractall(d)
+                  phps=[Path(d)/n for n in z.namelist() if n.endswith('.php')]
+                  assert len(phps)==25
+                  for file in phps:
+                      r=subprocess.run(['php','-l',str(file)],capture_output=True,text=True)
+                      assert r.returncode==0,(str(file),r.stdout,r.stderr)
+          print('PASS HAB KISS TEST ZIP 25/25 PHP SYNTAX AND ALL CRC')
+          PY
+      - name: Archive TEST candidate and proof in original HAB plugin office on separate branch
+        run: |
+          set -euo pipefail
+          path=protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE/CANDIDATES
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$path/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_KISS_NUR_TEST.zip" "$path/HAB_RC44_ARTIKELPRODUKTE_KISS_TEST_REPORT.json"
+          git commit -m "Archive tested HAB RC44 article-only KISS experiment (NOT RC46; DO NOT INSTALL)"
+          git push origin HEAD:"$GITHUB_REF_NAME"
