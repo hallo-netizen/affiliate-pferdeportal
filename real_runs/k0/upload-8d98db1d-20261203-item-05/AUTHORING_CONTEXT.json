@@ -16,22 +16,22 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_title": "EQUIVA – Produktdeklaration Irish Mash von St. Hippolyt",
-          "source_url": "https://www.equiva.com/st.-hippolyt-irish-mash-7267-50269495"
+          "source_title": "St. Hippolyt – Irish Mash",
+          "source_url": "https://www.st-hippolyt.de/produkte/irish-mash/"
         },
         {
-          "source_title": "EQUIVA – Produktdeklaration Glyx-Mash von St. Hippolyt",
-          "source_url": "https://www.equiva.com/st.-hippolyt-glyx-mash-207562-51459956"
+          "source_title": "St. Hippolyt – Glyx-Mash",
+          "source_url": "https://www.st-hippolyt.de/produkte/glyx-mash/"
         }
       ],
       "claims": [
-        "Die Zutatenliste für Irish Mash von St. Hippolyt bei EQUIVA enthält Weizenkleie.",
-        "Irish Mash enthält laut der Produktdeklaration bei EQUIVA fermentierte Gerstenflocken.",
-        "Die bei EQUIVA ausgewiesenen Werte für Irish Mash sind 23 % Stärke und 10,6 % Zucker.",
-        "Die Produktdeklaration für Glyx-Mash bei EQUIVA nennt Rübentrockenschnitzel.",
-        "EQUIVA nennt für Glyx-Mash 4 % Stärke und 5,5 % Zucker.",
-        "Glyx-Mash wird laut EQUIVA mit der 1,5-fachen bis doppelten Menge warmem oder heißem Wasser angerührt.",
-        "Laut EQUIVA wird Irish Mash mit der 1,5-fachen bis doppelten Wassermenge angerührt."
+        "Die Zutatenliste des Herstellers für Irish Mash von St. Hippolyt enthält Weizenkleie.",
+        "Irish Mash enthält laut Hersteller fermentierte Gerstenflocken.",
+        "St. Hippolyt deklariert für Irish Mash 23,0 % Stärke und 10,6 % Zucker.",
+        "Glyx-Mash enthält laut Hersteller warmluftgetrocknete Grashäcksel und Rübentrockenschnitzel.",
+        "St. Hippolyt deklariert für Glyx-Mash 4,0 % Stärke und 5,5 % Zucker.",
+        "Glyx-Mash wird laut Hersteller mit der 1,5-fachen bis doppelten Menge warmem oder heißem Wasser angerührt.",
+        "Irish Mash wird laut Hersteller mit der 1,5-fachen bis doppelten Menge warmem oder heißem Wasser angerührt."
       ],
       "fresh_research_reference_date": "2026-12-03"
     },
@@ -59,77 +59,77 @@
     },
     "research_claims": {
       "F1": {
-        "source_title": "EQUIVA – Produktdeklaration Irish Mash von St. Hippolyt",
-        "source_url": "https://www.equiva.com/st.-hippolyt-irish-mash-7267-50269495",
+        "source_title": "St. Hippolyt – Irish Mash",
+        "source_url": "https://www.st-hippolyt.de/produkte/irish-mash/",
         "evidence_text": "Weizenkleie",
         "evidence_text_sha256": "c64ed04f3d611425eaf2611260e0b04d64e0625e87c45bf0d83db4923647e909",
-        "statement": "Die Zutatenliste für Irish Mash von St. Hippolyt bei EQUIVA enthält Weizenkleie.",
+        "statement": "Die Zutatenliste des Herstellers für Irish Mash von St. Hippolyt enthält Weizenkleie.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_title": "EQUIVA – Produktdeklaration Irish Mash von St. Hippolyt",
-        "source_url": "https://www.equiva.com/st.-hippolyt-irish-mash-7267-50269495",
+        "source_title": "St. Hippolyt – Irish Mash",
+        "source_url": "https://www.st-hippolyt.de/produkte/irish-mash/",
         "evidence_text": "Gerstenflocken (lactofermentiert)",
         "evidence_text_sha256": "b558b9c91c9a18f7f067cdbee01a5c2788f985f7c4d9dd28004921eb281b4ebe",
-        "statement": "Irish Mash enthält laut der Produktdeklaration bei EQUIVA fermentierte Gerstenflocken.",
+        "statement": "Irish Mash enthält laut Hersteller fermentierte Gerstenflocken.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_title": "EQUIVA – Produktdeklaration Irish Mash von St. Hippolyt",
-        "source_url": "https://www.equiva.com/st.-hippolyt-irish-mash-7267-50269495",
-        "evidence_text": "Stärke 23 % Zucker 10.6 %",
-        "evidence_text_sha256": "5be5ce235f79c1387c6895d2d59766c84425213a5cf71447aa46ab50a720b975",
-        "statement": "Die bei EQUIVA ausgewiesenen Werte für Irish Mash sind 23 % Stärke und 10,6 % Zucker.",
+        "source_title": "St. Hippolyt – Irish Mash",
+        "source_url": "https://www.st-hippolyt.de/produkte/irish-mash/",
+        "evidence_text": "Stärke 23,0 % Zucker 10,6 %",
+        "evidence_text_sha256": "1743ad715f2e15c79f43b7e3012cef4d469d0e87fea2df0271ff82acf77695bf",
+        "statement": "St. Hippolyt deklariert für Irish Mash 23,0 % Stärke und 10,6 % Zucker.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F4": {
-        "source_title": "EQUIVA – Produktdeklaration Glyx-Mash von St. Hippolyt",
-        "source_url": "https://www.equiva.com/st.-hippolyt-glyx-mash-207562-51459956",
-        "evidence_text": "Rübentrockenschnitzel",
-        "evidence_text_sha256": "93c88ea069aa4a7d17dc8835866df47dea24c02c75466725e97f2c02c989dcf3",
-        "statement": "Die Produktdeklaration für Glyx-Mash bei EQUIVA nennt Rübentrockenschnitzel.",
+        "source_title": "St. Hippolyt – Glyx-Mash",
+        "source_url": "https://www.st-hippolyt.de/produkte/glyx-mash/",
+        "evidence_text": "Grashäcksel (warmluftgetrocknet), Rübentrockenschnitzel",
+        "evidence_text_sha256": "f8d4406db1b265a82a2234a989763a3b442c2076fe6dbcfa80b6303061fac599",
+        "statement": "Glyx-Mash enthält laut Hersteller warmluftgetrocknete Grashäcksel und Rübentrockenschnitzel.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F5": {
-        "source_title": "EQUIVA – Produktdeklaration Glyx-Mash von St. Hippolyt",
-        "source_url": "https://www.equiva.com/st.-hippolyt-glyx-mash-207562-51459956",
-        "evidence_text": "Stärke 4 % Zucker 5.5 %",
-        "evidence_text_sha256": "70d376c3bc6038d32f8ad82de3c43b43aaa02606e4a4de002423a23c25cbb2e5",
-        "statement": "EQUIVA nennt für Glyx-Mash 4 % Stärke und 5,5 % Zucker.",
+        "source_title": "St. Hippolyt – Glyx-Mash",
+        "source_url": "https://www.st-hippolyt.de/produkte/glyx-mash/",
+        "evidence_text": "Stärke 4,0 % Zucker 5,5 %",
+        "evidence_text_sha256": "037dc6212df2aa88fea31ce1972ebd76b346e4359f2ab6829e6dd89582d76fd5",
+        "statement": "St. Hippolyt deklariert für Glyx-Mash 4,0 % Stärke und 5,5 % Zucker.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F6": {
-        "source_title": "EQUIVA – Produktdeklaration Glyx-Mash von St. Hippolyt",
-        "source_url": "https://www.equiva.com/st.-hippolyt-glyx-mash-207562-51459956",
-        "evidence_text": "Mit der 1,5-fachen bis doppelten Menge warmem/heißem Wasser anrühren",
-        "evidence_text_sha256": "de7915fbffdf69bc2ebc8b8da36643f1fb4d901d4d6377a86f8e9b4d04e93268",
-        "statement": "Glyx-Mash wird laut EQUIVA mit der 1,5-fachen bis doppelten Menge warmem oder heißem Wasser angerührt.",
+        "source_title": "St. Hippolyt – Glyx-Mash",
+        "source_url": "https://www.st-hippolyt.de/produkte/glyx-mash/",
+        "evidence_text": "mit der 1,5-fachen bis doppelten Menge warmem/heißem Wasser anrühren",
+        "evidence_text_sha256": "631f32f953fea81af8812d2bfdb918f00d20b9a2f9a83f6f064803d7d31eb486",
+        "statement": "Glyx-Mash wird laut Hersteller mit der 1,5-fachen bis doppelten Menge warmem oder heißem Wasser angerührt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F7": {
-        "source_title": "EQUIVA – Produktdeklaration Irish Mash von St. Hippolyt",
-        "source_url": "https://www.equiva.com/st.-hippolyt-irish-mash-7267-50269495",
-        "evidence_text": "Mit 1,5-facher bis doppelter Menge Wasser anrühren",
-        "evidence_text_sha256": "fbeda8ed5b2fecfd28a2006ceabda8a4bbafc62a838c3dcaf162fd432a5c9f75",
-        "statement": "Laut EQUIVA wird Irish Mash mit der 1,5-fachen bis doppelten Wassermenge angerührt.",
+        "source_title": "St. Hippolyt – Irish Mash",
+        "source_url": "https://www.st-hippolyt.de/produkte/irish-mash/",
+        "evidence_text": "mit der 1,5-fachen bis doppelten Menge warmem/heißem Wasser anrühren",
+        "evidence_text_sha256": "631f32f953fea81af8812d2bfdb918f00d20b9a2f9a83f6f064803d7d31eb486",
+        "statement": "Irish Mash wird laut Hersteller mit der 1,5-fachen bis doppelten Menge warmem oder heißem Wasser angerührt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
