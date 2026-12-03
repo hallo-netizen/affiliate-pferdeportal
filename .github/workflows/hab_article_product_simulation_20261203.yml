@@ -7,6 +7,7 @@ on:
       - .github/workflows/hab_article_product_simulation_20261203.yml
       - scripts/hab_article_pipeline_replay_20261203.py
       - scripts/hab_rc44_kiss_candidate_build_20261203.py
+      - scripts/hab_rc44_article_one_owner_build_20261203.py
   workflow_dispatch:
 permissions:
   contents: write
@@ -22,6 +23,7 @@ jobs:
             protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/AFFILIATE/IMPLEMENTIERUNG_FULL_CARDS_20261112/qa_buttons.py
             scripts/hab_article_pipeline_replay_20261203.py
             scripts/hab_rc44_kiss_candidate_build_20261203.py
+            scripts/hab_rc44_article_one_owner_build_20261203.py
           sparse-checkout-cone-mode: false
       - name: Read original HAB plugin and trace exact WordPress integration
         run: |
@@ -102,12 +104,48 @@ jobs:
                       assert r.returncode==0,(str(file),r.stdout,r.stderr)
           print('PASS HAB KISS TEST ZIP 25/25 PHP SYNTAX AND ALL CRC')
           PY
+      - name: Build strict one-owner HAB RC44 TEST candidate
+        run: |
+          set -euo pipefail
+          python3 scripts/hab_rc44_article_one_owner_build_20261203.py
+      - name: Real ZIP source replay - central one-owner choice and no downstream product checks
+        env:
+          HAB_ONE_OWNER_CANDIDATE: protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE/CANDIDATES/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_EIN_OWNER_NUR_TEST.zip
+        run: |
+          set -euo pipefail
+          python3 scripts/hab_article_pipeline_replay_20261203.py | grep -E 'PASS ONE OWNER|ONE_OWNER_REAL_ZIP_FULLCHAIN_AND_NEGATIVES_PASS|CANDIDATE_ONE_OWNER_PRODUCT_SELECTION_ONCE_NO_DOWNSTREAM_CHECK_PASS'
+      - name: Strict candidate original Amazon Idealo eBay regression
+        run: |
+          set -euo pipefail
+          src=protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/AFFILIATE/IMPLEMENTIERUNG_FULL_CARDS_20261112/qa_buttons.py
+          sed 's@HAB-004-AFFILIATE/CURRENT.zip@HAB-004-AFFILIATE/CANDIDATES/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_EIN_OWNER_NUR_TEST.zip@g' "$src" >/tmp/hab_one_owner_providers.py
+          python3 /tmp/hab_one_owner_providers.py
+      - name: Strict candidate PHP syntax and ZIP structure
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          from tempfile import TemporaryDirectory
+          from subprocess import run
+          p=Path('protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE/CANDIDATES/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_EIN_OWNER_NUR_TEST.zip')
+          with ZipFile(p) as z:
+              assert z.testzip() is None and len(z.namelist())==36
+              with TemporaryDirectory() as d:
+                  z.extractall(d)
+                  phps=[Path(d)/n for n in z.namelist() if n.endswith('.php')]
+                  assert len(phps)==25
+                  for file in phps:
+                      r=run(['php','-l',str(file)],capture_output=True,text=True)
+                      assert r.returncode==0,(file,r.stdout,r.stderr)
+          print('STRICT_ONE_OWNER_25_PHP_AND_ZIP_CRC_PASS')
+          PY
       - name: Archive TEST candidate and proof in original HAB plugin office on separate branch
         run: |
           set -euo pipefail
           path=protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE/CANDIDATES
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "$path/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_KISS_NUR_TEST.zip" "$path/HAB_RC44_ARTIKELPRODUKTE_KISS_TEST_REPORT.json"
+          git add "$path/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_KISS_NUR_TEST.zip" "$path/HAB_RC44_ARTIKELPRODUKTE_KISS_TEST_REPORT.json" "$path/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_EIN_OWNER_NUR_TEST.zip" "$path/HAB_RC44_ARTIKELPRODUKTE_EIN_OWNER_BERICHT.json"
           git commit -m "Archive tested HAB RC44 article-only KISS experiment (NOT RC46; DO NOT INSTALL)"
           git push origin HEAD:"$GITHUB_REF_NAME"
