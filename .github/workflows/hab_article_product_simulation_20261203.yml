@@ -153,5 +153,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$path/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_KISS_NUR_TEST.zip" "$path/HAB_RC44_ARTIKELPRODUKTE_KISS_TEST_REPORT.json" "$path/HAB_AFFILIATE_RC44_ARTIKELPRODUKTE_EIN_OWNER_NUR_TEST.zip" "$path/HAB_RC44_ARTIKELPRODUKTE_EIN_OWNER_BERICHT.json"
-          git commit -m "Archive tested HAB RC44 article-only KISS experiment (NOT RC46; DO NOT INSTALL)"
-          git push origin HEAD:"$GITHUB_REF_NAME"
+          if git diff --cached --quiet; then
+            echo "PASS Existing identical candidate and proof already archived; no duplicate commit."
+          else
+            git commit -m "Archive tested HAB RC44 article-only KISS experiment (NOT RC46; DO NOT INSTALL)"
+            git push origin HEAD:"$GITHUB_REF_NAME"
+          fi
