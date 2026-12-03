@@ -17,6 +17,8 @@ jobs:
         with:
           sparse-checkout: |
             protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE
+            protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/AFFILIATE/IMPLEMENTIERUNG_FULL_CARDS_20261112/qa_buttons.py
+            scripts/hab_article_pipeline_replay_20261203.py
           sparse-checkout-cone-mode: false
       - name: Read original HAB plugin and trace exact WordPress integration
         run: |
@@ -53,3 +55,11 @@ jobs:
                   print('PASS_PHP_LINT',len(phps),'of',len(phps))
               print('PASS_ZIP_CRC',len(names),'of',len(names))
           PY
+      - name: Replay saved articles and concrete providers with ORIGINAL HAB PHP (positive and negative)
+        run: |
+          set -euo pipefail
+          python3 scripts/hab_article_pipeline_replay_20261203.py
+      - name: Execute HAB's original multi-provider exact-product PHP regression test
+        run: |
+          set -euo pipefail
+          python3 protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/AFFILIATE/IMPLEMENTIERUNG_FULL_CARDS_20261112/qa_buttons.py
