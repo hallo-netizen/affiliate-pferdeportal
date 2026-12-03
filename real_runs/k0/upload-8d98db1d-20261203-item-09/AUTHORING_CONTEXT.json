@@ -1,0 +1,215 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welche Rolle spielt Mash für die Magen-Darm-Verdauung von Pferden?",
+    "target_keyword": "mash pferd magen darm",
+    "category": "mash-faq",
+    "article_type": "FAQ",
+    "plan_slot": "5c2a5690e8f999b1aaa90ba89528b160197251bb1b7c3dac20163a515f2602f6"
+  },
+  "content_profile": {
+    "search_intent": "Die Rolle von Mash für die Verdauung im Magen und Darm einordnen, mit Schwerpunkt auf Darmverdauung, Futterumstellung und Grenzen der Wirkung; nicht erneut ausschließlich die Eignung bei Magenproblemen behandeln."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "British Horse Society – The digestive system",
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/the-digestive-system/"
+        },
+        {
+          "source_title": "Pavo – Mash für Pferde",
+          "source_url": "https://www.pavo-futter.de/beratung/fuetterung-und-gesundheit/mash-fuer-pferde/"
+        },
+        {
+          "source_title": "British Horse Society – Feeding horses",
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/"
+        },
+        {
+          "source_title": "British Horse Society – Understanding a feed bag",
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/understanding-a-feed-bag/"
+        }
+      ],
+      "claims": [
+        "Abrupte Futterwechsel können unter anderem Verdauungsstörungen und Koliken begünstigen.",
+        "Leinsamen und Weizenkleie sind typische Mash-Bestandteile, die Pavo im Zusammenhang mit der Darmgesundheit beschreibt.",
+        "Hochwertiges Raufutter bildet die Grundlage der Fütterung.",
+        "Frisches und sauberes Trinkwasser muss ständig verfügbar sein.",
+        "Futteränderungen schrittweise vornehmen.",
+        "Ein Futtermittel ist nicht als Behandlung oder Vorbeugung von Hufrehe oder Magengeschwüren einzuordnen.",
+        "Mash zählt abhängig von seiner Zusammensetzung zum Kraftfutter oder Ergänzungsfutter."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "mash pferd magen darm",
+      "topic": "Welche Rolle spielt Mash für die Magen-Darm-Verdauung von Pferden?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mash-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welche Rolle spielt Mash für die Magen-Darm-Verdauung von Pferden?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "British Horse Society – The digestive system",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/the-digestive-system/",
+        "evidence_text": "Sudden changes to their diet may cause issues such as diarrhoea, colitis, colic and laminitis.",
+        "evidence_text_sha256": "9991051209b615f74c04d32bf3a5791e83a9fe078a4417c7ed4c9005e6338c29",
+        "statement": "Abrupte Futterwechsel können unter anderem Verdauungsstörungen und Koliken begünstigen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_title": "Pavo – Mash für Pferde",
+        "source_url": "https://www.pavo-futter.de/beratung/fuetterung-und-gesundheit/mash-fuer-pferde/",
+        "evidence_text": "Vor allem der hohe Gehalt an Leinsamen und Weizenkleie trägt zur allgemeinen Darmgesundheit bei.",
+        "evidence_text_sha256": "2771021ca49bdc3caa91a2a74b1a4535de8b1c76bf812d1b0d14ac2ea3d05432",
+        "statement": "Leinsamen und Weizenkleie sind typische Mash-Bestandteile, die Pavo im Zusammenhang mit der Darmgesundheit beschreibt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_title": "British Horse Society – Feeding horses",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "evidence_text": "Feed good quality forage",
+        "evidence_text_sha256": "71d12a7043d3085d74197e58cffd6ab94b4b2ea3c680428d710b7d2f9b387f95",
+        "statement": "Hochwertiges Raufutter bildet die Grundlage der Fütterung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_title": "British Horse Society – Feeding horses",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "evidence_text": "Provide a constant supply of fresh, clean water.",
+        "evidence_text_sha256": "9f08b0ec640568c67345e588b003f9c392773fb19cf45c46cb8608dca57bb074",
+        "statement": "Frisches und sauberes Trinkwasser muss ständig verfügbar sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_title": "British Horse Society – Feeding horses",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "evidence_text": "Make changes to feed gradually",
+        "evidence_text_sha256": "9ab9e4b38448e3a33a9008e67f720ce32ea028973b9199ec3f3f7107f7299ac2",
+        "statement": "Futteränderungen schrittweise vornehmen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_title": "British Horse Society – Understanding a feed bag",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/understanding-a-feed-bag/",
+        "evidence_text": "feeds treat or prevent any conditions such as gastric ulcers or laminitis",
+        "evidence_text_sha256": "f3b10d1910572a1531590ec2fd0bc5a74a79c44421a5e82ef779e91bafe5fb32",
+        "statement": "Ein Futtermittel ist nicht als Behandlung oder Vorbeugung von Hufrehe oder Magengeschwüren einzuordnen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F7": {
+        "source_title": "Pavo – Mash für Pferde",
+        "source_url": "https://www.pavo-futter.de/beratung/fuetterung-und-gesundheit/mash-fuer-pferde/",
+        "evidence_text": "zu Kraftfutter bzw. Ergänzungsfutter gezählt wird",
+        "evidence_text_sha256": "f50d4110038ec71b69f0d10818ece4ce22b1a5b31d879b1066c509782507402f",
+        "statement": "Mash zählt abhängig von seiner Zusammensetzung zum Kraftfutter oder Ergänzungsfutter.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mash-faq/",
+        "anchor": "FAQ Mash",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/mash-beratung/",
+        "anchor": "Beratung Mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mash-faq/",
+        "active": true
+      },
+      {
+        "href": "/category/mash-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mash-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Mash",
+      "Magen",
+      "Darm",
+      "Verdauung",
+      "Futter",
+      "Raufutter",
+      "Wasser"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Fütterungsfrage lässt sich mit erklärenden Absätzen und einer Handlungsliste verständlich beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Kriterien wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
