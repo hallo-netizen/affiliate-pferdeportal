@@ -12,6 +12,7 @@ on:
       - scripts/hab_rc44_article_category_reuse_build_20261203.py
       - scripts/hab_article_category_slot_reuse_qa_20261203.py
       - scripts/hab_reference_hobby_0145_readonly_20261203.py
+      - scripts/hab_rc46_kiss_verified_transfer.py
   workflow_dispatch:
 permissions:
   contents: write
@@ -32,6 +33,7 @@ jobs:
             scripts/hab_rc44_article_category_reuse_build_20261203.py
             scripts/hab_article_category_slot_reuse_qa_20261203.py
             scripts/hab_reference_hobby_0145_readonly_20261203.py
+            scripts/hab_rc46_kiss_verified_transfer.py
           sparse-checkout-cone-mode: false
       - name: Read original HAB plugin and trace exact WordPress integration
         run: |
@@ -85,6 +87,13 @@ jobs:
           mkdir -p /tmp/hab_hobby_reference
           gh release download hobby-hd009-0.1.45-banner-images-20261202 --repo "$GITHUB_REPOSITORY" --pattern HOBBY_DEPOT_AFFILIATE_HD009_0.1.45.zip --dir /tmp/hab_hobby_reference
           python3 scripts/hab_reference_hobby_0145_readonly_20261203.py
+      - name: Direct surgical RC46 transfer function - single original RC44 proof (never install RC44)
+        run: |
+          set -euo pipefail
+          input=protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE/HAB_AFFILIATE_RC44_0.1.41-rc44.zip
+          output=protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-004-AFFILIATE/CANDIDATES/TEST_RC44_TRANSFER_NO_INSTALL.zip
+          python3 scripts/hab_rc46_kiss_verified_transfer.py "$input" "$output"
+          echo 'PASS exact-original 4-method surgical transfer tested; RC46 input still required before installation'
       - name: Trace the ORIGINAL HAB bridge and exact product plan
         run: |
           set -euo pipefail
