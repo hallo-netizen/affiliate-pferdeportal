@@ -16,21 +16,21 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_title": "British Horse Society – Handling your Horse, Bronze training plan",
-          "source_url": "https://www.bhs.org.uk/media/2gkfouaz/bronze-handling-your-horse.pdf"
+          "source_url": "https://www.bhs.org.uk/media/2gkfouaz/bronze-handling-your-horse.pdf",
+          "source_title": "British Horse Society – Handling your Horse, Bronze training plan"
         },
         {
-          "source_title": "World Horse Welfare – How to read your horse's body language",
-          "source_url": "https://www.worldhorsewelfare.org/advice/welfare-wednesdays/how-to-read-your-horses-body-language"
+          "source_url": "https://www.worldhorsewelfare.org/advice/welfare-wednesdays/how-to-read-your-horses-body-language",
+          "source_title": "World Horse Welfare – How to read your horse's body language"
         },
         {
-          "source_title": "Deutsche Reiterliche Vereinigung – Abzeichen Bodenarbeit",
-          "source_url": "https://app.pferd-aktuell.de/ausbildung/abzeichen-im-pferdesport/abzeichen-bodenarbeit"
+          "source_url": "https://app.pferd-aktuell.de/ausbildung/abzeichen-im-pferdesport/abzeichen-bodenarbeit",
+          "source_title": "Deutsche Reiterliche Vereinigung – Abzeichen Bodenarbeit"
         }
       ],
       "claims": [
         "Bei der Annäherung zuerst in Richtung der linken Schulter gehen.",
-        "Vor dem Betreten der Box das Pferd ansprechen, damit es nicht erschrickt.",
+        "Das Pferd vor der Annäherung ruhig ansprechen.",
         "In der Nähe von Pferden ruhige Bewegungen machen.",
         "Beim Kontakt mit Pferden ausreichend Platz für sicheres Handeln lassen.",
         "Bei der Annäherung auf der Weide andere Pferde und schnelles Ausweichen beachten.",
@@ -82,9 +82,9 @@
       "F2": {
         "source_title": "British Horse Society – Handling your Horse, Bronze training plan",
         "source_url": "https://www.bhs.org.uk/media/2gkfouaz/bronze-handling-your-horse.pdf",
-        "evidence_text": "talking to horse before entry so not startled",
-        "evidence_text_sha256": "c396157ccb481e2a4886b86cb226e9e4dfc3287d7757b63cada71c1f2c155664",
-        "statement": "Vor dem Betreten der Box das Pferd ansprechen, damit es nicht erschrickt.",
+        "evidence_text": "talking to the horse",
+        "evidence_text_sha256": "1577af44b0182110cea5ab2211590ee99b57e995c4ff98d45f05abbffebe7f22",
+        "statement": "Das Pferd vor der Annäherung ruhig ansprechen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Pflege"
