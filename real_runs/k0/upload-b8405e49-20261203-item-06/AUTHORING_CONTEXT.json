@@ -1,0 +1,284 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Die besten OP Versicherungen für Pferde im Leistungsvergleich",
+    "target_keyword": "beste pferde op versicherung",
+    "category": "pferde-op-versicherung-tarife-und-kosten",
+    "article_type": "Vergleich",
+    "plan_slot": "aa52d00ae18ee1721ea69880e8fa4fc6c6a21c46dc3bbd73fae131b2647983f2"
+  },
+  "content_profile": {
+    "search_intent": "Vergleich von Pferde-OP-Tarifen nach Leistungsumfang und Bedarf zur Beurteilung der besten Optionen; keine pauschale Siegerbehauptung und kein bloßer allgemeiner Auswahlratgeber"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "Uelzener – Pferde-OP-Versicherung",
+          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/"
+        },
+        {
+          "source_title": "R+V – Fragen zur Pferde-OP-Versicherung",
+          "source_url": "https://www.ruv.de/tierversicherung/pferdeversicherung/pferde-op-versicherung"
+        },
+        {
+          "source_title": "R+V – Pferde-OP-Versicherung",
+          "source_url": "https://www.ruv.de/tierversicherung/pferdeversicherung/pferde-op-versicherung-vergleich"
+        },
+        {
+          "source_title": "CHECK24 – Pferde-OP-Versicherungsvergleich",
+          "source_url": "https://www.check24.de/pferde-op-versicherung/"
+        }
+      ],
+      "claims": [
+        "Die Uelzener bietet wählbare Jahresgrenzen von 15.000, 25.000 oder 50.000 Euro.",
+        "Eine Selbstbeteiligung kann bei der Uelzener den Versicherungsbeitrag senken.",
+        "Die Uelzener nennt drei Tage Vorbehandlung und siebzehn Kalendertage Nachbehandlung.",
+        "Bei der Uelzener beträgt die Wartezeit für Kolik- und Unfalloperationen fünf Tage.",
+        "Für versicherte Leistungen des R+V-Tarifs Exzellent gelten keine Obergrenzen pro OP oder Jahr.",
+        "Die R+V nennt im Basistarif eine operationsabhängige Höchstentschädigung von bis zu 1.500 Euro.",
+        "Im R+V-Tarif Premium gelten unbegrenzte Kolikoperationen und für andere Eingriffe Grenzen bis 4.000 Euro.",
+        "CHECK24 unterscheidet die jährliche Leistungsgrenze von der Grenze je Operation.",
+        "Vorerkrankungen können laut CHECK24 beim Pferde-OP-Schutz zu Ausschlüssen führen."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "Vergleich",
+      "target_keyword": "beste pferde op versicherung",
+      "topic": "Die besten OP Versicherungen für Pferde im Leistungsvergleich",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-op-versicherung-tarife-und-kosten",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "comparison_targets": [
+        "Uelzener",
+        "R+V"
+      ],
+      "comparison_criteria": [
+        "Jahresgrenze",
+        "Grenze je Operation",
+        "Selbstbeteiligung",
+        "Nachbehandlung"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "zwischen einer Erstattungshöhe von 15.000 €, 25.000 € oder 50.000 € pro Versicherungsjahr",
+        "evidence_text_sha256": "2ea8ec52ff91d6409af80d53a6a18553448661c9fb324166bde97ad82102feb9",
+        "statement": "Die Uelzener bietet wählbare Jahresgrenzen von 15.000, 25.000 oder 50.000 Euro.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F2": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "Du kannst deinen Beitrag durch eine Selbstbeteiligung auch noch zusätzlich reduzieren.",
+        "evidence_text_sha256": "974443fcccc325079b66f21ffca98f3cdf2a55990e3f36159b90f959b468b9a4",
+        "statement": "Eine Selbstbeteiligung kann bei der Uelzener den Versicherungsbeitrag senken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F3": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "3 Tage Vor- und 17 Kalendertage Nachbehandlung",
+        "evidence_text_sha256": "224346299c82c116c7ea8037c4ce0ff311ed67fdd05c27f9e6b2df3497d90ccc",
+        "statement": "Die Uelzener nennt drei Tage Vorbehandlung und siebzehn Kalendertage Nachbehandlung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F4": {
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "evidence_text": "Die Wartezeit für Operationen aufgrund von Koliken und Unfällen beträgt 5 Tage ab Versicherungsbeginn.",
+        "evidence_text_sha256": "e4f983dc2b97fd09de83a8d5e14a06e6c95f94f21e58673cc282f50adbb2ff15",
+        "statement": "Bei der Uelzener beträgt die Wartezeit für Kolik- und Unfalloperationen fünf Tage.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F5": {
+        "source_title": "R+V – Fragen zur Pferde-OP-Versicherung",
+        "source_url": "https://www.ruv.de/tierversicherung/pferdeversicherung/pferde-op-versicherung",
+        "evidence_text": "Im Tarif Exzellent gibt es hinsichtlich der versicherten Leistungen weder eine Höchstentschädigung je OP noch je Jahr.",
+        "evidence_text_sha256": "602cb779b2186c089a1ba30d3541b4a7fc82120cb62695b59b6855e443afc814",
+        "statement": "Für versicherte Leistungen des R+V-Tarifs Exzellent gelten keine Obergrenzen pro OP oder Jahr.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F6": {
+        "source_title": "R+V – Pferde-OP-Versicherung",
+        "source_url": "https://www.ruv.de/tierversicherung/pferdeversicherung/pferde-op-versicherung-vergleich",
+        "evidence_text": "bis zu 1.500 EUR (je nach OP)",
+        "evidence_text_sha256": "588108a504fb377d83ff95360e5e8bb2eea20a030b9c12feb9f28983a5442998",
+        "statement": "Die R+V nennt im Basistarif eine operationsabhängige Höchstentschädigung von bis zu 1.500 Euro.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F7": {
+        "source_title": "R+V – Pferde-OP-Versicherung",
+        "source_url": "https://www.ruv.de/tierversicherung/pferdeversicherung/pferde-op-versicherung-vergleich",
+        "evidence_text": "unbegrenzt bei Kolik-OPs, ansonsten bis zu 4.000 EUR",
+        "evidence_text_sha256": "7a4ee96f9e56a50d1f39745ce1334fad5fce7e503561da1484ef3436effd81da",
+        "statement": "Im R+V-Tarif Premium gelten unbegrenzte Kolikoperationen und für andere Eingriffe Grenzen bis 4.000 Euro.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F8": {
+        "source_title": "CHECK24 – Pferde-OP-Versicherungsvergleich",
+        "source_url": "https://www.check24.de/pferde-op-versicherung/",
+        "evidence_text": "Unterschied zwischen der jährlichen Höchstleistungsgrenze und der Höchstleistungsgrenze pro Operation",
+        "evidence_text_sha256": "70a271c512310b3e641a0afbdd1d668c954bdb43ab4d2a613eb95b8909fdff34",
+        "statement": "CHECK24 unterscheidet die jährliche Leistungsgrenze von der Grenze je Operation.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F9": {
+        "source_title": "CHECK24 – Pferde-OP-Versicherungsvergleich",
+        "source_url": "https://www.check24.de/pferde-op-versicherung/",
+        "evidence_text": "Hierzu zählen vor allem Vorerkrankungen des Pferdes.",
+        "evidence_text_sha256": "0a0109045e13d7baf33b700b29e3fff855a21d52f8f00637aad109f258c67827",
+        "statement": "Vorerkrankungen können laut CHECK24 beim Pferde-OP-Schutz zu Ausschlüssen führen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7",
+      "F8",
+      "F9"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7",
+      "F8",
+      "F9"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-op-versicherung-tarife-und-kosten/",
+        "anchor": "Tarife & Kosten Pferde-OP-Versicherung",
+        "block": "comparison"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "anchor": "Beratung Pferde-OP-Versicherung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-op-versicherung-tarife-und-kosten/",
+        "active": true
+      },
+      {
+        "href": "/category/pferde-op-versicherung-beratung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-op-versicherung-tarife-und-kosten",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferd",
+      "Tarif",
+      "Uelzener",
+      "Versicherung",
+      "Erstattung",
+      "R+V"
+    ],
+    "comparison_source_bindings": [
+      {
+        "source_label": "Uelzener",
+        "nearest_option_heading": "Uelzener",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/"
+      },
+      {
+        "source_label": "R+V",
+        "nearest_option_heading": "R+V",
+        "source_url": "https://www.ruv.de/tierversicherung/pferdeversicherung/pferde-op-versicherung"
+      }
+    ],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "INCLUDE_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Gegenüberstellung zeigt Unterschiede zwischen den konkret belegten Tarifleistungen auf einen Blick.",
+      "reader_question": "beste pferde op versicherung",
+      "reader_benefit": "Der Leser erkennt unmittelbar die Unterschiede bei Leistungsumfang und Erstattungsgrenzen der verfügbaren Tarife.",
+      "why_not_prose": "Die nebeneinander angeordneten Tarifangaben erlauben eine unmittelbare Gegenüberstellung mehrerer Kriterien.",
+      "comparison_axes": [
+        "Jahresgrenze",
+        "Grenze je Operation",
+        "Selbstbeteiligung",
+        "Nachbehandlung"
+      ],
+      "source_fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9"
+      ]
+    },
+    "semantic_rule_results": {
+      "table.value_required_if_present": "PASS"
+    },
+    "table_multiword_exceptions": [],
+    "expected_list_name": "advantages"
+  },
+  "publish_allowed": false
+}
