@@ -1,0 +1,218 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Apfel-Mash für Pferde anhand der Zusammensetzung auswählen",
+    "target_keyword": "apfel mash für pferde",
+    "category": "mash-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "f554254dccd18ef8b70cfd802a88f33576784738b127b613ba05088af5d3c8ce"
+  },
+  "content_profile": {
+    "search_intent": "Apfelhaltiges Mash anhand von Apfelbestandteilen, Deklaration, Nährwerten und Eignung für die jeweilige Pferderation auswählen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "deukavallo – Apfelmash",
+          "source_url": "https://www.deuka.de/heimtiere/pferde/apfelmash/"
+        },
+        {
+          "source_title": "marstall – Mash",
+          "source_url": "https://www.marstall.de/mash/12.5kg"
+        },
+        {
+          "source_title": "British Horse Society – Feeding horses",
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/"
+        }
+      ],
+      "claims": [
+        "Die Zutatenliste des deukavallo Apfelmash nennt getrocknete Apfelstücke.",
+        "Das klassische marstall Mash enthält getrockneten Apfeltrester.",
+        "Apfelmash von deukavallo enthält auch Zuckerrohrmelasse und Leinsamen.",
+        "Das Apfelmash von deukavallo enthält Getreidebestandteile wie Weizenkleie, Gerstenflocken und Maisflocken.",
+        "Die Deklaration von deukavallo Apfelmash nennt Stärke mit 27,20 % und Zucker mit 6,80 %.",
+        "Die deklarierte umsetzbare Energie des deukavallo Apfelmash beträgt 10,00 MJ ME/kg.",
+        "Die Futterportion an Körpergewicht und Arbeitsleistung anpassen."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "apfel mash für pferde",
+      "topic": "Apfel-Mash für Pferde anhand der Zusammensetzung auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mash-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Apfel-Mash für Pferde anhand der Zusammensetzung auswählen",
+      "decision_criteria": [
+        "Apfelbestandteile",
+        "Weitere Zutaten",
+        "Zucker und Stärke",
+        "Energie und Portionsgröße"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "deukavallo – Apfelmash",
+        "source_url": "https://www.deuka.de/heimtiere/pferde/apfelmash/",
+        "evidence_text": "Apfelstücke (getr.), Knoblauch",
+        "evidence_text_sha256": "3cc839658ba71fd9e3678d266abc31f6d255a5e76353ad76059f28aaf682f2c0",
+        "statement": "Die Zutatenliste des deukavallo Apfelmash nennt getrocknete Apfelstücke.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_title": "marstall – Mash",
+        "source_url": "https://www.marstall.de/mash/12.5kg",
+        "evidence_text": "Apfeltrester, getrocknet (10,00 %)",
+        "evidence_text_sha256": "55e74302ba2412361622e8ed2f59c4114f7744ade0fbc5f1a6fd450c72f2405f",
+        "statement": "Das klassische marstall Mash enthält getrockneten Apfeltrester.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_title": "deukavallo – Apfelmash",
+        "source_url": "https://www.deuka.de/heimtiere/pferde/apfelmash/",
+        "evidence_text": "Zuckerrohrmelasse, Leinsamen",
+        "evidence_text_sha256": "cd85b9943f2dc508a9d731d0f64406f07f5085f7e5cd199617e294516deb571d",
+        "statement": "Apfelmash von deukavallo enthält auch Zuckerrohrmelasse und Leinsamen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_title": "deukavallo – Apfelmash",
+        "source_url": "https://www.deuka.de/heimtiere/pferde/apfelmash/",
+        "evidence_text": "Weizenkleie, Gerstenflocken, Maisflocken",
+        "evidence_text_sha256": "25c83ea08aa531fbdde589066f1ab8b0b340cb75fc852fbcae6e5beaab282bd6",
+        "statement": "Das Apfelmash von deukavallo enthält Getreidebestandteile wie Weizenkleie, Gerstenflocken und Maisflocken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_title": "deukavallo – Apfelmash",
+        "source_url": "https://www.deuka.de/heimtiere/pferde/apfelmash/",
+        "evidence_text": "Stärke 27,20 % Zucker 6,80 %",
+        "evidence_text_sha256": "82ba6a3c835f991d41e4139e8833988b0e81062b5ccc8d633884e323c048d17b",
+        "statement": "Die Deklaration von deukavallo Apfelmash nennt Stärke mit 27,20 % und Zucker mit 6,80 %.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F6": {
+        "source_title": "deukavallo – Apfelmash",
+        "source_url": "https://www.deuka.de/heimtiere/pferde/apfelmash/",
+        "evidence_text": "umsetzbare Energie 10,00 MJ ME/kg",
+        "evidence_text_sha256": "34353cd6f617cacf58de481433d6f48f5443575166b28af2e86d3c8d72c0e8ae",
+        "statement": "Die deklarierte umsetzbare Energie des deukavallo Apfelmash beträgt 10,00 MJ ME/kg.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F7": {
+        "source_title": "British Horse Society – Feeding horses",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses/",
+        "evidence_text": "Feed according to bodyweight and workload",
+        "evidence_text_sha256": "95bb1eb532c34ec834b831992aa8923f5efb7a043930846a6c29fba2952d3d4a",
+        "statement": "Die Futterportion an Körpergewicht und Arbeitsleistung anpassen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mash-beratung/",
+        "anchor": "Beratung Mash",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/mash-anwendung/",
+        "anchor": "Anwendung Mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mash-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/mash-anwendung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mash-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Apfel",
+      "Apfelstücke",
+      "Apfeltrester",
+      "Zutaten",
+      "Stärke",
+      "Zucker",
+      "Energie",
+      "Ration"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Fütterungsfrage lässt sich mit erklärenden Absätzen und einer Handlungsliste verständlich beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Kriterien wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
