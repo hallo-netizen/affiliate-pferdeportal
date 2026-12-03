@@ -16,8 +16,12 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_title": "CHECK24 – Aeguron Risikolebensversicherung",
-          "source_url": "https://www.check24.de/risikolebensversicherung/aeguron/"
+          "source_title": "Aeguron – Über uns",
+          "source_url": "https://www.aeguron.de/risikolebensversicherung/ueber-uns/"
+        },
+        {
+          "source_title": "Aeguron – Impressum",
+          "source_url": "https://www.aeguron.de/impressum/"
         },
         {
           "source_title": "CHECK24 – Erstinformation Pferde-OP-Versicherung",
@@ -29,9 +33,9 @@
         }
       ],
       "claims": [
-        "Das CHECK24-Anbieterprofil beschreibt Aeguron als Risikolebensversicherung.",
-        "CHECK24 nennt iptiQ Life als Risikoträger im Aeguron-Profil.",
-        "Laut Anbieterprofil vertreibt Aeguron die dort beschriebenen Produkte derzeit ausschließlich über CHECK24.",
+        "Aeguron vertreibt unter dieser Marke Produkte der Risikolebensversicherung von iptiQ Life.",
+        "Im Impressum nennt Aeguron die Aurum PROTECT GmbH als Anbieter.",
+        "Die Marke nennt CHECK24 als exklusiven Vertriebsweg der dort beschriebenen Tarife.",
         "CHECK24 gibt für seinen Pferde-OP-Versicherungsvergleich eine Marktabdeckung von 33 Prozent an.",
         "Die Uelzener beschreibt den Schutz als Erstattung von Leistungen im Zusammenhang mit einer versicherten Operation.",
         "Die Uelzener nennt drei Tage Vorbehandlung und siebzehn Kalendertage Nachbehandlung."
@@ -57,33 +61,33 @@
     },
     "research_claims": {
       "F1": {
-        "source_title": "CHECK24 – Aeguron Risikolebensversicherung",
-        "source_url": "https://www.check24.de/risikolebensversicherung/aeguron/",
-        "evidence_text": "Aeguron Risikolebensversicherung",
-        "evidence_text_sha256": "38e824c83ec34a08a10c7bebf0bd378313b54ab682a1a9eccecc95711e46f1bf",
-        "statement": "Das CHECK24-Anbieterprofil beschreibt Aeguron als Risikolebensversicherung.",
+        "source_title": "Aeguron – Über uns",
+        "source_url": "https://www.aeguron.de/risikolebensversicherung/ueber-uns/",
+        "evidence_text": "Unter dieser Marke werden Lebensversicherungsprodukte der iptiQ Life S.A., Niederlassung Deutschland vertrieben.",
+        "evidence_text_sha256": "26bbbb593abdea059bbaa166df0782c0dde90a8a46f5c259512f4d708cbb5baf",
+        "statement": "Aeguron vertreibt unter dieser Marke Produkte der Risikolebensversicherung von iptiQ Life.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F2": {
-        "source_title": "CHECK24 – Aeguron Risikolebensversicherung",
-        "source_url": "https://www.check24.de/risikolebensversicherung/aeguron/",
-        "evidence_text": "Risikoträger von Aeguron ist iptiQ Life S.A.",
-        "evidence_text_sha256": "1bf2f6cb3995901d6d2404eae64edfa9e6dd022b9db9ed1101e56aea6158bed6",
-        "statement": "CHECK24 nennt iptiQ Life als Risikoträger im Aeguron-Profil.",
+        "source_title": "Aeguron – Impressum",
+        "source_url": "https://www.aeguron.de/impressum/",
+        "evidence_text": "Aeguron ist ein Angebot der Aurum PROTECT GmbH",
+        "evidence_text_sha256": "8dae4f66cf8e298fdcbb2bb3904d6db0640791087a58199bce38ab50fe07d218",
+        "statement": "Im Impressum nennt Aeguron die Aurum PROTECT GmbH als Anbieter.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F3": {
-        "source_title": "CHECK24 – Aeguron Risikolebensversicherung",
-        "source_url": "https://www.check24.de/risikolebensversicherung/aeguron/",
-        "evidence_text": "derzeit exklusiv über CHECK24",
-        "evidence_text_sha256": "d597a83525fb6408a800b05c57b53a6f7dd0a069b1e190591129b7583d8c6a9a",
-        "statement": "Laut Anbieterprofil vertreibt Aeguron die dort beschriebenen Produkte derzeit ausschließlich über CHECK24.",
+        "source_title": "Aeguron – Über uns",
+        "source_url": "https://www.aeguron.de/risikolebensversicherung/ueber-uns/",
+        "evidence_text": "Die Tarife von Aeguron sind aktuell ausschließlich über CHECK24 verfügbar.",
+        "evidence_text_sha256": "828d72ee7ff7cee13b72e28fdd3e3b75823ec69debec13a6c2cba91efe468861",
+        "statement": "Die Marke nennt CHECK24 als exklusiven Vertriebsweg der dort beschriebenen Tarife.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
