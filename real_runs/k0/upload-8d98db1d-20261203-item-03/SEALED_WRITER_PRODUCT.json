@@ -1,0 +1,353 @@
+{
+  "contract": "K0_ARTICLE_PACKAGE_V1",
+  "identity": {
+    "title": "Mash für Pferde nach eigenen Rezepten zubereiten",
+    "target_keyword": "mash rezepte für pferde",
+    "category": "mash-anwendung",
+    "article_type": "Pflege",
+    "plan_slot": "7ed77bf68d63e87e6ae74dd2b01c391c4d96a13057f937bd4d4fb7d701323ed1"
+  },
+  "html": "<article class=\"ppm-generated ppm-type-pflege\" data-article-type=\"Pflege\"><section data-block=\"intro\"><p data-fact-ids=\"F1 F2\">Mash nach eigenen Rezepten für Pferde zuzubereiten ermöglicht dir, die verwendeten Zutaten selbst auszuwählen. Als Grundbestandteile kommen beispielsweise Leinsamen, Weizenkleie und Hafer infrage. Die Mischung sollte jedoch zur gesamten Ration passen.<span class=\"ppm-source-trace\" data-fact-id=\"F1\" data-source-hash=\"ee154899fb062f3dd1d6f6cd618edeed7c2828308098da831a3d3cddd13d1c18\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F2\" data-source-hash=\"de4b5f4339bc57579701ad1112832d6675bca2708c013333083cdb0fcfcb3d57\" data-source-title=\"Pavo – Mash für Pferde\"></span></p><p data-fact-ids=\"F3 F7\">Neben der Zusammenstellung ist die Vorbereitung der Zutaten wichtig. Beachte insbesondere die Hinweise zur Verarbeitung von Leinsamen und bereite den Brei frisch zu. So vermeidest du, ungeprüft ein Rezept für ein anderes Pferd zu übernehmen.<span class=\"ppm-source-trace\" data-fact-id=\"F3\" data-source-hash=\"2f959a44fb262ca6902c18b3084c5b9ec330f62e6955c13b7d155068cd0147df\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F7\" data-source-hash=\"e4000e04d4170ea0861dc9aba41f8ff5e4d1fe986054c32118d7d918623aa86e\" data-source-title=\"marstall – Mash\"></span></p></section><section data-block=\"steps\"><h2>Leinsamen und weitere Grundzutaten vorbereiten</h2><p data-fact-ids=\"F1 F2\">Beginne mit einer Rezeptur, deren Bestandteile du kennst. Das Grundrezept von Pavo verwendet Leinsamen, Weizenkleie und Hafer. Diese Kombination ist ein Ausgangspunkt für die Planung, keine pauschale Empfehlung für jedes Pferd. Lass die Mengen auf seine bisherige Fütterung abstimmen, bevor du größere Portionen zubereitest. Schreibe dir die vereinbarte Rezeptur auf und wiege die Zutaten einzeln ab, damit du sie auch bei der nächsten Mahlzeit nachvollziehen kannst.<span class=\"ppm-source-trace\" data-fact-id=\"F1\" data-source-hash=\"ee154899fb062f3dd1d6f6cd618edeed7c2828308098da831a3d3cddd13d1c18\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F2\" data-source-hash=\"de4b5f4339bc57579701ad1112832d6675bca2708c013333083cdb0fcfcb3d57\" data-source-title=\"Pavo – Mash für Pferde\"></span></p><p data-fact-ids=\"F3\">Achte bei Leinsamen auf die erforderliche Vorbereitung. Pavo weist bei seinem eigenen Rezept darauf hin, braune Leinsamen vorher zu kochen. Verwende deshalb nicht einfach beliebige Leinsamen nach derselben Methode. Berücksichtige die Hinweise für das konkrete Produkt, das du gekauft hast.<span class=\"ppm-source-trace\" data-fact-id=\"F3\" data-source-hash=\"2f959a44fb262ca6902c18b3084c5b9ec330f62e6955c13b7d155068cd0147df\" data-source-title=\"Pavo – Mash für Pferde\"></span></p><p data-fact-ids=\"F4 F5\">Gib die vorgesehenen Mengen Weizenkleie und Hafer in einen sauberen Eimer. Vermische sie mit den entsprechend vorbereiteten Leinsamen. Beim genannten Grundrezept gehört auch das Quellen des Breis zur Zubereitung. Halte dich für die Mengenverhältnisse an die ausgewählte Rezeptur.<span class=\"ppm-source-trace\" data-fact-id=\"F4\" data-source-hash=\"654f83a25d04a4dfe5886a949c3d58b3e4799410adf336cf0548804d7616653c\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F5\" data-source-hash=\"131c520a0ca6057e1bab0d98952ad5f90321d0d767ecb03b9fc98c50ffddbeec\" data-source-title=\"Pavo – Mash für Pferde\"></span></p><p data-fact-ids=\"F1 F3 F4\">Weitere Hinweise zur praktischen Verwendung von Mash findest du im Bereich <a data-link-role=\"parent_category\" href=\"/category/mash-anwendung/\">Anwendung Mash</a>. Gehe bei einer selbst zusammengestellten Mischung in einer festen Reihenfolge vor, damit kein Bestandteil versehentlich falsch vorbereitet wird.<span class=\"ppm-source-trace\" data-fact-id=\"F1\" data-source-hash=\"ee154899fb062f3dd1d6f6cd618edeed7c2828308098da831a3d3cddd13d1c18\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F3\" data-source-hash=\"2f959a44fb262ca6902c18b3084c5b9ec330f62e6955c13b7d155068cd0147df\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F4\" data-source-hash=\"654f83a25d04a4dfe5886a949c3d58b3e4799410adf336cf0548804d7616653c\" data-source-title=\"Pavo – Mash für Pferde\"></span></p><ul data-list=\"steps\"><li data-fact-ids=\"F1 F2\">Grundrezept und Zutatenmenge abstimmen.</li><li data-fact-ids=\"F3\">Leinsamen entsprechend den Hinweisen vorbereiten.</li><li data-fact-ids=\"F4\">Kleie, Hafer und vorbereitete Leinsamen vermischen.</li><li data-fact-ids=\"F5 F6\">Brei quellen und vor dem Füttern abkühlen lassen.</li></ul></section><section data-block=\"recipes\"><h2>Rezeptvarianten mit Kleie und Hafer</h2><p data-fact-ids=\"F1 F2\">Eine mögliche Variante ist die klassische Kombination aus Weizenkleie, Hafer und Leinsamen. Sie eignet sich als Grundlage für eine individuell besprochene Mischung. Wer die Zutaten selbst abwiegt, kann die Mengen gezielt an die geplante Fütterung anpassen. Eine beliebige Änderung der Mengenverhältnisse ist dagegen keine bedarfsgerechte Rezeptentwicklung.<span class=\"ppm-source-trace\" data-fact-id=\"F1\" data-source-hash=\"ee154899fb062f3dd1d6f6cd618edeed7c2828308098da831a3d3cddd13d1c18\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F2\" data-source-hash=\"de4b5f4339bc57579701ad1112832d6675bca2708c013333083cdb0fcfcb3d57\" data-source-title=\"Pavo – Mash für Pferde\"></span></p><p data-fact-ids=\"F1 F2\">Wenn du beispielsweise bereits Hafer in der täglichen Ration einsetzt, kannst du mit einer Fütterungsberatung klären, ob der Haferanteil im eigenen Rezept reduziert werden sollte. Dabei muss die übrige Zusammenstellung berücksichtigt werden. Mehr von einer anderen Zutat hinzuzugeben ist nicht automatisch ein gleichwertiger Ersatz. Kläre bei solchen Änderungen auch, ob das Calcium-Phosphor-Verhältnis der gesamten Fütterung weiterhin zur Versorgung deines Pferdes passt.<span class=\"ppm-source-trace\" data-fact-id=\"F1\" data-source-hash=\"ee154899fb062f3dd1d6f6cd618edeed7c2828308098da831a3d3cddd13d1c18\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F2\" data-source-hash=\"de4b5f4339bc57579701ad1112832d6675bca2708c013333083cdb0fcfcb3d57\" data-source-title=\"Pavo – Mash für Pferde\"></span></p><p data-fact-ids=\"F4 F5\">Für beide Varianten gilt, dass die vorbereiteten Zutaten gründlich vermischt werden. Pavo nennt bei seinem Grundrezept eine Quellzeit von bis zu 30 Minuten. Diese Angabe gehört zu diesem konkreten Rezept und sollte nicht ohne weitere Prüfung auf andere Futtermischungen übertragen werden.<span class=\"ppm-source-trace\" data-fact-id=\"F4\" data-source-hash=\"654f83a25d04a4dfe5886a949c3d58b3e4799410adf336cf0548804d7616653c\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F5\" data-source-hash=\"131c520a0ca6057e1bab0d98952ad5f90321d0d767ecb03b9fc98c50ffddbeec\" data-source-title=\"Pavo – Mash für Pferde\"></span></p><p data-fact-ids=\"F6 F7\">Biete selbst gemachtes Mash lauwarm oder kalt an. Bereite die Portion so vor, dass sie rechtzeitig abkühlen kann. Wenn du eine neue Rezeptvariante ausprobierst, notiere die verwendeten Zutaten und Mengen, damit du die Zusammensetzung beim nächsten Mal nachvollziehen kannst.<span class=\"ppm-source-trace\" data-fact-id=\"F6\" data-source-hash=\"882a24323e52717f3138ccd73eabf568d4992a18721e5de1c104861930a3990f\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F7\" data-source-hash=\"e4000e04d4170ea0861dc9aba41f8ff5e4d1fe986054c32118d7d918623aa86e\" data-source-title=\"marstall – Mash\"></span></p></section><section data-block=\"risks\"><h2>Futter hygienisch und bedarfsgerecht zubereiten</h2><p data-fact-ids=\"F2\">Selbst gemischtes Mash kann ein unausgeglichenes Calcium-Phosphor-Verhältnis aufweisen. Deshalb solltest du bei wiederkehrender Fütterung nicht allein darauf achten, ob alle Zutaten vom Pferd akzeptiert werden. Entscheidend ist auch, wie die Mischung mit dem restlichen Futter zur Mineralstoffversorgung beiträgt.<span class=\"ppm-source-trace\" data-fact-id=\"F2\" data-source-hash=\"de4b5f4339bc57579701ad1112832d6675bca2708c013333083cdb0fcfcb3d57\" data-source-title=\"Pavo – Mash für Pferde\"></span></p><p data-fact-ids=\"F3 F6\">Die sichere Zubereitung beginnt bereits vor dem Anrühren. Beachte die Anforderungen an die Verarbeitung der Leinsamen und kontrolliere anschließend, dass die Mahlzeit nicht zu heiß angeboten wird. Stelle den Eimer erst zum Füttern bereit, wenn die Mischung entsprechend vorbereitet ist.<span class=\"ppm-source-trace\" data-fact-id=\"F3\" data-source-hash=\"2f959a44fb262ca6902c18b3084c5b9ec330f62e6955c13b7d155068cd0147df\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F6\" data-source-hash=\"882a24323e52717f3138ccd73eabf568d4992a18721e5de1c104861930a3990f\" data-source-title=\"Pavo – Mash für Pferde\"></span></p><p data-fact-ids=\"F7\">Bereite den Brei frisch zu und entferne übrig gebliebenes Futter aus dem Trog. Plane lieber eine passende Menge, als auf Vorrat große Portionen anzurühren. Das ist besonders wichtig, wenn du für mehrere Pferde verschiedene Mischungen zubereitest. Stelle die Zutaten und die Gefäße für die einzelnen Portionen getrennt bereit, damit bei der Zubereitung keine Verwechslungen entstehen.<span class=\"ppm-source-trace\" data-fact-id=\"F7\" data-source-hash=\"e4000e04d4170ea0861dc9aba41f8ff5e4d1fe986054c32118d7d918623aa86e\" data-source-title=\"marstall – Mash\"></span></p><ul data-list=\"risks\"><li data-fact-ids=\"F2\">Mineralstoffversorgung der Gesamtration berücksichtigen.</li><li data-fact-ids=\"F3\">Hinweise zur Verarbeitung von Leinsamen beachten.</li><li data-fact-ids=\"F6\">Futter nicht heiß anbieten.</li><li data-fact-ids=\"F7\">Reste entfernen und frisch zubereiten.</li></ul><p data-fact-ids=\"F2 F7\">Halte die verwendete Rezeptur für die weitere Futterplanung fest und reinige die benutzten Gefäße nach dem Füttern. So bleibt die Zubereitung übersichtlich und nachvollziehbar.<span class=\"ppm-source-trace\" data-fact-id=\"F2\" data-source-hash=\"de4b5f4339bc57579701ad1112832d6675bca2708c013333083cdb0fcfcb3d57\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F7\" data-source-hash=\"e4000e04d4170ea0861dc9aba41f8ff5e4d1fe986054c32118d7d918623aa86e\" data-source-title=\"marstall – Mash\"></span></p></section><section data-block=\"conclusion\"><h2>Fazit</h2><p data-fact-ids=\"F1 F2 F3\">Für ein selbst gemachtes Mash kannst du eine abgestimmte Mischung aus Weizenkleie, Hafer und Leinsamen verwenden. Beachte dabei die Verarbeitungshinweise für die Leinsamen und berücksichtige die Mineralstoffversorgung des Pferdes. Ein Rezept sollte nicht unabhängig von der übrigen Fütterung festgelegt werden.<span class=\"ppm-source-trace\" data-fact-id=\"F1\" data-source-hash=\"ee154899fb062f3dd1d6f6cd618edeed7c2828308098da831a3d3cddd13d1c18\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F2\" data-source-hash=\"de4b5f4339bc57579701ad1112832d6675bca2708c013333083cdb0fcfcb3d57\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F3\" data-source-hash=\"2f959a44fb262ca6902c18b3084c5b9ec330f62e6955c13b7d155068cd0147df\" data-source-title=\"Pavo – Mash für Pferde\"></span></p><p data-fact-ids=\"F4 F5 F6 F7\">Vermische die vorbereiteten Zutaten, beachte die für dein Rezept vorgesehene Quellzeit und biete den Brei lauwarm oder kalt an. Bereite ihn frisch zu und entferne Futterreste nach der Mahlzeit. Wenn du die Rezeptur verändern möchtest, kläre die Eignung der geänderten Mengen für dein Pferd, statt Bestandteile wahllos auszutauschen.<span class=\"ppm-source-trace\" data-fact-id=\"F4\" data-source-hash=\"654f83a25d04a4dfe5886a949c3d58b3e4799410adf336cf0548804d7616653c\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F5\" data-source-hash=\"131c520a0ca6057e1bab0d98952ad5f90321d0d767ecb03b9fc98c50ffddbeec\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F6\" data-source-hash=\"882a24323e52717f3138ccd73eabf568d4992a18721e5de1c104861930a3990f\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F7\" data-source-hash=\"e4000e04d4170ea0861dc9aba41f8ff5e4d1fe986054c32118d7d918623aa86e\" data-source-title=\"marstall – Mash\"></span></p></section><section data-block=\"further_information\"><h2>Weiterführende Informationen</h2><p data-fact-ids=\"F1 F2\">Wenn du neben der eigenen Mischung auch fertige Rezepturen beurteilen möchtest, findest du im Bereich <a data-link-role=\"further_information\" href=\"/category/mash-beratung/\">Beratung Mash</a> weitere Informationen zur Auswahl.<span class=\"ppm-source-trace\" data-fact-id=\"F1\" data-source-hash=\"ee154899fb062f3dd1d6f6cd618edeed7c2828308098da831a3d3cddd13d1c18\" data-source-title=\"Pavo – Mash für Pferde\"></span><span class=\"ppm-source-trace\" data-fact-id=\"F2\" data-source-hash=\"de4b5f4339bc57579701ad1112832d6675bca2708c013333083cdb0fcfcb3d57\" data-source-title=\"Pavo – Mash für Pferde\"></span></p></section></article>",
+  "final_draft_sha256": "b0bab00b7728abc1a2ca580a569ea0fa56e56299161efe4f398366cc178d0af0",
+  "content_profile": {
+    "search_intent": "Mash für Pferde aus einzelnen Zutaten selbst zubereiten: geeignete Rezeptvarianten und sichere Zusammenstellung erklären; keine bloße Anleitung zum Anrühren eines Fertigprodukts.",
+    "seo_owner_manifest_sha256": "465cebdd6c1b4144c47ffbdaefcd58755d604daed81625e7912f3b0104a80c6f",
+    "seo_owner_profile_sha256": "dc1574d77e0ef0f7fc1c8a080682ca7777d53ed59c29cc4063813f652c578877",
+    "seo_owner_original_batch_sha256": "8d98db1dacd8eef41cb8796e291c0d8b253d6df997e7e9f955ec7a115f466ac7"
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "procedure_goal": "Mash für Pferde nach eigenen Rezepten zubereiten",
+      "procedure_steps": [
+        "Zutaten zusammenstellen",
+        "Leinsamen vorbereiten",
+        "Zutaten mischen",
+        "Brei quellen und abkühlen lassen"
+      ],
+      "risk_controls": [
+        "Hygiene und geeignete Zutaten beachten",
+        "Futtermenge an Bedarf anpassen"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_title": "Pavo – Mash für Pferde",
+        "source_url": "https://www.pavo-futter.de/beratung/fuetterung-und-gesundheit/mash-fuer-pferde/",
+        "evidence_text": "Die Grundzutaten Leinsamen, Weizenkleie und Hafer",
+        "evidence_text_sha256": "ee154899fb062f3dd1d6f6cd618edeed7c2828308098da831a3d3cddd13d1c18",
+        "statement": "Leinsamen, Weizenkleie und Hafer sind mögliche Grundzutaten für selbst gemachtes Mash.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F2": {
+        "source_title": "Pavo – Mash für Pferde",
+        "source_url": "https://www.pavo-futter.de/beratung/fuetterung-und-gesundheit/mash-fuer-pferde/",
+        "evidence_text": "das Calcium-Phosphor-Verhältnis unausgeglichen",
+        "evidence_text_sha256": "de4b5f4339bc57579701ad1112832d6675bca2708c013333083cdb0fcfcb3d57",
+        "statement": "Selbst gemachtes Mash kann ein unausgeglichenes Calcium-Phosphor-Verhältnis haben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F3": {
+        "source_title": "Pavo – Mash für Pferde",
+        "source_url": "https://www.pavo-futter.de/beratung/fuetterung-und-gesundheit/mash-fuer-pferde/",
+        "evidence_text": "Braune Leinsamen müssen vorher immer noch einmal gekocht werden",
+        "evidence_text_sha256": "2f959a44fb262ca6902c18b3084c5b9ec330f62e6955c13b7d155068cd0147df",
+        "statement": "Pavo weist beim eigenen Rezept darauf hin, braune Leinsamen vorher zu kochen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F4": {
+        "source_title": "Pavo – Mash für Pferde",
+        "source_url": "https://www.pavo-futter.de/beratung/fuetterung-und-gesundheit/mash-fuer-pferde/",
+        "evidence_text": "Gib die Weizenkleie und den Hafer in einen großen Eimer.",
+        "evidence_text_sha256": "654f83a25d04a4dfe5886a949c3d58b3e4799410adf336cf0548804d7616653c",
+        "statement": "Beim Grundrezept werden Weizenkleie und Hafer in einem Eimer mit vorbereiteten Leinsamen vermischt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F5": {
+        "source_title": "Pavo – Mash für Pferde",
+        "source_url": "https://www.pavo-futter.de/beratung/fuetterung-und-gesundheit/mash-fuer-pferde/",
+        "evidence_text": "Lasse den Brei nun bis zu 30 Minuten quellen.",
+        "evidence_text_sha256": "131c520a0ca6057e1bab0d98952ad5f90321d0d767ecb03b9fc98c50ffddbeec",
+        "statement": "Im Grundrezept von Pavo soll der Brei bis zu 30 Minuten quellen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F6": {
+        "source_title": "Pavo – Mash für Pferde",
+        "source_url": "https://www.pavo-futter.de/beratung/fuetterung-und-gesundheit/mash-fuer-pferde/",
+        "evidence_text": "lauwarm oder auch kalt füttern",
+        "evidence_text_sha256": "882a24323e52717f3138ccd73eabf568d4992a18721e5de1c104861930a3990f",
+        "statement": "Selbst gemachtes Mash lauwarm oder kalt anbieten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F7": {
+        "source_title": "marstall – Mash",
+        "source_url": "https://www.marstall.de/mash/12.5kg",
+        "evidence_text": "Mash bitte stets frisch zubereiten und ggf. Futterreste aus hygienischen Gründen aus dem Trog entfernen.",
+        "evidence_text_sha256": "e4000e04d4170ea0861dc9aba41f8ff5e4d1fe986054c32118d7d918623aa86e",
+        "statement": "Mash frisch zubereiten und Futterreste aus Hygienegründen entfernen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/mash-anwendung/",
+        "anchor": "Anwendung Mash",
+        "block": "steps"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/mash-beratung/",
+        "anchor": "Beratung Mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/mash-anwendung/",
+        "active": true,
+        "official_name": "Anwendung Mash"
+      },
+      {
+        "href": "/category/mash-beratung/",
+        "active": true,
+        "official_name": "Beratung Mash"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "mash-anwendung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Mash",
+      "Rezept",
+      "Leinsamen",
+      "Hafer",
+      "Weizenkleie",
+      "Zutaten",
+      "Quellen",
+      "Futter"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Fütterungsfrage lässt sich mit erklärenden Absätzen und einer Handlungsliste verständlich beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Kriterien wiederholen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "steps",
+    "identity_sha256": "1c6b42cbe2f9161f13914f6593eb46fb6c38159e770b53ac8d0b972960432849",
+    "catalog_sha256": "dd590becddd0a9d931480532e189b49488a688f38af7f9c729204a73f911d773",
+    "rule_values_sha256": "948ed194161bb52fef491276d42923093bf91f57617758048476fd331a5fd676"
+  },
+  "writer_rule_binding": {
+    "contract": "K0_WRITER_RULE_BINDING_V1",
+    "catalog_sha256": "dd590becddd0a9d931480532e189b49488a688f38af7f9c729204a73f911d773",
+    "rule_values_sha256": "948ed194161bb52fef491276d42923093bf91f57617758048476fd331a5fd676",
+    "bundle_sha256": "79469264bd4638bf8d3383297bd5009f602877f92b0393fe1c233d189ed4cd75",
+    "article_hard_rule_count": 81,
+    "article_hard_rule_ids": [
+      "lt68.language_zero_unresolved",
+      "conclusion.hard_limits",
+      "conclusion.type_minimum_ratio",
+      "facts.conclusion_no_new_untraced_facts",
+      "facts.trace_binding",
+      "facts.trace_required",
+      "facts.trace_required_blocks",
+      "heading.duplicate_normalized_forbidden",
+      "heading.grammatical_variety",
+      "heading.hard_length",
+      "heading.keyword_staccato_forbidden",
+      "heading.natural_concrete_section_language",
+      "heading.phrase_family_repetition_forbidden",
+      "links.required_roles",
+      "links.visible_exact",
+      "structure.duplicate_block_names_forbidden",
+      "structure.required_blocks",
+      "structure.required_lists",
+      "surface.non_template_language",
+      "surface.repetition_forbidden",
+      "table.canonical_classes",
+      "table.compact_cells",
+      "table.compact_labels",
+      "table.post_summary_policy",
+      "table.required_for_comparison",
+      "table.value_required_if_present",
+      "type.metadata_schema",
+      "words.further_information_maximum",
+      "words.hard_total_range",
+      "words.main_text_minimum_ratio",
+      "words.section_balance_ratio",
+      "words.section_range",
+      "structure.body_h1_forbidden",
+      "structure.title_not_repeated_in_body",
+      "structure.visible_test_marker_forbidden",
+      "structure.machine_status_word_forbidden",
+      "structure.paragraph_floor",
+      "structure.h2_floor",
+      "structure.required_blocks_nonempty",
+      "structure.section_ids_unique",
+      "structure.section_order",
+      "structure.section_h2_exact_one",
+      "structure.section_paragraph_required",
+      "structure.list_minimum_items",
+      "structure.intro_first",
+      "structure.intro_structure",
+      "structure.adjacent_headings_forbidden",
+      "structure.faq_direct_answer",
+      "structure.text_between_headings_minimum",
+      "structure.html_balanced",
+      "heading.intent_binding",
+      "heading.semantic_duplicate_forbidden",
+      "surface.known_regression_patterns_forbidden",
+      "surface.known_unnatural_language_forbidden",
+      "surface.duplicate_sentence_ratio",
+      "surface.intro_similarity",
+      "facts.real_source_trace",
+      "facts.source_label_option_match",
+      "facts.visible_unit_fact_refs",
+      "facts.referenced_fact_exists",
+      "facts.referenced_fact_verified",
+      "facts.referenced_fact_type_allowed",
+      "facts.numeric_claim_supported",
+      "facts.fact_pack_coverage",
+      "facts.trace_lexical_support",
+      "facts.runtime_fact_allowlist",
+      "links.bound_pairs_exact",
+      "links.registry_active",
+      "links.section_placement",
+      "links.relative_internal_only",
+      "links.further_information_position",
+      "links.distributed_across_blocks",
+      "links.runtime_roles_bound",
+      "links.not_clustered_at_end",
+      "table.presence_policy",
+      "table.minimum_rows",
+      "table.structure",
+      "conclusion.minimum_paragraphs",
+      "wordpress.semantic_category_binding",
+      "intro.orientation_sentence",
+      "table.optional_decision_documented"
+    ],
+    "publish_allowed": false
+  },
+  "table_decision": {
+    "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+    "decision": "OMIT_NO_ADDED_VALUE",
+    "exception_code": "",
+    "rationale": "Die konkrete Fütterungsfrage lässt sich mit erklärenden Absätzen und einer Handlungsliste verständlich beantworten; eine zusätzliche Tabelle würde die bereits erläuterten Kriterien wiederholen."
+  },
+  "lt_authoritative_terms": [
+    "Mash",
+    "Pavo"
+  ],
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_title": "Pavo – Mash für Pferde",
+          "source_url": "https://www.pavo-futter.de/beratung/fuetterung-und-gesundheit/mash-fuer-pferde/"
+        },
+        {
+          "source_title": "marstall – Mash",
+          "source_url": "https://www.marstall.de/mash/12.5kg"
+        }
+      ],
+      "claims": [
+        "Leinsamen, Weizenkleie und Hafer sind mögliche Grundzutaten für selbst gemachtes Mash.",
+        "Selbst gemachtes Mash kann ein unausgeglichenes Calcium-Phosphor-Verhältnis haben.",
+        "Pavo weist beim eigenen Rezept darauf hin, braune Leinsamen vorher zu kochen.",
+        "Beim Grundrezept werden Weizenkleie und Hafer in einem Eimer mit vorbereiteten Leinsamen vermischt.",
+        "Im Grundrezept von Pavo soll der Brei bis zu 30 Minuten quellen.",
+        "Selbst gemachtes Mash lauwarm oder kalt anbieten.",
+        "Mash frisch zubereiten und Futterreste aus Hygienegründen entfernen."
+      ],
+      "fresh_research_reference_date": "2026-12-03"
+    },
+    "production_plan_item": {
+      "article_type": "Pflege",
+      "target_keyword": "mash rezepte für pferde",
+      "topic": "Mash für Pferde nach eigenen Rezepten zubereiten",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "mash-anwendung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "revision_count": 4,
+  "writer_provenance": {
+    "contract": "K0_WRITER_SEAL_V1",
+    "status": "PASS",
+    "route": "K0_WRITER_DRAFT_ONLY",
+    "job_id": "k0w-ad8f54439691a2de79723792",
+    "job_sha256": "4baa83fa970391a697b5f3b0eb3ef5b84427fe56cc2693efa66bcea2fbecad59",
+    "draft_sha256": "44045ec5e14cd418340065cc3546d18dd1b758c9a08d5d178de04b2e3513bd8f",
+    "identity_sha256": "1c6b42cbe2f9161f13914f6593eb46fb6c38159e770b53ac8d0b972960432849",
+    "visible_text_sha256": "4d1718ea3d3f70fa92e2714c32011a7d206c829a9cd7ce1623e59bb8f2b32ab7",
+    "section_structure_sha256": "99d1872e05f0301446c2a7b207abede58f6eda6b1891e8a25f2c6b721ffb34bf",
+    "policy_sha256": "083ebdf7730e7b7fb1ee69368310ba5d74597da3c185aef5b5942cf7918f8aad",
+    "full_rule_bundle_sha256": "79469264bd4638bf8d3383297bd5009f602877f92b0393fe1c233d189ed4cd75",
+    "full_rule_catalog_sha256": "dd590becddd0a9d931480532e189b49488a688f38af7f9c729204a73f911d773",
+    "full_rule_values_sha256": "948ed194161bb52fef491276d42923093bf91f57617758048476fd331a5fd676",
+    "full_rule_hard_count": 81,
+    "total_words": 754,
+    "conclusion_ratio": 0.116711,
+    "section_balance_status": "PASS",
+    "conclusion_status": "PASS",
+    "further_information_status": "PASS",
+    "publish_allowed": false,
+    "seal_sha256": "d72d3e2e3682378a2f5e669c946b4ada868167e5671badc8ae9a9b05b1aa0c47"
+  },
+  "publish_allowed": false
+}
