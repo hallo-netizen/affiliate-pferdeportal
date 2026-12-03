@@ -5,6 +5,7 @@ on:
       - hab-simulation-article-products-20261203
     paths:
       - .github/workflows/hab_article_product_simulation_20261203.yml
+      - scripts/hab_article_pipeline_replay_20261203.py
   workflow_dispatch:
 permissions:
   contents: read
