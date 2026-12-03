@@ -21,7 +21,7 @@
         }
       ],
       "claims": [
-        "Die Bayerische bietet den Pferde-OP-Schutz gemeinsam mit der Barmenia an.",
+        "Die Bayerische bietet eine Pferde-OP-Versicherung gemeinsam mit dem Partner Barmenia an.",
         "Die Bayerische nennt keine Mindest- oder Höchstaltersgrenze.",
         "Die Wartezeit entfällt laut Anbieter bei einer unfallbedingten Operation.",
         "Die Bayerische nennt wählbare Selbstbeteiligungen von 250, 500 oder 1.000 Euro.",
@@ -51,9 +51,9 @@
       "F1": {
         "source_title": "Die Bayerische – Pferde-OP-Versicherung",
         "source_url": "https://www.diebayerische.de/tierversicherungen/pferde-op-versicherung/",
-        "evidence_text": "gemeinsam mit unserem Partner Barmenia",
-        "evidence_text_sha256": "1762a9f0ae924bcba609009a270570d68bb10ed432783396b3c075dbed66f9a5",
-        "statement": "Die Bayerische bietet den Pferde-OP-Schutz gemeinsam mit der Barmenia an.",
+        "evidence_text": "Mit unserer Pferde-OP-Versicherung bieten wir, gemeinsam mit unserem Partner Barmenia, flexiblen Schutz",
+        "evidence_text_sha256": "3307bcff2d8a574d3208e73a62deff89114b62687059499078581221c397f0dc",
+        "statement": "Die Bayerische bietet eine Pferde-OP-Versicherung gemeinsam mit dem Partner Barmenia an.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
