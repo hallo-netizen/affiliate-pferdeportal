@@ -1,3 +1,18 @@
+# 04.12.2026 – Nutzerabnahme: Design und Amazon-Zielseiten bis auf Weiteres PASS
+
+Nutzer bestätigt Design 1.50.828 und Amazon-Zielseiten der Affiliate-Zentrale 0.1.47 anhand der Live-Ansicht (Airbrush-Absauganlage). Geltungsumfang: Gestaltung und Amazon-Zuordnung, keine pauschale Abnahme aller konkreten Idealo-/eBay-Produkte. Keine weitere Pluginänderung. Linktextfehler im redaktionellen Artikel wird separat an der bestehenden Linkregel bearbeitet. Prüflauf: https://github.com/hallo-netizen/affiliate-pferdeportal/actions/runs/47324808944. Beide geprüften Original-ZIPs als CURRENT im jeweiligen GitHub-Büro auf diesem Arbeitsbranch gesichert; Vorstände bleiben in Git erhalten. Hauptbranch unverändert.
+
+Aktuelle Version: 1.50.828
+
+Ausgangspunkt HD003 1.50.827, HD009 0.1.45 und 0.1.46.
+Originalfehler reproduziert: Airbrush-Ausrüstung erbt Airbrushpistolen unabhängig vom Artikelkeyword.
+HD009 0.1.47: bestehender zentraler Banner-Owner verwendet das vorhandene artikelgenaue WordPress-Fokuskeyword, bei fehlendem Keyword nur ausdrücklich im Titel belegtes genehmigtes Suchziel. Bei unklarer Zuordnung keine Werbung. Keine zweite Auswahl im Design; Kategorien und Hobbyregister bleiben unverändert. Artikelprodukt-Plan aus 0.1.46 erhalten. Keine neuen Tabellen, Worker oder API-Anfragen.
+HD003 1.50.828: weiße Sidebar ohne Kastenhintergründe, Hab-209-Banner mit vollständigem Titel, Beitragsfoto und Original-Wortmarke, vorhandener Affiliate-Link unverändert. Mobilposition und bestehende Produktkarten erhalten.
+PHP- und Browser-Simulation bestanden, keine Live-Abnahme. Die fachliche Eignung der konkreten Idealo-Produktkarten ist ein separates Problem und nicht Gegenstand der Bannerkorrektur.
+a0d4585974b29cee754d79373fe7d86f491e5dfec3861eac4b8d26c7b4e93cc8  /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.828.zip
+09d88ff09982a86630fb3adc9cd80e5ac88cc583644a1b12ad470d43ed2cd1f0  /tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.47.zip
+
+---
 # HD003 CURRENT 1.50.821 – schlichte Produktleiste – 29.11.2026
 
 Auf Nutzerauftrag als aktuelles vollständiges Designplugin gesichert. Gestaltungsvorschau 2 ausgewählt; Live-Sichtabnahme nicht ausdrücklich bestätigt.
