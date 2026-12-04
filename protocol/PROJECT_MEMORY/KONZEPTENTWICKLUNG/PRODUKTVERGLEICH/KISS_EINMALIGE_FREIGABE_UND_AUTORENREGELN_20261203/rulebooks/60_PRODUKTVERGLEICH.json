@@ -5,7 +5,7 @@
   "portal": "hab_und_bewahr",
   "typ_id": "HAB_PRODUKTVERGLEICH",
   "typ_name": "Produktvergleich",
-  "lauffaehigkeit": "Nur isolierter Auswahl-/Regelkandidat. Keine Autor-, QA- oder WordPress-Freigabe.",
+  "lauffaehigkeit": "Kandidat: nur Anbindung an unveränderte Text- und Prüfstrecke. Keine Freigabe.",
   "originalstand": {
     "ref": "konzept0-portal-neutral-20261002",
     "commit": "0376274b3f0601035fe4d223c18d77bc1bfa86c6",
@@ -2075,90 +2075,8 @@
           "comparison_criteria"
         ]
       }
-    }
-  },
-  "fachliche_freigabe": "Zielvertrag V1.1 vom 02.12.2026 ist verbindlich. Diese konkrete technische Regelbindung ist noch nicht gesamtabgenommen.",
-  "hab_verbindliche_regeln": [
-    {
-      "id": "HAB_SACHLICHE_SICHERHEIT",
-      "status": "VERBINDLICH",
-      "regel": "Jede wichtige Aussage und jede Empfehlung muss fachlich korrekt, durch zuverlässige Recherche belegbar und konkret themenbezogen sein. Keine gefährlichen Handlungsempfehlungen, unbelegten Schutzversprechen, pauschalen rechtlichen Erlaubnisse oder Versicherungs-Leistungszusagen. Relevante Grenzen durch Recht, individuelle Bedingungen oder Technik nennen und darauf hinweisen, die aktuell für den eigenen Fall gültigen Bestimmungen zu prüfen. Menschensicherheit hat Vorrang vor Sachen; keine Warnblöcke ohne echten Bezug.",
-      "beispiele": "Keine Waffen-/Fallen-/Konfrontations- oder gefährlichen Heimwerker-Anleitungen; Überwachung Dritter nicht pauschal erlauben; nur reale und nachweisbare Ereignisse als Bericht ausgeben.",
-      "anwendung": "Gilt für alle Hab-Typen, aber Einzelhinweise nur bei tatsächlicher Relevanz. Keine zusätzliche Prüfstation."
     },
-    {
-      "id": "HAB_OPTIONALE_AMTLICHE_FUSSNOTENLINKS",
-      "status": "VERBINDLICH",
-      "regel": "Externe weiterführende Links sind KEINE Pflicht. Nur bei echtem Mehrwert für genau dieses Thema darf am Artikelende die freiwillige Fußnote 'Weiterführende amtliche Informationen' mit passendem Link stehen. Zulässig sind ausschließlich zuvor als echt staatlich geprüfte offizielle Websites von Bundes-, Landes- oder Kommunalbehörden, Polizei sowie staatliche Gesetzesportale. Offizielle Startseite oder Hauptkategorie ist ausreichend. Ausgeschlossen: Versicherer, Unternehmen, Verbände, private Webseiten und nichtstaatliche Organisationen. Jeder externe Link zwingend mit rel='nofollow'. Keine künstliche Linkquote. Ohne Link wird auch die Fußnote weggelassen. Amtlicher Weiterführungslink ersetzt niemals die eigene Faktenprüfung.",
-      "technischer_hinweis": "Externe zusätzliche Links werden NICHT auf die drei bisherigen internen Links angerechnet. Umsetzung im neuen Writer noch nicht bestätigt; alte formale Linkregeln bleiben als vollständige Ausgangskopie unverändert."
-    }
-  ],
-  "verbindliche_typausrichtung": "Konkrete, bereits ausgewählte zwei bis fünf Produkte anhand der einmalig festgelegten belegten Kriterien vergleichen. Empfehlungen exakt aus dem Fachpaket übernehmen; kein pauschaler Sieger.",
-  "verbindliche_typregeln": {
-    "schema": "HAB_EIGENSTAENDIGE_ARTIKELART_V1",
-    "portal": "hab_und_bewahr",
-    "status": "KANDIDAT_NICHT_FREIGEGEBEN",
-    "aktionsregel": "Portal und Beitragsart bereits vor dem Schreiben genau einmal festlegen; nur dieses Hab-Regelbuch gilt. Keine Regeln anderer Portale.",
-    "technik": "Anbindung im bestehenden K-Multi-Autor und bestehenden QA-Owner noch offen. Keine zweite Recherche.",
-    "id": "HAB_PRODUKTVERGLEICH",
-    "article_type": "Produktvergleich",
-    "datei": "60_PRODUKTVERGLEICH.json",
-    "leserziel": "Eine nachvollziehbare Kaufentscheidung zwischen den ausgewählten konkreten Modellen treffen.",
-    "nur_dann": "Ausschließlich ein authentisch freigegebenes Fachpaket aus dem bestehenden Produktvergleichs-Owner; keine neue Eignungsentscheidung im Writer.",
-    "nicht_dann": [
-      "Allgemeiner Lösungs- oder Maßnahmenvergleich -> bestehender Vergleich",
-      "Kein freigegebenes Fachpaket -> beim zuständigen Owner offen lassen"
-    ],
-    "aufbau": [
-      "Vergleichsfrage und die im Fachpaket ausgewählten Modelle benennen",
-      "Kaufrelevante Kriterien aus dem Fachpaket kompakt tabellarisch darstellen",
-      "Belegte Unterschiede und Grenzen erläutern; fehlende Werte nicht erfinden",
-      "Gebundene Empfehlungen je Kaufbedarf verständlich wiedergeben",
-      "Quellen und Prüfdatum aus dem Fachpaket; Affiliate-Zentrale liefert exakte Angebote soweit verfügbar"
-    ],
-    "k0_uebernahme": [
-      "Bestehende formale Hab-Regeln einschließlich LanguageTool unverändert als Ausgangsbasis",
-      "comparison_targets und comparison_criteria ausschließlich aus dem gebundenen Fachpaket übernehmen",
-      "Keine neue Recherche oder fachliche Prüfung durch Autor/QA; QA prüft korrekte Darstellung"
-    ],
-    "kritisch_anpassen": [
-      "Kein Füllmaterial, keine erfundenen Vor- oder Nachteile",
-      "Keine pauschalen Sieger oder unbewiesenen Schutzversprechen",
-      "Keine selbst ausgewählten Modelle, Kriterien oder Empfehlungen",
-      "Keine falschen oder ersatzweise ähnlichen Partnerprodukte"
-    ],
-    "beispiele": {
-      "geeignet": [
-        "Konkreter Rauchwarnmeldervergleich mit zwei bis fünf vorgeprüften Modellen"
-      ],
-      "ungeeignet": [
-        "Allgemeine Rauchwarnmelderberatung ohne konkrete freigegebene Produktauswahl"
-      ]
-    },
-    "prueffragen": [
-      "Stimmt die Artikeldarstellung mit dem übergebenen Fachpaket überein?",
-      "Sind alle übernommenen Empfehlungen und Grenzen korrekt wiedergegeben?",
-      "Sind die bestehenden sprachlichen und formalen Regeln erfüllt?"
-    ],
-    "offener_technischer_nachweis": "Originalautor, Faktenmarker, Tabellen-/Listenregeln, Linkdarstellung, QA und WordPress-Entwurf im selben Ablauf testen. Kein Abschalten bestehender Regeln anderer Beitragsarten."
-  },
-  "formale_bestandsgarantie": "Gemeinsame historische Originalregelkopien exakt übernommen; fünf vorhandene Regelbücher unverändert. Produktvergleichspezifische Vorgaben als gesperrter Kandidat ergänzt, noch keine Ausführungsfreigabe.",
-  "produktvergleich_zielvertrag_v1_1": {
-    "scope": "Nur HAB_PRODUKTVERGLEICH",
-    "status": "KANDIDAT_AUSFUEHRUNG_OFFEN",
-    "product_count": {
-      "min": 2,
-      "max": 5
-    },
-    "source_owner": "Vorhandener Produktvergleichs-Owner; unverändert gebundener freigegebener Paketinhalt",
-    "research_reuse_required": true,
-    "writer_fact_redecision_allowed": false,
-    "qa_scope": "Ausschließlich richtige Verarbeitung des freigegebenen Fachpakets und bestehende Sprach-/Darstellungsregeln",
-    "table": "Nur tatsächlich belegte kaufrelevante Kriterien; keine künstlichen Füllzeilen oder -spalten.",
-    "lists": "Nur bei echtem Mehrwert; keine künstliche Pflichtliste oder wiederholte Empfehlung.",
-    "source_visibility": "Quellen und Prüfdatum aus Fachpaket; keine erneute Quellenabfrage.",
-    "original_snapshot_conflicts": "Die unveränderte historische Regelkopie enthält allgemeine Neurecherche- und Strukturpflichten. Nur der bestehende Autor und QA-Owner dürfen diese für Produktvergleich nach Zielvertrag gezielt abgrenzen. Bis zu deren Test bleibt der Kandidat gesperrt.",
-    "ausgangsformat": {
+    "Produktvergleich": {
       "conclusion_min_ratio": 0.09,
       "fact_trace_required_blocks": [
         "intro",
@@ -2198,5 +2116,83 @@
         ]
       }
     }
-  }
+  },
+  "fachliche_freigabe": "Zielvertrag V1.1 mit begrenzter Erweiterungserlaubnis; Abnahme offen.",
+  "hab_verbindliche_regeln": [
+    {
+      "id": "HAB_SACHLICHE_SICHERHEIT",
+      "status": "VERBINDLICH",
+      "regel": "Jede wichtige Aussage und jede Empfehlung muss fachlich korrekt, durch zuverlässige Recherche belegbar und konkret themenbezogen sein. Keine gefährlichen Handlungsempfehlungen, unbelegten Schutzversprechen, pauschalen rechtlichen Erlaubnisse oder Versicherungs-Leistungszusagen. Relevante Grenzen durch Recht, individuelle Bedingungen oder Technik nennen und darauf hinweisen, die aktuell für den eigenen Fall gültigen Bestimmungen zu prüfen. Menschensicherheit hat Vorrang vor Sachen; keine Warnblöcke ohne echten Bezug.",
+      "beispiele": "Keine Waffen-/Fallen-/Konfrontations- oder gefährlichen Heimwerker-Anleitungen; Überwachung Dritter nicht pauschal erlauben; nur reale und nachweisbare Ereignisse als Bericht ausgeben.",
+      "anwendung": "Gilt für alle Hab-Typen, aber Einzelhinweise nur bei tatsächlicher Relevanz. Keine zusätzliche Prüfstation."
+    },
+    {
+      "id": "HAB_OPTIONALE_AMTLICHE_FUSSNOTENLINKS",
+      "status": "VERBINDLICH",
+      "regel": "Externe weiterführende Links sind KEINE Pflicht. Nur bei echtem Mehrwert für genau dieses Thema darf am Artikelende die freiwillige Fußnote 'Weiterführende amtliche Informationen' mit passendem Link stehen. Zulässig sind ausschließlich zuvor als echt staatlich geprüfte offizielle Websites von Bundes-, Landes- oder Kommunalbehörden, Polizei sowie staatliche Gesetzesportale. Offizielle Startseite oder Hauptkategorie ist ausreichend. Ausgeschlossen: Versicherer, Unternehmen, Verbände, private Webseiten und nichtstaatliche Organisationen. Jeder externe Link zwingend mit rel='nofollow'. Keine künstliche Linkquote. Ohne Link wird auch die Fußnote weggelassen. Amtlicher Weiterführungslink ersetzt niemals die eigene Faktenprüfung.",
+      "technischer_hinweis": "Externe zusätzliche Links werden NICHT auf die drei bisherigen internen Links angerechnet. Umsetzung im neuen Writer noch nicht bestätigt; alte formale Linkregeln bleiben als vollständige Ausgangskopie unverändert."
+    }
+  ],
+  "verbindliche_typausrichtung": "Konkrete, leserorientierte Kaufentscheidung zwischen den im freigegebenen Fachpaket ausgewählten Modellen. Jedes Produkt als eigenständige Option verständlich vorstellen, tatsächlich belegte Gemeinsamkeiten und Unterschiede gegenüberstellen, ihren praktischen Nutzen und Grenzen erklären und die vorhandenen bedarfsbezogenen Empfehlungen klar begründen. Keine erneute Fachentscheidung, kein pauschaler Sieger.",
+  "verbindliche_typregeln": {
+    "schema": "HAB_EIGENSTAENDIGE_ARTIKELART_V1",
+    "portal": "hab_und_bewahr",
+    "status": "KANDIDAT_NICHT_FREIGEGEBEN",
+    "aktionsregel": "Portal und Beitragsart bereits vor dem Schreiben genau einmal festlegen; nur dieses Hab-Regelbuch gilt. Keine Regeln anderer Portale.",
+    "technik": "Hab-spezifisches fachlich freigegebenes Regelpaket; technische Ausführung und WordPress-Import müssen separat getestet werden.",
+    "id": "HAB_PRODUKTVERGLEICH",
+    "article_type": "Produktvergleich",
+    "datei": "60_PRODUKTVERGLEICH.json",
+    "leserziel": "Der Leser versteht, worum es geht, was jedes konkrete Produkt auszeichnet, worin sich die Modelle unterscheiden und welches Produkt für seinen Bedarf warum geeignet oder weniger geeignet ist.",
+    "nur_dann": "Ausschließlich ein vom ursprünglichen Produktvergleichs-Owner freigegebenes Fachpaket. Keine neue Recherche, Kriterienwahl, Modellwahl, Eignungsentscheidung oder Freigabe durch den Writer.",
+    "nicht_dann": [
+      "Kein freigegebenes Fachpaket: beim zuständigen Produktvergleichs-Owner offen lassen.",
+      "Allgemeiner Lösungs- oder Maßnahmenvergleich bleibt Vergleich."
+    ],
+    "aufbau": [
+      "1. Einleitung: Gegenstand, konkreter Einsatzbereich, Kaufanlass und alle tatsächlich verglichenen Modelle benennen. Ohne Fachvorkenntnisse verständlich machen, worum es geht; die wichtigsten belegten Unterschiede knapp einführen.",
+      "2. Produktvorstellung: Jedes Modell einzeln und angemessen gleichwertig mit korrektem Produktnamen, typischen Merkmalen, Besonderheiten, Einsatzbereich und relevanten Voraussetzungen aus dem Fachpaket vorstellen. Keine bloßen Namensnennungen und keine Werbesprache.",
+      "3. Vergleichstabelle: Eine kompakte direkte Gegenüberstellung sämtlicher freigegebener kaufrelevanter Kriterien mit konkreten Werten oder eindeutig beschriebenen Eigenschaften für jedes Modell. Gleiche Definitionen, Einheiten, Betriebsbedingungen und Vergleichsebene verwenden. Vorhandene Standardregeln zur Tabelle einschließlich mindestens vier sinnvoll belegter Zeilen bleiben verbindlich; keine Füllzeilen oder künstlich geteilten Kriterien. Kein unbekannter Wert als vermeintlicher Produktnachteil.",
+      "4. Praktische Unterschiede: Die entscheidenden Gemeinsamkeiten, Unterschiede und deren tatsächliche Bedeutung für den Alltag erläutern. Funktionsumfang, Bedienung, Platzbedarf, Voraussetzungen, Kompatibilität, Einsatzgrenzen und notwendiges Zubehör dort aufnehmen, wo sie kaufrelevant und im Paket belegt sind. Technische Kennzahlen verständlich machen, nicht die Tabelle zeilenweise wiederholen.",
+      "5. Stärken und Schwächen: Für jedes Produkt getrennt konkrete, relevante und aus den belegten Merkmalen und Grenzen ableitbare Stärken und Schwächen darstellen. Bezug zum Vergleich und zum Einsatzbedarf herstellen. Keine künstlich gleich langen Listen, erfundenen Nachteile oder Aussagen wie 'nicht belegt' als Ersatz für einen Nachteil.",
+      "6. Für wen geeignet: Für jedes Modell nachvollziehbar darstellen, welche Anwender, Einsatzbedingungen und Prioritäten zu ihm passen und unter welchen Bedingungen es weniger geeignet ist. Die bedingten Empfehlungen des Fachpakets verständlich wiedergeben, nicht neu entscheiden.",
+      "7. Fazit: Die wichtigsten Unterschiede zu einer konkreten Entscheidungshilfe verdichten, passend zu den vorliegenden bedingten Empfehlungen. Keine neuen Fakten, kein erzwungener Gesamtsieger, keine bloße Wiederholung der Tabelle.",
+      "8. Quellen und Prüfdatum: Vorliegende Herkunft, Bedingungen und Stand der Angaben gemäß Standard-Quellenregeln kenntlich machen. Herstellerangaben und eigene Tests klar unterscheiden; keine nicht durchgeführten Tests behaupten. Exakte Angebote und aktuelle Preise nur aus der bestehenden Affiliate-Zentrale, soweit verfügbar."
+    ],
+    "k0_uebernahme": [
+      "Mindestens zwei echte Optionen, mindestens zwei unabhängige Vergleichskriterien",
+      "Vor- und Nachteile, Fakten- und Tabellenprüfung",
+      "K0-Typmetadaten comparison_targets und comparison_criteria",
+      "Quellen, verständliches Deutsch und qualifizierte Schlussfolgerung"
+    ],
+    "kritisch_anpassen": [
+      "Informationsqualität vor Wiederholung: Jeder Absatz hat einen konkreten Lesermehrwert. Keine Fülltexte, defensiven Floskeln, künstlichen Merksätze, wiederholten Hinweise auf Dokumentation oder unklare Aussagen als Ersatz für Produktinformationen. Ein nach Standardregeln vorgesehener Merksatz muss eine konkrete kauf- oder anwendungsrelevante Erkenntnis vermitteln.",
+      "Anschaffungs- und Folgekosten, notwendige Zusatzgeräte, Verbrauchsmaterial, Wartung und laufende Verpflichtungen berücksichtigen, wenn kaufrelevant und durch das Fachpaket beziehungsweise bei konkreten Angeboten durch die Affiliate-Zentrale belegt. Keine ausgedachten Preise oder pauschalen Wirtschaftlichkeitsversprechen.",
+      "Produktdaten korrekt und vergleichbar wiedergeben. Herstellerwerte, Messbedingungen und Varianten unterscheiden; eine Angabe 'bis zu' ist keine garantierte Laufzeit. Keine pauschalen Schutzversprechen oder vermeintlichen Testergebnisse.",
+      "Alle Modelle angemessen gleichwertig behandeln. Die vorliegenden Produkte, Kriterien und Empfehlungen aus dem Fachpaket vollständig und unverändert übernehmen; kein Weglassen entscheidender Kriterien zur Herstellung einer scheinbar vollständigen Tabelle. Fehlende oder widersprüchliche entscheidende Angaben gehören vor der Freigabe an Produktwissen und den ursprünglichen Produktvergleichs-Owner. Der Autor erfindet keine Ersatzwerte, wählt keine neuen Kriterien und trifft keine zweite fachliche Freigabeentscheidung.",
+      "Keine Provision, Markenpräferenz oder fehlende Information als sachlichen Vorteil oder Nachteil verwenden. Keine Ersatzprodukte, keine neu erfundenen Ranglisten. Bestehende genaue Angebotszuordnung bleibt Aufgabe der Affiliate-Zentrale.",
+      "Standardregeln unverändert anwenden. Keine künstliche Verlängerung zur Erfüllung von Wortzahlen; bei einem unauflösbaren Konflikt zwischen nutzbarer Informationsmenge und Standard-Mindestumfang an den bestehenden Regelverantwortlichen zurückgeben. Keine eigenmächtige Ausnahme."
+    ],
+    "beispiele": {
+      "geeignet": [
+        "Zwei bis fünf konkrete Modelle mit vollständig belegten kaufrelevanten Kriterien, individueller Produktvorstellung, konkreten Stärken und Schwächen und bedingten Empfehlungen."
+      ],
+      "ungeeignet": [
+        "Allgemeiner Ratgeber ohne konkrete Produktauswahl.",
+        "Vergleich mit überwiegend fehlenden Angaben, ausgedachten Nachteilen, wiederholten Quellenfloskeln oder einem nichtssagenden Merksatz."
+      ]
+    },
+    "prueffragen": [
+      "Erklärt die Einleitung Gegenstand, Modelle und konkreten Kaufbedarf?",
+      "Wird jedes Modell mit eigenen typischen Merkmalen und Besonderheiten verständlich vorgestellt?",
+      "Erhält der Leser eine konkrete, einheitliche und vollständige Gegenüberstellung aller im Fachpaket freigegebenen Kriterien, ohne Füllwerte oder falsche Vergleiche?",
+      "Erklärt der Text die praktischen Auswirkungen der Unterschiede, statt Tabellenwerte zu wiederholen?",
+      "Sind Stärken, Schwächen und Eignung pro Modell konkret aus den bereits freigegebenen Fakten und Empfehlungen dargestellt?",
+      "Sind kaufrelevante Voraussetzungen, Kompatibilität, Grenzen sowie belegte Zusatz- und Folgekosten verständlich berücksichtigt?",
+      "Erfüllt der Schluss die gebundene Kaufentscheidungshilfe ohne erfundenen Gesamtsieger? Sind Quellen, Stand und Aussagegrenzen korrekt wiedergegeben?",
+      "Sind Sprache und Struktur nach den bestehenden Standardregeln erfüllt, ohne Fülltext oder künstliche Merksätze?"
+    ],
+    "offener_technischer_nachweis": "Diese fachlichen Sonderregeln sind vom Nutzer zur Ergänzung der Beitragsart beauftragt. Originalautor und bestehender redaktioneller/QA-Owner prüfen die Darstellung am unveränderten Fachpaket im bestehenden Ablauf; keine neue Prüfstation und keine zweite Fachentscheidung. Die technische Umsetzung und ein echter positiver und negativer Gesamttest mit vollständigen Fachpaketen stehen noch aus; keine Produktions- oder Installationsfreigabe."
+  },
+  "formale_bestandsgarantie": "Unveränderte gemeinsame und strukturelle Originalregeln; eigene Fachanweisungen nur für Produktvergleich. Kein zusätzliches Prüfsystem."
 }
