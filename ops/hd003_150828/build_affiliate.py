@@ -52,7 +52,7 @@ patch=r'''        if($query==='')return array('status'=>'review','query'=>'','la
                         // Conservative singular/plural only; no broad prefix or
                         // matching merely "airbrush" inside an unrelated product.
                         foreach(array('e','en','n','s','er') as $ending){
-                            if(strlen($word)>=5&&($actual===$word.$ending||$word===$actual.$ending)){$ok=true;break 2;}
+                            if(strlen($word)>=3&&($actual===$word.$ending||$word===$actual.$ending)){$ok=true;break 2;}
                         }
                     }
                     if(!$ok)return false;
