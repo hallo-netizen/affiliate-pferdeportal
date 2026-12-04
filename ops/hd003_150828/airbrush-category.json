@@ -1,0 +1,162 @@
+{
+  "airbrush-einstieg-grundlagen": {
+    "title": "Einstieg Airbrush",
+    "parent_title": "Airbrush",
+    "parent_slug": "airbrush",
+    "chain": [
+      {
+        "label": "Gestalten",
+        "path": "gestalten"
+      },
+      {
+        "label": "Malen & Zeichnen",
+        "path": "gestalten/malen-zeichnen"
+      },
+      {
+        "label": "Airbrush",
+        "path": "gestalten/malen-zeichnen/airbrush"
+      }
+    ],
+    "node_id": "core:entity:c9a9301327dea39fde4b:content:einstieg-grundlagen"
+  },
+  "airbrush-ausruestung": {
+    "title": "Anschaffung Airbrush",
+    "parent_title": "Airbrush",
+    "parent_slug": "airbrush",
+    "chain": [
+      {
+        "label": "Gestalten",
+        "path": "gestalten"
+      },
+      {
+        "label": "Malen & Zeichnen",
+        "path": "gestalten/malen-zeichnen"
+      },
+      {
+        "label": "Airbrush",
+        "path": "gestalten/malen-zeichnen/airbrush"
+      }
+    ],
+    "node_id": "core:entity:c9a9301327dea39fde4b:content:ausruestung"
+  },
+  "airbrush-farben-medien": {
+    "title": "Farben Airbrush",
+    "parent_title": "Airbrush",
+    "parent_slug": "airbrush",
+    "chain": [
+      {
+        "label": "Gestalten",
+        "path": "gestalten"
+      },
+      {
+        "label": "Malen & Zeichnen",
+        "path": "gestalten/malen-zeichnen"
+      },
+      {
+        "label": "Airbrush",
+        "path": "gestalten/malen-zeichnen/airbrush"
+      }
+    ],
+    "node_id": "core:entity:c9a9301327dea39fde4b:content:farben-medien"
+  },
+  "airbrush-techniken-gestaltung": {
+    "title": "Techniken & Gestaltung",
+    "parent_title": "Airbrush",
+    "parent_slug": "airbrush",
+    "chain": [
+      {
+        "label": "Gestalten",
+        "path": "gestalten"
+      },
+      {
+        "label": "Malen & Zeichnen",
+        "path": "gestalten/malen-zeichnen"
+      },
+      {
+        "label": "Airbrush",
+        "path": "gestalten/malen-zeichnen/airbrush"
+      }
+    ],
+    "node_id": "core:entity:c9a9301327dea39fde4b:content:techniken-gestaltung"
+  },
+  "airbrush-reinigung-fehler": {
+    "title": "Reinigung & Fehler",
+    "parent_title": "Airbrush",
+    "parent_slug": "airbrush",
+    "chain": [
+      {
+        "label": "Gestalten",
+        "path": "gestalten"
+      },
+      {
+        "label": "Malen & Zeichnen",
+        "path": "gestalten/malen-zeichnen"
+      },
+      {
+        "label": "Airbrush",
+        "path": "gestalten/malen-zeichnen/airbrush"
+      }
+    ],
+    "node_id": "core:entity:c9a9301327dea39fde4b:content:reinigung-fehler"
+  },
+  "airbrush-faq": {
+    "title": "FAQ Airbrush",
+    "parent_title": "Airbrush",
+    "parent_slug": "airbrush",
+    "chain": [
+      {
+        "label": "Gestalten",
+        "path": "gestalten"
+      },
+      {
+        "label": "Malen & Zeichnen",
+        "path": "gestalten/malen-zeichnen"
+      },
+      {
+        "label": "Airbrush",
+        "path": "gestalten/malen-zeichnen/airbrush"
+      }
+    ],
+    "node_id": "core:entity:c9a9301327dea39fde4b:content:faq"
+  },
+  "airbrush-vergleich-kaufberatung": {
+    "title": "Beratung Airbrush",
+    "parent_title": "Airbrush",
+    "parent_slug": "airbrush",
+    "chain": [
+      {
+        "label": "Gestalten",
+        "path": "gestalten"
+      },
+      {
+        "label": "Malen & Zeichnen",
+        "path": "gestalten/malen-zeichnen"
+      },
+      {
+        "label": "Airbrush",
+        "path": "gestalten/malen-zeichnen/airbrush"
+      }
+    ],
+    "node_id": "core:entity:c9a9301327dea39fde4b:content:vergleich-kaufberatung"
+  },
+  "airbrush-vergleich": {
+    "title": "Vergleich Airbrush",
+    "parent_title": "Airbrush",
+    "parent_slug": "airbrush",
+    "chain": [
+      {
+        "label": "Gestalten",
+        "path": "gestalten"
+      },
+      {
+        "label": "Malen & Zeichnen",
+        "path": "gestalten/malen-zeichnen"
+      },
+      {
+        "label": "Airbrush",
+        "path": "gestalten/malen-zeichnen/airbrush"
+      }
+    ],
+    "node_id": "core:entity:c9a9301327dea39fde4b:content:vergleich"
+  }
+}

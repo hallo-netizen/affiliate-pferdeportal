@@ -1,0 +1,33 @@
+{
+  "title": "Airbrush",
+  "query": "Airbrushpistolen",
+  "path": "gestalten/malen-zeichnen/airbrush",
+  "source": "explicit product family",
+  "leaves": {
+    "airbrush-einstieg-grundlagen": "Einstieg Airbrush",
+    "airbrush-ausruestung": "Anschaffung Airbrush",
+    "airbrush-farben-medien": "Farben Airbrush",
+    "airbrush-techniken-gestaltung": "Techniken & Gestaltung",
+    "airbrush-reinigung-fehler": "Reinigung & Fehler",
+    "airbrush-faq": "FAQ Airbrush",
+    "airbrush-vergleich-kaufberatung": "Beratung Airbrush",
+    "airbrush-vergleich": "Vergleich Airbrush"
+  },
+  "banner_images": [
+    [
+      "design",
+      "hobby-depot-v150758/hobby-masters/airbrush.webp",
+      "hobby"
+    ],
+    [
+      "design",
+      "hobby-depot-v150617/hero-masters-v150684/malen-zeichnen.webp",
+      "group"
+    ],
+    [
+      "affiliate",
+      "hdar-world-gestalten.webp",
+      "world"
+    ]
+  ]
+}

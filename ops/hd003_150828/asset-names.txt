@@ -1,0 +1,4 @@
+affiliate-portal-router/assets/hdar-amazon-available-at-amazon-de-official.png
+affiliate-portal-router/assets/hdar-amazon-start.css
+affiliate-portal-router/includes/class-hdar-amazon-start.php
+affiliate-portal-router/assets/hdar-amazon-search-targets-v0143.json
