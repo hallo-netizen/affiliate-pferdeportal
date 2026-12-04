@@ -30,7 +30,7 @@ class OriginalHD009Banner {
 '''.replace('TARGET',method('hdar_ci_search_target_v0143')).replace('RENDER',method('hdar_ci_amazon_banner'))
 Path('/tmp/hd003_150828/affiliate-portal-router/qa_native.php').write_text(native)
 source=Path('/tmp/hd009_0147/affiliate-portal-router/hobby-depot-affiliate-router.php').read_text()
-Path('/tmp/hd009_0147/affiliate-portal-router/qa_native.php').write_text(native.replace('OriginalHD009Banner','CorrectedHD009Banner').replace(native[native.index('    private function hdar_ci_search_target_v0143('):native.index('    private function hdar_ci_amazon_banner(')],method('hdar_ci_search_target_v0143')))
+Path('/tmp/hd009_0147/affiliate-portal-router/qa_native.php').write_text(native.replace('class HDAR_Amazon_Start {static function launch_active(){return true;}}','').replace('OriginalHD009Banner','CorrectedHD009Banner').replace(native[native.index('    private function hdar_ci_search_target_v0143('):native.index('    private function hdar_ci_amazon_banner(')],method('hdar_ci_search_target_v0143')))
 # Use only the original test suite already saved, with the 824 known shortcode order.
 t=Path('ops/hd003_150817_source/test.php').read_text().replace('/tmp/hd003_150817/','/tmp/hd003_150828/').replace("['post_bottom_products','post_inline_banner']","['post_inline_banner','post_bottom_products']")
 # Test function signature supports both URL components and the original full parse.
