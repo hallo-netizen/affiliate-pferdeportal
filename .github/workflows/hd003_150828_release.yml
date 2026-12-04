@@ -1,0 +1,79 @@
+name: Hobby Depot 828 design and 047 affiliate complete correction
+on:
+  push:
+    branches: [hobbyroom/hd003-150828-hab-sidebar-20261204]
+    paths: [.github/workflows/hd003_150828_release.yml]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch complete previously released originals
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd003-1.50.827-listinghive-navigation-20261202 -p HOBBY_DEPOT_DESIGN_HD003_1.50.827.zip -D /tmp
+          gh release download hobby-hd009-0.1.45-banner-images-20261202 -p HOBBY_DEPOT_AFFILIATE_HD009_0.1.45.zip -D /tmp
+          gh release download hobby-hd009-0.1.46-article-products-version-only-20261203 -p HOBBY_DEPOT_AFFILIATE_HD009_0.1.46_ARTIKELPRODUKTE_VERSION_FIX.zip -D /tmp
+          gh release download hobby-hd009-0.1.41-install-20261115 -p HOBBY_DEPOT_AFFILIATE_HD009_0.1.41.zip -D /tmp
+      - name: Build both complete original plugins and test actual PHP
+        run: |
+          python3 ops/hd003_150828/build.py
+          python3 ops/hd003_150828/build_affiliate.py
+          python3 ops/hd003_150828/test.py
+      - name: Browser geometry and complete banner title
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+          python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from pathlib import Path
+          with sync_playwright() as p:
+            b=p.chromium.launch()
+            page=b.new_page()
+            page.route('https://**/*',lambda r:r.abort())
+            page.goto('file:///tmp/hd003-817-fixture.html')
+            page.add_style_tag(content=Path('/tmp/hd003-native-amazon.css').read_text())
+            for w in [1440,1024,900,768,767,390,360,1440]:
+              page.set_viewport_size({'width':w,'height':900})
+              page.wait_for_timeout(100)
+              d=page.evaluate("""()=>{const q=s=>document.querySelector(s),r=s=>q(s).getBoundingClientRect(),t=q('.hd-hab-banner-title-v150828'),a=q('.hd-article-hab-amazon-v150828'),m=q('.hd-hab-banner-mark-row-v150828'),i=q('.hd-hab-banner-image-v150828'),s=q('.hd-article-sidebar-v150804'),reading=q('.hd-article-reading-v150804'),prod=q('.hd-article-products-v150817'),ad=q('.hd-article-affiliate-v150816'),related=q('.hd-article-related-v150817'),bg=e=>getComputedStyle(e).backgroundColor;return {cols:getComputedStyle(q('.hd-article-body-grid-v150804')).gridTemplateColumns.split(' ').length,white:[s,related,a,t,m].every(e=>bg(e)==='rgb(255, 255, 255)'),noFrame:getComputedStyle(related).borderTopWidth==='0px',title:t.textContent,full:t.scrollHeight<=t.clientHeight+1&&t.scrollWidth<=t.clientWidth+1&&getComputedStyle(t).whiteSpace==='normal',sequence:t.getBoundingClientRect().bottom<=i.getBoundingClientRect().top+1&&i.getBoundingClientRect().bottom<=m.getBoundingClientRect().top+1,link:a.href,ads:document.querySelectorAll('.hd-article-hab-amazon-v150828').length,productsMobile:reading.contains(prod),bannerMobile:reading.contains(ad),aligned:Math.abs(r('.hd-article-photo-hero-v150789').top-s.getBoundingClientRect().top)<1,overflow:document.documentElement.scrollWidth>innerWidth}}""")
+              assert d['cols']==(2 if w>=768 else 1) and not d['overflow'],(w,d)
+              assert d['white'] and d['noFrame'] and d['full'] and d['sequence'],(w,d)
+              assert d['title']=='airbrush absauganlage' and 'k=airbrush%20absauganlage&tag=fixture-21' in d['link'] and d['ads']==1,(w,d)
+              assert d['productsMobile']==d['bannerMobile']==(w<768) and (w<768 or d['aligned']),(w,d)
+              print('BROWSER PASS',w,d)
+            b.close()
+          PY
+      - name: Archive and publish tested full packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          D=/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.828.zip
+          A=/tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.47.zip
+          ROOT=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS
+          DO="$ROOT/HD-003-DESIGN-TEMPLATE-KIT/CANDIDATES"
+          AO="$ROOT/HD-009-AFFILIATE-ZENTRALE/CANDIDATES"
+          mkdir -p "$DO" "$AO"
+          cp "$D" "$DO/"
+          cp "$A" "$AO/"
+          cat >"$DO/HD003_HD009_20261204_BEITRAGSBANNER_PROTOKOLL.md" <<'EOF'
+          Ausgangspunkt HD003 1.50.827, HD009 0.1.45 und 0.1.46.
+          Originalfehler reproduziert: Airbrush-Ausrüstung erbt Airbrushpistolen unabhängig vom Artikelkeyword.
+          HD009 0.1.47: bestehender zentraler Banner-Owner verwendet das vorhandene artikelgenaue WordPress-Fokuskeyword, bei fehlendem Keyword nur ausdrücklich im Titel belegtes genehmigtes Suchziel. Bei unklarer Zuordnung keine Werbung. Keine zweite Auswahl im Design; Kategorien und Hobbyregister bleiben unverändert. Artikelprodukt-Plan aus 0.1.46 erhalten. Keine neuen Tabellen, Worker oder API-Anfragen.
+          HD003 1.50.828: weiße Sidebar ohne Kastenhintergründe, Hab-209-Banner mit vollständigem Titel, Beitragsfoto und Original-Wortmarke, vorhandener Affiliate-Link unverändert. Mobilposition und bestehende Produktkarten erhalten.
+          PHP- und Browser-Simulation bestanden, keine Live-Abnahme. Die fachliche Eignung der konkreten Idealo-Produktkarten ist ein separates Problem und nicht Gegenstand der Bannerkorrektur.
+          EOF
+          sha256sum "$D" "$A" >> "$DO/HD003_HD009_20261204_BEITRAGSBANNER_PROTOKOLL.md"
+          cp "$DO/HD003_HD009_20261204_BEITRAGSBANNER_PROTOKOLL.md" "$AO/"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$DO/HOBBY_DEPOT_DESIGN_HD003_1.50.828.zip" "$AO/HOBBY_DEPOT_AFFILIATE_HD009_0.1.47.zip" "$DO/HD003_HD009_20261204_BEITRAGSBANNER_PROTOKOLL.md" "$AO/HD003_HD009_20261204_BEITRAGSBANNER_PROTOKOLL.md"
+          git commit -m 'Archive tested Hobby Depot design and affiliate banner corrections'
+          git push origin HEAD
+          gh release create hobby-hd003-1.50.828-hab-sidebar-20261204 "$D" --target hobbyroom/hd003-150828-hab-sidebar-20261204 --title 'Hobby Depot Design 1.50.828' --notes-file "$DO/HD003_HD009_20261204_BEITRAGSBANNER_PROTOKOLL.md" --prerelease
+          gh release create hobby-hd009-0.1.47-article-banner-target-20261204 "$A" --target hobbyroom/hd003-150828-hab-sidebar-20261204 --title 'Hobby Depot Affiliate 0.1.47' --notes-file "$AO/HD003_HD009_20261204_BEITRAGSBANNER_PROTOKOLL.md" --prerelease
