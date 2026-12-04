@@ -47,8 +47,8 @@ S .hd-article-affiliate-v150816 .hd-article-hab-amazon-v150828{
  text-decoration:none!important;box-shadow:none!important;container-type:inline-size;
 }
 S .hd-article-affiliate-v150816 .hd-article-hab-amazon-v150828 .hd-hab-banner-title-v150828{
- display:block!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;
- overflow-wrap:normal!important;word-break:normal!important;margin:0!important;padding:10px 9px!important;
+ display:block!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;
+ overflow-wrap:break-word!important;word-break:normal!important;margin:0!important;padding:10px 9px!important;
  background:#fff!important;color:#193a3e!important;font-family:inherit!important;font-size:16px!important;
  font-weight:700!important;line-height:1.25!important;text-shadow:none!important;
 }
@@ -86,7 +86,7 @@ s=s.replace(marker,css+marker)
 # original opening tag (href, tracking, target, rel, aria-label) apart from
 # its design class. The central label is not derived from the article title.
 helper=r'''
-/** Hab & Bewahr 0.1.208 article banner layout, adapted to original HD009 output.
+/** Hab & Bewahr 0.1.209 article banner layout, adapted to original HD009 output.
  *  Presentation only: one existing URL and label, no additional decision. */
 function hd003_article_hab_amazon_layout_v150828($html,$post) {
     if (!($post instanceof WP_Post) || !is_string($html)) return $html;
