@@ -1,0 +1,35 @@
+name: HD003 Anzeigenmarktsuche – Originalvergleich einmalig
+on:
+  push:
+    branches: [hobbyroom/hd003-150829-anzeigenmarkt-20261205]
+    paths: [.github/workflows/hd003_market_search_inspect.yml]
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read exact originals without changing either plugin
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          gh api -H 'Accept: application/vnd.github.raw+json' 'repos/hallo-netizen/affiliate-pferdeportal/contents/protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/CURRENT.zip?ref=761009e19a5d505c37f35f8eb06db9faf98fe257' > /tmp/hd.zip
+          gh api -H 'Accept: application/vnd.github.raw+json' 'repos/hallo-netizen/affiliate-pferdeportal/contents/protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-001-DESIGN/CURRENT.zip?ref=761009e19a5d505c37f35f8eb06db9faf98fe257' > /tmp/hab.zip
+          python3 - <<'PY'
+          import zipfile,re
+          for name in ('hd','hab'):
+              with zipfile.ZipFile('/tmp/'+name+'.zip') as z:
+                  print('PORTAL',name)
+                  for path in z.namelist():
+                      if not path.endswith(('.php','.js')): continue
+                      s=z.read(path).decode('utf-8','replace')
+                      lines=s.splitlines()
+                      marks=[i for i,l in enumerate(lines) if re.search(r'(?:market|listing|anzeigenmarkt|anzeigen).{0,55}(?:search|suche|ajax)|(?:search|suche|ajax).{0,55}(?:market|listing|anzeigenmarkt|anzeigen)|hp_listing.{0,30}search',l,re.I)]
+                      if not marks: continue
+                      print('FILE',path)
+                      selected=set()
+                      for i in marks: selected.update(range(max(0,i-5),min(len(lines),i+9)))
+                      for i in sorted(selected): print(str(i+1)+': '+lines[i][:1200])
+          PY
