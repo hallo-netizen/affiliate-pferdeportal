@@ -35,3 +35,6 @@ Nutzerauftrag: vorhandenes Hero-Bild des Anzeigenmarktes unverändert und immer 
 
 ## Nachtrag 05.12.2026 – HD003 1.50.834
 1.50.833 GitHub-Prüflauf 47543033451 SUCCESS, 73 Funktionsprüfungen, Suchfunktion und 7 Browserprüfungen. Nutzer-Screenshot zeigt Verweis live; gewünschte Reihenfolge nun: Passende Produkte, Amazon, Anzeigenmarkt, weiterführende Beiträge. Nur bestehender Amazon-Ausgabeblock wird vor den Verweis verschoben. Mobile Einbettung der Affiliate-Blöcke im Text bleibt erhalten. Keine Änderung der Auswahl, Zielseiten, Bilddatei, Suche, Artikel oder anderer Plugins. Kandidat erst nach gezielter Reihenfolgeprüfung; Live-Abnahme offen.
+
+## Nutzer-Liveabnahme 05.12.2026
+HD003 1.50.834 ausdrücklich PASS. Reihenfolge Produkte, Amazon, Anzeigenmarkt, weiterführende Beiträge verbindlich. Original-Hero, Zielregeln und mobile Affiliate-Einbettung unverändert. GitHub-Prüflauf 47543647573 SUCCESS. Archivierung der unveränderten ZIP im Pluginbüro beauftragt.

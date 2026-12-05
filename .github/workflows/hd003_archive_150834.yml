@@ -1,0 +1,57 @@
+name: HD003 1.50.834 – Nutzerabnahme archivieren
+on:
+  push:
+    branches: [hobbyroom/hd003-150829-anzeigenmarkt-20261205]
+    paths: [.github/workflows/hd003_archive_150834.yml]
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/CURRENT.zip
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/LAST_LIVE_ACCEPTED.zip
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/MANIFEST.md
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/ABNAHME_1.50.834_20261205.md
+          filter: blob:none
+      - name: Fetch and verify exact accepted original
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd003-1.50.834-sidebar-order-20261205 -p HOBBY_DEPOT_DESIGN_HD003_1.50.834.zip -D /tmp
+          echo 'b03ba1840028ceecda76654cd701f6ac2a8d98e94cff3b3903e8d3543d8dd566  /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.834.zip' | sha256sum -c
+      - name: Save approved plugin and preserve predecessors
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import shutil, hashlib
+          d=Path('protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT')
+          src=Path('/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.834.zip')
+          assert src.stat().st_size==65779343
+          (d/'ARCHIV').mkdir(exist_ok=True)
+          for name in ['CURRENT','LAST_LIVE_ACCEPTED']:
+              old=d/(name+'.zip')
+              assert hashlib.sha256(old.read_bytes()).hexdigest()=='7610550a5e14144864977b5303a416e6f434b6bd053ed458365cc2a801a7787b'
+              backup=d/'ARCHIV'/(name+'_VOR_150834_20261205.zip')
+              assert not backup.exists()
+              shutil.copyfile(old,backup)
+          for name in ['CURRENT.zip','LAST_LIVE_ACCEPTED.zip',src.name]:
+              shutil.copyfile(src,d/name)
+              assert hashlib.sha256((d/name).read_bytes()).hexdigest()=='b03ba1840028ceecda76654cd701f6ac2a8d98e94cff3b3903e8d3543d8dd566'
+          a=d/'ABNAHME_1.50.834_20261205.md'
+          body=a.read_text()+'\nArchivierung ausgeführt: alle drei ZIP-Kopien identisch; Vorstände gesichert.\n'
+          a.write_text(body)
+          m=d/'MANIFEST.md'
+          m.write_text(body+'\n---\n\n# Historische Stände (nicht CURRENT)\n\n'+m.read_text())
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --sparse 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/CURRENT.zip' 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/LAST_LIVE_ACCEPTED.zip' 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/HOBBY_DEPOT_DESIGN_HD003_1.50.834.zip' 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/ARCHIV/CURRENT_VOR_150834_20261205.zip' 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/ARCHIV/LAST_LIVE_ACCEPTED_VOR_150834_20261205.zip' 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/MANIFEST.md' 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/ABNAHME_1.50.834_20261205.md'
+          git commit -m "HD003 1.50.834: Nutzerabnahme PASS, Original als CURRENT und LAST_LIVE_ACCEPTED archiviert"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+          echo "OFFICE_ARCHIVE_COMMIT $(git rev-parse HEAD)"
