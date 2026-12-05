@@ -1,0 +1,32 @@
+name: HD003 1.50.831 – Anzeigenmarktsuche Originalkorrektur
+on:
+  push:
+    branches: [hobbyroom/hd003-150829-anzeigenmarkt-20261205]
+    paths: [.github/workflows/hd003_market_search_150831.yml, ops/hd003_market_search/**]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/CURRENT.zip
+            protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-001-DESIGN/CURRENT.zip
+            ops/hd003_market_search
+      - name: Build original and verify PHP and browser
+        run: |
+          set -o pipefail
+          python3 ops/hd003_market_search/build.py | tee /tmp/hd003-market-build.log
+          php ops/hd003_market_search/test.php | tee /tmp/hd003-market-test.log
+          pip install playwright
+          python3 -m playwright install --with-deps chromium
+          python3 ops/hd003_market_search/browser.py | tee /tmp/hd003-market-browser.log
+      - name: Publish tested installable candidate only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create hobby-hd003-1.50.831-market-search-20261205 /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.831.zip /tmp/hd003-market-build.log /tmp/hd003-market-test.log /tmp/hd003-market-browser.log --target "$GITHUB_SHA" --title "HD003 1.50.831 Anzeigenmarktsuche – Live-Test" --notes "Original 1.50.828; ausschließlich Anzeigenmarktsuche, Hab-Sofortsuche adaptiert. Nutzer-Liveabnahme offen." --prerelease
