@@ -13,7 +13,7 @@ Diese Datei ist eine Arbeitsanweisung für andere Portal-Chats. Sie soll verhind
 - Prüfe nur das eigene Portal und dessen Originaldateien.
 - Ermittle den tatsächlichen Bestand an WordPress-Beiträgen und vorhandenen, freigegebenen Affiliate-Produkten.
 - Prüfe die vollständigen Artikelinhalte/Überschriften und die tatsächlichen Produktfeed-Felder.
-- Prüfe, welche Artikel-/Produkt-IDs stabil sind und ob ein MINI-pool_key nach dem Import zuverlässig zur WordPress-ID führt.
+- Prüfe, dass die WordPress-Beitrags-ID nach dem normalen MINI/K-Multi-Import stabil vorliegt. Die Zuordnung startet erst danach; keine neue MINI-Kennung und kein zusätzliches MINI-Feld einführen.
 - Prüfe den Original-Affiliate-Import und seine Link-/Bild-/Freigaberegeln.
 - Prüfe die vorhandenen Text- und Produktvergleichswege nur lesend. Keine doppelte Beitragsart anlegen.
 - Simuliere den direkten semantischen Abgleich mit realen Daten und einer vorher festgelegten Positiv-/Negativstichprobe.
