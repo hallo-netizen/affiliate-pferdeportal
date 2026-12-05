@@ -175,3 +175,15 @@ Lauf: https://github.com/hallo-netizen/k0-multiportal/actions/runs/47505160986
 Die vorherigen Fehlerläufe waren falsche Dateipfade im Prüfer, nicht fachliche Produktfehler. Der neue Lauf bestätigt die aktualisierte 16/16-Version. Der zusätzliche lokale Original-PHP-Artikelauswahl-Replay besteht 13/13, ist aber nicht Teil dieses GitHub-Laufs und kein Live-WordPress-Test.
 
 Aktualisiertes Prüf- und Korrekturpaket (Library) SHA-256: `01a49e4bee01d9cf0b90498614a383b631e026244e36ea3712879cae890278dd`.
+
+## 15. Verbindliche Fehlerkorrektur: Original-MINI-Ein-Datei statt zweiter Importstrecke (05.12.2026)
+
+**Originalzielvertrag und Originalnachweise erneut gegengeprüft:** MINI besitzt die festgelegten Schritte CATEGORY → EDITORIAL → TITLE, nur eine technische Ausgabesperre, **genau eine Reimportdatei**. Bereits getroffene Entscheidungen bleiben gesperrt; nur der ursprüngliche Bearbeiter darf seine fehlerhafte Stufe reparieren. Produktvergleichs-Zielvertrag V1.1 schreibt KISS, einmalige Entscheidungen, minimale Änderung und Bestandsschutz vor. Der Nutzer verlangt ausdrücklich, Produktentscheidungen beim ohnehin stattfindenden MINI-Reimport mitzunehmen.
+
+**Geprüfter Originalnachweis:** Das unveränderte Hab-Textplugin 0.4.31.46 und drei echte MINI-/K-Multi-Aufträge wurden lokal mit 23/23 technischen Prüfungen erfolgreich durch WordPress-Auftrag, K-Multi-Metadaten und simulierte WP-Entwürfe verbunden. Zusätzliche Produktfelder werden bisher pro Artikel abgewiesen, auf Dateiebene ignoriert. Der Original-MINI-Owner-Gate kennt bei EDITORIAL bisher nur box, intent_summary, matched_ref, reason. Das ist die eigentliche kleine Schnittstellenlücke; nicht eine fehlende zweite Transportstrecke.
+
+**Korrigierter verbindlicher Zielweg:** Die einzige fachliche Artikel-/Produktentscheidung entsteht innerhalb des bestehenden MINI-Arbeitsgangs bei der fachlich zuständigen Originalstufe; die eine bereits bestehende MINI-Reimportdatei transportiert das Ergebnis. Der Original-Gate wird nur dafür gezielt angepasst, WordPress speichert es beim gleichen Import im bestehenden Auftrag und verbindet es beim ohnehin stattfindenden Artikelimport mit post_id. Keine separate Affiliate-JSON, keine zusätzliche ChatGPT-Work-/GitHub-/REST-Rückgabe, keine neue Fachstation, keine zweite Entscheidung, keine neuen K0-/K-Multi-Datenfelder und keine neue Recherche für bereits geprüfte Daten.
+
+**Abnahmegrenze:** Lokaler 23/23-Test ist nur der unveränderte Importpfad. Die Erweiterung um Produktdaten ist **noch nicht real umgesetzt und geprüft**. Keine Live-Freigabe. Frühere Dokumentstellen, die eine neue GitHub-Rückgabe als Pflichtblocker nennen, sind **historisch und ausdrücklich überholt**.
+
+**Ursache der vorherigen Fehlberatung:** Zielvertrag/Original-MINI-Workflow wurden vor der Architekturbehauptung nicht konsequent als bindende Ausgangslage gelesen. Deshalb wurde unnötig ein zweiter Import und ein neuer Trigger vorgeschlagen. Das darf kein nachfolgender Chat erneut aufgreifen.
