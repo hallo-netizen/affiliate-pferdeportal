@@ -1,3 +1,5 @@
+> **HISTORISCH / NICHT MEHR UMSETZEN (05.12.2026):** Dieser ältere GitHub-/REST-Brückenplan ist durch die Nutzerkorrektur ersetzt. Die Produktzuordnung ist im **bestehenden einmaligen MINI-Reimport** zu transportieren. Kein zusätzlicher JSON-Upload, ChatGPT-Work-Trigger, Webhook oder REST-Rückweg. Maßgeblich sind ZIELVERTRAG_V1.0.md und MINI_EIN_DATEI_ANBINDUNG_GEPRUEFT_20261205.md. Die folgenden Abschnitte dienen nur der Fehlerhistorie.
+
 # Technischer Minimalbrückenplan – ChatGPT-Entscheidung ohne manuellen WordPress-Import
 
 **Stand:** 05.12.2026  
