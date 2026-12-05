@@ -110,3 +110,19 @@ Die 11 Kandidaten sind ausdrücklich **keine Live-Freigaben**. Sie sind nur die 
 - Das aktualisierte Korrekturpaket liegt in der Library unter /hab und bewahr/HAB-RC58-KORREKTUR-UND-PRUEFUNG-20261205.zip.
 
 **Nächster Schritt:** Original-iPN-Rohfeed und vollständigen Artikelinhalt samt Fingerabdruck auf der Testumgebung beschaffen. Bis dahin bleiben alle elf Kandidaten gesperrt. Kein Produktivplugin, keine WordPress-Daten und kein K0-/K-Multi-/MINI-Ablauf geändert.
+
+
+## 10. Originalen iPN-Importweg direkt im RC58-Code geprüft – 05.12.2026
+
+Der vorhandene Importweg ist konkreter, als es die Diagnose erkennen lässt:
+
+- RC58 besitzt bereits einen offiziellen iPN-Remote-Export über den gespeicherten API-Key und die ausgewählte Feed-ID.
+- Die eigene Hab-Werbefläche ist im Code fest auf Adspace 568944 begrenzt.
+- Der Remote-Export lädt den freigegebenen Feed als CSV/GZIP serverseitig über den bestehenden iPN-Endpunkt; kein neuer externer Dienst ist nötig.
+- Der Import verlangt die Originalfelder: id, product_title, product_deeplink, ean, gtins_product, asins_product, main_category, sub_category, brand_name sowie image_url oder image_url_1.
+- Der vorhandene Auto-Refresh ist bereits auf zwölf Stunden ausgelegt und verwendet ETag/Last-Modified sowie eine Sperre gegen parallele Vollfeed-Läufe. Bei unverändertem Feed und unverändertem Produktkatalog wird kein erneuter Download ausgelöst.
+- Daher: **keinen zweiten Feedjob, keinen neuen Importer und keine zusätzliche externe Verbindung bauen.** Zuerst den bestehenden Zugang und die tatsächlich ausgewählte Feed-ID auf der Testinstallation prüfen.
+
+Was noch nicht nachgewiesen ist: Die Zugangsdaten, Feed-ID, tatsächliche Feedzeilen und Händlerlinks liegen nicht in der Diagnose. Ein echter Download wurde in diesem Auftrag nicht gestartet.
+
+**Zusätzlicher Integrationsblocker:** RC58 speichert das ChatGPT-Entscheidungsmanifest derzeit über einen manuellen Administrator-JSON-Upload in der Affiliate-Zentrale. Das erfüllt die Vorgabe „kein zusätzlicher manueller Import“ nicht. Der automatische Rückweg vom privaten GitHub-/ChatGPT-Work-Auftrag nach WordPress ist noch nicht implementiert oder live nachgewiesen. Dieser Weg muss vor jeder Freigabe geklärt werden; kein manueller Upload als Dauerlösung.
