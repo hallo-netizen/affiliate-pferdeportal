@@ -158,3 +158,18 @@ Die RC58-Codeprüfung hat zwei geeignete Ereignisse gefunden:
 Damit kann ein kleiner, isolierter Auslöser an vorhandene Ereignisse anschließen, ohne MINI/K-Multi zu ändern. Er würde nur geänderte Artikel bzw. Produkte in einem gemeinsamen Batch an GitHub geben. Der iPN-Feed bleibt bei seinem vorhandenen Zwölf-Stunden-Zeitplan. Die tatsächliche ChatGPT-Work-Ausführung und der authentifizierte WordPress-Rückweg bleiben offen.
 
 Aktualisiertes Korrekturpaket (Library): SHA-256 `70f9daade685e1d9b623854615b58a23b3b79b194e5f457d0cb7ec48b376b8dc`.
+
+
+## 14. Endgültiger GitHub-Prüflauf nach Pfadkorrektur – 05.12.2026
+
+Der korrigierte Prüferpfad wurde erfolgreich auf dem Testzweig ausgeführt:
+- GitHub Actions Lauf **47505160986 – success**.
+- Bestandsaudit **29/29**.
+- RC58-Korrekturdatensatz **14/14**.
+- Überschriften-/Intent-Audit **16/16**.
+- 21 konkrete Produktpaare: **10 vorläufige Kandidaten, 11 zurückgehalten**.
+- Artefakt HAB-BESTAND-RC58-AUDIT-20261205, gültig bis 05.03.2027.
+
+Lauf: https://github.com/hallo-netizen/k0-multiportal/actions/runs/47505160986
+
+Die vorherigen Fehlerläufe waren falsche Dateipfade im Prüfer, nicht fachliche Produktfehler. Der neue Lauf bestätigt die aktualisierte 16/16-Version. Der zusätzliche lokale Original-PHP-Artikelauswahl-Replay besteht 13/13, ist aber nicht Teil dieses GitHub-Laufs und kein Live-WordPress-Test.
