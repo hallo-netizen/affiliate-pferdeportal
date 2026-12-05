@@ -26,6 +26,12 @@ STAGE_KEYS = {
     "EDITORIAL": ("box", "intent_summary", "matched_ref", "reason"),
     "TITLE": ("approved_title",),
 }
+def stage_keys(stage, original):
+    base = STAGE_KEYS[stage]
+    if stage == 'EDITORIAL' and original.get('product_catalog_contract') == 'TXE_MINI_PRODUCT_CATALOG_V1':
+        return base + ('product_choices',)
+    return base
+
 RELEASE_DIR = "FREIGABE"
 RELEASE_NAME = "MINI_EINMAL_REIMPORT.json"
 REPAIR_NAME = "REPARATUR.json"
@@ -75,7 +81,8 @@ def _decision_from_old(checkpoint, stage):
     if isinstance(x, dict):
         if "values" in x and isinstance(x["values"], dict):
             x = x["values"]
-        return {k: str(x.get(k) or "") for k in STAGE_KEYS[stage]}
+        return {k: (x.get(k, []) if k == 'product_choices' else str(x.get(k) or ""))
+                for k in STAGE_KEYS[stage] if k in x}
     return None
 
 
@@ -86,8 +93,8 @@ def _locked_or_new(original, loaded, index: int, stage: str):
     if loaded[stage] is None:
         return None
     row = loaded[stage][index]
-    allowed = STAGE_KEYS[stage]
-    vals = {k: str(row.get(k) or "") for k in allowed}
+    allowed = stage_keys(stage, original)
+    vals = {k: (row.get(k, []) if k == 'product_choices' else str(row.get(k) or "")) for k in allowed}
     if not any(v for v in vals.values()):
         return None
     return vals
@@ -126,6 +133,10 @@ def _published_file(workspace: Path, original):
             "k0_unmodified": True,
         },
     }
+    if original.get('product_catalog_contract') == 'TXE_MINI_PRODUCT_CATALOG_V1':
+        path = workspace / 'EDITORIAL.json'
+        e = read(path) if path.is_file() else {}
+        payload['existing_article_products'] = e.get('existing_article_products', [])
     payload["release"]["payload_sha256"] = digest(canonical(payload))
     return payload
 
