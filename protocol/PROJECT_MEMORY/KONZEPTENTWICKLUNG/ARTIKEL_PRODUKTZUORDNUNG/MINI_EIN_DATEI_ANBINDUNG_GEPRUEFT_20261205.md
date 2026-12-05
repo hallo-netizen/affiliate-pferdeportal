@@ -19,7 +19,7 @@
 ## Tests und echte Grenzen
 - 23/23 bisherige Originalprüfungen in einer lokal simulierten WordPress-Umgebung bestanden.
 - 35/35 neue lokale WordPress-Integrationsprüfungen bestanden.
-- 58/58 GitHub-Prüfungen im Original-MINI-Owner-Test (34 Standard-/Release- und 24 Sperrtests): https://github.com/aje89/pbone-affiliate-prompts/actions/runs/47507772948
+- 59/59 GitHub-Prüfungen im Original-MINI-Owner-Test (34 Standard-/Release- und 25 Owner-/Identitätsprüfungen einschließlich des gemeinsamen Owner→gepinntes Freigabeskript→eine MINI-Datei-Tests): https://github.com/aje89/pbone-affiliate-prompts/actions/runs/47508060063
 - 37/37 GitHub-Prüfungen im festgehaltenen MINI-Freigabetest: https://github.com/hallo-netizen/affiliate-pferdeportal/actions/runs/47507885804
 - PHP-Syntaxprüfung der zwei testbaren Plugin-Pakete vollständig bestanden.
 - Keiner dieser Tests ist ein echter WordPress-Livetest. Die zwei Test-Plugins wurden nicht auf einer Live-Site installiert. Echter iPN-Rohfeed, WordPress-Seitenansicht, Händlerlink und Anzeige brauchen eine Testinstallation.
@@ -27,7 +27,7 @@
 **Abnahmestatus: TESTPAKET FERTIG – PRODUKTIVFREIGABE NEIN.**
 
 ## Archiv
-Library `/hab und bewahr/Produktzuordnung/HAB_MINI_EINDATEI_PRODUKTZUORDNUNG_TESTPAKET_20261205.zip`. Gesamtpaket-SHA256 `58be2a4be4585ecea9a6ef0b4ca4f1152c7ad63d196361e3ccfd99cd5ffb4a6f`. Enthält zwei komplette testbare Plugins, Kurzbeschreibung, Nachweis und lokale Prüfprotokolle. Keine privaten WordPress-Originalexporte in GitHub veröffentlicht.
+Library `/hab und bewahr/Produktzuordnung/HAB_MINI_EINDATEI_PRODUKTZUORDNUNG_TESTPAKET_20261205.zip`. Gesamtpaket-SHA256 `3c13f533ea3cfb861ebea25870f116494a320c76af8d4f2f3320764d7ec44bcc`. Enthält zwei komplette testbare Plugins, Kurzbeschreibung, Nachweis und lokale Prüfprotokolle. Keine privaten WordPress-Originalexporte in GitHub veröffentlicht.
 
 ## Übernahme in die anderen Portal-Chats
 Nur dieses technische Muster übernehmen, niemals Hab-Produktlisten, Plugins, WordPress-IDs, Anbieterregeln oder alte Fehlerberichte. Originalplugins und MINI-Freigabe für Pferdeatelier/Hobby Depot jeweils lokal prüfen. Keine doppelte Fachentscheidung; immer dieselbe eine MINI-Reimportdatei. Unterlagen sind keine automatische Freigabe fremder Portale.
