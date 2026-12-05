@@ -1,0 +1,51 @@
+name: HD003 1.50.829 Anzeigenmarkt – einmaliger Kandidatentest
+on:
+  push:
+    branches: [hobbyroom/hd003-150829-anzeigenmarkt-20261205]
+    paths: [.github/workflows/hd003_150829_market.yml, ops/hd003_150829/**]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch approved original
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download hobby-hd003-1.50.828-hab-sidebar-20261204 -p HOBBY_DEPOT_DESIGN_HD003_1.50.828.zip -D /tmp
+      - name: Original package build and single positive negative test
+        run: |
+          set -o pipefail
+          python3 ops/hd003_150829/build.py | tee /tmp/hd003-build.log
+          python3 ops/hd003_150829/test.py | tee /tmp/hd003-test.log
+      - name: Actual responsive renderer geometry
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+          python3 - <<'PY' | tee /tmp/hd003-browser.log
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+            b=p.chromium.launch()
+            page=b.new_page()
+            page.route('https://**/*',lambda r:r.abort())
+            page.goto('file:///tmp/hd003-market-fixture.html')
+            for w in [1440,1024,768,767,390,360,1440]:
+              page.set_viewport_size({'width':w,'height':900})
+              d=page.evaluate("""()=>{const q=s=>document.querySelector(s),r=s=>q(s).getBoundingClientRect();return {count:document.querySelectorAll('.hd-article-market-v150829').length,market:r('.hd-article-market-v150829').toJSON(),reading:r('.hd-article-reading-v150804').toJSON(),url:q('.hd-market-link-v150829').href}}""")
+              assert d['count']==1 and d['url'].endswith('/anzeigenmarkt/'),d
+              assert (d['market']['left']>=d['reading']['right']-1 if w>=768 else d['market']['top']>=d['reading']['bottom']-1),(w,d)
+              print('BROWSER PASS',w,d['url'])
+            b.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: HD003-150829-KANDIDAT-UND-PRUEFNACHWEISE
+          path: |
+            /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.829.zip
+            /tmp/hd003-build.log
+            /tmp/hd003-test.log
+            /tmp/hd003-browser.log
+            protocol/PROJECT_MEMORY/ALLGEMEINGUELTIGE_BAUSTEINE/ANZEIGENMARKT_VERWEIS/ZIELVERTRAG.md
+          retention-days: 7
