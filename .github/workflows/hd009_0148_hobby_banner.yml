@@ -1,0 +1,30 @@
+name: HD009 0.1.48 universal hobby banner target
+on:
+  push:
+    branches: [hobbyroom/hd003-150829-anzeigenmarkt-20261205]
+    paths: ['.github/workflows/hd009_0148_hobby_banner.yml']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build original plugin and execute single acceptance simulation
+        run: python3 ops/hd009_0148_hobby_banner.py
+      - name: Archive and publish candidate after PASS
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          ROOT=protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE
+          mkdir -p "$ROOT/CANDIDATES"
+          cp /tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.48.zip "$ROOT/CANDIDATES/"
+          cp /tmp/HD009_0148_TEST.json "$ROOT/CANDIDATES/"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$ROOT/CANDIDATES/HOBBY_DEPOT_AFFILIATE_HD009_0.1.48.zip" "$ROOT/CANDIDATES/HD009_0148_TEST.json"
+          git commit -m 'Archive tested HD009 0.1.48 candidate and single acceptance evidence'
+          git push origin HEAD
+          gh release create hobby-hd009-0.1.48-universal-hobby-20261205 /tmp/HOBBY_DEPOT_AFFILIATE_HD009_0.1.48.zip /tmp/HD009_0148_TEST.json --target hobbyroom/hd003-150829-anzeigenmarkt-20261205 --title 'Hobby Depot Affiliate 0.1.48 – universelles Hobbyziel' --notes-file "$ROOT/ZIELVERTRAG_AMAZON_HOBBY_20261205.md" --prerelease
