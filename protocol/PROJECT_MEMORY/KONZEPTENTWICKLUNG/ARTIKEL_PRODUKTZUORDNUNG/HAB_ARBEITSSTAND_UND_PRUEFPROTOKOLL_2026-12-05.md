@@ -126,3 +126,24 @@ Der vorhandene Importweg ist konkreter, als es die Diagnose erkennen lässt:
 Was noch nicht nachgewiesen ist: Die Zugangsdaten, Feed-ID, tatsächliche Feedzeilen und Händlerlinks liegen nicht in der Diagnose. Ein echter Download wurde in diesem Auftrag nicht gestartet.
 
 **Zusätzlicher Integrationsblocker:** RC58 speichert das ChatGPT-Entscheidungsmanifest derzeit über einen manuellen Administrator-JSON-Upload in der Affiliate-Zentrale. Das erfüllt die Vorgabe „kein zusätzlicher manueller Import“ nicht. Der automatische Rückweg vom privaten GitHub-/ChatGPT-Work-Auftrag nach WordPress ist noch nicht implementiert oder live nachgewiesen. Dieser Weg muss vor jeder Freigabe geklärt werden; kein manueller Upload als Dauerlösung.
+
+
+## 11. Korrigierter Überschriften-/Intent-Audit – 05.12.2026
+
+Die erste Bewertung mit 11 Kandidaten/10 Holds wurde mit den verfügbaren redaktionellen Intent-Angaben aus der Texterstellung-Diagnose ergänzt und vorsichtiger korrigiert.
+
+- 15 Artikel, 21 Produktpaare.
+- **10 vorläufige Kandidaten, 11 zurückgehaltene Fälle.**
+- Für sieben der 15 Artikel liegen zusätzlich Artikeltyp und redaktionelle Intent-Beschreibung aus der Texterstellung-Diagnose vom 30.11.2026 vor. Vollständiger Artikeltext und Inhaltsfingerabdruck fehlen weiterhin.
+- Ein zusätzlicher Hold: Beitrag 990712 verlangt laut redaktionellem Intent eine einzelne Kamera-Türklingel. Das vorhandene Balter-Angebot ist als Video-Türsprechanlagen-System benannt; die Gleichwertigkeit ist nicht belegt.
+- Der Siedle-A180-21-S bleibt gesperrt: Video-Innenstation, nicht vollständiges System.
+- Lokaler Überschriften-/Intent-Audit: **16/16 Prüfungen bestanden**.
+- Lokaler Original-PHP-Artikelauswahl-Replay mit dem auf zehn Kandidaten begrenzten Manifest: **13/13 Prüfungen bestanden**. Kein Live-Test.
+
+**GitHub-Actions-Hinweis:** Der vorherige erfolgreiche Lauf 47503594666 prüfte noch die ältere 14/14-Version. Ein neuer Lauf mit dem aktualisierten 16/16-Prüfer ist noch nicht erfolgreich nachgewiesen. Die Zwischenläufe 47504230739 und 47504251291 scheiterten an einem falschen Fixture-Pfad im Testskript; der Pfad wurde im Commit 5e6df67ef03907ce88bfa3b7b6845c7306c75b16 korrigiert. Der lokale Test besteht, aber der neue GitHub-Lauf bleibt offen.
+
+## 12. Abgrenzung Produktvergleichsartikel in Hab-MINI
+
+Der MINI-Export vom 04.12.2026 enthält bei einem Produktvergleichsauftrag bereits ein Feld product_package mit requested_article_type=Produktvergleich und konkreten Modell-IDs. Das ist ein belegter Datenübergabepunkt. Die separate Texterstellung-Diagnose vom 30.11.2026 listet bei den K0-freigegebenen Artikeltypen jedoch weiterhin FAQ, Beratung, Vergleich, Anleitung und Bericht – nicht Produktvergleich.
+
+Daraus folgt: Das Vergleichspaket ist im MINI-Export sichtbar; die vollständige Freigabe und Verarbeitung der Beitragsart Produktvergleich durch den Text-/K0-Weg ist damit noch nicht Ende-zu-Ende bewiesen. Andere Portale müssen ihre eigene Beitragsart-/MINI-Unterstützung prüfen und dürfen Hab nicht einfach kopieren.
