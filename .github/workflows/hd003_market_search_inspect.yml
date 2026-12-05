@@ -8,15 +8,21 @@ permissions:
 jobs:
   compare:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/CURRENT.zip
+            protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-001-DESIGN/CURRENT.zip
       - name: Read exact originals without changing either plugin
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -e
-          gh api -H 'Accept: application/vnd.github.raw+json' 'repos/hallo-netizen/affiliate-pferdeportal/contents/protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/CURRENT.zip?ref=761009e19a5d505c37f35f8eb06db9faf98fe257' > /tmp/hd.zip
-          gh api -H 'Accept: application/vnd.github.raw+json' 'repos/hallo-netizen/affiliate-pferdeportal/contents/protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-001-DESIGN/CURRENT.zip?ref=761009e19a5d505c37f35f8eb06db9faf98fe257' > /tmp/hab.zip
+          cp 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/CURRENT.zip' /tmp/hd.zip
+          cp 'protocol/PROJECT_MEMORY/PROJEKTE/EIGENTUMSSCHUTZ/PLUGINS/ISOLIERTE_PLUGINS/HAB-001-DESIGN/CURRENT.zip' /tmp/hab.zip
           python3 - <<'PY'
           import zipfile,re
           for name in ('hd','hab'):
