@@ -7,7 +7,8 @@ Diese Akte beschreibt den portalübergreifenden Mechanismus, bereits vorhandene 
 1. [Zielvertrag V1.0](ZIELVERTRAG_V1.0.md) – maßgebliche Regeln und Freigabegrenzen.
 2. [Konzept und Portalübertragung](KONZEPT_UND_PORTALUEBERTRAGUNG.md) – einfacher Ablauf und Abgrenzung zum Produktvergleich.
 3. [Übergabe für andere Portal-Chats](PORTAL_CHAT_UEBERGABE.md) – Arbeitsauftrag für Pferdeatelier und Hobby Depot.
-4. [Hab-Arbeitsstand und Prüfprotokoll](HAB_ARBEITSSTAND_UND_PRUEFPROTOKOLL_2026-12-05.md) – tatsächliche Ergebnisse und offene Punkte im Pilotportal.
+4. [Technischer Minimalbrückenplan für die automatische WordPress-Übernahme](TECHNISCHER_MINIMALBRUECKENPLAN.md) – aktueller RC58-Weg und kleinste sichere Rückgabe.
+5. [Hab-Arbeitsstand und Prüfprotokoll](HAB_ARBEITSSTAND_UND_PRUEFPROTOKOLL_2026-12-05.md) – tatsächliche Ergebnisse und offene Punkte im Pilotportal.
 
 ## Abgrenzung zum Produktvergleich
 
