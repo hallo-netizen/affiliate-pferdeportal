@@ -1,0 +1,67 @@
+name: HD003 1.50.832 – Nutzerabnahme archivieren
+on:
+  push:
+    branches: [hobbyroom/hd003-150829-anzeigenmarkt-20261205]
+    paths: [.github/workflows/hd003_market_archive_150832.yml]
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/MANIFEST.md
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/ZIELVERTRAG_ANZEIGENMARKTSUCHE_20261205.md
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/CURRENT.zip
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/LAST_LIVE_ACCEPTED.zip
+            protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/CANDIDATES/HD003_150832_ANZEIGENMARKTKATEGORIEN.md
+          filter: blob:none
+      - name: Fetch exact accepted original
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download hobby-hd003-1.50.832-market-categories-20261205 -p HOBBY_DEPOT_DESIGN_HD003_1.50.832.zip -D /tmp
+          echo '7610550a5e14144864977b5303a416e6f434b6bd053ed458365cc2a801a7787b  /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.832.zip' | sha256sum -c
+      - name: Archive original and record acceptance
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import shutil
+          d=Path('protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT')
+          src=Path('/tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.832.zip')
+          (d/'ARCHIV').mkdir(exist_ok=True)
+          shutil.copyfile(d/'CURRENT.zip',d/'ARCHIV/CURRENT_VOR_SUCHABNAHME_20261205.zip')
+          shutil.copyfile(d/'LAST_LIVE_ACCEPTED.zip',d/'ARCHIV/LAST_LIVE_ACCEPTED_VOR_SUCHABNAHME_20261205.zip')
+          for name in ['CURRENT.zip','LAST_LIVE_ACCEPTED.zip',src.name]:
+              shutil.copyfile(src,d/name)
+          body="""# HD003 – 1.50.832 – Nutzer-Liveabnahme PASS – 05.12.2026
+          
+          Nutzer bestätigt nach dem Live-Test ausdrücklich „pass. protokolliere und speicher das plugin im büro ab“. Freigabe ausschließlich für die Anzeigenmarktsuche, keine eigenständige Liveprüfung durch ChatGPT. Vollständiges Original 1.50.832 unverändert als CURRENT.zip, LAST_LIVE_ACCEPTED.zip und versionierte ZIP archiviert. SHA-256 7610550a5e14144864977b5303a416e6f434b6bd053ed458365cc2a801a7787b; """+str(src.stat().st_size)+""" Bytes. Vorstände gesichert.
+          
+          Fehlerhistorie: 1.50.828 ohne AJAX-Anschluss am Marktsuchfeld. 1.50.831 übernimmt die echte Hab-und-Bewahr-Sofortsuche, Nutzer fast PASS; fehlende Kategorien. 1.50.832 ergänzt ausschließlich echte Anzeigenmarktkategorien und Unterkategorien, auch leere, neben öffentlichen veröffentlichten Anzeigen. Beide Treffergruppen getrennt, dieselbe Kategorieabfrage für AJAX und Suchknopf. Innerhalb einer Kategorie nur deren Zweig. Keine Artikel, Seiten, Magazin, Glossar, Hobbyregister, Produkte oder sonstigen fremden Inhalte. Globale Suche, Design und HD009 unverändert. Kein neuer Plugin-Umbau. Separater Artikelverweis-Kandidat 1.50.830 nicht enthalten.
+          
+          Nachweise: Originalvergleich https://github.com/hallo-netizen/affiliate-pferdeportal/actions/runs/47512538208 ; 1.50.831 https://github.com/hallo-netizen/affiliate-pferdeportal/actions/runs/47512834526 ; 1.50.832 https://github.com/hallo-netizen/affiliate-pferdeportal/actions/runs/47513241032 (6 gezielte PHP-Funktionsprüfungen, Browser-AJAX mit echten PHP-Testantworten, 2 geänderte PHP-Dateien syntaxgeprüft, vollständiges ZIP 1293 Einträge). Nutzer-Liveabnahme PASS. Keine erneute Funktionsprüfung; ausschließlich Identität der freigegebenen ZIP beim Archivieren geprüft.
+          
+          Download: https://github.com/hallo-netizen/affiliate-pferdeportal/releases/download/hobby-hd003-1.50.832-market-categories-20261205/HOBBY_DEPOT_DESIGN_HD003_1.50.832.zip
+          
+          Auftrag Anzeigenmarktsuche abgeschlossen. Keine offenen Arbeiten in diesem Umfang. Hauptbranch und andere Pluginbüros unverändert.
+          """
+          (d/'ABNAHME_1.50.832_20261205.md').write_text(body)
+          m=d/'MANIFEST.md'
+          m.write_text(body+'\n---\n\n# Historische Stände (nicht CURRENT)\n\n'+m.read_text())
+          z=d/'ZIELVERTRAG_ANZEIGENMARKTSUCHE_20261205.md'
+          old=z.read_text()
+          z.write_text('# Verbindliche Präzisierung und Abschluss 05.12.2026 – PASS\n\nAnzeigenmarktsuche umfasst ausschließlich öffentliche veröffentlichte Anzeigen und echte Anzeigenmarktkategorien einschließlich leerer Kategorien. Innerhalb einer Kategorie nur der jeweilige Zweig. Die ursprünglich engere Auslegung (nur Anzeigen) ist überholt. AJAX und Suchknopf; übrige Website unverändert. Nutzer-Liveabnahme 1.50.832 PASS; CURRENT archiviert.\n\n---\n\n# Historischer Ausgangsauftrag\n\n'+old)
+          c=d/'CANDIDATES/HD003_150832_ANZEIGENMARKTKATEGORIEN.md'
+          c.write_text('# Abschluss: Nutzer-Liveabnahme PASS; 1.50.832 als CURRENT archiviert.\n\n'+c.read_text())
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --sparse 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/CURRENT.zip' 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/LAST_LIVE_ACCEPTED.zip' 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/HOBBY_DEPOT_DESIGN_HD003_1.50.832.zip' 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/ARCHIV/CURRENT_VOR_SUCHABNAHME_20261205.zip' 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/ARCHIV/LAST_LIVE_ACCEPTED_VOR_SUCHABNAHME_20261205.zip' 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/MANIFEST.md' 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/ABNAHME_1.50.832_20261205.md' 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/ZIELVERTRAG_ANZEIGENMARKTSUCHE_20261205.md' 'protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-003-DESIGN-TEMPLATE-KIT/CANDIDATES/HD003_150832_ANZEIGENMARKTKATEGORIEN.md'
+          git commit -m "HD003 1.50.832: Nutzerabnahme PASS, Original als CURRENT und LAST_LIVE_ACCEPTED archiviert"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+          echo "OFFICE_ARCHIVE_COMMIT $(git rev-parse HEAD)"
