@@ -1,0 +1,24 @@
+name: MINI – bestehender Ein-Datei-Reimport mit Produktzuordnungen (Test)
+on:
+  push:
+    branches:
+      - test/mini-single-products-20261205
+    paths:
+      - "control/mini-output-gate/**"
+      - ".github/workflows/mini-product-reimport-tests.yml"
+permissions:
+  contents: read
+jobs:
+  original-mini-gate-and-products:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Alle bisherigen und neuen MINI-Gate-Tests ausführen
+        working-directory: control/mini-output-gate
+        run: |
+          set -euo pipefail
+          python -m unittest -v test_mini_gate.py test_mini_single_release.py test_product_choices_single_release.py
