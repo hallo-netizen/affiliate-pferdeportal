@@ -538,3 +538,10 @@ Der Original-RC58-Code wurde auf den tatsächlichen Schreibweg geprüft:
 - Der vorhandene iPN-Remote-Feed kann dagegen bereits automatisch im Zwölf-Stunden-Abstand aktualisiert werden. Kein zweiter Feedjob.
 
 Dazu wurde ein eigener, nicht implementierter [Technischer Minimalbrückenplan](../ARTIKEL_PRODUKTZUORDNUNG/TECHNISCHER_MINIMALBRUECKENPLAN.md) erstellt. Er beschreibt einen einzigen authentifizierten Rückweg aus einem ChatGPT-Work-/GitHub-Auftrag in die bestehende Affiliate-Zentrale. Keine neue Plugin-Familie, keine Änderung an K0/K-Multi/MINI. Vorhandene manuelle Maske bleibt höchstens Notfallweg. Work-Trigger und WordPress-REST-Rückgabe müssen erst auf Testseite bewiesen werden.
+
+
+### Finaler Hab-Prüflauf 05.12.2026
+
+Der korrigierte GitHub-Prüfer wurde erfolgreich ausgeführt: Lauf 47505160986. Bestandsaudit 29/29, RC58-Korrekturdatensatz 14/14 und aktualisiertes Überschriften-/Intent-Audit 16/16 bestanden. 21 Produktpaare: 10 vorläufige Kandidaten, 11 zurückgehalten. Lauf: https://github.com/hallo-netizen/k0-multiportal/actions/runs/47505160986. Artefakt bleibt bis 05.03.2027 erhalten.
+
+Der zusätzliche lokale Original-PHP-Artikelauswahl-Replay besteht 13/13, ist aber nicht Teil dieses GitHub-Laufs. Weiterhin kein iPN-Livefeed und keine WordPress-Schreiboperation. Der automatische Work-/GitHub-/WordPress-Rückweg bleibt offen.
