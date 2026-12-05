@@ -156,3 +156,5 @@ Die RC58-Codeprüfung hat zwei geeignete Ereignisse gefunden:
 - Nach dem Speichern neuer/aktualisierter idealo-Kampagnen wird article_plan_bump_campaign_revision aufgerufen. Das aktualisiert die bestehenden Artikelpläne; es startet keine ChatGPT-Entscheidung.
 
 Damit kann ein kleiner, isolierter Auslöser an vorhandene Ereignisse anschließen, ohne MINI/K-Multi zu ändern. Er würde nur geänderte Artikel bzw. Produkte in einem gemeinsamen Batch an GitHub geben. Der iPN-Feed bleibt bei seinem vorhandenen Zwölf-Stunden-Zeitplan. Die tatsächliche ChatGPT-Work-Ausführung und der authentifizierte WordPress-Rückweg bleiben offen.
+
+Aktualisiertes Korrekturpaket (Library): SHA-256 `70f9daade685e1d9b623854615b58a23b3b79b194e5f457d0cb7ec48b376b8dc`.
