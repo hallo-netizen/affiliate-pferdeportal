@@ -72,3 +72,8 @@ Ebenso ist die neue REST-Rückgabe noch nicht vorhanden. Beides muss auf einer T
 ## 6. Portalübertragung
 
 Dieses Dokument beschreibt nur die Hab-Codeprüfung. Andere Portale dürfen den Ablauf als Muster verwenden, müssen aber ihre eigene Affiliate-Zentrale, ihre Speicheroptionen, ihre REST-Routen und ihre Freigaberegeln separat prüfen. Die Hab-Funktion oder Hab-Option darf nicht in andere Portale kopiert werden.
+
+
+## 7. Kein Eingriff in MINI nötig
+
+Neue Artikel werden zunächst unverändert über den vorhandenen MINI/K-Multi-Weg nach WordPress importiert. Erst danach startet die Zuordnung mit der echten WordPress-Beitrags-ID. Damit braucht es weder einen neuen pool_key noch ein zusätzliches Feld oder eine zusätzliche MINI-Datei. Der bestehende Textworkflow bleibt unangetastet.
