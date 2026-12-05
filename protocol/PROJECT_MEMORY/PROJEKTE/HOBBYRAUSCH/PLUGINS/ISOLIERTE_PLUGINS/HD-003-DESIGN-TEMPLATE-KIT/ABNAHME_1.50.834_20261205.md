@@ -9,3 +9,5 @@ Download: https://github.com/hallo-netizen/affiliate-pferdeportal/releases/downl
 Prüfnachweis: https://github.com/hallo-netizen/affiliate-pferdeportal/actions/runs/47543647573
 
 Archivierungsauftrag: vollständige unveränderte ZIP als CURRENT.zip, LAST_LIVE_ACCEPTED.zip und versionierte ZIP im bestehenden Pluginbüro speichern; bisherige Stände sichern. Nur Identitätsprüfung beim Archivieren, keine erneute Funktionsprüfung. Hauptbranch und andere Pluginbüros unverändert.
+
+Archivierung ausgeführt: alle drei ZIP-Kopien identisch; Vorstände gesichert.
