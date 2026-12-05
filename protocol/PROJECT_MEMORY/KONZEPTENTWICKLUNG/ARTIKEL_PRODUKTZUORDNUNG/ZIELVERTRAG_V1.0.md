@@ -30,7 +30,7 @@ Bestehende, tatsächlich verfügbare Affiliate-Produkte sollen automatisch denje
 ## 3. Was ChatGPT für eine richtige Entscheidung braucht
 
 **Artikel:**
-- stabile WordPress-Artikel-ID; bei noch nicht importierten Artikeln nur ein bereits vorhandener stabiler Quellschlüssel wie MINI-pool_key, sofern dessen spätere Zuordnung zur WordPress-ID nachgewiesen ist;
+- stabile WordPress-Artikel-ID. Die Zuordnung startet erst, nachdem der Beitrag wie bisher durch MINI/K-Multi in WordPress importiert wurde. Kein zusätzlicher MINI-Schlüssel und keine Änderung am MINI-Export nötig;
 - Titel, Such-/Kaufabsicht, Überschriften und möglichst den vollständigen Artikelinhalt oder einen inhaltlich verlässlichen Auszug;
 - Portalzugehörigkeit und Artikel-Fingerabdruck.
 
@@ -69,7 +69,7 @@ Nachgelagerte technische Prüfungen dürfen nur bestätigen, dass IDs, Fingerabd
 
 ## 6. Geplanter Ablauf – ein Batch, keine neue Workflow-Kette
 
-1. WordPress/Affiliate-Zentrale stellt nur neue oder geänderte Artikel und freigegebene Produkte kompakt bereit.
+1. Ein neuer Beitrag wird zuerst wie bisher über MINI/K-Multi nach WordPress importiert. Danach stellt WordPress/Affiliate-Zentrale nur neue oder geänderte Artikel und freigegebene Produkte kompakt bereit.
 2. Der Auftrag wird in einem privaten, portalgetrennten GitHub-Arbeitsbereich abgelegt.
 3. ChatGPT erhält den Batch, bewertet die Bedeutung direkt und schreibt die konkreten Artikel-ID/Produkt-ID-Paare samt kurzer Begründung und Fingerabdrücken zurück.
 4. WordPress übernimmt das Ergebnis automatisch und speichert nur bestätigte Zuordnungen.
