@@ -1,0 +1,37 @@
+name: HD003 1.50.833 – Anzeigenmarktverweis mit Original-Hero
+on:
+  push:
+    branches: [hobbyroom/hd003-150829-anzeigenmarkt-20261205]
+    paths: [.github/workflows/hd003_market_hero_150833.yml, ops/hd003_150833/**]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: ops
+      - name: Fetch accepted original
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download hobby-hd003-1.50.832-market-categories-20261205 -p HOBBY_DEPOT_DESIGN_HD003_1.50.832.zip -D /tmp
+      - name: Restore only the verified article notice and reuse original image
+        run: |
+          set -o pipefail
+          python3 ops/hd003_150833/build.py | tee /tmp/hd003-build-833.log
+          python3 ops/hd003_150833/test.py | tee /tmp/hd003-test-833.log
+          sed 's@/tmp/hd003_150832/@/tmp/hd003_150833/@g' ops/hd003_market_categories/test.php > /tmp/hd003-search-833.php
+          php /tmp/hd003-search-833.php | tee /tmp/hd003-search-833.log
+      - name: Responsive linked image
+        run: |
+          set -o pipefail
+          pip install playwright
+          python3 -m playwright install --with-deps chromium
+          python3 ops/hd003_150833/browser.py | tee /tmp/hd003-browser-833.log
+      - name: Publish only after all checks pass
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create hobby-hd003-1.50.833-market-hero-20261205 /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.833.zip /tmp/hd003-build-833.log /tmp/hd003-test-833.log /tmp/hd003-search-833.log /tmp/hd003-browser-833.log /tmp/hd003-market-hero.json --target "$GITHUB_SHA" --title "HD003 1.50.833 Anzeigenmarktverweis mit Original-Hero" --notes "Kandidat auf Basis 1.50.832. Bestehende Verweisregeln 1.50.830 wiederhergestellt, Original-Hero verlinkt; Live-Abnahme offen. CURRENT bleibt 1.50.832." --prerelease

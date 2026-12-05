@@ -29,3 +29,6 @@ Quelle reale MINI-Ausgabe 05.12.2026 09:27:44: Anzeigenmarkt Seite 903223, publi
 - Tests nutzen Original-PHP-Renderer, kontrollierte WordPress-Testobjekte, echte Artikelüberschriften, keine echte Live-Kategorieabfrage. Browserprüfung des erzeugten HTML mit Original-CSS; kein Live-Betriebstest. Aktueller Marktbestand und eigener Glossar-Einzelrenderer nicht unabhängig verifiziert. Konservative Titelerkennung kann relevante Fälle übersehen.
 - Freigabestatus: **geprüfter Installationskandidat**, noch nicht installiert. CURRENT 1.50.828 nicht überschrieben; 1.50.829 verworfen. K0/K-Multi/Artikeltexte unverändert.
 - Für andere Portale gilt der Zielvertrag, nicht die unbesehene Übernahme Hobbydepot-spezifischer PHP-Regeln.
+
+## Nachtrag Hobbydepot 05.12.2026 – Kandidat 1.50.833
+Nutzerauftrag: vorhandenes Hero-Bild des Anzeigenmarktes unverändert und immer gleich als klickbares Bild verwenden. Bestehende einmalige Zielentscheidung, Fallback, Leerstand, Desktop-/Mobilposition und Bestandsartikel beibehalten. Keine neue Bilddatei, kein zusätzliches Plugin. Freigegebene Suche 1.50.832 bleibt Grundlage; geprüfte Verweislogik 1.50.830 wird gezielt ergänzt. 1.50.832 enthielt den separaten Verweiskandidaten nachweislich nicht (Abnahmeprotokoll). Kandidat erst nach erfolgreichem Build und Tests, Live-Abnahme offen, CURRENT unverändert.
