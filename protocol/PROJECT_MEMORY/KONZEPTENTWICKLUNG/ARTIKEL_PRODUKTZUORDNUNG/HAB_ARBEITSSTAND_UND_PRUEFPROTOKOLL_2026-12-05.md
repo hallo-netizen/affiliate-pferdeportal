@@ -1,0 +1,100 @@
+# Hab und Bewahr – Arbeitsstand Artikel-Produkt-Zuordnung
+
+**Stand:** 05.12.2026  
+**Status:** Konzept und lokale Prüfungen vorhanden; Live-Integration NO-GO.  
+**Arbeitszweig:** test/hab-productmatch-20261204 im Repository hallo-netizen/k0-multiportal.
+
+## 1. Originalbestand
+
+Quelle: WordPress-Diagnose vom 04.12.2026, Pluginstand 0.1.54-rc57, Artikelschema 1.13.
+
+- 149 WordPress-Beiträge.
+- 254 gespeicherte idealo-Einträge: 228 konkrete Feed-Produkte und 26 allgemeine Vergleichslinks.
+- In der Diagnose sind bei allen 254 Einträgen Aktiv-, URL- und Bildkennzeichen gesetzt. Das belegt nicht, dass die tatsächlichen Händlerlinks, GTINs oder Anbieter-Kategorien im Export enthalten sind.
+- Die Diagnose enthält keine originalen Anbieter-Kategoriepfade, keine GTIN/EAN und keine tatsächlichen Tracking-URLs.
+- Ein separater Bestandsaudit fand zehn vorhandene Zuordnungen, sämtlich allgemeine idealo-Familienlinks: fünf wahrscheinlich passend, drei unklar und zwei falsch. Das sind gespeicherte Zuordnungen aus der Diagnose, nicht die spätere RC58-Entscheidungsliste.
+
+## 2. RC58-Entscheidungsliste – nicht mit Live-WordPress verwechseln
+
+Das RC58-Archiv 0.1.55-rc58 enthält eine interne Entscheidungsliste für 149 Artikel:
+- 149/149 Artikel-IDs und Titel stimmen mit dem WordPress-Diagnosebestand überein.
+- Ursprünglich 16 Artikel mit 27 konkreten Produktverweisen.
+- 64 Artikel mit erkanntem Produktbedarf; zwei Artikel hatten zugleich konkrete Produktauswahlen.
+- 61 Produktfamilien und 70 Artikelverknüpfungen.
+
+Diese Liste ist ein gespeicherter Entscheidungsstand im RC58-Paket. Sie ist kein Nachweis, dass alle 27 Produktverweise live in WordPress angezeigt werden. Die zehn allgemeinen Familienlinks aus der Diagnose und die 27 konkreten Verweise aus dem RC58-Manifest sind zwei verschiedene Datenbestände und dürfen nicht addiert oder gleichgesetzt werden.
+
+## 3. Fehler im generischen PHP-Feedmatcher
+
+Die originale PHP-Methode PPAR_Idealo_Trait::idealo_match_feed_row_to_concept wurde lokal mit 29 realen Produkttiteln und sechs originalen Hab-Konzepten ausgeführt. Die Anbieter-Kategorien waren Testwerte, weil sie in der Diagnose fehlen.
+
+- Ergebnis: 11 falsche Zuordnungen in 29 Fällen, null übersehene Positivfälle.
+- Fehltypen: Rauch-/CO-Kombigeräte als reine CO-Melder, Warnaufkleber als Alarmanlage, Fahrzeug-/Wohnmobilalarme als Hausalarm, Bewegungsmelder-Modul, Außeneinheit und E-Bike-Akkuschloss als Tür-Schließzylinder.
+- Im Original-Hab-Bridge-Katalog waren keine negativen Ausschlussmarker vorhanden.
+- Dieser Test belegt: Der allgemeine Kategorien-/Titelmatcher darf nicht als alleinige Freigabe für eine Artikelkarte verwendet werden.
+
+## 4. RC58-Korrektur – erste nachgewiesene Reparatur
+
+Produkt 990318 – Philips WelcomeHive Pro 2 Video-Türsprechanlage WLAN Außeneinheit Aluminium wurde aus sechs vollständigen System-/Türklingel-Beiträgen entfernt.
+
+- Fünf Beiträge behielten das Balter-Angebot 990313.
+- Beitrag 990888 erhielt keine konkrete Karte; die vorhandene Produktfamilie hab-ai-wlan-video-tuerklingel wurde wiederverwendet.
+- Korrigierter RC58-Manifeststand: 149 Artikel, 15 Artikel mit 21 konkreten Produktauswahlen, 65 erkannte Produktbedarfe, 61 Produktfamilien und 71 Familienverknüpfungen.
+- Lokaler PHP-Artikelauswahl-Replay: 8/8 Prüfungen bestanden. Dieser erste Replay war jedoch zu eng und hat die spätere Siedle-Komponentenfrage noch nicht ausreichend abgedeckt.
+
+## 5. Zusätzliche Prüfung der tatsächlichen Artikelüberschriften
+
+Ein separater MINI-Export vom 04.12.2026 enthält für 15 Artikel aus der RC58-Auswahlliste die WordPress-Titel, Kategorien und Überschriften. Er enthält aber nicht den vollständigen Artikeltext oder einen Inhaltsfingerabdruck.
+
+Die 21 konkreten Produktauswahlen wurden deshalb erneut gegen diese Überschriften geprüft:
+- 11 vorläufige semantische Kandidaten.
+- 10 zurückgehaltene Fälle.
+- Alle 21 Produkt-IDs und Produkttitel stimmen exakt mit gespeicherten idealo-Kampagnen überein.
+- Alle 21 Kampagnen tragen im Diagnoseexport Aktiv-/URL-/Bildkennzeichen. Die tatsächlichen Händlerlinks und Rohfeedfelder bleiben dennoch unbewiesen.
+
+### Wichtiger neuer Fund: Siedle A 180-21 S
+
+Das Angebot 990314 – Siedle A 180-21 S IP-Video-Türsprechanlage wurde im ursprünglichen Manifest als Produkt einer Video-Türsprechanlage geführt. Der offizielle Hersteller beschreibt das Modell jedoch als Video-Innenstation; idealo führt den Produkttyp als Video-Innenstation und den Lieferumfang als Video-Inneneinheit:
+
+- Hersteller-Datenblatt: https://www.siedle.com/doc/de/de/did.93653/A-180-21-S_210006508_Datenblatt_AT--de.pdf
+- idealo-Produktdaten: https://www.idealo.de/preisvergleich/OffersOfProduct/202165600_-a-180-21-s-ip-video-tuersprechanlage-siedle.html
+
+Daher ist 990314 kein vollständiges Türsprechanlagen-System. Die bisherige Zuordnung zu vollständigen Systemvergleichen ist zurückgestellt. Auch beim Siedle-spezifischen Beitrag 990714 bleibt die Auswahl gesperrt, bis der vollständige Artikel klar belegt, dass eine Innenstation als eigenständige Komponente empfohlen wird.
+
+Weitere zurückgehaltene Fälle:
+- 990711: Vergleichsbeitrag; nach Herausnahme der Siedle-Innenstation bleibt nur ein vollständiger Systemkandidat. Kein belastbarer Vergleichssatz.
+- 990886: erklärender FAQ-Beitrag; Kaufabsicht aus Überschriften nicht belegt.
+- 990899: Grothe-Angebot für Zweifamilienhaus bleibt zurückgestellt; Balter-3-Familien-Angebot ist der stärkere Kandidat.
+- 990902: rechtliche Frage zur Kameraattrappe; Produktkaufabsicht nicht belegt.
+- 990966: Testsieger-Aussage nicht durch unabhängige Testergebnisse belegt.
+- 991135: allgemeiner Einbruchschutz; einzelne Alarmanlage ist als alleinige Produktempfehlung nicht ausreichend begründet.
+
+Die 11 Kandidaten sind ausdrücklich **keine Live-Freigaben**. Sie sind nur die derzeit plausiblen Zuordnungen auf Basis von Artikelüberschriften und gespeicherten Produkttiteln.
+
+## 6. Lokale Prüfungen
+
+- Steckspiel-Prototyp: 25/25 Tests bestanden. Sechs Artikel und zehn Produkte wurden zuvor von ChatGPT manuell semantisch eingeordnet; das Python-Programm hat diese Urteile nur angewendet. Kein autonomer KI-Aufruf im Test.
+- Bestandsaudit: 29/29 technische Prüfungen bestanden; es prüfte Bestandszahlen und Sperrregeln, nicht die vollständige Produktqualität.
+- RC58-Korrekturdatensatz: 14/14 Integritätsprüfungen bestanden.
+- Originaler PHP-Feedmatcher: 11 falsche Zuordnungen in 29 Fällen.
+- Erster Artikel-Auswahl-Replay: 8/8 bestanden, aber durch die Siedle-Innenstationsprüfung fachlich eingeschränkt.
+- Neuer Überschriften-Audit: 14/14 technische Prüfungen bestanden; 21 Paare geprüft, 11 Kandidaten und 10 zurückgehalten.
+- Alle genannten Prüfungen sind lokale/offline Prüfungen. Sie sind kein echter WordPress-/iPN-Live-Ende-zu-Ende-Test.
+
+## 7. Dauerhafte Ablage und Quellen
+
+- Korrekturpaket in der Library: /hab und bewahr/HAB-RC58-KORREKTUR-UND-PRUEFUNG-20261205.zip.
+- GitHub-Testzweig: test/hab-productmatch-20261204.
+- Vollständiges Arbeitsprotokoll: https://github.com/hallo-netizen/k0-multiportal/blob/test/hab-productmatch-20261204/docs/HAB-PRODUKTZUORDNUNG-ARBEITSLOG.md
+- Frühere Steckspiel-Entscheidung: ENTSCHEIDUNG-KISS-STECKSPIEL-20261204.md in der Library.
+- Verbindlicher portaluebergreifender Zielvertrag Artikel-Produkt-Zuordnung: siehe Schwesterakte ZIELVERTRAG_V1.0.md.
+
+## 8. Noch offen – nächster Arbeitsblock
+
+1. Den echten iPN-Rohfeed über den bereits vorhandenen RC58-Importweg auf einer Testumgebung auslesen; keine neue Importstrecke bauen.
+2. Den vollständigen Artikeltext oder einen verlässlichen Inhaltsauszug samt Fingerabdruck für die 15 betroffenen Beiträge beschaffen.
+3. Den direkten semantischen Abgleich durch ChatGPT auf einer vorab festgelegten Positiv-/Negativstichprobe durchführen. Keine manuelle Kategorieübersetzung.
+4. Den automatischen ChatGPT-Ereignisweg und die automatische WordPress-Rückübernahme tatsächlich nachweisen. GitHub Actions allein führt kein ChatGPT aus.
+5. Erst nach bestandenen Ende-zu-Ende-Tests über eine begrenzte technische Anbindung sprechen.
+
+**Live-Status:** Kein iPN-Livefeed abgerufen. Keine WordPress-Schreiboperation. Kein Produktivplugin verändert oder installiert. K0, K-Multi und MINI unverändert. Keine Plugin-Freigabe.
