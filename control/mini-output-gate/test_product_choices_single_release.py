@@ -61,12 +61,12 @@ class ProductMiniSingleFileRegression(unittest.TestCase):
         self.assertEqual(payload["decisions"][0]["editorial"]["product_choices"][0]["id"],990170)
         self.assertEqual(payload["existing_article_products"][0]["choices"][0]["id"],990170)
         self.assertTrue(payload["release"]["finished"])
-        self.assertEqual(run(self.ws)["status"],"FREIGEGEN")
+        self.assertEqual(run(self.ws)["status"],"FREIGEGEBEN")
 
     def test_wrong_product_id_does_not_release(self):
         self.complete(wrong_id=True)
         report = run(self.ws)
-        self.assertNotEqual(report["status"],"FREIGEGEN")
+        self.assertNotEqual(report["status"],"FREIGEGEBEN")
         self.assertFalse((self.ws/RELEASE_DIR).exists())
 
     def test_deny_product_for_locked_nonfree_article(self):
