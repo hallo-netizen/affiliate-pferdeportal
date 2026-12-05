@@ -525,3 +525,16 @@ Die erste Bewertung mit 11 Kandidaten/10 Holds wurde mit sieben vorhandenen reda
 - Der neueste GitHub-Lauf für diese aktualisierte 16/16-Fassung ist noch nicht erfolgreich nachgewiesen. Die Zwischenläufe scheiterten an einem falschen Fixture-Pfad; der Pfad wurde korrigiert. Der frühere erfolgreiche Lauf 47503594666 gilt nur für die ältere 14/14-Fassung.
 
 Zusätzliche Abgrenzung: Der Hab-MINI-Export vom 04.12. enthält bei einem Produktvergleichsauftrag bereits product_package mit requested_article_type=Produktvergleich und konkreten Modell-IDs. Die separate Texterstellung-Diagnose vom 30.11. listet bei den K0-freigegebenen Artikeltypen jedoch FAQ, Beratung, Vergleich, Anleitung und Bericht – nicht Produktvergleich. Das Paketfeld ist also sichtbar, aber die Beitragsart ist nicht als Ende-zu-Ende unterstützt bewiesen. Jedes andere Portal muss diese Unterstützung anhand seiner eigenen Originaldaten prüfen.
+
+
+### Technischer Rückweg nach WordPress – Codeprüfung 05.12.2026
+
+Der Original-RC58-Code wurde auf den tatsächlichen Schreibweg geprüft:
+- Das ChatGPT-Entscheidungsmanifest wird derzeit nur über einen manuellen Administrator-JSON-Upload geschrieben.
+- Die vorhandene Option lautet ppar_hab_semantic_decisions_v1.
+- Der Import prüft Portal, Schema, Artikel-IDs und exakte Titel, bisherige Entscheidungen, Produkt-IDs und Produktfamilien.
+- Es gibt keine REST-Route und keine GitHub-Anbindung für dieses Manifest. Die vorhandenen REST-Routen betreffen eBay und werden nicht zweckentfremdet.
+- Der manuelle Import verlangt den vollständigen bisherigen Artikelbestand und baut danach alle enthaltenen Artikelpläne neu auf. Für den Zielbetrieb ist ein idempotenter, sicherer Delta-Rückweg erforderlich.
+- Der vorhandene iPN-Remote-Feed kann dagegen bereits automatisch im Zwölf-Stunden-Abstand aktualisiert werden. Kein zweiter Feedjob.
+
+Dazu wurde ein eigener, nicht implementierter [Technischer Minimalbrückenplan](../ARTIKEL_PRODUKTZUORDNUNG/TECHNISCHER_MINIMALBRUECKENPLAN.md) erstellt. Er beschreibt einen einzigen authentifizierten Rückweg aus einem ChatGPT-Work-/GitHub-Auftrag in die bestehende Affiliate-Zentrale. Keine neue Plugin-Familie, keine Änderung an K0/K-Multi/MINI. Vorhandene manuelle Maske bleibt höchstens Notfallweg. Work-Trigger und WordPress-REST-Rückgabe müssen erst auf Testseite bewiesen werden.
