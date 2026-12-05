@@ -1,0 +1,32 @@
+name: HD003 1.50.832 – Anzeigenmarktkategorien
+on:
+  push:
+    branches: [hobbyroom/hd003-150829-anzeigenmarkt-20261205]
+    paths: [.github/workflows/hd003_market_categories_150832.yml, ops/hd003_market_categories/**]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: ops/hd003_market_categories
+      - name: Fetch live tested predecessor
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download hobby-hd003-1.50.831-market-search-20261205 -p HOBBY_DEPOT_DESIGN_HD003_1.50.831.zip -D /tmp
+      - name: Build and verify added category results
+        run: |
+          set -o pipefail
+          python3 ops/hd003_market_categories/build.py | tee /tmp/hd003-category-build.log
+          php ops/hd003_market_categories/test.php | tee /tmp/hd003-category-test.log
+          pip install playwright
+          python3 -m playwright install --with-deps chromium
+          python3 ops/hd003_market_categories/browser.py | tee /tmp/hd003-category-browser.log
+      - name: Publish tested candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create hobby-hd003-1.50.832-market-categories-20261205 /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.832.zip /tmp/hd003-category-build.log /tmp/hd003-category-test.log /tmp/hd003-category-browser.log --target "$GITHUB_SHA" --title "HD003 1.50.832 Anzeigenmarktsuche mit Kategorien" --notes "Basis 1.50.831 fast PASS; ausschließlich echte Anzeigenmarktkategorien ergänzen, auch leere. Live-Abnahme offen." --prerelease
