@@ -147,3 +147,12 @@ Die erste Bewertung mit 11 Kandidaten/10 Holds wurde mit den verfügbaren redakt
 Der MINI-Export vom 04.12.2026 enthält bei einem Produktvergleichsauftrag bereits ein Feld product_package mit requested_article_type=Produktvergleich und konkreten Modell-IDs. Das ist ein belegter Datenübergabepunkt. Die separate Texterstellung-Diagnose vom 30.11.2026 listet bei den K0-freigegebenen Artikeltypen jedoch weiterhin FAQ, Beratung, Vergleich, Anleitung und Bericht – nicht Produktvergleich.
 
 Daraus folgt: Das Vergleichspaket ist im MINI-Export sichtbar; die vollständige Freigabe und Verarbeitung der Beitragsart Produktvergleich durch den Text-/K0-Weg ist damit noch nicht Ende-zu-Ende bewiesen. Andere Portale müssen ihre eigene Beitragsart-/MINI-Unterstützung prüfen und dürfen Hab nicht einfach kopieren.
+
+
+## 13. Vorhandene Ereignispunkte für einen späteren Batch-Trigger
+
+Die RC58-Codeprüfung hat zwei geeignete Ereignisse gefunden:
+- save_post_post ruft bereits handle_article_plan_post_save auf, nachdem ein WordPress-Beitrag gespeichert/importiert wurde. Der vorhandene Code baut nur den Artikelplan; er startet keine ChatGPT-Entscheidung.
+- Nach dem Speichern neuer/aktualisierter idealo-Kampagnen wird article_plan_bump_campaign_revision aufgerufen. Das aktualisiert die bestehenden Artikelpläne; es startet keine ChatGPT-Entscheidung.
+
+Damit kann ein kleiner, isolierter Auslöser an vorhandene Ereignisse anschließen, ohne MINI/K-Multi zu ändern. Er würde nur geänderte Artikel bzw. Produkte in einem gemeinsamen Batch an GitHub geben. Der iPN-Feed bleibt bei seinem vorhandenen Zwölf-Stunden-Zeitplan. Die tatsächliche ChatGPT-Work-Ausführung und der authentifizierte WordPress-Rückweg bleiben offen.
