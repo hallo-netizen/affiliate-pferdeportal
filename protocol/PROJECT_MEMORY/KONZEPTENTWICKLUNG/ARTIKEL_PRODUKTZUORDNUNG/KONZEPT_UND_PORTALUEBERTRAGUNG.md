@@ -65,3 +65,8 @@ Bei einem Produktvergleichsbeitrag sind die bereits freigegebenen Modell-IDs aus
 ## Übertragung auf die anderen Portale
 
 Die anderen Chats übernehmen nur den fachlichen Grundmechanismus und den Zielvertrag. Sie prüfen ihre eigenen Originaldaten und Plugins. Hab-IDs, Produktlisten, Kategorien, Anbieterfeeds oder Testergebnisse werden nicht kopiert. Für jedes Portal wird ein eigener Prüfbericht erstellt. Erst wenn die drei Portale separat geprüft sind, wird über eine gemeinsame technische Lösung entschieden.
+
+
+## Einfache Anbindung an MINI
+
+Ein neuer Beitrag wird zuerst unverändert mit dem vorhandenen MINI/K-Multi-Weg nach WordPress importiert. Erst danach startet die Artikel-Produkt-Zuordnung anhand der echten WordPress-Beitrags-ID. So muss MINI weder eine neue Kennung noch ein zusätzliches Feld oder eine weitere Datei bekommen. Der Textworkflow bleibt vollständig unberührt.
