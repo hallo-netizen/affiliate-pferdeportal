@@ -47,3 +47,7 @@ Die fachliche Regel ist portalübergreifend gleich. Daten, IDs, Produktkataloge 
 ## Kopierbarer Startauftrag
 
 > Lies zuerst den portalübergreifenden Zielvertrag Artikel-Produkt-Zuordnung V1.0 und das Konzept im zentralen Produktvergleichsbüro. Prüfe danach ausschließlich dein Portal anhand der Originaldateien. Übernimm die direkte semantische Zuordnung durch ChatGPT; baue keine manuelle Anbieter-Kategorie-Übersetzung und keine Synonymtabelle. Verwende keine Hab-Produkt-IDs oder Hab-Daten. K0, K-Multi, MINI, Textmaschine und produktive Affiliate-Plugins bleiben unangetastet. Prüfe echte Artikelinhalte und echte Produktfeed-Felder, nicht nur Titel. Protokolliere alle Ergebnisse dauerhaft. Keine Plugin-Ausgabe oder Live-Freigabe ohne vollständigen Ende-zu-Ende-Test einschließlich automatischer WordPress-Übernahme.
+
+## Technischer Rückweg
+
+Wenn das jeweilige Portal die semantische Zuordnung grundsätzlich bestanden hat, lies zusätzlich TECHNISCHER_MINIMALBRUECKENPLAN.md. Er ist ein Muster für den sicheren automatischen Rückweg nach WordPress. Die konkrete REST-Schnittstelle, Option und Authentifizierung müssen pro Portal neu geprüft werden; keine Hab-Funktionen kopieren.
