@@ -1,4 +1,4 @@
-name: HD003 1.50.829 Anzeigenmarkt – einmaliger Kandidatentest
+name: HD003 1.50.830 Anzeigenmarkt – einmaliger Kandidatentest
 on:
   push:
     branches: [hobbyroom/hd003-150829-anzeigenmarkt-20261205]
@@ -41,9 +41,9 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: HD003-150829-KANDIDAT-UND-PRUEFNACHWEISE
+          name: HD003-150830-KANDIDAT-UND-PRUEFNACHWEISE
           path: |
-            /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.829.zip
+            /tmp/HOBBY_DEPOT_DESIGN_HD003_1.50.830.zip
             /tmp/hd003-build.log
             /tmp/hd003-test.log
             /tmp/hd003-browser.log
