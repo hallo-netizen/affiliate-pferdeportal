@@ -77,3 +77,19 @@ Dieses Dokument beschreibt nur die Hab-Codeprüfung. Andere Portale dürfen den 
 ## 7. Kein Eingriff in MINI nötig
 
 Neue Artikel werden zunächst unverändert über den vorhandenen MINI/K-Multi-Weg nach WordPress importiert. Erst danach startet die Zuordnung mit der echten WordPress-Beitrags-ID. Damit braucht es weder einen neuen pool_key noch ein zusätzliches Feld oder eine zusätzliche MINI-Datei. Der bestehende Textworkflow bleibt unangetastet.
+
+
+## 8. Vorhandene Ereignispunkte statt neuer Ablauf
+
+Die Original-RC58-Dateien enthalten bereits passende technische Ereignisse:
+- Nach dem normalen WordPress-Import löst der vorhandene save_post_post-Hook handle_article_plan_post_save aus. Er baut den vorhandenen Artikelplan, startet aber keine ChatGPT-Aufgabe.
+- Nach dem Speichern neuer/aktualisierter idealo-Kampagnen wird article_plan_bump_campaign_revision aufgerufen. Das aktualisiert die bestehenden Artikelpläne, startet aber ebenfalls keine ChatGPT-Aufgabe.
+- Der iPN-Remote-Feed hat seinen eigenen bestehenden Zwölf-Stunden-Zeitplan.
+
+Der kleinste Anschluss wäre, diese vorhandenen Ereignisse nur als Auslöser für einen einzigen gebündelten GitHub-Auftrag zu nutzen:
+- Neuer/geänderter WordPress-Beitrag: genau diesen Beitrag plus den freigegebenen Produktbestand in den Batch geben.
+- Neue/geänderte Produktangebote: nur diese Produkte plus den vorhandenen Artikelbestand in den Batch geben.
+- Gleichzeitige Änderungen: ein gemeinsamer Batch.
+- Unveränderte Fingerabdrücke: kein neuer Auftrag.
+
+Die vorhandenen Text- und Produktimportabläufe werden dadurch nicht ersetzt. Der neue Auslöser erstellt keine zweite fachliche Entscheidung; er übergibt nur die geänderten Daten an ChatGPT.
