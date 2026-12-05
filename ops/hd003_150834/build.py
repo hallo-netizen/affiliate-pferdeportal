@@ -12,7 +12,7 @@ s=data[article].decode()
 start=s.index('function hd003_hab_article_sidebar_v150804(')
 end=s.index('function hd003_hab_article_content_v150804(',start)
 f=s[start:end]
-a=f.index("    if($banner!=='')$out.=$banner;")
+a=f.index("    if($banner!=='')$out.=hd003_article_hab_amazon_layout_v150828($banner,$post);")
 b=f.index("    return $out.'</aside>';",a)
 block=f[a:b]
 assert 'Affiliate-Banner / Amazon' in block
