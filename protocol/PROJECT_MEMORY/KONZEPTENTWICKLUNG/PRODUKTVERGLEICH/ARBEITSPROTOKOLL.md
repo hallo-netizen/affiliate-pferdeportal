@@ -445,3 +445,33 @@ Archiv im Produktvergleichsbüro: PV-0.7.5-KRITERIEN-KORREKTUR-PRUEFNACHWEISE.zi
 Auftrag: ohne Zwischenstopp bis zur nächsten Live-Test-Reife; Zielvertrag bleibt bindend. Echte begrenzte Quellenabrufe im isolierten Testzweig: GitHub Actions 47405309965, 47405572935, 47405954452 (letzte zwei Rohdatenzugriffe HTTP 403), danach Einmal-Workflow entfernt, Commit fa32cdc55bc84d9a15647b96febb1aad57dbb1ed. Kein produktiver K-Multi-Workflow verändert, keine bezahlte Recherche. Originale Hersteller-FAQ, genaue Modellspezifikation und EU-Handbuch sowie exakt zugeordnete Shopdaten belegen eine ungefähre Laufzeit von rund zwei Jahren bei normaler Nutzung; keine Garantie. Schutzart IP67/IPX5 und eigener Warnton/Hub-Alarm bleiben für das gleiche Aqara-Handelspaket widersprüchlich. Keine willkürliche Quellenpräferenz, keine Kriterien entfernt, keine Produkte ersetzt. Andere Gruppen ebenfalls noch nicht vollständig belegt; kein tatsächlicher positiver Gesamtlauf.
 Ursachenbehebung im bestehenden Herstellerquellen-Baustein: exakt modell-, Handelskennungs-, Konflikt- und Rohbeleg-gebundene vorab geprüfte Auflösung automatisch wiederverwenden. Bei geänderten oder abgelaufenen Belegen/Modellbindung Feld wieder öffnen. Alte Originaldaten bei identischer Wiederholung erhalten. Nur die tatsächlich aufgelöste Laufzeit ergänzt, ursprünglicher Konflikt und Quellenbelege bleiben in der Herkunft nachvollziehbar. Kein allgemeiner Automatismus zur Interpretation beliebiger widersprüchlicher Freitextquellen behauptet. Keine neue Prüfstation, keine zweite fachliche Entscheidung in der Texterstellung. Standard-/Sonderregeln, Wortzahl, K0, andere Plugins, produktiver K-Multi-Workflow und bisherige WordPress-Inhalte unverändert.
 371 lokale bestandene Prüfaussagen (369 gegen exakt entpackte 0.7.6, 2 am unveränderten Altstand), sieben Syntaxprüfungen, ZIP-Integrität. Identischer realer Originaleingang: vorher drei Konflikte, jetzt zwei. Positiv- und Negativtests der exakt gebundenen Auflösung, falsche Modell-/Quellen-/GTIN-/Konfliktbindung, Ablauf, Wiederholung, Altimport. Echter Original-Textexport in lokaler WP-Simulation: null Produktvergleichszeilen bei realem Tapo/Aqara-Fall, fünf unveränderte normale Beitragsquellen. Positivexport mit realen Tapo/HmIP-Fakten und simulierten HmIP-Nachfragedaten. Keine echte positive 1:1-Gesamtkette, keine Live-Installation; Mehrprodukt- und vollständige Hosting-/Sonderregelabnahme offen. Status NICHT FREIGEGEBEN; Zielvertrag verbietet voreilige Installationsfreigabe. Kandidat im Büro libfile_0f22074afd8881918933231169285949, SHA256 90e72b836f43646e1061944f0f6ce0b5f6a211047809eeb39c838514e0a7e395. Nachweise im Büro libfile_d152eb3e7bdc81918f41441481d8f5a6, SHA256 3400ed5c4fa75ad2c4b53cf87581f610da65f50092f5623d8c24ea07e26fe353. Nächster erforderlicher Schritt: eindeutige modellbezogene Klärung der zwei verbliebenen Konflikte oder anderer unabhängig vollständig belegter realer Vergleich mit echter Nachfrage; danach positive Originalstrecke nachweisen. Kein Start eines nicht freigegebenen Live-Tests.
+
+
+## Ergänzende Teilaufgabe 05.12.2026 – Artikel-Produkt-Zuordnung (getrennter Vertrag)
+
+Die direkte Zuordnung vorhandener Affiliate-Produkte zu vorhandenen Artikeln ist eine **eigene Teilaufgabe**. Sie ist nicht mit der Erstellung eines neuen Produktvergleichs gleichzusetzen. Der bestehende Zielvertrag V1.1 bleibt unverändert und weiterhin allein maßgeblich für neue Produktvergleichsbeiträge.
+
+Neue zentrale Akte:
+- [Zielvertrag Artikel-Produkt-Zuordnung V1.0](../ARTIKEL_PRODUKTZUORDNUNG/ZIELVERTRAG_V1.0.md)
+- [Einfaches Konzept und Portalübertragung](../ARTIKEL_PRODUKTZUORDNUNG/KONZEPT_UND_PORTALUEBERTRAGUNG.md)
+- [Verbindliche Übergabe für andere Portal-Chats](../ARTIKEL_PRODUKTZUORDNUNG/PORTAL_CHAT_UEBERGABE.md)
+- [Hab-Arbeitsstand und Prüfprotokoll 05.12.2026](../ARTIKEL_PRODUKTZUORDNUNG/HAB_ARBEITSSTAND_UND_PRUEFPROTOKOLL_2026-12-05.md)
+
+Verbindlicher Grundgedanke: ChatGPT ordnet Artikel und konkrete vorhandene Produkte direkt nach Bedeutung und Produktfunktion zu. Keine manuelle Übersetzung von Anbieter-Kategorien, keine Synonymtabelle, keine zweite fachliche Entscheidungsstelle. Die Daten und Produkte bleiben pro Portal getrennt.
+
+### Hab und Bewahr – neue Erkenntnisse
+
+- Originaldiagnose: 149 Beiträge, 254 idealo-Einträge (228 konkrete Produkte, 26 allgemeine Vergleichslinks).
+- Der gespeicherte RC58-Entscheidungsstand ist von den zehn allgemeinen Familienzuordnungen in der WordPress-Diagnose zu unterscheiden. RC58 hatte intern 16 Artikel mit 27 konkreten Produktverweisen; dies ist kein Beweis einer Live-Anzeige.
+- Generischer PHP-Feedmatcher: 11 falsche Zuordnungen in 29 lokalen Testfällen; Anbieter-Kategorien waren Testwerte.
+- Ein früherer Fehler wurde korrigiert: eine einzelne Philips-Außeneinheit wurde aus sechs Vollsystem-Artikeln entfernt.
+- Ein zusätzlicher Abgleich der 21 korrigierten Produktauswahlen mit echten WordPress-Überschriften ergab 11 vorläufige Kandidaten und 10 zurückgehaltene Fälle. Alle 21 IDs und Titel stimmen mit gespeicherten idealo-Kampagnen überein; das ist noch keine Händlerlink-/Feedfreigabe.
+- Wichtiger neuer Produktfehler: Siedle A 180-21 S (Kampagne 990314) ist laut Hersteller und idealo eine Video-Innenstation, keine vollständige Türsprechanlage. Diese Zuordnung bleibt gesperrt, bis der Artikel nachweislich genau eine Innenstation als Einzelkomponente empfiehlt.
+- Die Artikelüberschriften liegen vor; der vollständige Artikeltext und Inhaltsfingerabdruck fehlen in diesem Export.
+- Der automatische ChatGPT-Ereignisweg und die automatische WordPress-Rückübernahme sind nicht live nachgewiesen. Kein iPN-Livefeed, keine WordPress-Schreiboperation, keine Produktivänderung, kein Plugin-Release.
+
+### Verbindliche Übergabe an andere Portal-Chats
+
+Die anderen Portal-Chats lesen die neue Zielvertragsakte und prüfen ausschließlich ihr eigenes Portal anhand der eigenen Originaldateien. Keine Hab-Produkt-IDs, Produktlisten, Kategorien, Anbieterfeeds oder Testergebnisse übernehmen. Keine Änderungen an K0, K-Multi, MINI oder produktiven Affiliate-/Textplugins. Erst Bestands-/Feedprüfung und isolierte semantische Stichprobe; keine Live-Freigabe ohne vollständigen Ende-zu-Ende-Nachweis.
+
+**Status:** Konzept und Dokumentation portaluebergreifend verfügbar. Hab bleibt in der lokalen Prüfphase; Pferdeatelier und Hobby Depot haben noch keine portalbezogene Abnahme dieses Zuordnungsmechanismus durchlaufen. Zielvertrag V1.1 bleibt unverändert.
