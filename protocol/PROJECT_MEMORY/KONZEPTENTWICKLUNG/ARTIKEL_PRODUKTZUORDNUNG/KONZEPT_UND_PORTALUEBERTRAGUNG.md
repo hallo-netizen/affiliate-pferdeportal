@@ -48,11 +48,11 @@ Der Artikel darf nicht nur aus seinem Titel bestehen. Benötigt werden Titel, Ü
 
 Die Affiliate-Zentrale bleibt die einzige Quelle für die tatsächliche Händlerfreigabe und den Original-Link. ChatGPT entscheidet nur, ob das Produkt zum Beitrag passt.
 
-## Der gewünschte automatische Ablauf
+## Der verbindliche einfache Ablauf
 
-WordPress-Änderungen → privater GitHub-Auftrag → ChatGPT-Entscheidung → automatische WordPress-Übernahme → fertige Produktkarte
+**Bestehender MINI-Export mit kompakten Produktdaten → einmalige ChatGPT-Produktentscheidung im normalen MINI-Arbeitsgang → dieselbe eine MINI-Reimportdatei → gespeicherter WordPress-Auftrag → vorhandene Affiliate-Karte.**
 
-Das ist das Zielbild, noch kein nachgewiesener Live-Ablauf. Ein GitHub-Lauf kann die KI nicht selbst ersetzen. Der Ereignisweg zu ChatGPT und der Rückweg nach WordPress müssen real getestet werden. Ohne diese beiden Beweise bleibt die automatische Umsetzung gesperrt.
+Für neue Artikel erfolgt die Verbindung mit der endgültigen WordPress-ID beim sowieso stattfindenden Artikelimport. Für vorhandene Artikel steht die ID bereits im MINI-Bestand. Ein zweiter JSON-Import und eine GitHub-/WordPress-Rückgabestrecke sind nicht vorgesehen.
 
 ## Nicht mit Produktvergleich verwechseln
 
@@ -69,4 +69,6 @@ Die anderen Chats übernehmen nur den fachlichen Grundmechanismus und den Zielve
 
 ## Einfache Anbindung an MINI
 
-Ein neuer Beitrag wird zuerst unverändert mit dem vorhandenen MINI/K-Multi-Weg nach WordPress importiert. Erst danach startet die Artikel-Produkt-Zuordnung anhand der echten WordPress-Beitrags-ID. So muss MINI weder eine neue Kennung noch ein zusätzliches Feld oder eine weitere Datei bekommen. Der Textworkflow bleibt vollständig unberührt.
+Der echte Original-MINI-Reimport wurde am 05.12.2026 erneut geprüft: 23 von 23 Tests bestanden, drei echte MINI-Aufträge sind technisch korrekt bis zu drei simulierten WordPress-Entwürfen verbunden. Der derzeitige Ein-Datei-Vertrag weist zusätzliche Produktfelder in Zeilen/Redaktion ab und ignoriert korrekt signierte Zusatzfelder auf Dateiebene. Es fehlt also nur die **gezielte Übernahme der Produktentscheidung innerhalb dieser vorhandenen Datei**, nicht ein zweiter Workflow.
+
+Der bestehende MINI-Arbeitsablauf bleibt CATEGORY → EDITORIAL → TITLE. K0 und K-Multi bleiben unverändert. Der technische MINI-Freigabevertrag und die bestehende WordPress-Annahme müssen die neuen Felder einmalig akzeptieren und gespeichert an die Affiliate-Zentrale übergeben. Neue Produktdaten dürfen erst nach dem regulären nächsten MINI-Auftrag neue semantische Entscheidungen auslösen.
