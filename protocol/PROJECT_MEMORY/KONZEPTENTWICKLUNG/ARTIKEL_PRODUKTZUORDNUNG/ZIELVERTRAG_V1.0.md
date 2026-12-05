@@ -1,3 +1,5 @@
+> **Verbindliche Korrektur vom 05.12.2026:** Die bestehende MINI-Datei ist der einzige Rückweg. Der frühere Plan eines zusätzlichen GitHub-/ChatGPT-Work-/WordPress-Imports war unnötig und gilt nicht mehr für diese Aufgabe. Die nachfolgenden Regeln sind in diesem Sinne zu lesen.
+
 # Zielvertrag V1.0 – Portalübergreifende Artikel-Produkt-Zuordnung
 
 **Stand:** 05.12.2026  
@@ -24,13 +26,13 @@ Bestehende, tatsächlich verfügbare Affiliate-Produkte sollen automatisch denje
 6. **Exakte IDs statt Ersatzprodukte:** Das Ergebnis enthält die vorhandene WordPress-Produkt-ID. Ähnliche Modelle, Zubehör oder andere Varianten dürfen nicht als Ersatz verwendet werden.
 7. **Die Affiliate-Zentrale bleibt Angebotsquelle:** Nur dort vorhandene, aktive und tatsächlich freigegebene Angebote mit echtem Händlerlink/Bild dürfen ausgegeben werden. ChatGPT erfindet keine Links, Preise, GTINs oder Produktdaten.
 8. **Anzeige entscheidet nichts:** Das Frontend liest nur gespeicherte Zuordnungen und zeigt sie an. Keine semantische Prüfung, Suche oder externe Abfrage beim Seitenbesuch.
-9. **Keine zusätzliche Textmaschine:** Bestehende Artikelproduktion, MINI, K-Multi und K0 bleiben unverändert. Die Zuordnung verändert weder Artikelinhalt noch Titel, Kategorie oder Beitragsart.
-10. **Keine manuelle Importkette:** Ziel ist die automatische Übernahme der geprüften Zuordnungen in WordPress. Ein wiederholtes Herunterladen und Hochladen von Dateien ist kein akzeptabler Regelbetrieb.
+9. **Keine zusätzliche Textmaschine:** Bestehende Artikelproduktion, K-Multi und K0 bleiben unverändert. Der ursprüngliche MINI-Ablauf bleibt bestehen; nur die Ein-Datei-Übergabe und Annahme wird gezielt um bereits getroffene Produktentscheidungen erweitert. Die Zuordnung verändert weder Artikelinhalt noch Titel, Kategorie oder Beitragsart.
+10. **Keine manuelle Importkette:** Die Zuordnung wird mit der ohnehin reimportierten einzigen MINI-Datei nach WordPress übernommen. Ein weiterer JSON-Upload oder automatischer GitHub-Rückweg ist unnötig.
 
 ## 3. Was ChatGPT für eine richtige Entscheidung braucht
 
 **Artikel:**
-- stabile WordPress-Artikel-ID. Die Zuordnung startet erst, nachdem der Beitrag wie bisher durch MINI/K-Multi in WordPress importiert wurde. Kein zusätzlicher MINI-Schlüssel und keine Änderung am MINI-Export nötig;
+- stabile WordPress-Artikel-ID. Bei neuen Beiträgen wird der vorhandene MINI-Auftrag verwendet und beim üblichen späteren Artikelimport mit der WordPress-ID verbunden; keine neue Identitätsquelle nötig;
 - Titel, Such-/Kaufabsicht, Überschriften und möglichst den vollständigen Artikelinhalt oder einen inhaltlich verlässlichen Auszug;
 - Portalzugehörigkeit und Artikel-Fingerabdruck.
 
@@ -67,19 +69,19 @@ Ein Produkt kann zu mehreren Beiträgen passen; ein Beitrag kann mehrere passend
 
 Nachgelagerte technische Prüfungen dürfen nur bestätigen, dass IDs, Fingerabdrücke, Portalzugehörigkeit und gespeicherte Zuordnungen korrekt übertragen wurden. Sie dürfen die fachliche Entscheidung nicht erneut treffen.
 
-## 6. Geplanter Ablauf – ein Batch, keine neue Workflow-Kette
+## 6. Verbindlicher Ablauf – derselbe MINI-Reimport
 
-1. Ein neuer Beitrag wird zuerst wie bisher über MINI/K-Multi nach WordPress importiert. Danach stellt WordPress/Affiliate-Zentrale nur neue oder geänderte Artikel und freigegebene Produkte kompakt bereit.
-2. Der Auftrag wird in einem privaten, portalgetrennten GitHub-Arbeitsbereich abgelegt.
-3. ChatGPT erhält den Batch, bewertet die Bedeutung direkt und schreibt die konkreten Artikel-ID/Produkt-ID-Paare samt kurzer Begründung und Fingerabdrücken zurück.
-4. WordPress übernimmt das Ergebnis automatisch und speichert nur bestätigte Zuordnungen.
-5. Das Frontend zeigt die vorhandenen Produkte mit den originalen Affiliate-Daten an.
+1. Der bestehende MINI-Export wird um eine kompakte Liste vorhandener, freigegebener Produkt-IDs und entscheidungsrelevanter Produkteigenschaften ergänzt. Keine Fotos, keine Vollfeeds.
+2. ChatGPT entscheidet im normalen MINI-Arbeitsgang, welches konkrete Produkt zu welchem neuen oder bestehenden Artikel passt. Es gibt keine zusätzliche fachliche Entscheidungsstation; CATEGORY → EDITORIAL → TITLE bleiben erhalten.
+3. Das Ergebnis kommt in **genau einer bestehenden MINI-Reimportdatei** zurück. Die Original-Freigabe und WordPress-Annahme werden nur soweit erweitert, dass sie das Produktfeld korrekt prüfen, speichern und nicht ignorieren.
+4. Bei vorhandenen Artikeln wird die WordPress-Artikel-ID genutzt. Bei neuen Artikeln bleibt die Entscheidung am bereits bestehenden MINI-Auftrag und wird beim späteren regulären K-Multi-/WordPress-Artikelimport über die nachgewiesene Identitätskette mit dessen WordPress-ID verbunden. Die fünf K-Multi-Metadatenfelder bleiben unverändert.
+5. Die Affiliate-Zentrale zeigt nur vorhandene, weiterhin freigegebene Angebote mit ihren Original-Links und Bildern; sie trifft keine zweite fachliche Entscheidung.
 
-**Wichtig:** GitHub Actions allein führt kein ChatGPT aus. Ein normaler Chat arbeitet nicht selbstständig zwischen Unterhaltungen. Ein tatsächlich verfügbarer und autorisierter ChatGPT-Work-/GitHub-Ereignisweg muss im konkreten Konto nachgewiesen werden. Auch der automatische Rückweg nach WordPress muss auf einer Testinstallation funktionieren. Solange einer dieser Übergänge fehlt, ist die vollständige Automatik nicht bewiesen.
+**Kein zweiter Upload, kein GitHub-Work-Ereignis, keine neue REST-Rückgabe, kein zusätzlicher Zeitplan.** Spätere Änderungen werden beim nächsten regulären MINI-Arbeitsgang entschieden. Eine selbstständig im Hintergrund laufende KI ist damit nicht versprochen.
 
 ## 7. Schutz bestehender Systeme
 
-- K0, K-Multi und MINI werden weder verändert noch ersetzt.
+- K0 und K-Multi bleiben unverändert. Der MINI-Ablauf wird nicht ersetzt; zulässig ist nur eine kleine Erweiterung des bestehenden Ein-Datei-Datenvertrags, der zugehörigen Freigabe und WordPress-Annahme.
 - Keine neue Textmaschine und keine vierte MINI-Datei oder zusätzliche MINI-Prüfstufe.
 - Bestehende Affiliate-Importe, Partnerfreigaben, eBay-Steuerung, Amazon-/idealo-Daten und Frontend-Funktionen bleiben erhalten.
 - Keine Änderung an produktiven Plugins, Einstellungen oder Daten vor bestandener Ende-zu-Ende-Simulation und ausdrücklicher Freigabe.
@@ -100,7 +102,7 @@ Ein vollständiger Test auf einer Testinstallation muss mindestens nachweisen:
 8. Geänderte Artikel-/Produktinhalte machen nur die betroffene alte Zuordnung ungültig.
 9. Angebote ohne tatsächliche Partnerfreigabe/Link/Bild werden nicht ausgegeben.
 10. Produkte und Artikel verschiedener Portale werden niemals miteinander verbunden.
-11. Die Entscheidung kommt ohne manuellen WordPress-Dateiimport in WordPress an.
+11. Produktentscheidungen werden mit dem **bereits vorgesehenen einzigen MINI-Reimport** gespeichert. Ein zweiter manueller Import entfällt.
 12. Bestehende Text-, K0-, K-Multi-, Affiliate- und Designfunktionen bleiben unverändert.
 
 Es müssen sowohl die Zahl der richtigen Zuordnungen als auch die Zahl der zurückgehaltenen Fälle dokumentiert werden. Alles zu blockieren ist kein bestandener Test. Auf einer vorab festgelegten, bis dahin nicht zur Entwicklung verwendeten Stichprobe darf es keinen gefährlichen Fehltreffer geben.
@@ -113,8 +115,8 @@ Der fachliche Grundmechanismus ist für alle drei Portale gleich. Die Daten blei
 - tatsächliche Anbieterfeeds und Originalfelder;
 - stabile Artikel- und Produktkennungen;
 - vorhandene Produktkarten und Import-/Freigaberegeln;
-- MINI-/K-Multi-Ausgabe und vorhandene Beitragsartunterstützung;
-- sicherer GitHub-/WordPress-Übergang.
+- den bestehenden MINI-Export, die Ein-Datei-Freigabe und den Original-WordPress-Reimport mit stabiler Artikelidentität;
+- die bestehende Affiliate-Zentrale als Quelle der Angebotsfreigabe.
 
 Keine Artikel-IDs, Produkt-IDs, Anbieter-Kategorien, Links, Fingerabdrücke oder Testergebnisse von Hab und Bewahr in Pferdeatelier oder Hobby Depot übernehmen. Gleicher fachlicher Vertrag bedeutet nicht gleiche Daten oder automatisch gleiche Plugin-Version.
 
@@ -122,6 +124,6 @@ Keine Artikel-IDs, Produkt-IDs, Anbieter-Kategorien, Links, Fingerabdrücke oder
 
 **Konzept: GO für weitere isolierte Prüfung. Produktive Automatik: NO-GO.**
 
-Bei Hab und Bewahr sind Bestandsdaten, ein erster Steckspiel-Prototyp und ein RC58-Korrekturtest vorhanden. Der echte iPN-Rohfeed, der vollständige Artikelinhalt/Fingerabdruck, der automatische ChatGPT-Trigger und die WordPress-Rückübernahme sind noch nicht Ende-zu-Ende nachgewiesen. Die anderen Portale haben noch keine portalbezogene Umsetzung nach diesem Vertrag durchlaufen.
+Bei Hab und Bewahr sind Bestandsdaten, ein erster Steckspiel-Prototyp und ein RC58-Korrekturtest vorhanden. Der originale MINI-Reimport und die spätere Artikelidentität wurden lokal mit drei echten Themen erfolgreich nachgewiesen (23/23 Prüfungen, am 05.12.2026 erneut ausgeführt). Produkt-Zusatzfelder werden derzeit abgewiesen beziehungsweise ignoriert; genau diese Annahme muss eng erweitert werden. Echte iPN-Rohdaten, Affiliate-Karten und die erweiterte MINI-Annahme sind noch nicht Ende-zu-Ende abgenommen. Die anderen Portale haben noch keine portalbezogene Umsetzung nach diesem Vertrag durchlaufen.
 
 Änderungen an diesem Vertrag nur nach ausdrücklicher Nutzerentscheidung. Laufende Erkenntnisse und Tests ausschließlich im jeweiligen Arbeitsprotokoll ergänzen.
