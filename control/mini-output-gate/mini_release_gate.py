@@ -22,6 +22,51 @@ STAGE_FIELDS = {
     'EDITORIAL': ('box', 'intent_summary', 'matched_ref', 'reason'),
     'TITLE': ('approved_title',),
 }
+def fields_for(stage, original):
+    base = STAGE_FIELDS[stage]
+    if stage == 'EDITORIAL' and original.get('product_catalog_contract') == 'TXE_MINI_PRODUCT_CATALOG_V1':
+        return base + ('product_choices',)
+    return base
+
+
+def verify_product_choices(choices, original):
+    catalog = {p['id']: p for p in original.get('product_catalog', [])
+               if isinstance(p, dict) and type(p.get('id')) is int}
+    if not isinstance(choices, list) or len(choices) > 3:
+        raise ValueError('MINI_PRODUCT_CHOICES_INVALID')
+    seen = set()
+    for choice in choices:
+        if (not isinstance(choice, dict) or list(choice) != ['id', 'title', 'source']
+                or type(choice['id']) is not int or choice['id'] <= 0
+                or choice['id'] in seen):
+            raise ValueError('MINI_PRODUCT_CHOICE_ID_INVALID')
+        seen.add(choice['id'])
+        p = catalog.get(choice['id'])
+        if not p or choice['title'] != p.get('title') or choice['source'] != p.get('source'):
+            raise ValueError('MINI_PRODUCT_IDENTITY_OR_SOURCE_CHANGED')
+
+
+def verify_existing_article_products(rows, original):
+    if not isinstance(rows, list) or len(rows) > 1500:
+        raise ValueError('MINI_EXISTING_PRODUCTS_INVALID')
+    posts = {p['id']: p for p in original.get('existing_wordpress_and_plan_inventory', [])
+             if isinstance(p, dict) and p.get('source') == 'WORDPRESS'
+             and p.get('type') == 'post' and type(p.get('id')) is int}
+    seen = set()
+    for row in rows:
+        if (not isinstance(row, dict) or list(row) !=
+                ['article_id','article_title','choices','status','reason']
+                or type(row['article_id']) is not int or row['article_id'] in seen
+                or row['article_id'] not in posts or row['article_title'] != posts[row['article_id']].get('title')
+                or row['status'] not in ('MATCH','NO_PRODUCT','UNCLEAR')
+                or not isinstance(row['reason'], str)):
+            raise ValueError('MINI_EXISTING_ARTICLE_IDENTITY_INVALID')
+        seen.add(row['article_id'])
+        verify_product_choices(row['choices'], original)
+        if bool(row['choices']) != (row['status'] == 'MATCH'):
+            raise ValueError('MINI_EXISTING_PRODUCTS_STATUS_INVALID')
+
+
 ORIGINAL = 'ORIGINAL_MINI.json'
 RELEASE = 'FREIGABE'
 REPAIR = 'REPARATUR.json'
@@ -168,24 +213,32 @@ def gate(workspace):
                 issue(stage, i, 'source', 'AUSGANGSDATEN_ODER_REIHENFOLGE_VERAENDERT')
                 mismatches.append(i)
         if not mismatches:
+            if stage == 'EDITORIAL' and source.get('product_catalog_contract') == 'TXE_MINI_PRODUCT_CATALOG_V1':
+                verify_existing_article_products(data.get('existing_article_products', []), source)
+                for i, row in enumerate(rows):
+                    if not isinstance(row, dict):
+                        raise ValueError('MINI_EDITORIAL_PRODUCT_CHOICES_MISSING:'+str(i))
+                    verify_product_choices(row.get('product_choices'), source)
+                    if row.get('box') != 'FREI' and row.get('product_choices'):
+                        raise ValueError('MINI_PRODUCT_CHOICES_NON_FREE:'+str(i))
             loaded[stage] = rows
 
     for i, (original, cp) in enumerate(zip(items, source['resume_checkpoints'])):
         next_step = cp.get('next')
         if next_step == 'DONE':
             for st in STAGES:
-                if st in loaded and any(val(loaded[st][i].get(k)) for k in STAGE_FIELDS[st]):
+                if st in loaded and any(val(loaded[st][i].get(k)) for k in fields_for(st, source)):
                     issue(st, i, 'locked_decision', 'BEREITS_ABGESCHLOSSENE_ENTSCHEIDUNG_WIEDERHOLT')
             continue
         cat = cp.get('category')
         if cat and 'CATEGORY' in loaded:
-            if any(val(loaded['CATEGORY'][i].get(k)) for k in STAGE_FIELDS['CATEGORY']):
+            if any(val(loaded['CATEGORY'][i].get(k)) for k in fields_for('CATEGORY', source)):
                 issue('CATEGORY', i, 'locked_category', 'ABGESCHLOSSENE_KATEGORIE_ERNEUT_ENTSCHIEDEN')
         if not cat:
             if 'CATEGORY' not in loaded:
                 issue('CATEGORY', i, 'file', 'KATEGORIE_DATEI_FEHLT')
                 continue
-            cat = {k: loaded['CATEGORY'][i].get(k) for k in STAGE_FIELDS['CATEGORY']}
+            cat = {k: loaded['CATEGORY'][i].get(k) for k in fields_for('CATEGORY', source)}
             if cat['route'] not in ('FACH', 'MAGAZIN', 'REDAKTIONSBUERO'):
                 issue('CATEGORY', i, 'route', 'KATEGORIE_ENTSCHEIDUNG_FEHLT')
                 continue
@@ -197,13 +250,13 @@ def gate(workspace):
 
         editorial = cp.get('editorial')
         if editorial and 'EDITORIAL' in loaded:
-            if any(val(loaded['EDITORIAL'][i].get(k)) for k in STAGE_FIELDS['EDITORIAL']):
+            if any(val(loaded['EDITORIAL'][i].get(k)) for k in fields_for('EDITORIAL', source)):
                 issue('EDITORIAL', i, 'locked_editorial', 'ABGESCHLOSSENE_REDAKTION_ERNEUT_ENTSCHIEDEN')
         if not editorial:
             if 'EDITORIAL' not in loaded:
                 issue('EDITORIAL', i, 'file', 'REDAKTION_DATEI_FEHLT')
                 continue
-            editorial = {k: loaded['EDITORIAL'][i].get(k) for k in STAGE_FIELDS['EDITORIAL']}
+            editorial = {k: loaded['EDITORIAL'][i].get(k) for k in fields_for('EDITORIAL', source)}
             box = editorial['box']
             if box not in ('FREI', 'BELEGT', 'KLAERUNG'):
                 issue('EDITORIAL', i, 'box', 'REDAKTIONSENTSCHEIDUNG_FEHLT')
