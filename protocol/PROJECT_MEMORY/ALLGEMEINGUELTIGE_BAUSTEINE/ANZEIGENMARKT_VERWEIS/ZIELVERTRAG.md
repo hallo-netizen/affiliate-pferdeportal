@@ -32,3 +32,6 @@ Quelle reale MINI-Ausgabe 05.12.2026 09:27:44: Anzeigenmarkt Seite 903223, publi
 
 ## Nachtrag Hobbydepot 05.12.2026 – Kandidat 1.50.833
 Nutzerauftrag: vorhandenes Hero-Bild des Anzeigenmarktes unverändert und immer gleich als klickbares Bild verwenden. Bestehende einmalige Zielentscheidung, Fallback, Leerstand, Desktop-/Mobilposition und Bestandsartikel beibehalten. Keine neue Bilddatei, kein zusätzliches Plugin. Freigegebene Suche 1.50.832 bleibt Grundlage; geprüfte Verweislogik 1.50.830 wird gezielt ergänzt. 1.50.832 enthielt den separaten Verweiskandidaten nachweislich nicht (Abnahmeprotokoll). Kandidat erst nach erfolgreichem Build und Tests, Live-Abnahme offen, CURRENT unverändert.
+
+## Nachtrag 05.12.2026 – HD003 1.50.834
+1.50.833 GitHub-Prüflauf 47543033451 SUCCESS, 73 Funktionsprüfungen, Suchfunktion und 7 Browserprüfungen. Nutzer-Screenshot zeigt Verweis live; gewünschte Reihenfolge nun: Passende Produkte, Amazon, Anzeigenmarkt, weiterführende Beiträge. Nur bestehender Amazon-Ausgabeblock wird vor den Verweis verschoben. Mobile Einbettung der Affiliate-Blöcke im Text bleibt erhalten. Keine Änderung der Auswahl, Zielseiten, Bilddatei, Suche, Artikel oder anderer Plugins. Kandidat erst nach gezielter Reihenfolgeprüfung; Live-Abnahme offen.
