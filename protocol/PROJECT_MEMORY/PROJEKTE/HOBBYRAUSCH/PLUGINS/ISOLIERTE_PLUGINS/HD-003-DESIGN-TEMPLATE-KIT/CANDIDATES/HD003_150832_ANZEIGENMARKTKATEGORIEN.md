@@ -1,2 +1,4 @@
+# Abschluss: Nutzer-Liveabnahme PASS; 1.50.832 als CURRENT archiviert.
+
 # HD003 1.50.832 – Live-Nachbesserung Anzeigenmarktsuche
 Nutzer 05.12.2026: 1.50.831 fast PASS; Kategorien werden nicht erfasst. Ursache: 1.50.831 hatte die Kategorie-Treffer des Hab-Vorbilds absichtlich ausgeschlossen, um nur Anzeigen zu suchen; diese Auslegung war zu eng. Zielvertrag präzisiert: ausschließlich Anzeigenmarkt, sowohl veröffentlichte Anzeigen als auch echte Anzeigenmarktkategorien hp_listing_category (auch ohne Anzeigen); keine sonstigen Website-Inhalte. Vorhandene AJAX-Suche bleibt unverändert, dieselbe Kategorieabfrage für Vorschau und normale Marktsuche. Bei einer Suche innerhalb einer Kategorie nur deren Unterkategorien. Kein Eingriff in globale Suche, Design oder andere Plugins. Original 1.50.831 ist unveränderter Ausgangspunkt. Keine erneute Prüfung unabhängiger Funktionen; gezielte Positiv/Negativ-Prüfung der Ergänzung. CURRENT unverändert bis vollständiger Nutzerabnahme.
