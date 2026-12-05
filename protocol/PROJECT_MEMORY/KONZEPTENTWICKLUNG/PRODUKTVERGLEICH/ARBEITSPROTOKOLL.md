@@ -512,3 +512,16 @@ Neuer Nachweis aus Hab:
 RC58 hat bereits den offiziellen iPN-Remote-Export für die bestätigte Hab-Werbefläche 568944. Er verwendet den vorhandenen API-Key und die ausgewählte Feed-ID, lädt serverseitig CSV/GZIP und importiert die Originalfelder (Produkt-ID, Titel, Deeplink, EAN/GTIN, Anbieter-Kategorien, Marke und Bild). Der vorhandene Auto-Refresh läuft bei aktivierter und bestätigter Verbindung im Zwölf-Stunden-Abstand; ETag/Last-Modified und ein Lauf-Lock vermeiden unnötige Vollfeed-Downloads. Deshalb wird kein zweiter Feedjob und kein neuer Importer vorgesehen.
 
 Nicht nachgewiesen sind die aktuelle WordPress-Konfiguration, echte Feedzeilen und Händlerlinks. Außerdem nimmt RC58 das ChatGPT-Entscheidungsmanifest derzeit über einen manuellen Administrator-JSON-Upload an. Das erfüllt den verbindlichen Wunsch nach automatischer WordPress-Übernahme ohne zusätzlichen manuellen Import nicht. Der automatische Rückweg aus dem privaten GitHub-/ChatGPT-Work-Auftrag bleibt ein eigener Abnahmeblocker.
+
+
+### Präzisierung 05.12.2026 – aktualisierte Hab-Stichprobe und MINI-Produktvergleichsübergabe
+
+Die erste Bewertung mit 11 Kandidaten/10 Holds wurde mit sieben vorhandenen redaktionellen Intent-Angaben aus der Texterstellung-Diagnose ergänzt und verschärft:
+- 15 Artikel, 21 Produktpaare.
+- **10 vorläufige Kandidaten, 11 zurückgehaltene Fälle.**
+- Der Beitrag zur einzelnen Kamera-Türklingel wird zurückgestellt: Der vorhandene Balter-Eintrag ist ein Video-Türsprechanlagen-System; die Gleichwertigkeit ist nicht belegt.
+- Siedle A 180-21 S bleibt als Video-Innenstation gesperrt.
+- Lokaler Überschriften-/Intent-Audit 16/16; lokaler Original-PHP-Artikelauswahl-Replay 13/13. Kein Live-Test.
+- Der neueste GitHub-Lauf für diese aktualisierte 16/16-Fassung ist noch nicht erfolgreich nachgewiesen. Die Zwischenläufe scheiterten an einem falschen Fixture-Pfad; der Pfad wurde korrigiert. Der frühere erfolgreiche Lauf 47503594666 gilt nur für die ältere 14/14-Fassung.
+
+Zusätzliche Abgrenzung: Der Hab-MINI-Export vom 04.12. enthält bei einem Produktvergleichsauftrag bereits product_package mit requested_article_type=Produktvergleich und konkreten Modell-IDs. Die separate Texterstellung-Diagnose vom 30.11. listet bei den K0-freigegebenen Artikeltypen jedoch FAQ, Beratung, Vergleich, Anleitung und Bericht – nicht Produktvergleich. Das Paketfeld ist also sichtbar, aber die Beitragsart ist nicht als Ende-zu-Ende unterstützt bewiesen. Jedes andere Portal muss diese Unterstützung anhand seiner eigenen Originaldaten prüfen.
