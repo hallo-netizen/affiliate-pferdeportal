@@ -98,3 +98,15 @@ Die 11 Kandidaten sind ausdrücklich **keine Live-Freigaben**. Sie sind nur die 
 5. Erst nach bestandenen Ende-zu-Ende-Tests über eine begrenzte technische Anbindung sprechen.
 
 **Live-Status:** Kein iPN-Livefeed abgerufen. Keine WordPress-Schreiboperation. Kein Produktivplugin verändert oder installiert. K0, K-Multi und MINI unverändert. Keine Plugin-Freigabe.
+
+
+## 9. Fortschreibung nach erweitertem Artikel-Auswahltest – 05.12.2026
+
+- Die 21 konkreten Produktauswahlen wurden anhand der echten WordPress-Überschriften erneut geprüft: 11 vorläufige Kandidaten, 10 zurückgehalten.
+- Neuer fachlicher Fehler: Produkt 990314 (Siedle A 180-21 S) ist laut Hersteller und idealo eine Video-Innenstation, keine vollständige Video-Türsprechanlage. Hersteller: https://www.siedle.com/doc/de/de/did.93653/A-180-21-S_210006508_Datenblatt_AT--de.pdf ; idealo: https://www.idealo.de/preisvergleich/OffersOfProduct/202165600_-a-180-21-s-ip-video-tuersprechanlage-siedle.html
+- Die Siedle-Zuordnungen werden deshalb gesperrt. Ein erster lokaler Artikel-Auswahltest 8/8 wird durch die neue Erkenntnis fachlich eingeschränkt und nicht als endgültige Freigabe gewertet.
+- Der erweiterte lokale Original-PHP-Artikelauswahl-Replay mit 15 Artikeln und 11 vorläufigen Kandidaten besteht **12/12 Prüfungen**. Er blockiert 990314 und 990318 sowie unklare Vergleichs-, FAQ-, Rechts- und Testsiegerfälle. Kein WordPress-Live-Test.
+- Der neue GitHub-Actions-Lauf **47503594666** hat drei Prüfprogramme erfolgreich abgeschlossen: Bestandsaudit 29/29, RC58-Korrekturdatensatz 14/14 und Überschriftenaudit 14/14. Lauf: https://github.com/hallo-netizen/k0-multiportal/actions/runs/47503594666. Das Artefakt enthält die drei maschinenlesbaren Prüfberichte und bleibt 90 Tage verfügbar.
+- Das aktualisierte Korrekturpaket liegt in der Library unter /hab und bewahr/HAB-RC58-KORREKTUR-UND-PRUEFUNG-20261205.zip.
+
+**Nächster Schritt:** Original-iPN-Rohfeed und vollständigen Artikelinhalt samt Fingerabdruck auf der Testumgebung beschaffen. Bis dahin bleiben alle elf Kandidaten gesperrt. Kein Produktivplugin, keine WordPress-Daten und kein K0-/K-Multi-/MINI-Ablauf geändert.
