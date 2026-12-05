@@ -22,7 +22,9 @@ class ProductMiniSingleFileRegression(unittest.TestCase):
         ]
         self.src["existing_wordpress_and_plan_inventory"] = [
             {"id": 990970, "source": "WORDPRESS", "type": "post",
-             "title": "Kameraattrappe für außen auswählen"}
+             "title": "Kameraattrappe für außen auswählen"},
+            {"id": 123456, "source": "WORDPRESS", "type": "post",
+             "title": "Vorhandener identischer Beitrag"}
         ]
         raw = self.root / "ORIGINAL_MINI.json"
         write(raw, self.src)
