@@ -1,0 +1,187 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Kann man Leinsamen und Flohsamen beim Pferd kombinieren?",
+    "target_keyword": "Kann ich mein Pferd zusammen mit Leinsamen und Flohsamen füttern?",
+    "category": "pferdeernaehrung-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "78ede26a5b08c804d5edc57480711081653b6afe13540faf697ec7e02c8e1815"
+  },
+  "content_profile": {
+    "search_intent": "Verträglichkeit und Voraussetzungen für die gemeinsame Fütterung von Leinsamen und Flohsamen beim Pferd."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.vetmeduni.ac.at/fundraising/phytotherapie",
+          "source_title": "Vetmeduni Wien – Phytotherapie"
+        },
+        {
+          "source_url": "https://www.st-hippolyt.de/produkte/brandon-c-mash/",
+          "source_title": "St. Hippolyt – brandon c-Mash"
+        },
+        {
+          "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+          "source_title": "Pavo – Flohsamen in der Pferdefütterung"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Feeding Practices"
+        }
+      ],
+      "claims": [
+        "Lein- und Flohsamen zählen zu den Pflanzen mit Schleim- oder Quellstoffen.",
+        "Die Vetmeduni Wien beschreibt einen Fall, bei dem beide Samen im Rahmen einer Sandkolikbehandlung verwendet wurden.",
+        "Das Ergänzungsfutter brandon c-Mash enthält Leinsamen und Flohsamen.",
+        "Pavo weist bei der Gabe von Flohsamen auf ausreichende Wasserversorgung hin.",
+        "Futtermengen und Futterarten sind individuell an den Zustand des Pferdes anzupassen."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Kann ich mein Pferd zusammen mit Leinsamen und Flohsamen füttern?",
+      "topic": "Kann man Leinsamen und Flohsamen beim Pferd kombinieren?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdeernaehrung-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Kann man Leinsamen und Flohsamen beim Pferd kombinieren?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.vetmeduni.ac.at/fundraising/phytotherapie",
+        "source_title": "Vetmeduni Wien – Phytotherapie",
+        "evidence_text": "Typische Vertreter der Muzilaginosa sind Lein- und Flohsamen.",
+        "evidence_text_sha256": "0c3eb411a9779800cf499288cc13fd3e096b6fc17bdebe7b0d358e9abd223315",
+        "statement": "Lein- und Flohsamen zählen zu den Pflanzen mit Schleim- oder Quellstoffen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.vetmeduni.ac.at/fundraising/phytotherapie",
+        "source_title": "Vetmeduni Wien – Phytotherapie",
+        "evidence_text": "Zur Behandlung der Sandkolik kamen auch Lein- und Flohsamen zum Einsatz",
+        "evidence_text_sha256": "f828c752e906ee160a45345417235a3e32d1e2731cd91a4a01f91d9abfd61807",
+        "statement": "Die Vetmeduni Wien beschreibt einen Fall, bei dem beide Samen im Rahmen einer Sandkolikbehandlung verwendet wurden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.st-hippolyt.de/produkte/brandon-c-mash/",
+        "source_title": "St. Hippolyt – brandon c-Mash",
+        "evidence_text": "Ölkuchenmischung (Leinsamen, Sonnenblumenkerne), Flohsamen",
+        "evidence_text_sha256": "b3a0e08f9f3b45e422f5ee76eda53ad9ca1e8b278e7772562b8914e4f155fa8b",
+        "statement": "Das Ergänzungsfutter brandon c-Mash enthält Leinsamen und Flohsamen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+        "source_title": "Pavo – Flohsamen in der Pferdefütterung",
+        "evidence_text": "dem Pferd ausreichend Wasser zur Verfügung steht",
+        "evidence_text_sha256": "503ffb60931c6d1c48a6c7ed281a2cbfdc4550b17707bd7a48c072e72a77497f",
+        "statement": "Pavo weist bei der Gabe von Flohsamen auf ausreichende Wasserversorgung hin.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices",
+        "evidence_text": "types and amounts fed should be adjusted accordingly",
+        "evidence_text_sha256": "5f472fe7678cdd55e40c5f60c537c85a623ff3c94b5886adeda981ff08c374dc",
+        "statement": "Futtermengen und Futterarten sind individuell an den Zustand des Pferdes anzupassen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "pferdeernaehrung verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
+        "anchor": "mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdeernaehrung-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Leinsamen",
+      "Flohsamen",
+      "Fütterung",
+      "Pferde",
+      "Schleimstoffe",
+      "Wasser",
+      "Mash"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die individuelle Futterverträglichkeit lässt sich nicht durch eine pauschale Mengentabelle beurteilen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
