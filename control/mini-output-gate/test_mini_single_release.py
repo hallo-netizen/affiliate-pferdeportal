@@ -307,3 +307,62 @@ def read_json(path):
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)
+
+
+class ProductOnlyFrozenStock(unittest.TestCase):
+    """Same original MINI release without inventing a new JA keyword."""
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.ws = Path(self.temp.name) / "product-only"
+        self.original = {
+            'contract': 'TEXTERSTELLUNG_SINGLE_EDITOR_BATCH_V1',
+            'checkpoint_contract': 'TEXTERSTELLUNG_MINI_CHECKPOINT_V1',
+            'checkpoint_stages': ['CATEGORY','EDITORIAL','TITLE'],
+            'batch_id': 'mini-20261207123000-aabbccddeeff',
+            'source_sha256': 'FROZEN-PRODUCT-STOCK-TEST',
+            'items': [], 'resume_checkpoints': [],
+            'product_catalog_contract': 'TXE_MINI_PRODUCT_CATALOG_V1',
+            'product_catalog': [],
+            'existing_wordpress_and_plan_inventory': [
+                {'source':'WORDPRESS','type':'post','id':991209,'title':'ABUS Schloss'},
+                {'source':'WORDPRESS','type':'post','id':991210,'title':'Fahrradschloss'},
+            ],
+            'existing_product_pending': [
+                {'article_id':991209,'article_title':'ABUS Schloss'},
+                {'article_id':991210,'article_title':'Fahrradschloss'},
+            ],
+        }
+        original = Path(self.temp.name) / 'source.json'
+        write(original, self.original)
+        result = init(original, self.ws)
+        self.assertEqual(result['next_worker'], 'EDITORIAL')
+
+    def complete(self, count=2):
+        rows = [
+            {'article_id':p['article_id'],'article_title':p['article_title'],
+             'choices':[],'status':'NO_PRODUCT','reason':'synthetischer Test ohne Katalog'}
+            for p in self.original['existing_product_pending'][:count]
+        ]
+        write(self.ws/'EDITORIAL.json', {
+            'contract': self.original['contract'],
+            'checkpoint_contract': self.original['checkpoint_contract'],
+            'batch_id': self.original['batch_id'],
+            'source_sha256': self.original['source_sha256'],
+            'checkpoint_stage':'EDITORIAL','items':[],
+            'existing_article_products':rows,
+        })
+
+    def test_existing_products_release_without_new_keyword(self):
+        self.complete()
+        self.assertEqual(run(self.ws)['status'],'FREIGEGEBEN')
+        output=json.loads((self.ws/RELEASE_DIR/RELEASE_NAME).read_text())
+        self.assertEqual(output['item_count'],0)
+        self.assertEqual(output['decisions'],[])
+        self.assertEqual(len(output['existing_article_products']),2)
+
+    def test_one_missing_product_decision_blocks_entire_release(self):
+        self.complete(count=1)
+        self.assertNotEqual(run(self.ws)['status'],'FREIGEGEBEN')
+        self.assertFalse((self.ws/RELEASE_DIR/RELEASE_NAME).exists())
+
