@@ -358,6 +358,10 @@ class TestHabMiniEditorialInventoryContract(unittest.TestCase):
         selected = [{'id': 123, 'title': 'Hochwassersperre',
                      'source': 'idealo_product_feed_v1'}]
         verify_product_choices(selected, original)
+        # Even if the frozen list contains an outdated title, only the
+        # unchanged WordPress importer checks the current campaign identity.
+        original['product_catalog'] = [{'id': 123, 'title': 'Old feed title', 'source': 'old'}]
+        verify_product_choices(selected, original)
         with self.assertRaises(ValueError):
             verify_product_choices(selected * 2, original)
         with self.assertRaises(ValueError):
