@@ -17,7 +17,7 @@
       "sources": [
         {
           "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
-          "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte – Anlage"
+          "source_title": "Amtliche Gebührenordnung für Tierärztinnen und Tierärzte – geltende Fassung"
         },
         {
           "source_url": "https://www.gesetze-im-internet.de/got_2022/__2.html",
@@ -59,7 +59,7 @@
     "research_claims": {
       "F1": {
         "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
-        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte – Anlage",
+        "source_title": "Amtliche Gebührenordnung für Tierärztinnen und Tierärzte – geltende Fassung",
         "evidence_text": "Großes Blutbild, maschinell 23,52",
         "evidence_text_sha256": "87a66bb2c6bfd2ba715149fbd09aaffbbc8091098d0a25ef30f57468d1c0ee75",
         "statement": "Das maschinelle große Blutbild kostet 23,52 Euro netto im einfachen Gebührensatz, 47,04 Euro im zweifachen und 70,56 Euro im dreifachen.",
@@ -70,7 +70,7 @@
       },
       "F2": {
         "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
-        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte – Anlage",
+        "source_title": "Amtliche Gebührenordnung für Tierärztinnen und Tierärzte – geltende Fassung",
         "evidence_text": "Blutprobenentnahme venös, bis zu vier Tieren, je Tier 10,26",
         "evidence_text_sha256": "113b41a55bf9a9f7caaebb683db1d4f50e9e722bac6bfb8584b3afd40e5f3967",
         "statement": "Die venöse Blutprobenentnahme kostet bei bis zu vier Tieren je Tier im einfachen Gebührensatz 10,26 Euro netto.",
@@ -103,7 +103,7 @@
       },
       "F5": {
         "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
-        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte – Anlage",
+        "source_title": "Amtliche Gebührenordnung für Tierärztinnen und Tierärzte – geltende Fassung",
         "evidence_text": "Allgemeine Untersuchung mit Beratung, Pferd, Hausequiden, Kameliden 30,78",
         "evidence_text_sha256": "8f871bac58366072dd67daff39430a1bc40114e5b913b3389c7304c72c7a32e9",
         "statement": "Die allgemeine Untersuchung mit Beratung beim Pferd kostet im einfachen Gebührensatz 30,78 Euro netto.",
@@ -114,7 +114,7 @@
       },
       "F6": {
         "source_url": "https://www.gesetze-im-internet.de/got_2022/BJNR140100022.html",
-        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte",
+        "source_title": "Amtliche Gebührenordnung für Tierärztinnen und Tierärzte – geltende Fassung",
         "evidence_text": "Das Wegegeld beträgt bei eigener Benutzung eines Kraftfahrzeuges je Doppelkilometer 3,50 Euro, insgesamt jedoch mindestens 13 Euro.",
         "evidence_text_sha256": "177cea2eca3b247980b699d88d7f83b839f1069e19232c414ab1a870562504cc",
         "statement": "Das Wegegeld beträgt bei Nutzung des eigenen Kraftfahrzeugs 3,50 Euro je Doppelkilometer, mindestens 13 Euro netto.",
