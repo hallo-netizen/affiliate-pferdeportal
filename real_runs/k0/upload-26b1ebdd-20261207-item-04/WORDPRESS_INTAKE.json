@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welcher Sand eignet sich für einen Pferdepaddock?",
+      "target_keyword": "Welcher Sand ist für einen Pferdepaddock geeignet?",
+      "category": "paddockbau-faq",
+      "article_type": "FAQ",
+      "plan_slot": "445c568aa70f6f52b1b059db9339adb935cc7ec11c20599df1f0f122873e328b"
+    }
+  ],
+  "batch_sha256": "95daa83b788a051a8496a70fb898acc72773cf87bbe9b9f346f850cbf0b23572"
+}
