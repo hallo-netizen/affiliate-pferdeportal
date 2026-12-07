@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Stalldecken mit 100 g Füllung für Pferde",
+      "target_keyword": "stalldecke pferd 100g",
+      "category": "pferdedecken-stalldecken-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "add4a6513ad0bda266ae74f0ab8bf1b49dfa7b9ec01696e5ef703acedde51c1d"
+    }
+  ],
+  "batch_sha256": "5368803bdab4479a688d272d045e99ac7244ede217099c6f2dde4871f29ce626"
+}
