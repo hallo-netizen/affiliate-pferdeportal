@@ -16,17 +16,17 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
-          "source_title": "University of Minnesota Extension: Winter care"
+          "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare – Rugging horses"
         },
         {
-          "source_url": "https://eu.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
-          "source_title": "World Horse Welfare: Rugging horses"
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension – Winter care"
         }
       ],
       "claims": [
+        "Gesunde Pferde können ihre Körpertemperatur häufig im Bereich von 5 bis 25 Grad Celsius gut regulieren.",
         "Eine Schur des Winterfells kann den Bedarf an einer Decke begründen.",
-        "Ältere Pferde können häufiger eine Decke benötigen; die Entscheidung ist individuell.",
         "Ein verfügbarer Unterstand ist bei der Entscheidung über eine Decke zu berücksichtigen.",
         "Eine zu warme Decke kann dazu führen, dass das Pferd schwitzt."
       ],
@@ -51,8 +51,19 @@
     },
     "research_claims": {
       "F1": {
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
+        "evidence_text": "between 5-25°C",
+        "evidence_text_sha256": "5d17b34069bf39ac2a24245263b720c361deb7ce08f76f3f07bfc7f506f14ac8",
+        "statement": "Gesunde Pferde können ihre Körpertemperatur häufig im Bereich von 5 bis 25 Grad Celsius gut regulieren.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
         "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
-        "source_title": "University of Minnesota Extension: Winter care",
+        "source_title": "University of Minnesota Extension – Winter care",
         "evidence_text": "The horse has had its winter coat clipped.",
         "evidence_text_sha256": "b4e98cf087dd69dee26823d71c52327ca7310201d80af650956b542c3237bc6c",
         "statement": "Eine Schur des Winterfells kann den Bedarf an einer Decke begründen.",
@@ -61,20 +72,9 @@
           "FAQ"
         ]
       },
-      "F2": {
-        "source_url": "https://eu.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
-        "source_title": "World Horse Welfare: Rugging horses",
-        "evidence_text": "older horses may be more likely to need rugs",
-        "evidence_text_sha256": "2354fb3c24e41adf4d2b99ec47152999509b98ab590da5e5ab3492b04632de5b",
-        "statement": "Ältere Pferde können häufiger eine Decke benötigen; die Entscheidung ist individuell.",
-        "claim_status": "FULLY_SUPPORTED",
-        "article_types": [
-          "FAQ"
-        ]
-      },
       "F3": {
-        "source_url": "https://eu.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
-        "source_title": "World Horse Welfare: Rugging horses",
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
         "evidence_text": "The availability of shelter",
         "evidence_text_sha256": "f6d4f03eb4c964d4149e7da3d048ada4d7b0a0675d271e5b73e5c17dd93103c5",
         "statement": "Ein verfügbarer Unterstand ist bei der Entscheidung über eine Decke zu berücksichtigen.",
@@ -84,8 +84,8 @@
         ]
       },
       "F4": {
-        "source_url": "https://eu.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
-        "source_title": "World Horse Welfare: Rugging horses",
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
         "evidence_text": "become too hot and start sweating",
         "evidence_text_sha256": "fb1d98b1afff32aafd161d51ec4d3dd942e46b3d06bf13ae4e63b9ede84bafa0",
         "statement": "Eine zu warme Decke kann dazu führen, dass das Pferd schwitzt.",
@@ -116,8 +116,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/decken-fuer-seniorenpferde-faq/",
-        "anchor": "decken fuer seniorenpferde faq",
+        "href": "/category/pferdedecken-regendecken-faq/",
+        "anchor": "pferdedecken regendecken faq",
         "block": "further_information"
       }
     ],
@@ -127,7 +127,7 @@
         "active": true
       },
       {
-        "href": "/category/decken-fuer-seniorenpferde-faq/",
+        "href": "/category/pferdedecken-regendecken-faq/",
         "active": true
       }
     ],
@@ -147,7 +147,8 @@
       "Pferde",
       "Winterfell",
       "Unterstand",
-      "Wärme"
+      "Wärme",
+      "Regendecken"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
