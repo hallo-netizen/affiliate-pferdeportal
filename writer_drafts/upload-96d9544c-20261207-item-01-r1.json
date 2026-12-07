@@ -24,7 +24,9 @@
       "F5"
     ]
   },
-  "lt_authoritative_terms": [],
-  "revision_count": 3,
+  "lt_authoritative_terms": [
+    "Stallaltag"
+  ],
+  "revision_count": 4,
   "publish_allowed": false
 }
