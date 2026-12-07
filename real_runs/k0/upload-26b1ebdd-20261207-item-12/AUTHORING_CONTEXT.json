@@ -172,8 +172,8 @@
       },
       {
         "role": "further_information",
-        "href": "/wissen/wissen-versicherungen-und-recht/pferdekrankenversicherung/",
-        "anchor": "pferdekrankenversicherung",
+        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
+        "anchor": "Notfallcheckliste",
         "block": "further_information"
       }
     ],
@@ -183,7 +183,7 @@
         "active": true
       },
       {
-        "href": "/wissen/wissen-versicherungen-und-recht/pferdekrankenversicherung/",
+        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
         "active": true
       }
     ],
@@ -205,7 +205,9 @@
       "Umsatzsteuer",
       "Wegegeld",
       "Pferdekrankenversicherung",
-      "Vorsorge"
+      "Vorsorge",
+      "Notfall",
+      "Notfallcheckliste"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
