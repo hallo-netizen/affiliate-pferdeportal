@@ -16,12 +16,8 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.horseware.com/en-us/size-guide",
-          "source_title": "Horseware – Size Guide"
-        },
-        {
-          "source_url": "https://www.horseware.com/en-gb/amigo-ripstop-insulator-stable-50g",
-          "source_title": "Horseware – Amigo Ripstop Insulator Stable 50g"
+          "source_url": "https://www.kavalkade.de/hengstdecke-stallion-brustlatz-50g.html",
+          "source_title": "Kavalkade – Hengstdecke Stallion"
         },
         {
           "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
@@ -33,8 +29,8 @@
         }
       ],
       "claims": [
-        "Die Gewichtsangabe einer Decke bezeichnet die Füllmenge, nicht das gesamte Deckengewicht.",
-        "Die Amigo-Stalldecke wird mit 50 g Füllung angeboten.",
+        "Kavalkade nennt für die Hengstdecke Stallion eine Fütterung von 50 g.",
+        "Die Hengstdecke Stallion von Kavalkade besitzt einen breiteren Halsausschnitt.",
         "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
         "Eine zu warme Decke kann dazu führen, dass das Pferd schwitzt.",
         "Die Pferdedecke sollte täglich abgenommen und kontrolliert werden."
@@ -66,22 +62,22 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.horseware.com/en-us/size-guide",
-        "source_title": "Horseware – Size Guide",
-        "evidence_text": "Weight refers to the amount of fill inside the blanket",
-        "evidence_text_sha256": "0f66686fc9b68ac7dd402857555f3b4f631326e9eab308ec41643ca7f9bbd92d",
-        "statement": "Die Gewichtsangabe einer Decke bezeichnet die Füllmenge, nicht das gesamte Deckengewicht.",
+        "source_url": "https://www.kavalkade.de/hengstdecke-stallion-brustlatz-50g.html",
+        "source_title": "Kavalkade – Hengstdecke Stallion",
+        "evidence_text": "Fütterung: 50 g",
+        "evidence_text_sha256": "5640dcc4d14af3736c77c86ecc71f96b8473bfc97a3495929db841447aadabdc",
+        "statement": "Kavalkade nennt für die Hengstdecke Stallion eine Fütterung von 50 g.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://www.horseware.com/en-gb/amigo-ripstop-insulator-stable-50g",
-        "source_title": "Horseware – Amigo Ripstop Insulator Stable 50g",
-        "evidence_text": "Amigo® Ripstop Insulator Stable 50g",
-        "evidence_text_sha256": "891ed225a875109b1786c3376ba2dafa8857c5e2eb7b4df9d806e55071f0d837",
-        "statement": "Die Amigo-Stalldecke wird mit 50 g Füllung angeboten.",
+        "source_url": "https://www.kavalkade.de/hengstdecke-stallion-brustlatz-50g.html",
+        "source_title": "Kavalkade – Hengstdecke Stallion",
+        "evidence_text": "breiteren Halsausschnitt",
+        "evidence_text_sha256": "2e6ed32c8d8ecceabf350a481d682f28c268685cd23a1ffd6d82bf6e1235d9ea",
+        "statement": "Die Hengstdecke Stallion von Kavalkade besitzt einen breiteren Halsausschnitt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
