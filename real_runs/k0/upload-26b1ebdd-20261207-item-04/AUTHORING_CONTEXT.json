@@ -1,0 +1,193 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welcher Sand eignet sich für einen Pferdepaddock?",
+    "target_keyword": "Welcher Sand ist für einen Pferdepaddock geeignet?",
+    "category": "paddockbau-faq",
+    "article_type": "FAQ",
+    "plan_slot": "445c568aa70f6f52b1b059db9339adb935cc7ec11c20599df1f0f122873e328b"
+  },
+  "content_profile": {
+    "search_intent": "Eignung verschiedener Sandarten für einen Pferdepaddock anhand Nutzung, Eigenschaften, Unterbau und Hufverträglichkeit."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.dlg.org/mediacenter/dlg-merkblaetter/dlg-merkblatt-499-pferdeauslaeufe",
+          "source_title": "DLG-Merkblatt 499 – Pferdeausläufe"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Feeding Practices"
+        }
+      ],
+      "claims": [
+        "Die DLG empfiehlt Natursand mit einer Körnung von 2 bis 4 mm und geringem Feinanteil für die Tretschicht.",
+        "Die DLG nennt für die Sandschüttung eine Stärke von 10 bis 15 cm.",
+        "Der Sand soll trittsicher, weitgehend staubfrei und pflegeleicht sein.",
+        "Scharfkantiges Material kann den Hufabrieb erhöhen und sollte vermieden werden.",
+        "Die Tragschicht muss Wasser ableiten können und frostbeständig sein.",
+        "Heuraufen mit Matten darunter können die Sandaufnahme beim Heufressen vermindern."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Welcher Sand ist für einen Pferdepaddock geeignet?",
+      "topic": "Welcher Sand eignet sich für einen Pferdepaddock?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "paddockbau-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welcher Sand eignet sich für einen Pferdepaddock?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.dlg.org/mediacenter/dlg-merkblaetter/dlg-merkblatt-499-pferdeauslaeufe",
+        "source_title": "DLG-Merkblatt 499 – Pferdeausläufe",
+        "evidence_text": "Natursand 2 – 4 mm",
+        "evidence_text_sha256": "9680e76cb53ed3a674e9c04ec438402a4b3e0335eb336d70ca84ad7e3e989bd7",
+        "statement": "Die DLG empfiehlt Natursand mit einer Körnung von 2 bis 4 mm und geringem Feinanteil für die Tretschicht.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.dlg.org/mediacenter/dlg-merkblaetter/dlg-merkblatt-499-pferdeauslaeufe",
+        "source_title": "DLG-Merkblatt 499 – Pferdeausläufe",
+        "evidence_text": "Stärke 10 – 15 cm",
+        "evidence_text_sha256": "3dfc3b47b51e987a2e76016bc7936038ba74d2f97b084108623ef63fc4e483e5",
+        "statement": "Die DLG nennt für die Sandschüttung eine Stärke von 10 bis 15 cm.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.dlg.org/mediacenter/dlg-merkblaetter/dlg-merkblatt-499-pferdeauslaeufe",
+        "source_title": "DLG-Merkblatt 499 – Pferdeausläufe",
+        "evidence_text": "trittsicher, weitestgehend staubfrei, pflegeleicht",
+        "evidence_text_sha256": "7515461e426e92d5ce670d76a61a0251ff9b269d9396fecedfa0a9dbaf1155b0",
+        "statement": "Der Sand soll trittsicher, weitgehend staubfrei und pflegeleicht sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.dlg.org/mediacenter/dlg-merkblaetter/dlg-merkblatt-499-pferdeauslaeufe",
+        "source_title": "DLG-Merkblatt 499 – Pferdeausläufe",
+        "evidence_text": "darf die Mischung nicht scharfkantig sein",
+        "evidence_text_sha256": "c93603d867c656d41b9752bebbeda8361acc14e08cea60b4b9be83a36ee82ceb",
+        "statement": "Scharfkantiges Material kann den Hufabrieb erhöhen und sollte vermieden werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.dlg.org/mediacenter/dlg-merkblaetter/dlg-merkblatt-499-pferdeauslaeufe",
+        "source_title": "DLG-Merkblatt 499 – Pferdeausläufe",
+        "evidence_text": "Wasserdurchlässigkeit und Frostbeständigkeit",
+        "evidence_text_sha256": "37b21637c0256e4d8ccad54fbfcec792a19f900b7ee0170a1ba5c7bf786a764f",
+        "statement": "Die Tragschicht muss Wasser ableiten können und frostbeständig sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices",
+        "evidence_text": "Hay should be offered in feeders with mats under them",
+        "evidence_text_sha256": "7e2ee2972325398483c1d06354f1a8adbccaa0bba9850a66b8bde2af9bed8496",
+        "statement": "Heuraufen mit Matten darunter können die Sandaufnahme beim Heufressen vermindern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/paddockbau-faq/",
+        "anchor": "paddockbau faq",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-raufutter/heuraufen/",
+        "anchor": "heuraufen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/paddockbau-faq/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-raufutter/heuraufen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "paddockbau-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Sand",
+      "Paddock",
+      "Tretschicht",
+      "Boden",
+      "Hufe",
+      "Unterbau",
+      "Heuraufen"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich mit einer klaren Erläuterung der Bedingungen, nachvollziehbaren Einzelangaben und einer praktischen Checkliste ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
