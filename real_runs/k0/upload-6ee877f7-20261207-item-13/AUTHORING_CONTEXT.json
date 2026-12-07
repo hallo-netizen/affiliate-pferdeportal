@@ -16,19 +16,20 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://eu.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
-          "source_title": "World Horse Welfare: Rugging horses"
+          "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare – Rugging horses"
         },
         {
           "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
-          "source_title": "University of Minnesota Extension: Winter care"
+          "source_title": "University of Minnesota Extension – Winter care"
         }
       ],
       "claims": [
         "Ein verfügbarer Unterstand ist bei der Entscheidung über eine Decke zu berücksichtigen.",
         "Eine Schur des Winterfells kann den Bedarf an einer Decke begründen.",
-        "Ältere Pferde können häufiger eine Decke benötigen; die Entscheidung ist individuell.",
-        "Die Pferdedecke sollte trocken bleiben."
+        "Sehr alte Pferde gehören zu den Pferden, bei denen im Winter eine Decke sinnvoll sein kann.",
+        "Die Pferdedecke sollte trocken bleiben.",
+        "Die Möglichkeit, sich frei zu bewegen, ist ein Faktor bei der Entscheidung über eine Decke."
       ],
       "fresh_research_reference_date": "2026-12-07"
     },
@@ -51,8 +52,8 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://eu.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
-        "source_title": "World Horse Welfare: Rugging horses",
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
         "evidence_text": "The availability of shelter",
         "evidence_text_sha256": "f6d4f03eb4c964d4149e7da3d048ada4d7b0a0675d271e5b73e5c17dd93103c5",
         "statement": "Ein verfügbarer Unterstand ist bei der Entscheidung über eine Decke zu berücksichtigen.",
@@ -63,7 +64,7 @@
       },
       "F2": {
         "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
-        "source_title": "University of Minnesota Extension: Winter care",
+        "source_title": "University of Minnesota Extension – Winter care",
         "evidence_text": "The horse has had its winter coat clipped.",
         "evidence_text_sha256": "b4e98cf087dd69dee26823d71c52327ca7310201d80af650956b542c3237bc6c",
         "statement": "Eine Schur des Winterfells kann den Bedarf an einer Decke begründen.",
@@ -73,11 +74,11 @@
         ]
       },
       "F3": {
-        "source_url": "https://eu.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
-        "source_title": "World Horse Welfare: Rugging horses",
-        "evidence_text": "older horses may be more likely to need rugs",
-        "evidence_text_sha256": "2354fb3c24e41adf4d2b99ec47152999509b98ab590da5e5ab3492b04632de5b",
-        "statement": "Ältere Pferde können häufiger eine Decke benötigen; die Entscheidung ist individuell.",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Winter care",
+        "evidence_text": "The horse is very young or very old.",
+        "evidence_text_sha256": "9e3b3f0cb8bbb1a5834fbca5e3841e9515374ea933dbc57295351d91b90cca45",
+        "statement": "Sehr alte Pferde gehören zu den Pferden, bei denen im Winter eine Decke sinnvoll sein kann.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -85,10 +86,21 @@
       },
       "F4": {
         "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
-        "source_title": "University of Minnesota Extension: Winter care",
+        "source_title": "University of Minnesota Extension – Winter care",
         "evidence_text": "Make sure the blanket stays dry.",
         "evidence_text_sha256": "130cfe66607cac5184d443f4cc5d93bac4f5c98089e0925cadf3a3ea28c69715",
         "statement": "Die Pferdedecke sollte trocken bleiben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
+        "evidence_text": "Your horse’s ability to move freely",
+        "evidence_text_sha256": "ac836f310439e5d0158dccce14cdf0e75da8eb9fefbdeb2ff7f69767abea5a86",
+        "statement": "Die Möglichkeit, sich frei zu bewegen, ist ein Faktor bei der Entscheidung über eine Decke.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -99,13 +111,15 @@
       "F1",
       "F2",
       "F3",
-      "F4"
+      "F4",
+      "F5"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
       "F3",
-      "F4"
+      "F4",
+      "F5"
     ],
     "bound_links": [
       {
@@ -116,8 +130,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/decken-fuer-seniorenpferde-faq/",
-        "anchor": "decken fuer seniorenpferde faq",
+        "href": "/stall/stall-offenstall/",
+        "anchor": "stall offenstall",
         "block": "further_information"
       }
     ],
@@ -127,7 +141,7 @@
         "active": true
       },
       {
-        "href": "/category/decken-fuer-seniorenpferde-faq/",
+        "href": "/stall/stall-offenstall/",
         "active": true
       }
     ],
@@ -157,8 +171,7 @@
       "rationale": "Eine Decke im Offenstall ist eine Einzelfallentscheidung; eine starre Tabelle wäre nicht hilfreich."
     },
     "semantic_rule_results": {},
-    "table_multiword_exceptions": [],
-    "expected_list_name": "key_answers"
+    "table_multiword_exceptions": []
   },
   "publish_allowed": false
 }
