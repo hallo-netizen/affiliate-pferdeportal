@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie hoch sind die Tierarztkosten für ein Pferd?",
+      "target_keyword": "Wie hoch sind die Tierarztkosten für ein Pferd?",
+      "category": "pferdegesundheit-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "2445dbae03645f92e1361077f512c05d87a1178584714400fda5c0e53495b0e5"
+    }
+  ],
+  "batch_sha256": "22a008b3693496ab37278bc81bd9319504f68deb6a279c348943ad52a6353730"
+}
