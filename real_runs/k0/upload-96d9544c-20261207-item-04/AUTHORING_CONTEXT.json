@@ -1,0 +1,183 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welche Symptome zeigen Pferde mit Sand im Darm?",
+    "target_keyword": "Welche Symptome zeigen Pferde mit Sand im Darm?",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "a1bbd388eb367277d94853d2ef8b0ca125cdf50e2431798069419bb0e12e8122"
+  },
+  "content_profile": {
+    "search_intent": "Symptome und Warnzeichen von Sandansammlungen im Pferdedarm erkennen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/digestive-system/miscellaneous-intestinal-diseases-in-horses/sand-enteropathy-in-horses",
+          "source_title": "MSD Veterinary Manual – Sand Enteropathy"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses?ruleredirectid=445",
+          "source_title": "MSD Veterinary Manual – Colic in Horses"
+        },
+        {
+          "source_url": "https://cahfs.vetmed.ucdavis.edu/news-events/cahfs-connection-october-2025",
+          "source_title": "UC Davis – CAHFS Connection"
+        }
+      ],
+      "claims": [
+        "Sandansammlungen im Dickdarm können Durchfall, Gewichtsverlust und Koliken verursachen.",
+        "Röntgenaufnahmen des Bauches können Sand im Dickdarm sichtbar machen.",
+        "Pferde können bei Haltung oder Fütterung auf sandigen Flächen Sand aufnehmen.",
+        "Wiederholtes Scharren mit einem Vorderbein kann ein Kolikzeichen sein.",
+        "Sandansammlungen können schwere Schäden bis zum Dickdarmriss verursachen."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Welche Symptome zeigen Pferde mit Sand im Darm?",
+      "topic": "Welche Symptome zeigen Pferde mit Sand im Darm?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welche Symptome zeigen Pferde mit Sand im Darm?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/miscellaneous-intestinal-diseases-in-horses/sand-enteropathy-in-horses",
+        "source_title": "MSD Veterinary Manual – Sand Enteropathy",
+        "evidence_text": "diarrhea, weight loss, or colic may result",
+        "evidence_text_sha256": "6230617a482982f4c402fbbaf2b0ed5ba1a76b2cb70b53066be7b712561fb27e",
+        "statement": "Sandansammlungen im Dickdarm können Durchfall, Gewichtsverlust und Koliken verursachen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/miscellaneous-intestinal-diseases-in-horses/sand-enteropathy-in-horses",
+        "source_title": "MSD Veterinary Manual – Sand Enteropathy",
+        "evidence_text": "abdominal radiographs that reveal the presence of sand",
+        "evidence_text_sha256": "fcb69c9ef166a2d270da5f59580c7920b22d5b609f2bb39591fa21ff1ce2ddb3",
+        "statement": "Röntgenaufnahmen des Bauches können Sand im Dickdarm sichtbar machen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/miscellaneous-intestinal-diseases-in-horses/sand-enteropathy-in-horses",
+        "source_title": "MSD Veterinary Manual – Sand Enteropathy",
+        "evidence_text": "Sand is ingested when horses or foals are kept or fed in a sandy area",
+        "evidence_text_sha256": "22e0c8fefe80d07346a968493c35cbd8699a7cc1fdf5132c5b3e7d7d5ad0444a",
+        "statement": "Pferde können bei Haltung oder Fütterung auf sandigen Flächen Sand aufnehmen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses?ruleredirectid=445",
+        "source_title": "MSD Veterinary Manual – Colic in Horses",
+        "evidence_text": "pawing repeatedly with a front foot",
+        "evidence_text_sha256": "7aa463c541e3c31e1dc28e2b92857527a10ca4c9b68f1980679f0461ee618959",
+        "statement": "Wiederholtes Scharren mit einem Vorderbein kann ein Kolikzeichen sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://cahfs.vetmed.ucdavis.edu/news-events/cahfs-connection-october-2025",
+        "source_title": "UC Davis – CAHFS Connection",
+        "evidence_text": "colonic impaction and rupture in horses",
+        "evidence_text_sha256": "de54193d0097be64cca31a9f02edc1249b71af6a0679789f1987c10505615b35",
+        "statement": "Sandansammlungen können schwere Schäden bis zum Dickdarmriss verursachen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "pferdegesundheit verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "pferdeernaehrung verstehen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Sand",
+      "Pferde",
+      "Darm",
+      "Durchfall",
+      "Kolik",
+      "Gewichtsverlust",
+      "Fütterung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Eine Checkliste mit Warnzeichen und Hinweisen zur tierärztlichen Abklärung ist für diese Frage geeigneter als eine Diagnosetabelle."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
