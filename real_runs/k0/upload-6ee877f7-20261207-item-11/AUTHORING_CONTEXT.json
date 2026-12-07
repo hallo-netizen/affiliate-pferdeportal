@@ -16,12 +16,12 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.equiva.com/pferd/pferdedecken/stalldecken",
-          "source_title": "Equiva – Stalldecken"
+          "source_url": "https://www.kentucky-horsewear.com/de-en/eur/52165-01-155/stable-rug-classic-black-155-6-9-200-gram/",
+          "source_title": "Kentucky Horsewear – Stable Rug Classic"
         },
         {
-          "source_url": "https://www.equiva.com/amigo-stalldecke-0-g-179918",
-          "source_title": "Equiva – Amigo Stalldecke 0 g"
+          "source_url": "https://www.kavalkade.de/outdoordecke-kaltblut-fleece.html",
+          "source_title": "Kavalkade – Outdoordecke Kaltblut Fleece"
         },
         {
           "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
@@ -33,9 +33,9 @@
         }
       ],
       "claims": [
-        "Stalldecken werden mit unterschiedlicher Füllung angeboten.",
-        "Equiva führt eine Amigo-Stalldecke mit 0 g Füllung.",
-        "Für die Amigo-Stalldecke mit 0 g wird schnell trocknendes Material genannt.",
+        "Kentucky bietet die Stalldecke Classic in mehreren Füllstärken von 0 bis 300 g an.",
+        "Die Herstellerangabe zur Füllung ist von der Größenangabe zu unterscheiden.",
+        "Eine Decke mit 0 g Füllung kann dennoch ein Fleecefutter besitzen; Kavalkade nennt diese Kombination bei einer Outdoordecke.",
         "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
         "Die Pferdedecke sollte täglich abgenommen und kontrolliert werden."
       ],
@@ -66,33 +66,33 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.equiva.com/pferd/pferdedecken/stalldecken",
-        "source_title": "Equiva – Stalldecken",
-        "evidence_text": "Die Füllung einer Stalldecke ist variabel.",
-        "evidence_text_sha256": "899419b3ba21f9e324e443a910b6d59c25082629e1536cee110923b14cd35435",
-        "statement": "Stalldecken werden mit unterschiedlicher Füllung angeboten.",
+        "source_url": "https://www.kentucky-horsewear.com/de-en/eur/52165-01-155/stable-rug-classic-black-155-6-9-200-gram/",
+        "source_title": "Kentucky Horsewear – Stable Rug Classic",
+        "evidence_text": "0g 100g 200g 300g",
+        "evidence_text_sha256": "82ecb463d007987661d62b7321b0ab6443ff3cb0eff93dbce3e3708d8765d553",
+        "statement": "Kentucky bietet die Stalldecke Classic in mehreren Füllstärken von 0 bis 300 g an.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://www.equiva.com/amigo-stalldecke-0-g-179918",
-        "source_title": "Equiva – Amigo Stalldecke 0 g",
-        "evidence_text": "Stalldecke 0 g",
-        "evidence_text_sha256": "b76d399309bd6d4913f6870f99bde8b1128ee3a77690a650d6a2310d612ad6e5",
-        "statement": "Equiva führt eine Amigo-Stalldecke mit 0 g Füllung.",
+        "source_url": "https://www.kentucky-horsewear.com/de-en/eur/52165-01-155/stable-rug-classic-black-155-6-9-200-gram/",
+        "source_title": "Kentucky Horsewear – Stable Rug Classic",
+        "evidence_text": "Filling",
+        "evidence_text_sha256": "7fcb95a3a3dc4070b34692d1a70c316d0892655315b1f8bc48cc9fb68f03aaa6",
+        "statement": "Die Herstellerangabe zur Füllung ist von der Größenangabe zu unterscheiden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://www.equiva.com/amigo-stalldecke-0-g-179918",
-        "source_title": "Equiva – Amigo Stalldecke 0 g",
-        "evidence_text": "Schnell trocknendes Material",
-        "evidence_text_sha256": "5aecff9ebc91542def621510281080786e4568b2edafa99495f9a9288f00f15c",
-        "statement": "Für die Amigo-Stalldecke mit 0 g wird schnell trocknendes Material genannt.",
+        "source_url": "https://www.kavalkade.de/outdoordecke-kaltblut-fleece.html",
+        "source_title": "Kavalkade – Outdoordecke Kaltblut Fleece",
+        "evidence_text": "Füllung: 0 g, Innenseite aus fleece",
+        "evidence_text_sha256": "2e298d816c775482a94ad3439c7bde7e6459140a64f4dff6cf3892f4eab38513",
+        "statement": "Eine Decke mit 0 g Füllung kann dennoch ein Fleecefutter besitzen; Kavalkade nennt diese Kombination bei einer Outdoordecke.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
