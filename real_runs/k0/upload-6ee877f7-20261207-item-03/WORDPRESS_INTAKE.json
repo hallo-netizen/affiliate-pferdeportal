@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Bietet die Provinzial eine OP Versicherung für Pferde an?",
+      "target_keyword": "provinzial pferde-op-versicherung",
+      "category": "pferde-op-versicherung-faq",
+      "article_type": "FAQ",
+      "plan_slot": "73a1d70b565e3bf59da76e2f25a08dc23834dbcb6488469f6bf8ef558cc1d934"
+    }
+  ],
+  "batch_sha256": "5ff43c376293d51f37de6797d73493bdac4d8250fc15a7b9358d5db31cf10454"
+}

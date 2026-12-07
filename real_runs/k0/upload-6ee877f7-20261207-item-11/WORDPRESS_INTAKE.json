@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Stalldecken für Pferde mit 0 g Füllung auswählen",
+      "target_keyword": "stalldecke pferd 0g",
+      "category": "pferdedecken-stalldecken-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "cfafff68ba8dae8bef4ed3f20cce6b1b339f769b957496171a4d6de1d851f69b"
+    }
+  ],
+  "batch_sha256": "93fa4655cc0f1f43e48307c171f312c65ad2c57ddc7c7324e3104f3a0dfa824f"
+}

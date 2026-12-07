@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Stalldecken für Pferde passend zum Einsatz auswählen",
+      "target_keyword": "stalldecken pferde",
+      "category": "pferdedecken-stalldecken-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "c0352800f04db0f555d4b35dce6edb9466ec3123d39de8b2deb3f32da9f219e1"
+    }
+  ],
+  "batch_sha256": "a9c3e3b67cbb42d3d7e5b1368aa1eb7c9818ad9e6cc4b6347d215c4849b3d365"
+}

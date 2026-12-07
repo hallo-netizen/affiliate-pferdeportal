@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Dünne Stalldecken für Pferde nach Material und Wärmebedarf wählen",
+      "target_keyword": "dünne stalldecke pferd",
+      "category": "pferdedecken-stalldecken-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "6900d0af21fd03ac74bd6a88c38c4031bdb87d29b913df548c34424df294fd6e"
+    }
+  ],
+  "batch_sha256": "d23fc5707ac559ad0123b992208fa1186cc2a036111db8fe7f5d2eec2b6a0e4f"
+}

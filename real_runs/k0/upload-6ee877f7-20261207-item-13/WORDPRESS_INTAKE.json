@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Benötigen Pferde im Offenstall eine Decke?",
+      "target_keyword": "Benötigen Pferde im Offenstall eine Decke?",
+      "category": "alltags-pferde-haltungsformen",
+      "article_type": "FAQ",
+      "plan_slot": "c4347fb91359d87a6ef1ae548468a0a203c0087458a90cfc5b9606f1e9d42747"
+    }
+  ],
+  "batch_sha256": "d54ae9890962c4abd86c63fec1124bc41330fa07ddf9bc73ead08240165633f8"
+}

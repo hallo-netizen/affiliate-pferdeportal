@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Ist nächtlicher Weidegang für Pferde sinnvoll?",
+      "target_keyword": "Ist es gut für Pferde, nachts auf die Weide zu gehen?",
+      "category": "alltags-pferde-haltungsformen",
+      "article_type": "FAQ",
+      "plan_slot": "4155509ccdf3430c623bda4d76567b9a8bd9cef7d0746367aa49ccc6cbb3b012"
+    }
+  ],
+  "batch_sha256": "a7caee433d036cbc99130100e6b59b095fd89e4bce2aa05ae2e7da78c516042c"
+}

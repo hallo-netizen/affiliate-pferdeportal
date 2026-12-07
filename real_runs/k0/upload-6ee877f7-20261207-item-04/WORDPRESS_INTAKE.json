@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wann brauchen alte Pferde eine Decke?",
+      "target_keyword": "Wann brauchen alte Pferde eine Decke?",
+      "category": "decken-fuer-seniorenpferde-faq",
+      "article_type": "FAQ",
+      "plan_slot": "8e7c1d59385bc7a480e845fc8fbab5ea503a3f5bc690b5ab84da8a9010e9088a"
+    }
+  ],
+  "batch_sha256": "74b6336fa76bb04c21f9be95fa76311c32dd134fe1d83b0a292e086685d5d660"
+}

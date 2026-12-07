@@ -1,0 +1,285 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 14,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Bietet Schütz und Thies eine OP Versicherung für Pferde an?",
+        "target_keyword": "schütz und thies pferde op versicherung",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "159dada905c23d556ae883477e39132a85edb0640161dd28326ff32789eccae5"
+      },
+      {
+        "title": "Bezahlt die OP Versicherung eine Gastroskopie beim Pferd?",
+        "target_keyword": "gastroskopie pferd op-versicherung",
+        "category": "pferde-op-versicherung-op-arten",
+        "article_type": "FAQ",
+        "plan_slot": "f4cb9f6ec4c7b5691cc812ab8e229bed86673073e9140bdb7cf11668838019fe"
+      },
+      {
+        "title": "Bietet die Provinzial eine OP Versicherung für Pferde an?",
+        "target_keyword": "provinzial pferde-op-versicherung",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "73a1d70b565e3bf59da76e2f25a08dc23834dbcb6488469f6bf8ef558cc1d934"
+      },
+      {
+        "title": "Wann brauchen alte Pferde eine Decke?",
+        "target_keyword": "Wann brauchen alte Pferde eine Decke?",
+        "category": "decken-fuer-seniorenpferde-faq",
+        "article_type": "FAQ",
+        "plan_slot": "8e7c1d59385bc7a480e845fc8fbab5ea503a3f5bc690b5ab84da8a9010e9088a"
+      },
+      {
+        "title": "Ist nächtlicher Weidegang für Pferde sinnvoll?",
+        "target_keyword": "Ist es gut für Pferde, nachts auf die Weide zu gehen?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "4155509ccdf3430c623bda4d76567b9a8bd9cef7d0746367aa49ccc6cbb3b012"
+      },
+      {
+        "title": "In welchem Alter sollte man eine Stute decken lassen?",
+        "target_keyword": "In welchem Alter sollte man eine Stute decken lassen?",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "FAQ",
+        "plan_slot": "9d94419a298da765fec8605f7b1b8879115b78ec43d2b0dd776528ec1bfb55c2"
+      },
+      {
+        "title": "Muss ich mein Pferd bei 10 Grad eindecken?",
+        "target_keyword": "Muss ich mein Pferd bei 10 Grad eindecken?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "2798693a30546ea65352d395448b669fe17face190947a08f2f2373d02a7f7aa"
+      },
+      {
+        "title": "Was passiert, wenn ein Pferd zu warm eingedeckt ist?",
+        "target_keyword": "Was passiert, wenn man ein Pferd zu warm eingedeckt hat?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "d51725362f9a28346f3947890e64eb0e29eae42ad43fc23d281b8ac11fb5a924"
+      },
+      {
+        "title": "Stalldecken für Pferde passend zum Einsatz auswählen",
+        "target_keyword": "stalldecken pferde",
+        "category": "pferdedecken-stalldecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "c0352800f04db0f555d4b35dce6edb9466ec3123d39de8b2deb3f32da9f219e1"
+      },
+      {
+        "title": "Dünne Stalldecken für Pferde nach Material und Wärmebedarf wählen",
+        "target_keyword": "dünne stalldecke pferd",
+        "category": "pferdedecken-stalldecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "6900d0af21fd03ac74bd6a88c38c4031bdb87d29b913df548c34424df294fd6e"
+      },
+      {
+        "title": "Stalldecken für Pferde mit 0 g Füllung auswählen",
+        "target_keyword": "stalldecke pferd 0g",
+        "category": "pferdedecken-stalldecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "cfafff68ba8dae8bef4ed3f20cce6b1b339f769b957496171a4d6de1d851f69b"
+      },
+      {
+        "title": "Stalldecken für Pferde mit 50 g Füllung auswählen",
+        "target_keyword": "stalldecke pferd 50g",
+        "category": "pferdedecken-stalldecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "e1189e38647496b8a4467613f2db35ff446eaab0bd50aff0b7ed6f0c47b25f3f"
+      },
+      {
+        "title": "Benötigen Pferde im Offenstall eine Decke?",
+        "target_keyword": "Benötigen Pferde im Offenstall eine Decke?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "c4347fb91359d87a6ef1ae548468a0a203c0087458a90cfc5b9606f1e9d42747"
+      },
+      {
+        "title": "Stalldecken aus Baumwolle für Pferde auswählen",
+        "target_keyword": "stalldecke baumwolle pferd",
+        "category": "pferdedecken-stalldecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "08856a3b7783d99f0a7daf2ceafc650365dbe25f83a66c0b2bd20da7b47a72e4"
+      }
+    ],
+    "batch_sha256": "6ee877f711ba3f4b4027622651936071dbde16d89196cdf14cac7a0e1d9d3c8b"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Bietet Schütz und Thies eine OP Versicherung für Pferde an?",
+        "target_keyword": "schütz und thies pferde op versicherung",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "159dada905c23d556ae883477e39132a85edb0640161dd28326ff32789eccae5"
+      },
+      "order_id": "TXE-38d23e75b7df80059637ef9d0741ef02",
+      "article_id": "article:4c990a8ab0d5fe9ebc7224d8",
+      "search_intent": "Ob Schütz und Thies unter diesem Namen einen OP-Versicherungsschutz für Pferde anbietet"
+    },
+    {
+      "metadata_binding": {
+        "title": "Bezahlt die OP Versicherung eine Gastroskopie beim Pferd?",
+        "target_keyword": "gastroskopie pferd op-versicherung",
+        "category": "pferde-op-versicherung-op-arten",
+        "article_type": "FAQ",
+        "plan_slot": "f4cb9f6ec4c7b5691cc812ab8e229bed86673073e9140bdb7cf11668838019fe"
+      },
+      "order_id": "TXE-ee3bad0c903d154d24e9996837c25e9a",
+      "article_id": "article:1d69b82e4a59f8527b1501c8",
+      "search_intent": "Ob und unter welchen Vertragsbedingungen eine Gastroskopie beim Pferd von einer OP-Versicherung bezahlt wird"
+    },
+    {
+      "metadata_binding": {
+        "title": "Bietet die Provinzial eine OP Versicherung für Pferde an?",
+        "target_keyword": "provinzial pferde-op-versicherung",
+        "category": "pferde-op-versicherung-faq",
+        "article_type": "FAQ",
+        "plan_slot": "73a1d70b565e3bf59da76e2f25a08dc23834dbcb6488469f6bf8ef558cc1d934"
+      },
+      "order_id": "TXE-f1ed6c1bee44aeda50979d7bb1f82119",
+      "article_id": "article:534ec5ab7c2829dd37bdbb88",
+      "search_intent": "Ob die Provinzial eine Pferde-OP-Versicherung anbietet"
+    },
+    {
+      "metadata_binding": {
+        "title": "Wann brauchen alte Pferde eine Decke?",
+        "target_keyword": "Wann brauchen alte Pferde eine Decke?",
+        "category": "decken-fuer-seniorenpferde-faq",
+        "article_type": "FAQ",
+        "plan_slot": "8e7c1d59385bc7a480e845fc8fbab5ea503a3f5bc690b5ab84da8a9010e9088a"
+      },
+      "order_id": "TXE-0b1182c6eb6d2dcb1c10283af0dfb336",
+      "article_id": "article:bb33619b166ea1d9880a8444",
+      "search_intent": "Wann ältere Pferde abhängig von ihrem altersbedingten Zustand eine Decke benötigen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Ist nächtlicher Weidegang für Pferde sinnvoll?",
+        "target_keyword": "Ist es gut für Pferde, nachts auf die Weide zu gehen?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "4155509ccdf3430c623bda4d76567b9a8bd9cef7d0746367aa49ccc6cbb3b012"
+      },
+      "order_id": "TXE-bba2f9ca92b33b0e27216e67a278857c",
+      "article_id": "article:fd4d188b143d2e18d15373e6",
+      "search_intent": "Ob nächtlicher Weidegang für Pferde geeignet ist und welche Bedingungen dafür maßgeblich sind"
+    },
+    {
+      "metadata_binding": {
+        "title": "In welchem Alter sollte man eine Stute decken lassen?",
+        "target_keyword": "In welchem Alter sollte man eine Stute decken lassen?",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "FAQ",
+        "plan_slot": "9d94419a298da765fec8605f7b1b8879115b78ec43d2b0dd776528ec1bfb55c2"
+      },
+      "order_id": "TXE-56e50707bf2556d0fe73fdf7becbb6a3",
+      "article_id": "article:ce49dc4cbeb735322a319ff9",
+      "search_intent": "In welchem Alter eine Stute für die Zucht geeignet ist und welche altersbezogenen Voraussetzungen dabei zählen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Muss ich mein Pferd bei 10 Grad eindecken?",
+        "target_keyword": "Muss ich mein Pferd bei 10 Grad eindecken?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "2798693a30546ea65352d395448b669fe17face190947a08f2f2373d02a7f7aa"
+      },
+      "order_id": "TXE-0ebfde619eaaacc684d60c6a86fc9de1",
+      "article_id": "article:5fb417ee3a7e76ee1d144174",
+      "search_intent": "Ob bei zehn Grad eine Pferdedecke nötig ist und welche Umstände bei genau dieser Temperatur entscheidend sind"
+    },
+    {
+      "metadata_binding": {
+        "title": "Was passiert, wenn ein Pferd zu warm eingedeckt ist?",
+        "target_keyword": "Was passiert, wenn man ein Pferd zu warm eingedeckt hat?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "d51725362f9a28346f3947890e64eb0e29eae42ad43fc23d281b8ac11fb5a924"
+      },
+      "order_id": "TXE-2faa21d7a35239df6287c99492099f91",
+      "article_id": "article:44f905738dc60dd26e447e00",
+      "search_intent": "Welche Folgen übermäßige Wärme unter einer Pferdedecke hat und wie man Überwärmung erkennt"
+    },
+    {
+      "metadata_binding": {
+        "title": "Stalldecken für Pferde passend zum Einsatz auswählen",
+        "target_keyword": "stalldecken pferde",
+        "category": "pferdedecken-stalldecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "c0352800f04db0f555d4b35dce6edb9466ec3123d39de8b2deb3f32da9f219e1"
+      },
+      "order_id": "TXE-515baaccc5e309e718b2056cfb72f3e1",
+      "article_id": "article:0e08c9235184745637850315",
+      "search_intent": "Welche Stalldecke für Pferde nach Material, Passform und Einsatzbereich ausgewählt werden kann"
+    },
+    {
+      "metadata_binding": {
+        "title": "Dünne Stalldecken für Pferde nach Material und Wärmebedarf wählen",
+        "target_keyword": "dünne stalldecke pferd",
+        "category": "pferdedecken-stalldecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "6900d0af21fd03ac74bd6a88c38c4031bdb87d29b913df548c34424df294fd6e"
+      },
+      "order_id": "TXE-b64f9667be93195f0357574a3cced821",
+      "article_id": "article:62131794ea6310b0175ff677",
+      "search_intent": "Wie man eine dünne Stalldecke für ein Pferd unabhängig von einer festgelegten Füllstärke auswählt"
+    },
+    {
+      "metadata_binding": {
+        "title": "Stalldecken für Pferde mit 0 g Füllung auswählen",
+        "target_keyword": "stalldecke pferd 0g",
+        "category": "pferdedecken-stalldecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "cfafff68ba8dae8bef4ed3f20cce6b1b339f769b957496171a4d6de1d851f69b"
+      },
+      "order_id": "TXE-ecab1fde77d2f58d7dc5019a665b99ee",
+      "article_id": "article:15ccc87bf1d2ad5194527df8",
+      "search_intent": "Welche Eigenschaften eine Stalldecke für Pferde ohne Füllung mit exakt 0 g hat und wann sie passt"
+    },
+    {
+      "metadata_binding": {
+        "title": "Stalldecken für Pferde mit 50 g Füllung auswählen",
+        "target_keyword": "stalldecke pferd 50g",
+        "category": "pferdedecken-stalldecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "e1189e38647496b8a4467613f2db35ff446eaab0bd50aff0b7ed6f0c47b25f3f"
+      },
+      "order_id": "TXE-e2dea023c33c495828466013f866e141",
+      "article_id": "article:44620aa647c40bc6831c35a6",
+      "search_intent": "Für welchen Wärmebedarf eine Stalldecke für Pferde mit genau 50 g Füllung geeignet ist"
+    },
+    {
+      "metadata_binding": {
+        "title": "Benötigen Pferde im Offenstall eine Decke?",
+        "target_keyword": "Benötigen Pferde im Offenstall eine Decke?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "c4347fb91359d87a6ef1ae548468a0a203c0087458a90cfc5b9606f1e9d42747"
+      },
+      "order_id": "TXE-267e851654fcdf695b3269a44b5b8408",
+      "article_id": "article:eabff36cc0c7a9275fa2ef35",
+      "search_intent": "Ob und unter welchen Bedingungen Pferde in Offenstallhaltung eine Decke brauchen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Stalldecken aus Baumwolle für Pferde auswählen",
+        "target_keyword": "stalldecke baumwolle pferd",
+        "category": "pferdedecken-stalldecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "08856a3b7783d99f0a7daf2ceafc650365dbe25f83a66c0b2bd20da7b47a72e4"
+      },
+      "order_id": "TXE-17679c34eff14228efff3362e304d46e",
+      "article_id": "article:8630cfcae5102c2dfc33cdbe",
+      "search_intent": "Worauf es bei der Auswahl einer Stalldecke aus Baumwolle für Pferde ankommt"
+    }
+  ],
+  "manifest_sha256": "ce69b9689922facb9962849ebc6822396847206cf18d253b09c8b8b7e7defb24"
+}

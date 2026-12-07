@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Stalldecken für Pferde mit 50 g Füllung auswählen",
+      "target_keyword": "stalldecke pferd 50g",
+      "category": "pferdedecken-stalldecken-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "e1189e38647496b8a4467613f2db35ff446eaab0bd50aff0b7ed6f0c47b25f3f"
+    }
+  ],
+  "batch_sha256": "01b8a2a82bc8365dfa9989717ec6bcd5526daf5d7a04f7aadab256253f7396cf"
+}

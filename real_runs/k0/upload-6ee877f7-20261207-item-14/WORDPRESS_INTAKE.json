@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Stalldecken aus Baumwolle für Pferde auswählen",
+      "target_keyword": "stalldecke baumwolle pferd",
+      "category": "pferdedecken-stalldecken-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "08856a3b7783d99f0a7daf2ceafc650365dbe25f83a66c0b2bd20da7b47a72e4"
+    }
+  ],
+  "batch_sha256": "b83f0d2b21e5266018eca265554c6570b5960ebbe6158ca2b170fba3ac48ff26"
+}

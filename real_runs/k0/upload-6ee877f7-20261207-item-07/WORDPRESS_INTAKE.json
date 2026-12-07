@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Muss ich mein Pferd bei 10 Grad eindecken?",
+      "target_keyword": "Muss ich mein Pferd bei 10 Grad eindecken?",
+      "category": "alltags-pferde-haltungsformen",
+      "article_type": "FAQ",
+      "plan_slot": "2798693a30546ea65352d395448b669fe17face190947a08f2f2373d02a7f7aa"
+    }
+  ],
+  "batch_sha256": "c2d60cbc8de4ce16ca1b175d9a263f18d28f89687a961bce2cc8b701c4603ab1"
+}

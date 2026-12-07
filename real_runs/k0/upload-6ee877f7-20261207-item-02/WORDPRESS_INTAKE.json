@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Bezahlt die OP Versicherung eine Gastroskopie beim Pferd?",
+      "target_keyword": "gastroskopie pferd op-versicherung",
+      "category": "pferde-op-versicherung-op-arten",
+      "article_type": "FAQ",
+      "plan_slot": "f4cb9f6ec4c7b5691cc812ab8e229bed86673073e9140bdb7cf11668838019fe"
+    }
+  ],
+  "batch_sha256": "275effc604d19de94d833c5ea91c000dbf9002867d123b5c8ef88dd7b2130c7b"
+}
