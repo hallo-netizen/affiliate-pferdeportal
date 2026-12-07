@@ -16,12 +16,12 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.horseware.com/en-us/size-guide",
-          "source_title": "Horseware – Size Guide"
+          "source_url": "https://www.equiva.com/pferd/pferdedecken/stalldecken",
+          "source_title": "Equiva – Stalldecken"
         },
         {
-          "source_url": "https://www.horseware.com/de-de/rambo-stable-sheet-with-microfiber-lining-0g-light",
-          "source_title": "Horseware – Rambo Stalldecke"
+          "source_url": "https://www.equiva.com/amigo-stalldecke-0-g-179918",
+          "source_title": "Equiva – Amigo Stalldecke 0 g"
         },
         {
           "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
@@ -33,9 +33,9 @@
         }
       ],
       "claims": [
-        "Die Gewichtsangabe einer Decke bezeichnet die Füllmenge, nicht das gesamte Deckengewicht.",
-        "Horseware führt eine ungefüllte Stalldecke mit 0 g.",
-        "Die ungefüllte Rambo-Stalldecke hat ein Mikrofaserfutter.",
+        "Stalldecken werden mit unterschiedlicher Füllung angeboten.",
+        "Equiva führt eine Amigo-Stalldecke mit 0 g Füllung.",
+        "Für die Amigo-Stalldecke mit 0 g wird schnell trocknendes Material genannt.",
         "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
         "Die Pferdedecke sollte täglich abgenommen und kontrolliert werden."
       ],
@@ -66,33 +66,33 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.horseware.com/en-us/size-guide",
-        "source_title": "Horseware – Size Guide",
-        "evidence_text": "Weight refers to the amount of fill inside the blanket",
-        "evidence_text_sha256": "0f66686fc9b68ac7dd402857555f3b4f631326e9eab308ec41643ca7f9bbd92d",
-        "statement": "Die Gewichtsangabe einer Decke bezeichnet die Füllmenge, nicht das gesamte Deckengewicht.",
+        "source_url": "https://www.equiva.com/pferd/pferdedecken/stalldecken",
+        "source_title": "Equiva – Stalldecken",
+        "evidence_text": "Die Füllung einer Stalldecke ist variabel.",
+        "evidence_text_sha256": "899419b3ba21f9e324e443a910b6d59c25082629e1536cee110923b14cd35435",
+        "statement": "Stalldecken werden mit unterschiedlicher Füllung angeboten.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://www.horseware.com/de-de/rambo-stable-sheet-with-microfiber-lining-0g-light",
-        "source_title": "Horseware – Rambo Stalldecke",
-        "evidence_text": "Leicht - 0g",
-        "evidence_text_sha256": "3ea9b0f3bb29af8a01bda812a6cd5a0239804bb808674c0b51030f27340fe5af",
-        "statement": "Horseware führt eine ungefüllte Stalldecke mit 0 g.",
+        "source_url": "https://www.equiva.com/amigo-stalldecke-0-g-179918",
+        "source_title": "Equiva – Amigo Stalldecke 0 g",
+        "evidence_text": "Stalldecke 0 g",
+        "evidence_text_sha256": "b76d399309bd6d4913f6870f99bde8b1128ee3a77690a650d6a2310d612ad6e5",
+        "statement": "Equiva führt eine Amigo-Stalldecke mit 0 g Füllung.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://www.horseware.com/de-de/rambo-stable-sheet-with-microfiber-lining-0g-light",
-        "source_title": "Horseware – Rambo Stalldecke",
-        "evidence_text": "kuscheligen Mikrofaser-Futter",
-        "evidence_text_sha256": "acff648b485539717f16bbb3ac4e756e7855c324d4ef99c0770c47ae67aca9ee",
-        "statement": "Die ungefüllte Rambo-Stalldecke hat ein Mikrofaserfutter.",
+        "source_url": "https://www.equiva.com/amigo-stalldecke-0-g-179918",
+        "source_title": "Equiva – Amigo Stalldecke 0 g",
+        "evidence_text": "Schnell trocknendes Material",
+        "evidence_text_sha256": "5aecff9ebc91542def621510281080786e4568b2edafa99495f9a9288f00f15c",
+        "statement": "Für die Amigo-Stalldecke mit 0 g wird schnell trocknendes Material genannt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
