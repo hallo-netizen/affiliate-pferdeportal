@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Was kann man einem Pferd zur Beruhigung geben?",
+      "target_keyword": "Was kann man einem Pferd zur Beruhigung geben?",
+      "category": "pferdegesundheit-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "de41262f478bcf56635176e4ce4191d51b91654b914727bd4c772ad8deb2eca6"
+    }
+  ],
+  "batch_sha256": "50f5ad3c19dcb10473193d9d0caa92b0d89b3efb315776e70186c7b8724a76f1"
+}
