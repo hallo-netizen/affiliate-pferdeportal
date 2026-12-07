@@ -1,0 +1,26 @@
+{
+  "contract": "K0_RESEARCH_RETURN_V1",
+  "status": "REPAIR_REQUIRED",
+  "owner": "SAME_RESEARCH_OWNER",
+  "identity": {
+    "title": "Stalldecken für Pferde mit 50 g Füllung auswählen",
+    "target_keyword": "stalldecke pferd 50g",
+    "category": "pferdedecken-stalldecken-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "e1189e38647496b8a4467613f2db35ff446eaab0bd50aff0b7ed6f0c47b25f3f"
+  },
+  "run_instance_id": "run:a78d1fa5c28d7b4b3924676a",
+  "return_to": "AUTHORING_CONTEXT.json",
+  "issues": [
+    {
+      "fact_id": "F1",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    },
+    {
+      "fact_id": "F2",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    }
+  ],
+  "next_action": "RESEARCH_AGAIN_OR_PROVE_ORIGINAL_SOURCE_AND_RESUBMIT_SAME_RUN",
+  "publish_allowed": false
+}
