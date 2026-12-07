@@ -109,6 +109,17 @@
         "article_types": [
           "FAQ"
         ]
+      },
+      "F6": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices",
+        "evidence_text": "Hay should be offered in feeders with mats under them",
+        "evidence_text_sha256": "7e2ee2972325398483c1d06354f1a8adbccaa0bba9850a66b8bde2af9bed8496",
+        "statement": "Heuraufen mit Matten darunter können die Sandaufnahme beim Heufressen vermindern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
       }
     },
     "required_fact_ids": [
@@ -116,14 +127,16 @@
       "F2",
       "F3",
       "F4",
-      "F5"
+      "F5",
+      "F6"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
       "F3",
       "F4",
-      "F5"
+      "F5",
+      "F6"
     ],
     "bound_links": [
       {
@@ -134,8 +147,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/pferdeernaehrung-verstehen/",
-        "anchor": "pferdeernaehrung verstehen",
+        "href": "/fuetterung/fuetterung-raufutter/heuraufen/",
+        "anchor": "Heuraufen",
         "block": "further_information"
       }
     ],
@@ -145,7 +158,7 @@
         "active": true
       },
       {
-        "href": "/category/pferdeernaehrung-verstehen/",
+        "href": "/fuetterung/fuetterung-raufutter/heuraufen/",
         "active": true
       }
     ],
@@ -166,7 +179,8 @@
       "Durchfall",
       "Kolik",
       "Gewichtsverlust",
-      "Fütterung"
+      "Fütterung",
+      "Heuraufen"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
