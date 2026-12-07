@@ -17,7 +17,7 @@
       "sources": [
         {
           "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
-          "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte – Anlage"
+          "source_title": "Amtliche Gebührenordnung für Tierärztinnen und Tierärzte – geltende Fassung"
         },
         {
           "source_url": "https://www.gesetze-im-internet.de/got_2022/__2.html",
@@ -25,7 +25,7 @@
         },
         {
           "source_url": "https://www.gesetze-im-internet.de/got_2022/BJNR140100022.html",
-          "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte"
+          "source_title": "Amtliche Gebührenordnung für Tierärztinnen und Tierärzte – geltende Fassung"
         }
       ],
       "claims": [
@@ -59,7 +59,7 @@
     "research_claims": {
       "F1": {
         "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
-        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte – Anlage",
+        "source_title": "Amtliche Gebührenordnung für Tierärztinnen und Tierärzte – geltende Fassung",
         "evidence_text": "Erste und zweite Röntgenaufnahme, jeweils 26,53",
         "evidence_text_sha256": "d40cfc778f67d3badbfe56c41a46a23a0aa997dbfdb3ccdfae0815d5939189d1",
         "statement": "Die erste und zweite Röntgenaufnahme kosten im einfachen Gebührensatz jeweils 26,53 Euro netto.",
@@ -70,7 +70,7 @@
       },
       "F2": {
         "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
-        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte – Anlage",
+        "source_title": "Amtliche Gebührenordnung für Tierärztinnen und Tierärzte – geltende Fassung",
         "evidence_text": "Dritte und jede folgende Röntgenaufnahme, jeweils 18,03",
         "evidence_text_sha256": "e237156ce822a909459e6aa7b792972a2f21a58273b4d3a0da4b75e22f40ba5b",
         "statement": "Die dritte und jede weitere Aufnahme kostet im einfachen Gebührensatz 18,03 Euro netto.",
@@ -81,7 +81,7 @@
       },
       "F3": {
         "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
-        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte – Anlage",
+        "source_title": "Amtliche Gebührenordnung für Tierärztinnen und Tierärzte – geltende Fassung",
         "evidence_text": "Aufschlag für ambulantes Röntgen, Zuschlag je Besuch 30,78",
         "evidence_text_sha256": "9740e161c4eb176bd60e112851efbd75d91278166555bd4cfc684b1d0b2798c1",
         "statement": "Der ambulante Röntgenzuschlag beträgt im einfachen Gebührensatz 30,78 Euro je Besuch netto.",
@@ -114,7 +114,7 @@
       },
       "F6": {
         "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
-        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte – Anlage",
+        "source_title": "Amtliche Gebührenordnung für Tierärztinnen und Tierärzte – geltende Fassung",
         "evidence_text": "Allgemeine Untersuchung mit Beratung, Pferd, Hausequiden, Kameliden 30,78",
         "evidence_text_sha256": "8f871bac58366072dd67daff39430a1bc40114e5b913b3389c7304c72c7a32e9",
         "statement": "Die allgemeine Untersuchung mit Beratung beim Pferd kostet im einfachen Gebührensatz 30,78 Euro netto.",
@@ -125,7 +125,7 @@
       },
       "F7": {
         "source_url": "https://www.gesetze-im-internet.de/got_2022/BJNR140100022.html",
-        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte",
+        "source_title": "Amtliche Gebührenordnung für Tierärztinnen und Tierärzte – geltende Fassung",
         "evidence_text": "Das Wegegeld beträgt bei eigener Benutzung eines Kraftfahrzeuges je Doppelkilometer 3,50 Euro, insgesamt jedoch mindestens 13 Euro.",
         "evidence_text_sha256": "177cea2eca3b247980b699d88d7f83b839f1069e19232c414ab1a870562504cc",
         "statement": "Das Wegegeld beträgt bei Nutzung des eigenen Kraftfahrzeugs 3,50 Euro je Doppelkilometer, mindestens 13 Euro netto.",
