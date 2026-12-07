@@ -1,0 +1,187 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Sind Flohsamenschalen für Pferde mit Kotwasser sinnvoll?",
+    "target_keyword": "Sind Flohsamenschalen gut für Pferde mit Kotwasser?",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "03fc83234e04fa77084ec6987f24e19db08804975a6b30ce008bcd8aa84a0bbb"
+  },
+  "content_profile": {
+    "search_intent": "Eignung und Grenzen von Flohsamenschalen bei Pferden mit Kotwasser beurteilen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.waldhausen.com/blog/kotwasser-beim-pferd",
+          "source_title": "Waldhausen – Kotwasser beim Pferd"
+        },
+        {
+          "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+          "source_title": "Pavo – Flohsamen in der Pferdefütterung"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Feeding Practices"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/digestive-system/miscellaneous-intestinal-diseases-in-horses/sand-enteropathy-in-horses",
+          "source_title": "MSD Veterinary Manual – Sand Enteropathy"
+        }
+      ],
+      "claims": [
+        "Waldhausen empfiehlt für Flohsamenschalen bei Kotwasser gründliches Einweichen.",
+        "Pavo nennt ganze Flohsamen als mögliche Futterergänzung bei Kotwasser; dies belegt nicht die Wirksamkeit der Schalen.",
+        "Die Wirksamkeit von Psylliumprodukten zur Sandausscheidung ist laut MSD Veterinary Manual nicht gut dokumentiert.",
+        "Der Gesundheitszustand des Pferdes muss bei der Fütterung berücksichtigt werden.",
+        "Sandansammlungen im Dickdarm können Durchfall, Gewichtsverlust und Koliken verursachen."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Sind Flohsamenschalen gut für Pferde mit Kotwasser?",
+      "topic": "Sind Flohsamenschalen für Pferde mit Kotwasser sinnvoll?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Sind Flohsamenschalen für Pferde mit Kotwasser sinnvoll?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.waldhausen.com/blog/kotwasser-beim-pferd",
+        "source_title": "Waldhausen – Kotwasser beim Pferd",
+        "evidence_text": "Flohsamenschalen sollten immer gut eingeweicht verfüttert werden",
+        "evidence_text_sha256": "0f27edc51d7dca5ae705e9e3aa4f74e6811e40f28d920b7e09ce386ec434583e",
+        "statement": "Waldhausen empfiehlt für Flohsamenschalen bei Kotwasser gründliches Einweichen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+        "source_title": "Pavo – Flohsamen in der Pferdefütterung",
+        "evidence_text": "Bei Kotwasser und Durchfall können ganze Flohsamen trocken beigefüttert helfen",
+        "evidence_text_sha256": "cad05e5a9421644206b7a15885b35c6c3dcd690fa7475407babfd862346f4eeb",
+        "statement": "Pavo nennt ganze Flohsamen als mögliche Futterergänzung bei Kotwasser; dies belegt nicht die Wirksamkeit der Schalen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices",
+        "evidence_text": "efficacy has not been well documented",
+        "evidence_text_sha256": "127a9643a9c8c3302a00b2b1511f61abec482bf89eee82cad040c9d7b834ab2e",
+        "statement": "Die Wirksamkeit von Psylliumprodukten zur Sandausscheidung ist laut MSD Veterinary Manual nicht gut dokumentiert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices",
+        "evidence_text": "overall health should be monitored",
+        "evidence_text_sha256": "4b7843a06639552bc61d0c0856f5f3b030ba5bd2a95dff099e4f27d4041a6b58",
+        "statement": "Der Gesundheitszustand des Pferdes muss bei der Fütterung berücksichtigt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/miscellaneous-intestinal-diseases-in-horses/sand-enteropathy-in-horses",
+        "source_title": "MSD Veterinary Manual – Sand Enteropathy",
+        "evidence_text": "diarrhea, weight loss, or colic may result",
+        "evidence_text_sha256": "6230617a482982f4c402fbbaf2b0ed5ba1a76b2cb70b53066be7b712561fb27e",
+        "statement": "Sandansammlungen im Dickdarm können Durchfall, Gewichtsverlust und Koliken verursachen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "pferdegesundheit verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "pferdeernaehrung verstehen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Kotwasser",
+      "Flohsamenschalen",
+      "Fütterung",
+      "Pferde",
+      "Darm",
+      "Wasser",
+      "Verdauung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Ursachen von Kotwasser und die Eignung von Ergänzungsfutter müssen im Einzelfall geklärt werden."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
