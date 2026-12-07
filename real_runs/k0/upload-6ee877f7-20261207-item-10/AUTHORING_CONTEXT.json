@@ -16,12 +16,8 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.horseware.com/de-de/rambo-stable-sheet-with-microfiber-lining-0g-light",
-          "source_title": "Horseware – Rambo Stalldecke"
-        },
-        {
-          "source_url": "https://www.horseware.com/en-us/size-guide",
-          "source_title": "Horseware – Size Guide"
+          "source_url": "https://www.kentucky-horsewear.com/be-de/eur/blog/canvas-sheet-vs-cotton-sheet-welche-kentucky-decke-braucht-dein-pferd-wirklich",
+          "source_title": "Kentucky Horsewear – Canvas Sheet und Cotton Sheet"
         },
         {
           "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
@@ -29,9 +25,9 @@
         }
       ],
       "claims": [
-        "Die ungefüllte Rambo-Stalldecke hat ein Mikrofaserfutter.",
-        "Die Rambo-Stalldecke verwendet Ripstop-Polyester als Obermaterial.",
-        "Die Gewichtsangabe einer Decke bezeichnet die Füllmenge, nicht das gesamte Deckengewicht.",
+        "Der Hersteller nennt eine Innenseite aus Baumwolle.",
+        "Die Cotton Sheet von Kentucky besteht laut Hersteller aus 65 Prozent Polyester und 35 Prozent Baumwolle.",
+        "Kentucky beschreibt die Cotton Sheet als leichte Decke.",
         "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
         "Eine zu warme Decke kann dazu führen, dass das Pferd schwitzt."
       ],
@@ -62,33 +58,33 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.horseware.com/de-de/rambo-stable-sheet-with-microfiber-lining-0g-light",
-        "source_title": "Horseware – Rambo Stalldecke",
-        "evidence_text": "kuscheligen Mikrofaser-Futter",
-        "evidence_text_sha256": "acff648b485539717f16bbb3ac4e756e7855c324d4ef99c0770c47ae67aca9ee",
-        "statement": "Die ungefüllte Rambo-Stalldecke hat ein Mikrofaserfutter.",
+        "source_url": "https://www.kentucky-horsewear.com/be-de/eur/blog/canvas-sheet-vs-cotton-sheet-welche-kentucky-decke-braucht-dein-pferd-wirklich",
+        "source_title": "Kentucky Horsewear – Canvas Sheet und Cotton Sheet",
+        "evidence_text": "Innenseite aus Baumwolle",
+        "evidence_text_sha256": "1660fb3397ea8afe8e869e078b6615ae11c8ef93ec9d4a756ef0a6dec64bbb31",
+        "statement": "Der Hersteller nennt eine Innenseite aus Baumwolle.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://www.horseware.com/de-de/rambo-stable-sheet-with-microfiber-lining-0g-light",
-        "source_title": "Horseware – Rambo Stalldecke",
-        "evidence_text": "1000D Ripstop-Polyester",
-        "evidence_text_sha256": "6fea1549d3ba7cc4ce94383a64263ab59092a304f4cb18a2aacf5b47cb58a60b",
-        "statement": "Die Rambo-Stalldecke verwendet Ripstop-Polyester als Obermaterial.",
+        "source_url": "https://www.kentucky-horsewear.com/be-de/eur/blog/canvas-sheet-vs-cotton-sheet-welche-kentucky-decke-braucht-dein-pferd-wirklich",
+        "source_title": "Kentucky Horsewear – Canvas Sheet und Cotton Sheet",
+        "evidence_text": "65 % Polyester und 35 % Baumwolle",
+        "evidence_text_sha256": "5c9c27c89adfa1f689ae73ec51f41b8d9e83e697802de7efea2a238c12b5d069",
+        "statement": "Die Cotton Sheet von Kentucky besteht laut Hersteller aus 65 Prozent Polyester und 35 Prozent Baumwolle.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://www.horseware.com/en-us/size-guide",
-        "source_title": "Horseware – Size Guide",
-        "evidence_text": "Weight refers to the amount of fill inside the blanket",
-        "evidence_text_sha256": "0f66686fc9b68ac7dd402857555f3b4f631326e9eab308ec41643ca7f9bbd92d",
-        "statement": "Die Gewichtsangabe einer Decke bezeichnet die Füllmenge, nicht das gesamte Deckengewicht.",
+        "source_url": "https://www.kentucky-horsewear.com/be-de/eur/blog/canvas-sheet-vs-cotton-sheet-welche-kentucky-decke-braucht-dein-pferd-wirklich",
+        "source_title": "Kentucky Horsewear – Canvas Sheet und Cotton Sheet",
+        "evidence_text": "Die Cotton Sheet ist eine leichte",
+        "evidence_text_sha256": "47474f84cdb98266c7f4c9c4ed6d64080aece1f00b01e6460b53f1138df79d3e",
+        "statement": "Kentucky beschreibt die Cotton Sheet als leichte Decke.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
