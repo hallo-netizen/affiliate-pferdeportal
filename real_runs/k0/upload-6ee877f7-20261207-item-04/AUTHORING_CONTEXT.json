@@ -16,17 +16,17 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://eu.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
-          "source_title": "World Horse Welfare: Rugging horses"
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension – Winter care"
         },
         {
-          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
-          "source_title": "University of Minnesota Extension: Winter care"
+          "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare – Rugging horses"
         }
       ],
       "claims": [
-        "Ältere Pferde können häufiger eine Decke benötigen; die Entscheidung ist individuell.",
-        "Eine Schur des Winterfells kann den Bedarf an einer Decke begründen.",
+        "Sehr alte Pferde gehören zu den Pferden, bei denen im Winter eine Decke sinnvoll sein kann.",
+        "Eine geringe Körperkondition ist ein Grund, den Bedarf an einer Decke besonders zu beachten.",
         "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
         "Die Pferdedecke sollte täglich abgenommen und kontrolliert werden."
       ],
@@ -51,11 +51,11 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://eu.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
-        "source_title": "World Horse Welfare: Rugging horses",
-        "evidence_text": "older horses may be more likely to need rugs",
-        "evidence_text_sha256": "2354fb3c24e41adf4d2b99ec47152999509b98ab590da5e5ab3492b04632de5b",
-        "statement": "Ältere Pferde können häufiger eine Decke benötigen; die Entscheidung ist individuell.",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Winter care",
+        "evidence_text": "The horse is very young or very old.",
+        "evidence_text_sha256": "9e3b3f0cb8bbb1a5834fbca5e3841e9515374ea933dbc57295351d91b90cca45",
+        "statement": "Sehr alte Pferde gehören zu den Pferden, bei denen im Winter eine Decke sinnvoll sein kann.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -63,18 +63,18 @@
       },
       "F2": {
         "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
-        "source_title": "University of Minnesota Extension: Winter care",
-        "evidence_text": "The horse has had its winter coat clipped.",
-        "evidence_text_sha256": "b4e98cf087dd69dee26823d71c52327ca7310201d80af650956b542c3237bc6c",
-        "statement": "Eine Schur des Winterfells kann den Bedarf an einer Decke begründen.",
+        "source_title": "University of Minnesota Extension – Winter care",
+        "evidence_text": "body condition score of three or less",
+        "evidence_text_sha256": "467090cd2ae7088fac8363fd4d6868efedfc840fe06a52669431723969473cff",
+        "statement": "Eine geringe Körperkondition ist ein Grund, den Bedarf an einer Decke besonders zu beachten.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F3": {
-        "source_url": "https://eu.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
-        "source_title": "World Horse Welfare: Rugging horses",
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
         "evidence_text": "appropriate size, fit and weight",
         "evidence_text_sha256": "f0db63298563c40079593e24e83c7d95f745d2c7152afc469aa1d1e62f0d405e",
         "statement": "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
@@ -85,7 +85,7 @@
       },
       "F4": {
         "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
-        "source_title": "University of Minnesota Extension: Winter care",
+        "source_title": "University of Minnesota Extension – Winter care",
         "evidence_text": "Remove the blanket daily",
         "evidence_text_sha256": "872d2255adfd862840337070c6811fefededea87f2183bb4a606849c8877e624",
         "statement": "Die Pferdedecke sollte täglich abgenommen und kontrolliert werden.",
@@ -116,8 +116,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/alltags-pferde-haltungsformen/",
-        "anchor": "alltags pferde haltungsformen",
+        "href": "/category/pferdedecken-regendecken-faq/",
+        "anchor": "pferdedecken regendecken faq",
         "block": "further_information"
       }
     ],
@@ -127,7 +127,7 @@
         "active": true
       },
       {
-        "href": "/category/alltags-pferde-haltungsformen/",
+        "href": "/category/pferdedecken-regendecken-faq/",
         "active": true
       }
     ],
@@ -146,8 +146,9 @@
       "Decke",
       "Alter",
       "Winterfell",
-      "Unterstand",
-      "Wärme"
+      "Regendecken",
+      "Wärme",
+      "Senioren"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
