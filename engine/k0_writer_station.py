@@ -19,6 +19,7 @@ AUTHORING_CONTEXT_CONTRACT='K0_AUTHORING_CONTEXT_V1'
 # from arbitrary self-declared source labels, domains ending in .org, or blogs.
 K0_OFFICIAL_SOURCE_HOSTS = frozenset({
     'kentucky-horsewear.com',  # Official first-party manufacturer; site footer NV Global International Products, verified 2026-12-07
+    'kavalkade.de',  # Official Kavalkade GmbH manufacturer, Warendorf
     'extension.missouri.edu',  # Official University of Missouri Extension, institutional publisher, verified 2026-12-07
     'provinzial.de',           # Original insurer product publisher; official corporate imprint Provinzial Holding AG HRB 9982, verified 2026-12-07
     'dfsi-institut.de',       # Original DFSI rating publisher; official imprint HRB 62651 Koeln, verified 2026-12-03
