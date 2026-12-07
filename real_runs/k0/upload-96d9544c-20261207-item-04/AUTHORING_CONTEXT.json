@@ -24,8 +24,8 @@
           "source_title": "MSD Veterinary Manual – Colic in Horses"
         },
         {
-          "source_url": "https://cahfs.vetmed.ucdavis.edu/news-events/cahfs-connection-october-2025",
-          "source_title": "UC Davis – CAHFS Connection"
+          "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/intestinal-disorders-other-than-colic-in-horses",
+          "source_title": "MSD Veterinary Manual – Intestinal Disorders"
         }
       ],
       "claims": [
@@ -33,7 +33,7 @@
         "Röntgenaufnahmen des Bauches können Sand im Dickdarm sichtbar machen.",
         "Pferde können bei Haltung oder Fütterung auf sandigen Flächen Sand aufnehmen.",
         "Wiederholtes Scharren mit einem Vorderbein kann ein Kolikzeichen sein.",
-        "Sandansammlungen können schwere Schäden bis zum Dickdarmriss verursachen."
+        "Ein vollständiger Darmverschluss durch Sand kann eine Operation notwendig machen."
       ],
       "fresh_research_reference_date": "2026-12-07"
     },
@@ -100,11 +100,11 @@
         ]
       },
       "F5": {
-        "source_url": "https://cahfs.vetmed.ucdavis.edu/news-events/cahfs-connection-october-2025",
-        "source_title": "UC Davis – CAHFS Connection",
-        "evidence_text": "colonic impaction and rupture in horses",
-        "evidence_text_sha256": "de54193d0097be64cca31a9f02edc1249b71af6a0679789f1987c10505615b35",
-        "statement": "Sandansammlungen können schwere Schäden bis zum Dickdarmriss verursachen.",
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/intestinal-disorders-other-than-colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Intestinal Disorders",
+        "evidence_text": "Surgery is necessary if the sand completely obstructs the colon.",
+        "evidence_text_sha256": "3606f136da22f0bbb414f98a9211c435c29b953d51f50f045c35984e9929d44a",
+        "statement": "Ein vollständiger Darmverschluss durch Sand kann eine Operation notwendig machen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
