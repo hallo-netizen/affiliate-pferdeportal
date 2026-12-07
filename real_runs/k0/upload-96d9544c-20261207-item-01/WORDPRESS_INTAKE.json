@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welche Temperaturtabelle hilft beim Eindecken von Pferden im Offenstall?",
+      "target_keyword": "Welche Temperaturtabelle zeigt, wie ein Pferd im Offenstall eingedeckt werden sollte?",
+      "category": "alltags-pferde-haltungsformen",
+      "article_type": "FAQ",
+      "plan_slot": "e891fdfa8938ad568736fbfb4242d031f5a4f859513a7bc6e79dff13431a772a"
+    }
+  ],
+  "batch_sha256": "3777bf3b598c783e5cb217761dc103e702b9fd477863acaad0691298e6f9e210"
+}
