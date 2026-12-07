@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Kann man Leinsamen und Flohsamen beim Pferd kombinieren?",
+      "target_keyword": "Kann ich mein Pferd zusammen mit Leinsamen und Flohsamen füttern?",
+      "category": "pferdeernaehrung-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "78ede26a5b08c804d5edc57480711081653b6afe13540faf697ec7e02c8e1815"
+    }
+  ],
+  "batch_sha256": "2238cfd0673f476517d1a81cb975e5c89432b4b389d35405a60e42b40babf41e"
+}
