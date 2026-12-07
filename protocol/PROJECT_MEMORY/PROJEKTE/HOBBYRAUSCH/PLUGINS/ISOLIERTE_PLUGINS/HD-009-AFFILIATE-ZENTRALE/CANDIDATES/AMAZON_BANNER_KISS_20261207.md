@@ -1,0 +1,4 @@
+# Hobby Depot – Amazon-Suchbanner, 07.12.2026
+Ausgang 0.1.48 (letztes freigegebenes Original). Kandidat 0.1.49, NICHT LIVE FREIGEGEBEN.
+Befund: Kategorien/Hub-Seiten konnten durch Startmodus, Kampagnenvorrang, fehlenden Registereintrag oder fehlendes Foto blockiert werden. Post-Suchbanner hatten zusätzliche Vorrang- und Platzbedingungen. Nur bestehende Bannerplätze: post_inline_banner, product_after_category_tiles, category_recommendation, hub_after_cards. Produktkarten, ASIN-Links, Idealo/eBay, Partnerkennung, explizite Sperren unverändert. Bestehende geprüfte Suchziele und kanonische Hobby-Namen bleiben; fehlendes Ziel fällt auf Kategoriebezeichnung bzw. Hobby-Ausrüstung zurück. Immer direkte Such-URL. 
+Prüfung: 42/42 ZIP-Einträge CRC-geprüft; Produkt-Ranking-Block unverändert; gezielte statische Änderungen am Original. PHP-Laufzeit und echter Frontendtest nicht durchgeführt. Keine GitHub Actions gestartet. CURRENT nicht überschrieben.
