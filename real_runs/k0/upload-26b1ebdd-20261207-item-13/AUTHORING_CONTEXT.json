@@ -154,8 +154,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/pferdekrankenversicherung-beratung/",
-        "anchor": "Beratung Pferdekrankenversicherung",
+        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
+        "anchor": "Notfallcheckliste",
         "block": "further_information"
       }
     ],
@@ -165,7 +165,7 @@
         "active": true
       },
       {
-        "href": "/category/pferdekrankenversicherung-beratung/",
+        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
         "active": true
       }
     ],
@@ -192,7 +192,9 @@
       "Versicherung",
       "Tierarztkosten",
       "Diagnostik",
-      "Eigenanteil"
+      "Eigenanteil",
+      "Notfall",
+      "Notfallcheckliste"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
