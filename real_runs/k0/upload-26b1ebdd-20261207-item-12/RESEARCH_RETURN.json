@@ -14,31 +14,28 @@
   "issues": [
     {
       "fact_id": "F1",
-      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+      "reason": "RESEARCH_SOURCE_NOT_APPROVED_OFFICIAL",
+      "source_url": "https://www.gesetze-im-internet.juris.de/got_2022/anlage.html"
     },
     {
       "fact_id": "F2",
-      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+      "reason": "RESEARCH_SOURCE_NOT_APPROVED_OFFICIAL",
+      "source_url": "https://www.gesetze-im-internet.juris.de/got_2022/__2.html"
     },
     {
       "fact_id": "F3",
-      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+      "reason": "RESEARCH_SOURCE_NOT_APPROVED_OFFICIAL",
+      "source_url": "https://www.gesetze-im-internet.juris.de/got_2022/BJNR140100022.html"
     },
     {
       "fact_id": "F4",
-      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+      "reason": "RESEARCH_SOURCE_NOT_APPROVED_OFFICIAL",
+      "source_url": "https://www.gesetze-im-internet.juris.de/got_2022/__10.html"
     },
     {
       "fact_id": "F5",
-      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
-    },
-    {
-      "fact_id": "F6",
-      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
-    },
-    {
-      "fact_id": "F8",
-      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+      "reason": "RESEARCH_SOURCE_NOT_APPROVED_OFFICIAL",
+      "source_url": "https://www.gesetze-im-internet.juris.de/got_2022/__4.html"
     }
   ],
   "next_action": "RESEARCH_AGAIN_OR_PROVE_ORIGINAL_SOURCE_AND_RESUBMIT_SAME_RUN",
