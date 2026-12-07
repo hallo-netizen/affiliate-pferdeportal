@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie füttert man Flohsamenschalen beim Pferd?",
+      "target_keyword": "Wie füttert man Flohsamenschalen beim Pferd?",
+      "category": "pferdeernaehrung-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "9df3ce7ecfd7a739c91be84ce8b83c38f7e408387efb4c9361d9a33c480fdcc4"
+    }
+  ],
+  "batch_sha256": "21030c39eef63ed84a4f27feeb7d88836decc00a0552b3234a6342a81fd5e80e"
+}
