@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Was kostet ein großes Blutbild beim Pferd im Jahr 2026?",
+      "target_keyword": "Wie viel kostet ein großes Blutbild für ein Pferd im Jahr 2026?",
+      "category": "pferdegesundheit-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "7e100bef53be600e682b2979602986a8d78f20a2286ec06a9d8d3d2ad76b3948"
+    }
+  ],
+  "batch_sha256": "2a70af78eb48124170784b3278419a1dea69bb4af7c2f50eaa584cb9f9c3882c"
+}
