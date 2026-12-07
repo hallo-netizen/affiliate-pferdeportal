@@ -9,7 +9,10 @@
     "exception_code": "",
     "rationale": "Die Ursachen von Kotwasser und die Eignung von Ergänzungsfutter müssen im Einzelfall geklärt werden."
   },
-  "lt_authoritative_terms": [],
-  "revision_count": 3,
+  "lt_authoritative_terms": [
+    "Pavo",
+    "Mash"
+  ],
+  "revision_count": 4,
   "publish_allowed": false
 }
