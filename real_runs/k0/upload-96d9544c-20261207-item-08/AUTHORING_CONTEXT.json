@@ -1,0 +1,179 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie füttert man Flohsamenschalen beim Pferd?",
+    "target_keyword": "Wie füttert man Flohsamenschalen beim Pferd?",
+    "category": "pferdeernaehrung-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "9df3ce7ecfd7a739c91be84ce8b83c38f7e408387efb4c9361d9a33c480fdcc4"
+  },
+  "content_profile": {
+    "search_intent": "Praktische Fütterung von Flohsamenschalen beim Pferd, einschließlich Zubereitung und Anwendungshinweisen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+          "source_title": "Pavo – Flohsamen in der Pferdefütterung"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Feeding Practices"
+        }
+      ],
+      "claims": [
+        "Die Hersteller geben unterschiedliche Wassermengen für die Zubereitung von Flohsamenschalen an.",
+        "Pavo weist bei der Gabe von Flohsamen auf ausreichende Wasserversorgung hin.",
+        "Pavo empfiehlt für lose Flohsamenschalen ungefähr 30 Minuten Einweichzeit.",
+        "Zu wenig Wasser bei der Zubereitung kann nach Pavo eine Verstopfung begünstigen.",
+        "Die Wirksamkeit von Psylliumprodukten zur Sandausscheidung ist laut MSD Veterinary Manual nicht gut dokumentiert."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wie füttert man Flohsamenschalen beim Pferd?",
+      "topic": "Wie füttert man Flohsamenschalen beim Pferd?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdeernaehrung-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wie füttert man Flohsamenschalen beim Pferd?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+        "source_title": "Pavo – Flohsamen in der Pferdefütterung",
+        "evidence_text": "Die Empfehlungen der Hersteller, wieviel Wasser auf wieviel Flohsamenschalen kommen, variiert.",
+        "evidence_text_sha256": "091d44e2217822878247f4479dc900b08e59bda50ab3c6a22b28a0a38c6672f7",
+        "statement": "Die Hersteller geben unterschiedliche Wassermengen für die Zubereitung von Flohsamenschalen an.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+        "source_title": "Pavo – Flohsamen in der Pferdefütterung",
+        "evidence_text": "dem Pferd ausreichend Wasser zur Verfügung steht",
+        "evidence_text_sha256": "503ffb60931c6d1c48a6c7ed281a2cbfdc4550b17707bd7a48c072e72a77497f",
+        "statement": "Pavo weist bei der Gabe von Flohsamen auf ausreichende Wasserversorgung hin.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+        "source_title": "Pavo – Flohsamen in der Pferdefütterung",
+        "evidence_text": "Vor dem Füttern sollten die Flohsamenschalen etwa 30 Minuten eingeweicht werden.",
+        "evidence_text_sha256": "004284514098c41a65132a9e4ec2a8b5d854e4b9ebeceb226212daf5d1f5ec74",
+        "statement": "Pavo empfiehlt für lose Flohsamenschalen ungefähr 30 Minuten Einweichzeit.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+        "source_title": "Pavo – Flohsamen in der Pferdefütterung",
+        "evidence_text": "wenn die Flohsamen mit zu wenig Wasser eingeweicht werden",
+        "evidence_text_sha256": "e40bb9785ce0b3eb824731c5fdaa85cdbf063f95de57b02de370f49a3fe5a547",
+        "statement": "Zu wenig Wasser bei der Zubereitung kann nach Pavo eine Verstopfung begünstigen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices",
+        "evidence_text": "efficacy has not been well documented",
+        "evidence_text_sha256": "127a9643a9c8c3302a00b2b1511f61abec482bf89eee82cad040c9d7b834ab2e",
+        "statement": "Die Wirksamkeit von Psylliumprodukten zur Sandausscheidung ist laut MSD Veterinary Manual nicht gut dokumentiert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "pferdeernaehrung verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
+        "anchor": "mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdeernaehrung-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Flohsamenschalen",
+      "Pferde",
+      "Wasser",
+      "Fütterung",
+      "Zubereitung",
+      "Menge",
+      "Einweichen"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die praktische Zubereitung ist eine Abfolge; eine Checkliste erleichtert die Durchführung ohne pauschale Dosierung."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
