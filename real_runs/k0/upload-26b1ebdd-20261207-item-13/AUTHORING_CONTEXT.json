@@ -154,8 +154,8 @@
       },
       {
         "role": "further_information",
-        "href": "/wissen/wissen-versicherungen-und-recht/pferdekrankenversicherung/",
-        "anchor": "Pferdekrankenversicherung",
+        "href": "/category/pferdekrankenversicherung-beratung/",
+        "anchor": "Beratung Pferdekrankenversicherung",
         "block": "further_information"
       }
     ],
@@ -165,7 +165,7 @@
         "active": true
       },
       {
-        "href": "/wissen/wissen-versicherungen-und-recht/pferdekrankenversicherung/",
+        "href": "/category/pferdekrankenversicherung-beratung/",
         "active": true
       }
     ],
