@@ -9,7 +9,13 @@
     "exception_code": "",
     "rationale": "Die individuelle Futterverträglichkeit lässt sich nicht durch eine pauschale Mengentabelle beurteilen."
   },
-  "lt_authoritative_terms": [],
-  "revision_count": 2,
+  "lt_authoritative_terms": [
+    "Vetmeduni",
+    "brandon",
+    "c-Mash",
+    "Mash",
+    "Pavo"
+  ],
+  "revision_count": 3,
   "publish_allowed": false
 }
