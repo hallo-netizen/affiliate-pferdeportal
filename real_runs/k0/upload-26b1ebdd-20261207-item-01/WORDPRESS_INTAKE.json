@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Was bewirken Flohsamenschalen beim Pferd?",
+      "target_keyword": "Was bringen Flohsamenschalen beim Pferd?",
+      "category": "pferdeernaehrung-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "b6ac888bbb821c988089388eed98a7dce4729616929e5e6aff83478425fcb003"
+    }
+  ],
+  "batch_sha256": "81ef203a5b9fe22cd1dd56c2c0e30119e610558125af9dd6ec6eab8015e6307f"
+}
