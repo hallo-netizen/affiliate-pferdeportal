@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welche Symptome zeigen Pferde mit Sand im Darm?",
+      "target_keyword": "Welche Symptome zeigen Pferde mit Sand im Darm?",
+      "category": "pferdegesundheit-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "a1bbd388eb367277d94853d2ef8b0ca125cdf50e2431798069419bb0e12e8122"
+    }
+  ],
+  "batch_sha256": "bbd83c998c32001e162b75c452f43ac82660a8320d5972807cac510bd370ff77"
+}
