@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Warum frisst mein Pferd Sand?",
+      "target_keyword": "Warum frisst mein Pferd Sand?",
+      "category": "pferdeernaehrung-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "57e0000726733c282dcb07cd47038e848e70eedca1ebbe21dee8d7faaff0ad1f"
+    }
+  ],
+  "batch_sha256": "b505e9aaf70f33c965e4af7d91e7c74e29b3efc5128716e01abbb478379af11d"
+}
