@@ -22,16 +22,12 @@
         {
           "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
           "source_title": "University of Minnesota Extension – Winter care"
-        },
-        {
-          "source_url": "https://www.equiva.com/pferd/pferdedecken/stalldecken",
-          "source_title": "Equiva – Stalldecken"
         }
       ],
       "claims": [
         "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
         "Schlecht sitzende Decken können Wunden und Scheuerstellen verursachen.",
-        "Stalldecken sind im Unterschied zu Outdoor- und Weidedecken für den Stall vorgesehen.",
+        "Es gibt verschiedene Deckentypen, darunter Stalldecken, Weidedecken und Fliegendecken.",
         "Die Pferdedecke sollte trocken bleiben.",
         "Die Pferdedecke sollte täglich abgenommen und kontrolliert werden."
       ],
@@ -84,11 +80,11 @@
         ]
       },
       "F3": {
-        "source_url": "https://www.equiva.com/pferd/pferdedecken/stalldecken",
-        "source_title": "Equiva – Stalldecken",
-        "evidence_text": "Stalldecken eignen sich anders als Outdoor-/Paddock- und Weidedecken nur für den Stall.",
-        "evidence_text_sha256": "5233cd2e4d8e5bdd0dd3f63a9c1cf5931323e7c1309158345d1b27119e4bb151",
-        "statement": "Stalldecken sind im Unterschied zu Outdoor- und Weidedecken für den Stall vorgesehen.",
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
+        "evidence_text": "different types of rugs available including stable, turn out and fly",
+        "evidence_text_sha256": "c9f06236c904b5b7aeb676f2b96fc73b9137f42ab6b4ad1ed2bda8f15f6e0595",
+        "statement": "Es gibt verschiedene Deckentypen, darunter Stalldecken, Weidedecken und Fliegendecken.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
