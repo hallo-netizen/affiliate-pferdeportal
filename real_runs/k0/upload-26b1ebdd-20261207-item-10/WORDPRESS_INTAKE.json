@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Kann man sich als Normalverdiener ein Pferd leisten?",
+      "target_keyword": "Kann man sich als Normalverdiener ein Pferd leisten?",
+      "category": "recht-finanzen-organisation",
+      "article_type": "FAQ",
+      "plan_slot": "728f43fa52558cde04734d4dbf7fe57e7bad22d5e02bc2a61e2b2a1062b55c61"
+    }
+  ],
+  "batch_sha256": "f7aa7ac144df30a66f2e04561d11a583fd10fd615881383311ca03d17badeb40"
+}
