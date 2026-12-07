@@ -1,0 +1,188 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Stalldecken mit 100 g Füllung für Pferde",
+    "target_keyword": "stalldecke pferd 100g",
+    "category": "pferdedecken-stalldecken-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "add4a6513ad0bda266ae74f0ab8bf1b49dfa7b9ec01696e5ef703acedde51c1d"
+  },
+  "content_profile": {
+    "search_intent": "Kaufberatung für Stalldecken für Pferde mit genau 100 g Füllung; Wärmebedarf, Einsatzbereich und Passform beurteilen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.kentucky-horsewear.com/de-en/eur/52164-03-145/stable-rug-classic-navy-145-6-6-100-gram/",
+          "source_title": "Kentucky Horsewear – Stable Rug Classic"
+        },
+        {
+          "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare – Rugging horses"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension – Winter care"
+        }
+      ],
+      "claims": [
+        "Kentucky bietet die Stalldecke Classic mit 100 g Füllung an.",
+        "Die Stalldecke Classic hat ein Obermaterial aus Ripstop-Polyester.",
+        "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
+        "Eine zu warme Decke kann dazu führen, dass das Pferd schwitzt.",
+        "Die Pferdedecke sollte täglich abgenommen werden."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "stalldecke pferd 100g",
+      "topic": "Stalldecken mit 100 g Füllung für Pferde",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdedecken-stalldecken-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Stalldecken mit 100 g Füllung für Pferde",
+      "decision_criteria": [
+        "Füllung",
+        "Wärmebedarf",
+        "Passform",
+        "Material"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.kentucky-horsewear.com/de-en/eur/52164-03-145/stable-rug-classic-navy-145-6-6-100-gram/",
+        "source_title": "Kentucky Horsewear – Stable Rug Classic",
+        "evidence_text": "100g",
+        "evidence_text_sha256": "7a038d35f154760ecdc199a14147831a2a52324c9cee3894b25c71010ae1a994",
+        "statement": "Kentucky bietet die Stalldecke Classic mit 100 g Füllung an.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.kentucky-horsewear.com/de-en/eur/52164-03-145/stable-rug-classic-navy-145-6-6-100-gram/",
+        "source_title": "Kentucky Horsewear – Stable Rug Classic",
+        "evidence_text": "Strong 900D Ripstop polyester outside",
+        "evidence_text_sha256": "834c0236a0b7b272367ba3edd250fc9a8d12ada359de0560458e35646d517f00",
+        "statement": "Die Stalldecke Classic hat ein Obermaterial aus Ripstop-Polyester.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
+        "evidence_text": "appropriate size, fit and weight",
+        "evidence_text_sha256": "f0db63298563c40079593e24e83c7d95f745d2c7152afc469aa1d1e62f0d405e",
+        "statement": "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
+        "evidence_text": "become too hot and start sweating",
+        "evidence_text_sha256": "fb1d98b1afff32aafd161d51ec4d3dd942e46b3d06bf13ae4e63b9ede84bafa0",
+        "statement": "Eine zu warme Decke kann dazu führen, dass das Pferd schwitzt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Winter care",
+        "evidence_text": "Remove the blanket daily",
+        "evidence_text_sha256": "872d2255adfd862840337070c6811fefededea87f2183bb4a606849c8877e624",
+        "statement": "Die Pferdedecke sollte täglich abgenommen werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdedecken-stalldecken-beratung/",
+        "anchor": "pferdedecken stalldecken beratung",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/ausruestung/ausruestung-decken/pferdedecken-stalldecken/",
+        "anchor": "pferdedecken stalldecken",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdedecken-stalldecken-beratung/",
+        "active": true
+      },
+      {
+        "href": "/ausruestung/ausruestung-decken/pferdedecken-stalldecken/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdedecken-stalldecken-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Stalldecken",
+      "Pferde",
+      "Füllung",
+      "Wärme",
+      "Passform",
+      "Stall",
+      "Material"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Auswahl einer einzelnen Füllstärke ist eine individuelle Entscheidung; die Checkliste bündelt die Kriterien."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
