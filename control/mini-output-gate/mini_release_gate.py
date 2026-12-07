@@ -30,8 +30,14 @@ def fields_for(stage, original):
 
 
 def verify_product_choices(choices, original):
-    catalog = {p['id']: p for p in original.get('product_catalog', [])
-               if isinstance(p, dict) and type(p.get('id')) is int}
+    # Only Hab's original MINI-owned warehouse search delegates campaign
+    # identity to the single authoritative WordPress reimport.
+    # This gate checks transport shape, never chooses products.
+    mini_owns_search = (original.get('product_catalog_handoff') or {}).get('mode') == 'MINI_OWN_SEARCH_V1'
+    catalog = {} if mini_owns_search else {
+        p['id']: p for p in original.get('product_catalog', [])
+        if isinstance(p, dict) and type(p.get('id')) is int
+    }
     if not isinstance(choices, list) or len(choices) > 3:
         raise ValueError('MINI_PRODUCT_CHOICES_INVALID')
     seen = set()
@@ -41,16 +47,11 @@ def verify_product_choices(choices, original):
                 or choice['id'] in seen):
             raise ValueError('MINI_PRODUCT_CHOICE_ID_INVALID')
         seen.add(choice['id'])
-        p = catalog.get(choice['id'])
-        if not p or choice['title'] != p.get('title') or choice['source'] != p.get('source'):
-            # Hab und Bewahr: EDITORIAL may choose genuine feed offers AFTER
-            # the immutable MINI export via the authenticated warehouse search.
-            # Exact product identity has ONE authoritative check in WordPress
-            # import. No product meaning/ranking decisions in this gate.
-            mode = (original.get('product_catalog_handoff') or {}).get('mode')
-            if (mode != 'MINI_OWN_SEARCH_V1' or
-                    not isinstance(choice['title'], str) or not choice['title'] or
-                    not isinstance(choice['source'], str) or not choice['source']):
+        if not isinstance(choice['title'], str) or not choice['title'] or not isinstance(choice['source'], str) or not choice['source']:
+            raise ValueError('MINI_PRODUCT_CHOICE_ID_INVALID')
+        if not mini_owns_search:
+            p = catalog.get(choice['id'])
+            if not p or choice['title'] != p.get('title') or choice['source'] != p.get('source'):
                 raise ValueError('MINI_PRODUCT_IDENTITY_OR_SOURCE_CHANGED')
 
 
