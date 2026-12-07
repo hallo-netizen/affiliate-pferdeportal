@@ -1,0 +1,201 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Warum frisst mein Pferd Sand?",
+    "target_keyword": "Warum frisst mein Pferd Sand?",
+    "category": "pferdeernaehrung-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "57e0000726733c282dcb07cd47038e848e70eedca1ebbe21dee8d7faaff0ad1f"
+  },
+  "content_profile": {
+    "search_intent": "Ursachen und Auslöser des Sandfressens beim Pferd, bewusste und unbeabsichtigte Aufnahme unterscheiden und Handlungsbedarf erkennen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/intestinal-disorders-other-than-colic-in-horses",
+          "source_title": "MSD Veterinary Manual – Intestinal Disorders"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/horse-owners/behavior-of-horses/behavior-problems-in-horses",
+          "source_title": "MSD Veterinary Manual – Behavior Problems"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Feeding Practices"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/digestive-system/miscellaneous-intestinal-diseases-in-horses/sand-enteropathy-in-horses",
+          "source_title": "MSD Veterinary Manual – Sand Enteropathy"
+        }
+      ],
+      "claims": [
+        "Sand kann unbeabsichtigt zusammen mit Futter aufgenommen werden.",
+        "Pica bezeichnet das Fressen von Erde, Sand oder anderen Nichtfuttermitteln.",
+        "Lange Stallzeiten und schnell gefressenes Kraftfutter können Langeweile und abweichendes Fressverhalten begünstigen.",
+        "Bei kurz abgefressener sandiger Weide wird zusätzliches Heu empfohlen.",
+        "Heuraufen mit Matten darunter können die Sandaufnahme beim Heufressen vermindern.",
+        "Sandansammlungen können Durchfall, Gewichtsverlust und Koliken auslösen."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Warum frisst mein Pferd Sand?",
+      "topic": "Warum frisst mein Pferd Sand?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdeernaehrung-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Warum frisst mein Pferd Sand?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/intestinal-disorders-other-than-colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Intestinal Disorders",
+        "evidence_text": "Sand may be eaten accidentally along with food",
+        "evidence_text_sha256": "0b5eb3a5d539a7e8b39cc9c319711d7b885815167a250a587e955364437809d0",
+        "statement": "Sand kann unbeabsichtigt zusammen mit Futter aufgenommen werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/behavior-of-horses/behavior-problems-in-horses",
+        "source_title": "MSD Veterinary Manual – Behavior Problems",
+        "evidence_text": "Pica is the consumption of soil or sand or other nonfood items.",
+        "evidence_text_sha256": "a8c599cd17564b46da8be1c019052ff1c2fd3e7f494abf63b8a90f39399edc15",
+        "statement": "Pica bezeichnet das Fressen von Erde, Sand oder anderen Nichtfuttermitteln.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/behavior-of-horses/behavior-problems-in-horses",
+        "source_title": "MSD Veterinary Manual – Behavior Problems",
+        "evidence_text": "can cause boredom and lead to abnormal eating behaviors",
+        "evidence_text_sha256": "96eaec9c255d2f0cc6aa9fb14e69a8e8a7e4a082b4961870095f8edadb3e06b6",
+        "statement": "Lange Stallzeiten und schnell gefressenes Kraftfutter können Langeweile und abweichendes Fressverhalten begünstigen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices",
+        "evidence_text": "supplemental hay when pasture is short",
+        "evidence_text_sha256": "28f8ed3f2d352042c0c12152aa99520e6f9c822b773f4d7cca86cc5ced11f60f",
+        "statement": "Bei kurz abgefressener sandiger Weide wird zusätzliches Heu empfohlen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices",
+        "evidence_text": "Hay should be offered in feeders with mats under them",
+        "evidence_text_sha256": "7e2ee2972325398483c1d06354f1a8adbccaa0bba9850a66b8bde2af9bed8496",
+        "statement": "Heuraufen mit Matten darunter können die Sandaufnahme beim Heufressen vermindern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/miscellaneous-intestinal-diseases-in-horses/sand-enteropathy-in-horses",
+        "source_title": "MSD Veterinary Manual – Sand Enteropathy",
+        "evidence_text": "diarrhea, weight loss, or colic may result",
+        "evidence_text_sha256": "6230617a482982f4c402fbbaf2b0ed5ba1a76b2cb70b53066be7b712561fb27e",
+        "statement": "Sandansammlungen können Durchfall, Gewichtsverlust und Koliken auslösen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "pferdeernaehrung verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-raufutter/heuraufen/",
+        "anchor": "heuraufen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-raufutter/heuraufen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdeernaehrung-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Sand",
+      "Pferd",
+      "Raufutter",
+      "Verhalten",
+      "Futter",
+      "Haltung",
+      "Heuraufen"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich mit einer klaren Erläuterung der Bedingungen, nachvollziehbaren Einzelangaben und einer praktischen Checkliste ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
