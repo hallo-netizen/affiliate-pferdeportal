@@ -16,23 +16,19 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://eu.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
-          "source_title": "World Horse Welfare: Rugging horses"
+          "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare – Rugging horses"
         },
         {
           "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-during-hot-weather",
-          "source_title": "University of Minnesota Extension: Hot weather care"
-        },
-        {
-          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
-          "source_title": "University of Minnesota Extension: Winter care"
+          "source_title": "University of Minnesota Extension – Hot weather care"
         }
       ],
       "claims": [
         "Eine zu warme Decke kann dazu führen, dass das Pferd schwitzt.",
-        "Starke oder anhaltende Hitze kann zu Hitzestress, Hitzschlag und Flüssigkeitsmangel führen.",
+        "Anhaltende Hitze kann zu Hitzestress, Hitzschlag und Flüssigkeitsmangel führen.",
         "Ein überhitztes Pferd kann mit kühlem Wasser an Kopf, Hals, Rücken, Kruppe und Beinen gekühlt werden.",
-        "Die Pferdedecke sollte täglich abgenommen und kontrolliert werden."
+        "Eine Decke behindert die Verdunstung von Wasser auf der Haut bei der Kühlung."
       ],
       "fresh_research_reference_date": "2026-12-07"
     },
@@ -55,8 +51,8 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://eu.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
-        "source_title": "World Horse Welfare: Rugging horses",
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
         "evidence_text": "become too hot and start sweating",
         "evidence_text_sha256": "fb1d98b1afff32aafd161d51ec4d3dd942e46b3d06bf13ae4e63b9ede84bafa0",
         "statement": "Eine zu warme Decke kann dazu führen, dass das Pferd schwitzt.",
@@ -67,10 +63,10 @@
       },
       "F2": {
         "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-during-hot-weather",
-        "source_title": "University of Minnesota Extension: Hot weather care",
+        "source_title": "University of Minnesota Extension – Hot weather care",
         "evidence_text": "heat stress, heatstroke and problems such as dehydration",
         "evidence_text_sha256": "e0aad1d7f2f8fb212ccafc0640f6e9121e4b405edc3cd7a8d85b526f365dff3c",
-        "statement": "Starke oder anhaltende Hitze kann zu Hitzestress, Hitzschlag und Flüssigkeitsmangel führen.",
+        "statement": "Anhaltende Hitze kann zu Hitzestress, Hitzschlag und Flüssigkeitsmangel führen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -78,7 +74,7 @@
       },
       "F3": {
         "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-during-hot-weather",
-        "source_title": "University of Minnesota Extension: Hot weather care",
+        "source_title": "University of Minnesota Extension – Hot weather care",
         "evidence_text": "Spray the horse’s head, back, neck, rump and legs",
         "evidence_text_sha256": "5f368eded67da2a3f7dabec65ce5468b0919a8d64e59dd3dc578a468a589ff84",
         "statement": "Ein überhitztes Pferd kann mit kühlem Wasser an Kopf, Hals, Rücken, Kruppe und Beinen gekühlt werden.",
@@ -88,11 +84,11 @@
         ]
       },
       "F4": {
-        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
-        "source_title": "University of Minnesota Extension: Winter care",
-        "evidence_text": "Remove the blanket daily",
-        "evidence_text_sha256": "872d2255adfd862840337070c6811fefededea87f2183bb4a606849c8877e624",
-        "statement": "Die Pferdedecke sollte täglich abgenommen und kontrolliert werden.",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-during-hot-weather",
+        "source_title": "University of Minnesota Extension – Hot weather care",
+        "evidence_text": "Blanketing will block water evaporation from the skin.",
+        "evidence_text_sha256": "e0262eec962cb65168de519a2c11fc33b0f5625360ad9d4752f3b72a87b34850",
+        "statement": "Eine Decke behindert die Verdunstung von Wasser auf der Haut bei der Kühlung.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -120,8 +116,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/decken-fuer-seniorenpferde-faq/",
-        "anchor": "decken fuer seniorenpferde faq",
+        "href": "/ausruestung/ausruestung-decken/",
+        "anchor": "ausruestung decken",
         "block": "further_information"
       }
     ],
@@ -131,7 +127,7 @@
         "active": true
       },
       {
-        "href": "/category/decken-fuer-seniorenpferde-faq/",
+        "href": "/ausruestung/ausruestung-decken/",
         "active": true
       }
     ],
