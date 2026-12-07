@@ -1,0 +1,171 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 8,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Welche Temperaturtabelle hilft beim Eindecken von Pferden im Offenstall?",
+        "target_keyword": "Welche Temperaturtabelle zeigt, wie ein Pferd im Offenstall eingedeckt werden sollte?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "e891fdfa8938ad568736fbfb4242d031f5a4f859513a7bc6e79dff13431a772a"
+      },
+      {
+        "title": "Stalldecken mit 100 g Füllung für Pferde",
+        "target_keyword": "stalldecke pferd 100g",
+        "category": "pferdedecken-stalldecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "add4a6513ad0bda266ae74f0ab8bf1b49dfa7b9ec01696e5ef703acedde51c1d"
+      },
+      {
+        "title": "Kann man Leinsamen und Flohsamen beim Pferd kombinieren?",
+        "target_keyword": "Kann ich mein Pferd zusammen mit Leinsamen und Flohsamen füttern?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "78ede26a5b08c804d5edc57480711081653b6afe13540faf697ec7e02c8e1815"
+      },
+      {
+        "title": "Welche Symptome zeigen Pferde mit Sand im Darm?",
+        "target_keyword": "Welche Symptome zeigen Pferde mit Sand im Darm?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "a1bbd388eb367277d94853d2ef8b0ca125cdf50e2431798069419bb0e12e8122"
+      },
+      {
+        "title": "Wie lässt sich Sand aus dem Pferdedarm entfernen?",
+        "target_keyword": "Wie kann man Sand aus dem Pferdedarm entfernen?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "c7505bc72a225dbefa923c6edfa742b5d3623c81898b838138bc5319c1f88101"
+      },
+      {
+        "title": "Sind Flohsamenschalen für Pferde mit Kotwasser sinnvoll?",
+        "target_keyword": "Sind Flohsamenschalen gut für Pferde mit Kotwasser?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "03fc83234e04fa77084ec6987f24e19db08804975a6b30ce008bcd8aa84a0bbb"
+      },
+      {
+        "title": "Flohsamen und Flohsamenschalen bei Sand im Pferdedarm im Vergleich",
+        "target_keyword": "Ist Flohsamen oder Flohsamenschalen besser für Pferde mit Sand im Darm?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "Vergleich",
+        "plan_slot": "9f624101fb218ce5e4bdf5b2670b0a98ec05389664df0cc7aa195f8230f8a7ce"
+      },
+      {
+        "title": "Wie füttert man Flohsamenschalen beim Pferd?",
+        "target_keyword": "Wie füttert man Flohsamenschalen beim Pferd?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "9df3ce7ecfd7a739c91be84ce8b83c38f7e408387efb4c9361d9a33c480fdcc4"
+      }
+    ],
+    "batch_sha256": "96d9544c14c805108d37a5d6cf55935e8225a321741dc0ee283d63868753a3e9"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Welche Temperaturtabelle hilft beim Eindecken von Pferden im Offenstall?",
+        "target_keyword": "Welche Temperaturtabelle zeigt, wie ein Pferd im Offenstall eingedeckt werden sollte?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "e891fdfa8938ad568736fbfb4242d031f5a4f859513a7bc6e79dff13431a772a"
+      },
+      "order_id": "TXE-b599d7c7061eb263dd17a0e98d7ed5ef",
+      "article_id": "article:a87663f442044174a803f1ad",
+      "search_intent": "Temperaturtabelle als Entscheidungshilfe speziell für das Eindecken von Pferden im Offenstall; individuelle Faktoren und Grenzen fester Temperaturwerte berücksichtigen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Stalldecken mit 100 g Füllung für Pferde",
+        "target_keyword": "stalldecke pferd 100g",
+        "category": "pferdedecken-stalldecken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "add4a6513ad0bda266ae74f0ab8bf1b49dfa7b9ec01696e5ef703acedde51c1d"
+      },
+      "order_id": "TXE-350ca0d7d2a63bc38b3bd0eb05127157",
+      "article_id": "article:68f58446e09b38165dea9959",
+      "search_intent": "Kaufberatung für Stalldecken für Pferde mit genau 100 g Füllung; Wärmebedarf, Einsatzbereich und Passform beurteilen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Kann man Leinsamen und Flohsamen beim Pferd kombinieren?",
+        "target_keyword": "Kann ich mein Pferd zusammen mit Leinsamen und Flohsamen füttern?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "78ede26a5b08c804d5edc57480711081653b6afe13540faf697ec7e02c8e1815"
+      },
+      "order_id": "TXE-44f292c8775dbb3123c3dc90ff42e1d0",
+      "article_id": "article:c4b679cff10507db0de88031",
+      "search_intent": "Verträglichkeit und Voraussetzungen für die gemeinsame Fütterung von Leinsamen und Flohsamen beim Pferd."
+    },
+    {
+      "metadata_binding": {
+        "title": "Welche Symptome zeigen Pferde mit Sand im Darm?",
+        "target_keyword": "Welche Symptome zeigen Pferde mit Sand im Darm?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "a1bbd388eb367277d94853d2ef8b0ca125cdf50e2431798069419bb0e12e8122"
+      },
+      "order_id": "TXE-d4f8b428f8df7e2086465be0fe8d7baf",
+      "article_id": "article:e5bdaca3eaf3dc7420db8bf8",
+      "search_intent": "Symptome und Warnzeichen von Sandansammlungen im Pferdedarm erkennen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie lässt sich Sand aus dem Pferdedarm entfernen?",
+        "target_keyword": "Wie kann man Sand aus dem Pferdedarm entfernen?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "c7505bc72a225dbefa923c6edfa742b5d3623c81898b838138bc5319c1f88101"
+      },
+      "order_id": "TXE-d556b32a5f45142c1138e99b460818ac",
+      "article_id": "article:a8e97d95774870f32f1dfe9f",
+      "search_intent": "Möglichkeiten zur Entfernung von Sand aus dem Pferdedarm, einschließlich tierärztlicher Abklärung und Behandlung."
+    },
+    {
+      "metadata_binding": {
+        "title": "Sind Flohsamenschalen für Pferde mit Kotwasser sinnvoll?",
+        "target_keyword": "Sind Flohsamenschalen gut für Pferde mit Kotwasser?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "03fc83234e04fa77084ec6987f24e19db08804975a6b30ce008bcd8aa84a0bbb"
+      },
+      "order_id": "TXE-c9678b5837649b61d2e38c905d18cfc0",
+      "article_id": "article:34d366417d763cc8c947b7f5",
+      "search_intent": "Eignung und Grenzen von Flohsamenschalen bei Pferden mit Kotwasser beurteilen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Flohsamen und Flohsamenschalen bei Sand im Pferdedarm im Vergleich",
+        "target_keyword": "Ist Flohsamen oder Flohsamenschalen besser für Pferde mit Sand im Darm?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "Vergleich",
+        "plan_slot": "9f624101fb218ce5e4bdf5b2670b0a98ec05389664df0cc7aa195f8230f8a7ce"
+      },
+      "order_id": "TXE-0c30ae7d2da5bf2deb112a11e7967f47",
+      "article_id": "article:70f6ed367cc554333000a78a",
+      "search_intent": "Flohsamen und Flohsamenschalen hinsichtlich ihres Einsatzes bei Sand im Pferdedarm vergleichen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie füttert man Flohsamenschalen beim Pferd?",
+        "target_keyword": "Wie füttert man Flohsamenschalen beim Pferd?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "9df3ce7ecfd7a739c91be84ce8b83c38f7e408387efb4c9361d9a33c480fdcc4"
+      },
+      "order_id": "TXE-2f5bca56e9d6317991827d4b4183632f",
+      "article_id": "article:cb4471f3f1e1c0c32b029b63",
+      "search_intent": "Praktische Fütterung von Flohsamenschalen beim Pferd, einschließlich Zubereitung und Anwendungshinweisen."
+    }
+  ],
+  "manifest_sha256": "358fcf17c5627ec87f3386c4bf95a56717b120520e7f20183eef658523dee377"
+}
