@@ -1,0 +1,201 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Was bewirken Flohsamenschalen beim Pferd?",
+    "target_keyword": "Was bringen Flohsamenschalen beim Pferd?",
+    "category": "pferdeernaehrung-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "b6ac888bbb821c988089388eed98a7dce4729616929e5e6aff83478425fcb003"
+  },
+  "content_profile": {
+    "search_intent": "Allgemeine Wirkung und sinnvolle Einsatzbereiche von Flohsamenschalen in der Pferdefütterung einschließlich Grenzen der belegten Wirkung; nicht nur Sand oder Kotwasser."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.pavo-futter.de/beratung/flohsamen-in-der-pferdefutterung/",
+          "source_title": "Pavo – Flohsamen in der Pferdefütterung"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/en/horse-owners/digestive-disorders-of-horses/gastrointestinal-obstruction-blockages-in-horses",
+          "source_title": "MSD Veterinary Manual – Gastrointestinal Obstruction"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/digestive-system/miscellaneous-intestinal-diseases-in-horses/sand-enteropathy-in-horses",
+          "source_title": "MSD Veterinary Manual – Sand Enteropathy"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Feeding Practices"
+        }
+      ],
+      "claims": [
+        "Ganze Flohsamen haben laut Hersteller Pavo einen höheren Nährwert; Flohsamenschalen bilden mehr Schleim.",
+        "Lose Flohsamenschalen sollen nach Pavo vor der Fütterung eingeweicht werden.",
+        "Bei der Fütterung von Flohsamen muss dem Pferd ausreichend Wasser zur Verfügung stehen.",
+        "Flohsamenprodukte bilden mit Wasser eine gelartige Masse.",
+        "Flohsamenschalen können Bestandteil einer tierärztlichen Behandlung von Sandansammlungen sein.",
+        "Die Wirksamkeit von Produkten mit Flohsamen zur Sandausscheidung ist nicht gut dokumentiert."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Was bringen Flohsamenschalen beim Pferd?",
+      "topic": "Was bewirken Flohsamenschalen beim Pferd?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdeernaehrung-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Was bewirken Flohsamenschalen beim Pferd?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.pavo-futter.de/beratung/flohsamen-in-der-pferdefutterung/",
+        "source_title": "Pavo – Flohsamen in der Pferdefütterung",
+        "evidence_text": "Flohsamen haben im Vergleich zu den Schalen einen höheren Nährwert, Flohsamenschalen schleimen mehr.",
+        "evidence_text_sha256": "1a5b536b7483fa88714dd15d81f4db8f219f7caf12e886c2bbb7fa8007e96ee7",
+        "statement": "Ganze Flohsamen haben laut Hersteller Pavo einen höheren Nährwert; Flohsamenschalen bilden mehr Schleim.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.pavo-futter.de/beratung/flohsamen-in-der-pferdefutterung/",
+        "source_title": "Pavo – Flohsamen in der Pferdefütterung",
+        "evidence_text": "Es ist ganz wichtig, sie vor dem Füttern einzuweichen.",
+        "evidence_text_sha256": "5bd43c1d2e388057f7e5eb4bc41befe5c81d5f1d60072f7e3dfb1814df4d8eda",
+        "statement": "Lose Flohsamenschalen sollen nach Pavo vor der Fütterung eingeweicht werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.pavo-futter.de/beratung/flohsamen-in-der-pferdefutterung/",
+        "source_title": "Pavo – Flohsamen in der Pferdefütterung",
+        "evidence_text": "dem Pferd ausreichend Wasser zur Verfügung steht",
+        "evidence_text_sha256": "503ffb60931c6d1c48a6c7ed281a2cbfdc4550b17707bd7a48c072e72a77497f",
+        "statement": "Bei der Fütterung von Flohsamen muss dem Pferd ausreichend Wasser zur Verfügung stehen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.msdvetmanual.com/en/horse-owners/digestive-disorders-of-horses/gastrointestinal-obstruction-blockages-in-horses",
+        "source_title": "MSD Veterinary Manual – Gastrointestinal Obstruction",
+        "evidence_text": "When mixed with water, psyllium forms a gelatin-like mass",
+        "evidence_text_sha256": "447df7cd8a77b9c308042a05ed7d4bbd6997609d8cc9144165d2f7b5a77fb4df",
+        "statement": "Flohsamenprodukte bilden mit Wasser eine gelartige Masse.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/miscellaneous-intestinal-diseases-in-horses/sand-enteropathy-in-horses",
+        "source_title": "MSD Veterinary Manual – Sand Enteropathy",
+        "evidence_text": "psyllium seed hull",
+        "evidence_text_sha256": "d7bc7e27ec5894c835d925b39ef2e280ea79c6b8ee21eb9d776bd8156fbfdbf0",
+        "statement": "Flohsamenschalen können Bestandteil einer tierärztlichen Behandlung von Sandansammlungen sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices",
+        "evidence_text": "efficacy has not been well documented",
+        "evidence_text_sha256": "127a9643a9c8c3302a00b2b1511f61abec482bf89eee82cad040c9d7b834ab2e",
+        "statement": "Die Wirksamkeit von Produkten mit Flohsamen zur Sandausscheidung ist nicht gut dokumentiert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "pferdeernaehrung verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
+        "anchor": "mash",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdeernaehrung-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Flohsamenschalen",
+      "Schleim",
+      "Wasser",
+      "Fütterung",
+      "Darm",
+      "Sand",
+      "Mash"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich mit einer klaren Erläuterung der Bedingungen, nachvollziehbaren Einzelangaben und einer praktischen Checkliste ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
