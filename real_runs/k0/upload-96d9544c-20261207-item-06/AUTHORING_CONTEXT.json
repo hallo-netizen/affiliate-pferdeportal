@@ -16,11 +16,7 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.waldhausen.com/blog/kotwasser-beim-pferd",
-          "source_title": "Waldhausen – Kotwasser beim Pferd"
-        },
-        {
-          "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+          "source_url": "https://www.pavo-futter.de/beratung/flohsamen-in-der-pferdefutterung/",
           "source_title": "Pavo – Flohsamen in der Pferdefütterung"
         },
         {
@@ -33,11 +29,12 @@
         }
       ],
       "claims": [
-        "Waldhausen empfiehlt für Flohsamenschalen bei Kotwasser gründliches Einweichen.",
-        "Pavo nennt ganze Flohsamen als mögliche Futterergänzung bei Kotwasser; dies belegt nicht die Wirksamkeit der Schalen.",
+        "Pavo empfiehlt für lose Flohsamenschalen das Einweichen vor der Fütterung.",
+        "Pavo nennt ganze Flohsamen als mögliche Futterergänzung bei Kotwasser; daraus folgt kein gesicherter Wirkungsnachweis für Schalen.",
         "Die Wirksamkeit von Psylliumprodukten zur Sandausscheidung ist laut MSD Veterinary Manual nicht gut dokumentiert.",
         "Der Gesundheitszustand des Pferdes muss bei der Fütterung berücksichtigt werden.",
-        "Sandansammlungen im Dickdarm können Durchfall, Gewichtsverlust und Koliken verursachen."
+        "Sandansammlungen im Dickdarm können Durchfall, Gewichtsverlust und Koliken verursachen.",
+        "Pavo nennt Mash als mögliche Form der Gabe von Flohsamen mit Flüssigkeit."
       ],
       "fresh_research_reference_date": "2026-12-07"
     },
@@ -60,22 +57,22 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.waldhausen.com/blog/kotwasser-beim-pferd",
-        "source_title": "Waldhausen – Kotwasser beim Pferd",
-        "evidence_text": "Flohsamenschalen sollten immer gut eingeweicht verfüttert werden",
-        "evidence_text_sha256": "0f27edc51d7dca5ae705e9e3aa4f74e6811e40f28d920b7e09ce386ec434583e",
-        "statement": "Waldhausen empfiehlt für Flohsamenschalen bei Kotwasser gründliches Einweichen.",
+        "source_url": "https://www.pavo-futter.de/beratung/flohsamen-in-der-pferdefutterung/",
+        "source_title": "Pavo – Flohsamen in der Pferdefütterung",
+        "evidence_text": "Es ist ganz wichtig, sie vor dem Füttern einzuweichen.",
+        "evidence_text_sha256": "5bd43c1d2e388057f7e5eb4bc41befe5c81d5f1d60072f7e3dfb1814df4d8eda",
+        "statement": "Pavo empfiehlt für lose Flohsamenschalen das Einweichen vor der Fütterung.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F2": {
-        "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+        "source_url": "https://www.pavo-futter.de/beratung/flohsamen-in-der-pferdefutterung/",
         "source_title": "Pavo – Flohsamen in der Pferdefütterung",
         "evidence_text": "Bei Kotwasser und Durchfall können ganze Flohsamen trocken beigefüttert helfen",
         "evidence_text_sha256": "cad05e5a9421644206b7a15885b35c6c3dcd690fa7475407babfd862346f4eeb",
-        "statement": "Pavo nennt ganze Flohsamen als mögliche Futterergänzung bei Kotwasser; dies belegt nicht die Wirksamkeit der Schalen.",
+        "statement": "Pavo nennt ganze Flohsamen als mögliche Futterergänzung bei Kotwasser; daraus folgt kein gesicherter Wirkungsnachweis für Schalen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -113,6 +110,17 @@
         "article_types": [
           "FAQ"
         ]
+      },
+      "F6": {
+        "source_url": "https://www.pavo-futter.de/beratung/flohsamen-in-der-pferdefutterung/",
+        "source_title": "Pavo – Flohsamen in der Pferdefütterung",
+        "evidence_text": "kannst du die Flohsamen auch als Mash verfüttern",
+        "evidence_text_sha256": "c7788d38acebc22ca6656411c31299d6b1f4aa994365bf66af2ef8c26f7d4bea",
+        "statement": "Pavo nennt Mash als mögliche Form der Gabe von Flohsamen mit Flüssigkeit.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
       }
     },
     "required_fact_ids": [
@@ -120,14 +128,16 @@
       "F2",
       "F3",
       "F4",
-      "F5"
+      "F5",
+      "F6"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
       "F3",
       "F4",
-      "F5"
+      "F5",
+      "F6"
     ],
     "bound_links": [
       {
@@ -138,8 +148,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/pferdeernaehrung-verstehen/",
-        "anchor": "pferdeernaehrung verstehen",
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
+        "anchor": "Mash",
         "block": "further_information"
       }
     ],
@@ -149,7 +159,7 @@
         "active": true
       },
       {
-        "href": "/category/pferdeernaehrung-verstehen/",
+        "href": "/fuetterung/fuetterung-spezialfutter/mash/",
         "active": true
       }
     ],
@@ -170,7 +180,8 @@
       "Pferde",
       "Darm",
       "Wasser",
-      "Verdauung"
+      "Verdauung",
+      "Mash"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
