@@ -16,31 +16,23 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.gesetze-im-internet.de/tierschg/__11.html",
-          "source_title": "Tierschutzgesetz § 11"
+          "source_url": "https://www.gesetze-im-internet.de/tierschg/BJNR012770972.html",
+          "source_title": "Tierschutzgesetz § 2"
         },
         {
-          "source_url": "https://www.gesetze-im-internet.de/viehverkv_2007/__26.html",
+          "source_url": "https://www.gesetze-im-internet.de/viehverkv_2007/BJNR127400007.html",
           "source_title": "Viehverkehrsverordnung § 26"
-        },
-        {
-          "source_url": "https://www.gesetze-im-internet.de/bbaug/__29.html",
-          "source_title": "Baugesetzbuch § 29"
         },
         {
           "source_url": "https://bauportal.nrw/genehmigungspflichtige-nutzungsaenderung-nordrhein-westfalen",
           "source_title": "Bauportal NRW – Nutzungsänderung"
-        },
-        {
-          "source_url": "https://www.gesetze-im-internet.de/tierschg/__2.html",
-          "source_title": "Tierschutzgesetz § 2"
         }
       ],
       "claims": [
         "Gewerbsmäßige Reit- oder Fahrbetriebe benötigen nach § 11 Tierschutzgesetz grundsätzlich eine Erlaubnis.",
         "Die Haltung von Einhufern ist nach § 26 Viehverkehrsverordnung anzeigepflichtig.",
         "Die Anzeige der Pferdehaltung muss vor Beginn mit Namen und Anschrift erfolgen.",
-        "Errichtung, Änderung und Nutzungsänderung eines Stalls können baurechtliche Anforderungen auslösen.",
+        "Eine Änderung der Nutzung einer baulichen Anlage kann eine Genehmigung erfordern; das Bauportal Nordrhein-Westfalen erläutert dies für NRW.",
         "Eine Nutzungsänderung kann in Nordrhein-Westfalen eine baurechtliche Genehmigung erfordern.",
         "Auch privat gehaltene Pferde müssen angemessen ernährt, gepflegt und verhaltensgerecht untergebracht werden."
       ],
@@ -65,7 +57,7 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.gesetze-im-internet.de/tierschg/__11.html",
+        "source_url": "https://www.gesetze-im-internet.de/tierschg/BJNR012770972.html",
         "source_title": "Tierschutzgesetz § 11",
         "evidence_text": "einen Reit- oder Fahrbetrieb unterhalten",
         "evidence_text_sha256": "96314a89729c9c82ee4eba9c723bf2e40d795608717a01b541aace15fe1f73ea",
@@ -76,7 +68,7 @@
         ]
       },
       "F2": {
-        "source_url": "https://www.gesetze-im-internet.de/viehverkv_2007/__26.html",
+        "source_url": "https://www.gesetze-im-internet.de/viehverkv_2007/BJNR127400007.html",
         "source_title": "Viehverkehrsverordnung § 26",
         "evidence_text": "Wer Rinder, Schweine, Schafe, Ziegen, Einhufer",
         "evidence_text_sha256": "e7b29133ebf137cfdec1ba50000d59dc8a4d7fca9a9f87ca66b6a7b05fe69579",
@@ -87,7 +79,7 @@
         ]
       },
       "F3": {
-        "source_url": "https://www.gesetze-im-internet.de/viehverkv_2007/__26.html",
+        "source_url": "https://www.gesetze-im-internet.de/viehverkv_2007/BJNR127400007.html",
         "source_title": "Viehverkehrsverordnung § 26",
         "evidence_text": "vor Beginn der Tätigkeit unter Angabe seines Namens, seiner Anschrift",
         "evidence_text_sha256": "14efcc6007a5ce56f3a91154fe4f7783b226fb05b12573aabb122e15d08389c9",
@@ -98,11 +90,11 @@
         ]
       },
       "F4": {
-        "source_url": "https://www.gesetze-im-internet.de/bbaug/__29.html",
-        "source_title": "Baugesetzbuch § 29",
-        "evidence_text": "Errichtung, Änderung oder Nutzungsänderung von baulichen Anlagen",
-        "evidence_text_sha256": "5df1d83d1ee771ec27b15a48c2f4b7d6393d920b777f1ec68048387a7aa27217",
-        "statement": "Errichtung, Änderung und Nutzungsänderung eines Stalls können baurechtliche Anforderungen auslösen.",
+        "source_url": "https://bauportal.nrw/genehmigungspflichtige-nutzungsaenderung-nordrhein-westfalen",
+        "source_title": "Bauportal NRW – Nutzungsänderung",
+        "evidence_text": "Eine genehmigungspflichtige Nutzungsänderung liegt vor",
+        "evidence_text_sha256": "797d3f887431bd34f66248209c1cb89ee2e85c2eb9aa815d8e55a0a3b63ea97e",
+        "statement": "Eine Änderung der Nutzung einer baulichen Anlage kann eine Genehmigung erfordern; das Bauportal Nordrhein-Westfalen erläutert dies für NRW.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -120,7 +112,7 @@
         ]
       },
       "F6": {
-        "source_url": "https://www.gesetze-im-internet.de/tierschg/__2.html",
+        "source_url": "https://www.gesetze-im-internet.de/tierschg/BJNR012770972.html",
         "source_title": "Tierschutzgesetz § 2",
         "evidence_text": "angemessen ernähren, pflegen und verhaltensgerecht unterbringen",
         "evidence_text_sha256": "fb4eeaf9956ac2bfd7676f6d57acf5fd7278098c2ff54a73c6a11f37a93a9c2b",
