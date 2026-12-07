@@ -1,0 +1,285 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 14,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Was bewirken Flohsamenschalen beim Pferd?",
+        "target_keyword": "Was bringen Flohsamenschalen beim Pferd?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "b6ac888bbb821c988089388eed98a7dce4729616929e5e6aff83478425fcb003"
+      },
+      {
+        "title": "Warum frisst mein Pferd Sand?",
+        "target_keyword": "Warum frisst mein Pferd Sand?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "57e0000726733c282dcb07cd47038e848e70eedca1ebbe21dee8d7faaff0ad1f"
+      },
+      {
+        "title": "Wie viel Flohsamen darf ein Pferd täglich bekommen?",
+        "target_keyword": "Wie viel Flohsamen am Tag Pferd?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "71ed2ce3acb217f27a978e36f46982504c83cd66877fe89937ccff7771670758"
+      },
+      {
+        "title": "Welcher Sand eignet sich für einen Pferdepaddock?",
+        "target_keyword": "Welcher Sand ist für einen Pferdepaddock geeignet?",
+        "category": "paddockbau-faq",
+        "article_type": "FAQ",
+        "plan_slot": "445c568aa70f6f52b1b059db9339adb935cc7ec11c20599df1f0f122873e328b"
+      },
+      {
+        "title": "Was kann man einem Pferd zur Beruhigung geben?",
+        "target_keyword": "Was kann man einem Pferd zur Beruhigung geben?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "de41262f478bcf56635176e4ce4191d51b91654b914727bd4c772ad8deb2eca6"
+      },
+      {
+        "title": "Welche Pferderassen eignen sich fürs Voltigieren?",
+        "target_keyword": "Welche Pferderassen eignen sich fürs Voltigieren?",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "FAQ",
+        "plan_slot": "aa793e2294405e2254b31371045891b26dbb0523f121babc85a9545b2c450d94"
+      },
+      {
+        "title": "Was braucht man alles für ein eigenes Pferd?",
+        "target_keyword": "Was braucht man für ein Pferd alles?",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "FAQ",
+        "plan_slot": "30c30b8215a9f51f28fee5d575a4baf4cb552a59ef0ef2512d0f1ee373b86fbc"
+      },
+      {
+        "title": "Ist private Pferdehaltung genehmigungspflichtig?",
+        "target_keyword": "Ist private Pferdehaltung genehmigungspflichtig?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "7f598da20de19125a77e0629df4bf76406f0643cc753f679c67a4a49a4a91dde"
+      },
+      {
+        "title": "Wie viel kosten Reitstunden pro Monat?",
+        "target_keyword": "Wie viel Kosten Reitstunden pro Monat?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "c41bf7cf6c1502e347be4acd8b56ede331824fd5dcf1c268c3c3c7b37acc90cb"
+      },
+      {
+        "title": "Kann man sich als Normalverdiener ein Pferd leisten?",
+        "target_keyword": "Kann man sich als Normalverdiener ein Pferd leisten?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "728f43fa52558cde04734d4dbf7fe57e7bad22d5e02bc2a61e2b2a1062b55c61"
+      },
+      {
+        "title": "Was kostet ein großes Blutbild beim Pferd im Jahr 2026?",
+        "target_keyword": "Wie viel kostet ein großes Blutbild für ein Pferd im Jahr 2026?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "7e100bef53be600e682b2979602986a8d78f20a2286ec06a9d8d3d2ad76b3948"
+      },
+      {
+        "title": "Wie hoch sind die Tierarztkosten für ein Pferd?",
+        "target_keyword": "Wie hoch sind die Tierarztkosten für ein Pferd?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "2445dbae03645f92e1361077f512c05d87a1178584714400fda5c0e53495b0e5"
+      },
+      {
+        "title": "Was kostet eine Röntgenuntersuchung beim Pferd?",
+        "target_keyword": "Was kostet Röntgen beim Tierarzt beim Pferd?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "519dcfd007ae9c09e3e0512a886899969075c654e4e78d99603ba23834fa18d0"
+      },
+      {
+        "title": "Was kostet eine Operation beim Pferd?",
+        "target_keyword": "Was kostet eine Pferde-OP?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "eb81a8c2dfa839120d34c721cb2186fee829000e1c548ddff030533a72830309"
+      }
+    ],
+    "batch_sha256": "26b1ebdd9d06ac9dbe997713bd9cdacd8aef3ba6ad656a90eeeefbf91ab76268"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Was bewirken Flohsamenschalen beim Pferd?",
+        "target_keyword": "Was bringen Flohsamenschalen beim Pferd?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "b6ac888bbb821c988089388eed98a7dce4729616929e5e6aff83478425fcb003"
+      },
+      "order_id": "TXE-5bfe5ad484278c6d4a337f95eec74074",
+      "article_id": "article:9c8f3e3415eb0c3bdce77bf2",
+      "search_intent": "Allgemeine Wirkung und sinnvolle Einsatzbereiche von Flohsamenschalen in der Pferdefütterung einschließlich Grenzen der belegten Wirkung; nicht nur Sand oder Kotwasser."
+    },
+    {
+      "metadata_binding": {
+        "title": "Warum frisst mein Pferd Sand?",
+        "target_keyword": "Warum frisst mein Pferd Sand?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "57e0000726733c282dcb07cd47038e848e70eedca1ebbe21dee8d7faaff0ad1f"
+      },
+      "order_id": "TXE-a98666b3b094dae18f50d40f6e443dca",
+      "article_id": "article:7c1bb6b0e1372998060fa3ce",
+      "search_intent": "Ursachen und Auslöser des Sandfressens beim Pferd, bewusste und unbeabsichtigte Aufnahme unterscheiden und Handlungsbedarf erkennen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie viel Flohsamen darf ein Pferd täglich bekommen?",
+        "target_keyword": "Wie viel Flohsamen am Tag Pferd?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "71ed2ce3acb217f27a978e36f46982504c83cd66877fe89937ccff7771670758"
+      },
+      "order_id": "TXE-e6124f976d4af410397de33da859df3f",
+      "article_id": "article:bab03cc31d6a548ccd54696e",
+      "search_intent": "Tägliche Futtermenge ganzer Flohsamen beim Pferd abhängig von Produkt, Pferd und Anlass, Abgrenzung zu Schalen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Welcher Sand eignet sich für einen Pferdepaddock?",
+        "target_keyword": "Welcher Sand ist für einen Pferdepaddock geeignet?",
+        "category": "paddockbau-faq",
+        "article_type": "FAQ",
+        "plan_slot": "445c568aa70f6f52b1b059db9339adb935cc7ec11c20599df1f0f122873e328b"
+      },
+      "order_id": "TXE-f49294c08f3a4a362c05b35e007a3ee6",
+      "article_id": "article:55e96b1dc036632468174d6a",
+      "search_intent": "Eignung verschiedener Sandarten für einen Pferdepaddock anhand Nutzung, Eigenschaften, Unterbau und Hufverträglichkeit."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was kann man einem Pferd zur Beruhigung geben?",
+        "target_keyword": "Was kann man einem Pferd zur Beruhigung geben?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "de41262f478bcf56635176e4ce4191d51b91654b914727bd4c772ad8deb2eca6"
+      },
+      "order_id": "TXE-5a5518e95020dca17f46512d7e44f7db",
+      "article_id": "article:62d87429c20854f059ee47b3",
+      "search_intent": "Möglichkeiten zur Beruhigung eines Pferdes durch geeignete Unterstützung oder Mittel, Grenzen der Selbstanwendung und tierärztliche Abklärung."
+    },
+    {
+      "metadata_binding": {
+        "title": "Welche Pferderassen eignen sich fürs Voltigieren?",
+        "target_keyword": "Welche Pferderassen eignen sich fürs Voltigieren?",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "FAQ",
+        "plan_slot": "aa793e2294405e2254b31371045891b26dbb0523f121babc85a9545b2c450d94"
+      },
+      "order_id": "TXE-d4f4edf96e54f5ea09c053e1f881b177",
+      "article_id": "article:c47c81d6df81afc1cb5848fa",
+      "search_intent": "Eignung von Pferderassen und individuellen Pferdetypen für das Voltigieren; Temperament, Körperbau und Ausbildung berücksichtigen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was braucht man alles für ein eigenes Pferd?",
+        "target_keyword": "Was braucht man für ein Pferd alles?",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "FAQ",
+        "plan_slot": "30c30b8215a9f51f28fee5d575a4baf4cb552a59ef0ef2512d0f1ee373b86fbc"
+      },
+      "order_id": "TXE-657f24f686bd2d045887baf41cf097e7",
+      "article_id": "article:24a795672a3e76ca0ce5c9ef",
+      "search_intent": "Grundbedarf für die Anschaffung und Haltung eines eigenen Pferdes, notwendige Ausstattung, Unterbringung und Versorgung."
+    },
+    {
+      "metadata_binding": {
+        "title": "Ist private Pferdehaltung genehmigungspflichtig?",
+        "target_keyword": "Ist private Pferdehaltung genehmigungspflichtig?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "7f598da20de19125a77e0629df4bf76406f0643cc753f679c67a4a49a4a91dde"
+      },
+      "order_id": "TXE-4ef78b915cd810d792b704be55cc136b",
+      "article_id": "article:9d1203fcec9aa9d24dbae07f",
+      "search_intent": "Ob und wann private Pferdehaltung genehmigungspflichtig ist; Genehmigung der Haltung, baurechtliche Erlaubnis und Meldepflicht voneinander unterscheiden."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie viel kosten Reitstunden pro Monat?",
+        "target_keyword": "Wie viel Kosten Reitstunden pro Monat?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "c41bf7cf6c1502e347be4acd8b56ede331824fd5dcf1c268c3c3c7b37acc90cb"
+      },
+      "order_id": "TXE-6130b412947f0537024668828c5ec20c",
+      "article_id": "article:24dd0acefc5b6224f2e3c765",
+      "search_intent": "Monatliche Kosten von Reitstunden abhängig von Häufigkeit, Dauer, Unterrichtsform und Einzelpreis."
+    },
+    {
+      "metadata_binding": {
+        "title": "Kann man sich als Normalverdiener ein Pferd leisten?",
+        "target_keyword": "Kann man sich als Normalverdiener ein Pferd leisten?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "728f43fa52558cde04734d4dbf7fe57e7bad22d5e02bc2a61e2b2a1062b55c61"
+      },
+      "order_id": "TXE-812f1ffaec8453b8751661c21600cbdc",
+      "article_id": "article:be2778aa02b3e35b7b9a0136",
+      "search_intent": "Ob Pferdehaltung mit durchschnittlichem Einkommen finanziell tragbar sein kann; persönliches Budget, laufende Kosten, Rücklagen und Entscheidungskriterien."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was kostet ein großes Blutbild beim Pferd im Jahr 2026?",
+        "target_keyword": "Wie viel kostet ein großes Blutbild für ein Pferd im Jahr 2026?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "7e100bef53be600e682b2979602986a8d78f20a2286ec06a9d8d3d2ad76b3948"
+      },
+      "order_id": "TXE-b5eb0fa9da72aa6b2390885565931b10",
+      "article_id": "article:c2de7501af02e8e86a0d6adb",
+      "search_intent": "Kosten eines großen Blutbilds beim Pferd im Jahr 2026, Abrechnung und mögliche Zusatzleistungen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie hoch sind die Tierarztkosten für ein Pferd?",
+        "target_keyword": "Wie hoch sind die Tierarztkosten für ein Pferd?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "2445dbae03645f92e1361077f512c05d87a1178584714400fda5c0e53495b0e5"
+      },
+      "order_id": "TXE-191e9dd4388a689256ade97f96fbf7e5",
+      "article_id": "article:6b5789984178e1c982f97866",
+      "search_intent": "Tierarztkosten für Pferde nach typischen Leistungen, Gebühren, Vorsorge, Untersuchung und Notfall."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was kostet eine Röntgenuntersuchung beim Pferd?",
+        "target_keyword": "Was kostet Röntgen beim Tierarzt beim Pferd?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "519dcfd007ae9c09e3e0512a886899969075c654e4e78d99603ba23834fa18d0"
+      },
+      "order_id": "TXE-4cfa5eef8ef3002ab679909f20ea12d1",
+      "article_id": "article:d5da6904a1a24e406b6bd91c",
+      "search_intent": "Kosten von Röntgenuntersuchungen beim Pferd, Einfluss der Aufnahmenzahl und Zusatzleistungen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was kostet eine Operation beim Pferd?",
+        "target_keyword": "Was kostet eine Pferde-OP?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "eb81a8c2dfa839120d34c721cb2186fee829000e1c548ddff030533a72830309"
+      },
+      "order_id": "TXE-4147e9ac776d0e571df7f73121cacb0d",
+      "article_id": "article:2f073d0af6242f9963a61568",
+      "search_intent": "Allgemeine Kosten einer Pferdeoperation nach Eingriff und weiteren Klinik- und Behandlungskosten."
+    }
+  ],
+  "manifest_sha256": "1add8841b02dbd6eb1bfea47f965c93ead20b3e25aa60f0bef376afe6a31bfa1"
+}
