@@ -16,23 +16,19 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
-          "source_title": "MSD Veterinary Manual: Gastric Ulcers in Horses"
+          "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+          "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses"
         },
         {
           "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
-          "source_title": "Uelzener: OP-Versicherung für Pferde"
-        },
-        {
-          "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-          "source_title": "Allianz: OP-Versicherung für Pferde"
+          "source_title": "Uelzener – Pferde-OP-Versicherung"
         }
       ],
       "claims": [
-        "Eine Gastroskopie dient der sicheren Diagnose von Magengeschwüren beim Pferd.",
-        "Bei der Uelzener setzt die reine OP-Versicherung eine erfolgte Operation voraus.",
-        "Die Allianz nennt Leistungen im direkten Zusammenhang mit einer Operation als versichert.",
-        "Eine Pferdekrankenversicherung kann notwendige Behandlungen auch ohne anschließende Operation absichern."
+        "Eine Magenspiegelung ist bei Magengeschwüren des Pferdes eine zuverlässige diagnostische Methode.",
+        "Die Uelzener erstattet im OP-Tarif Leistungen im Zusammenhang mit einer versicherten Operation.",
+        "Eine Krankenversicherung der Uelzener deckt zusätzlich weitere notwendige medizinische Behandlungen ab.",
+        "Die Uelzener nennt notwendige bildgebende Verfahren im Rahmen einer Operation."
       ],
       "fresh_research_reference_date": "2026-12-07"
     },
@@ -55,11 +51,11 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
-        "source_title": "MSD Veterinary Manual: Gastric Ulcers in Horses",
-        "evidence_text": "definitive diagnosis requires endoscopic examination to identify ulceration.",
-        "evidence_text_sha256": "3e9d849df1835bd64aa2e4d14ca2a3cfdc82e62bdd1fdc7fe272d353f01f5024",
-        "statement": "Eine Gastroskopie dient der sicheren Diagnose von Magengeschwüren beim Pferd.",
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses",
+        "evidence_text": "Endoscopy is the only reliable method of diagnosis",
+        "evidence_text_sha256": "788649dc9c86999003c8f199dc766e1b1a601cee955052cd9505e3b106286b45",
+        "statement": "Eine Magenspiegelung ist bei Magengeschwüren des Pferdes eine zuverlässige diagnostische Methode.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -67,21 +63,21 @@
       },
       "F2": {
         "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
-        "source_title": "Uelzener: OP-Versicherung für Pferde",
-        "evidence_text": "wenn eine OP erfolgt ist",
-        "evidence_text_sha256": "ac714b69ce129ec0530bc7a38839bebb558b28c8dcbf082b5e6abbe632528917",
-        "statement": "Bei der Uelzener setzt die reine OP-Versicherung eine erfolgte Operation voraus.",
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "evidence_text": "Leistungen erstattet, die mit einer versicherten OP zusammenhängen",
+        "evidence_text_sha256": "799ca976a9c7b39529eeb6637593844be4c41af73a470948e684e0105088141e",
+        "statement": "Die Uelzener erstattet im OP-Tarif Leistungen im Zusammenhang mit einer versicherten Operation.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F3": {
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "source_title": "Allianz: OP-Versicherung für Pferde",
-        "evidence_text": "im direkten Zusammen­hang mit einer Operation",
-        "evidence_text_sha256": "6b733dc71128ae43f6a8062e1faff2eac3ad1fb4e0d30c831e97c73a2808449e",
-        "statement": "Die Allianz nennt Leistungen im direkten Zusammenhang mit einer Operation als versichert.",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "evidence_text": "alle anderen notwendigen medizinischen Behandlungen",
+        "evidence_text_sha256": "f1a56070085518519bda189e28f5e82f23062b8c2396645b7a5373fa642fbae9",
+        "statement": "Eine Krankenversicherung der Uelzener deckt zusätzlich weitere notwendige medizinische Behandlungen ab.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -89,10 +85,10 @@
       },
       "F4": {
         "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
-        "source_title": "Uelzener: OP-Versicherung für Pferde",
-        "evidence_text": "auch ohne darauf folgende Operation abgesichert",
-        "evidence_text_sha256": "58ced2345ec49c85d87017ca51f4dc429e7cc519988e835aef9c99f7e0cd89af",
-        "statement": "Eine Pferdekrankenversicherung kann notwendige Behandlungen auch ohne anschließende Operation absichern.",
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "evidence_text": "Medizinisch notwendige bildgebende Verfahren im Rahmen der OP",
+        "evidence_text_sha256": "dcaa9083d7c2493c5fa7f9d768866761629357613423521cd1e585567b4dea2b",
+        "statement": "Die Uelzener nennt notwendige bildgebende Verfahren im Rahmen einer Operation.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -158,7 +154,7 @@
       "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
       "decision": "OMIT_NO_ADDED_VALUE",
       "exception_code": "",
-      "rationale": "Die Abgrenzung zwischen Diagnostik und versicherter Operation wird durch konkrete Vertragsbedingungen verständlicher als durch eine pauschale Vergleichstabelle."
+      "rationale": "Die Abgrenzung zwischen Untersuchung und versicherter Operation wird durch konkrete Vertragsbedingungen verständlicher als durch eine pauschale Vergleichstabelle."
     },
     "semantic_rule_results": {},
     "table_multiword_exceptions": [],
