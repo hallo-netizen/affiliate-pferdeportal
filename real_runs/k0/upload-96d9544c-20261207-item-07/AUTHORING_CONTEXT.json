@@ -16,7 +16,7 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+          "source_url": "https://www.pavo-futter.de/beratung/flohsamen-in-der-pferdefutterung/",
           "source_title": "Pavo – Flohsamen in der Pferdefütterung"
         },
         {
@@ -34,7 +34,8 @@
         "Das MSD Veterinary Manual nennt Flohsamenschalen als Bestandteil einer tierärztlichen Behandlung.",
         "Die Wirksamkeit von Psylliumprodukten zur Sandausscheidung ist laut MSD Veterinary Manual nicht gut dokumentiert.",
         "Pavo weist bei der Gabe von Flohsamen auf ausreichende Wasserversorgung hin.",
-        "Ganze Flohsamen und Flohsamenschalen sind unterschiedliche Darreichungsformen."
+        "Ganze Flohsamen und Flohsamenschalen sind unterschiedliche Darreichungsformen.",
+        "Heuraufen mit Matten darunter können die Sandaufnahme reduzieren."
       ],
       "fresh_research_reference_date": "2026-12-07"
     },
@@ -66,7 +67,7 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+        "source_url": "https://www.pavo-futter.de/beratung/flohsamen-in-der-pferdefutterung/",
         "source_title": "Pavo – Flohsamen in der Pferdefütterung",
         "evidence_text": "Flohsamen haben im Vergleich zu den Schalen einen höheren Nährwert, Flohsamenschalen schleimen mehr.",
         "evidence_text_sha256": "1a5b536b7483fa88714dd15d81f4db8f219f7caf12e886c2bbb7fa8007e96ee7",
@@ -77,7 +78,7 @@
         ]
       },
       "F2": {
-        "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+        "source_url": "https://www.pavo-futter.de/beratung/flohsamen-in-der-pferdefutterung/",
         "source_title": "Pavo – Flohsamen in der Pferdefütterung",
         "evidence_text": "Die Empfehlungen der Hersteller, wieviel Wasser auf wieviel Flohsamenschalen kommen, variiert.",
         "evidence_text_sha256": "091d44e2217822878247f4479dc900b08e59bda50ab3c6a22b28a0a38c6672f7",
@@ -110,7 +111,7 @@
         ]
       },
       "F5": {
-        "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+        "source_url": "https://www.pavo-futter.de/beratung/flohsamen-in-der-pferdefutterung/",
         "source_title": "Pavo – Flohsamen in der Pferdefütterung",
         "evidence_text": "dem Pferd ausreichend Wasser zur Verfügung steht",
         "evidence_text_sha256": "503ffb60931c6d1c48a6c7ed281a2cbfdc4550b17707bd7a48c072e72a77497f",
@@ -121,11 +122,22 @@
         ]
       },
       "F6": {
-        "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+        "source_url": "https://www.pavo-futter.de/beratung/flohsamen-in-der-pferdefutterung/",
         "source_title": "Pavo – Flohsamen in der Pferdefütterung",
         "evidence_text": "ganzen geschlossenen Samen oder der Schale",
         "evidence_text_sha256": "d3fa1c63d1afd56e0f260e6951fb12b6e97de87151a967271a55fc2c6c3f0f4b",
         "statement": "Ganze Flohsamen und Flohsamenschalen sind unterschiedliche Darreichungsformen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F7": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices",
+        "evidence_text": "Hay should be offered in feeders with mats under them",
+        "evidence_text_sha256": "7e2ee2972325398483c1d06354f1a8adbccaa0bba9850a66b8bde2af9bed8496",
+        "statement": "Heuraufen mit Matten darunter können die Sandaufnahme reduzieren.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Vergleich"
@@ -138,7 +150,8 @@
       "F3",
       "F4",
       "F5",
-      "F6"
+      "F6",
+      "F7"
     ],
     "allowed_fact_ids": [
       "F1",
@@ -146,7 +159,8 @@
       "F3",
       "F4",
       "F5",
-      "F6"
+      "F6",
+      "F7"
     ],
     "bound_links": [
       {
@@ -157,8 +171,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/pferdegesundheit-verstehen/",
-        "anchor": "pferdegesundheit verstehen",
+        "href": "/fuetterung/fuetterung-raufutter/heuraufen/",
+        "anchor": "Heuraufen",
         "block": "further_information"
       }
     ],
@@ -168,7 +182,7 @@
         "active": true
       },
       {
-        "href": "/category/pferdegesundheit-verstehen/",
+        "href": "/fuetterung/fuetterung-raufutter/heuraufen/",
         "active": true
       }
     ],
@@ -189,13 +203,14 @@
       "Pferde",
       "Darm",
       "Fütterung",
-      "Wasser"
+      "Wasser",
+      "Heuraufen"
     ],
     "comparison_source_bindings": [
       {
         "source_label": "Flohsamen",
         "nearest_option_heading": "Flohsamen",
-        "source_url": "https://www.pavo-futter.de/ratgeber/fuetterung-und-gesundheit/?p=2",
+        "source_url": "https://www.pavo-futter.de/beratung/flohsamen-in-der-pferdefutterung/",
         "source_title": "Pavo – Flohsamen in der Pferdefütterung"
       },
       {
@@ -209,9 +224,28 @@
       "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
       "decision": "INCLUDE_ADDED_VALUE",
       "exception_code": "",
-      "rationale": "Der direkte Vergleich von Form, Quellverhalten, Vorbereitung und Evidenzgrenzen bietet einen eigenständigen Nutzen."
+      "rationale": "Der direkte Vergleich von Form, Quellverhalten, Vorbereitung und Evidenzgrenzen bietet einen eigenständigen Nutzen.",
+      "reader_question": "Ist Flohsamen oder Flohsamenschalen besser für Pferde mit Sand im Darm?",
+      "reader_benefit": "Darreichungsformen, Quellverhalten, Vorbereitung und Evidenzgrenzen lassen sich unmittelbar gegenüberstellen.",
+      "why_not_prose": "Die Gegenüberstellung ermöglicht das direkte Ablesen der Unterschiede zwischen ganzen Samen und Schalen.",
+      "comparison_axes": [
+        "Darreichungsform",
+        "Quellverhalten",
+        "Zubereitung",
+        "Evidenzgrenzen"
+      ],
+      "source_fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
     },
-    "semantic_rule_results": {},
+    "semantic_rule_results": {
+      "table.value_required_if_present": "PASS"
+    },
     "table_multiword_exceptions": []
   },
   "publish_allowed": false
