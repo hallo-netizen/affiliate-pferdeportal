@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Ist private Pferdehaltung genehmigungspflichtig?",
+      "target_keyword": "Ist private Pferdehaltung genehmigungspflichtig?",
+      "category": "recht-finanzen-organisation",
+      "article_type": "FAQ",
+      "plan_slot": "7f598da20de19125a77e0629df4bf76406f0643cc753f679c67a4a49a4a91dde"
+    }
+  ],
+  "batch_sha256": "a5609289c6a0cba92b8f2485af687641a3aa86ed9c990ce9bbe8e050fca67151"
+}
