@@ -1,0 +1,187 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Stalldecken für Pferde passend zum Einsatz auswählen",
+    "target_keyword": "stalldecken pferde",
+    "category": "pferdedecken-stalldecken-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "c0352800f04db0f555d4b35dce6edb9466ec3123d39de8b2deb3f32da9f219e1"
+  },
+  "content_profile": {
+    "search_intent": "Welche Stalldecke für Pferde nach Material, Passform und Einsatzbereich ausgewählt werden kann"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare – Rugging horses"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension – Winter care"
+        },
+        {
+          "source_url": "https://www.horseware.com/en-us/size-guide",
+          "source_title": "Horseware – Size Guide"
+        }
+      ],
+      "claims": [
+        "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
+        "Schlecht sitzende Decken können Wunden und Scheuerstellen verursachen.",
+        "Die Gewichtsangabe einer Decke bezeichnet die Füllmenge, nicht das gesamte Deckengewicht.",
+        "Die Pferdedecke sollte trocken bleiben.",
+        "Die Pferdedecke sollte täglich abgenommen und kontrolliert werden."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "stalldecken pferde",
+      "topic": "Stalldecken für Pferde passend zum Einsatz auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdedecken-stalldecken-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Stalldecken für Pferde passend zum Einsatz auswählen",
+      "decision_criteria": [
+        "Wärmebedarf",
+        "Passform",
+        "Material",
+        "Kontrolle"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
+        "evidence_text": "appropriate size, fit and weight",
+        "evidence_text_sha256": "f0db63298563c40079593e24e83c7d95f745d2c7152afc469aa1d1e62f0d405e",
+        "statement": "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Winter care",
+        "evidence_text": "Poorly fitted blankets can cause sores and rub marks along the straps.",
+        "evidence_text_sha256": "e8643c0922c7874e12b39e32c3ea6d0c412446c062b7aa4ca84e7166b36eb6c0",
+        "statement": "Schlecht sitzende Decken können Wunden und Scheuerstellen verursachen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.horseware.com/en-us/size-guide",
+        "source_title": "Horseware – Size Guide",
+        "evidence_text": "Weight refers to the amount of fill inside the blanket",
+        "evidence_text_sha256": "0f66686fc9b68ac7dd402857555f3b4f631326e9eab308ec41643ca7f9bbd92d",
+        "statement": "Die Gewichtsangabe einer Decke bezeichnet die Füllmenge, nicht das gesamte Deckengewicht.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Winter care",
+        "evidence_text": "Make sure the blanket stays dry.",
+        "evidence_text_sha256": "130cfe66607cac5184d443f4cc5d93bac4f5c98089e0925cadf3a3ea28c69715",
+        "statement": "Die Pferdedecke sollte trocken bleiben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Winter care",
+        "evidence_text": "Remove the blanket daily",
+        "evidence_text_sha256": "872d2255adfd862840337070c6811fefededea87f2183bb4a606849c8877e624",
+        "statement": "Die Pferdedecke sollte täglich abgenommen und kontrolliert werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdedecken-stalldecken-beratung/",
+        "anchor": "pferdedecken stalldecken beratung",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdedecken-stalldecken-vergleich/",
+        "anchor": "pferdedecken stalldecken vergleich",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdedecken-stalldecken-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdedecken-stalldecken-vergleich/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdedecken-stalldecken-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Stalldecken",
+      "Pferde",
+      "Passform",
+      "Füllung",
+      "Stall",
+      "Material"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Auswahl folgt den individuellen Bedürfnissen und der Passform, nicht einer pauschalen Rangliste verschiedener Decken."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
