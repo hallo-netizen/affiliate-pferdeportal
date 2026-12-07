@@ -24,7 +24,7 @@
           "source_title": "MSD Veterinary Manual – Behavior Problems"
         },
         {
-          "source_url": "https://www.gesetze-im-internet.de/tierschg/__2.html",
+          "source_url": "https://www.gesetze-im-internet.de/tierschg/BJNR012770972.html",
           "source_title": "Tierschutzgesetz § 2"
         }
       ],
@@ -112,7 +112,7 @@
         ]
       },
       "F6": {
-        "source_url": "https://www.gesetze-im-internet.de/tierschg/__2.html",
+        "source_url": "https://www.gesetze-im-internet.de/tierschg/BJNR012770972.html",
         "source_title": "Tierschutzgesetz § 2",
         "evidence_text": "angemessen ernähren, pflegen und verhaltensgerecht unterbringen",
         "evidence_text_sha256": "fb4eeaf9956ac2bfd7676f6d57acf5fd7278098c2ff54a73c6a11f37a93a9c2b",
@@ -148,8 +148,8 @@
       },
       {
         "role": "further_information",
-        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
-        "anchor": "pferdehaltung grundlagen",
+        "href": "/category/stressarme-ausruestung-uebungen/",
+        "anchor": "Übungen Stressarme Ausrüstung",
         "block": "further_information"
       }
     ],
@@ -159,7 +159,7 @@
         "active": true
       },
       {
-        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
+        "href": "/category/stressarme-ausruestung-uebungen/",
         "active": true
       }
     ],
@@ -181,7 +181,8 @@
       "Weidegang",
       "Beruhigungsmittel",
       "Haltung",
-      "Training"
+      "Training",
+      "Stressarme Ausrüstung"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
