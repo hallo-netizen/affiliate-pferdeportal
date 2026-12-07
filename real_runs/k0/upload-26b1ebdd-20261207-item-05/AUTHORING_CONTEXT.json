@@ -148,8 +148,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/stressarme-ausruestung-uebungen/",
-        "anchor": "Übungen Stressarme Ausrüstung",
+        "href": "/transport/transport-verladen/",
+        "anchor": "Verladen",
         "block": "further_information"
       }
     ],
@@ -159,7 +159,7 @@
         "active": true
       },
       {
-        "href": "/category/stressarme-ausruestung-uebungen/",
+        "href": "/transport/transport-verladen/",
         "active": true
       }
     ],
@@ -182,7 +182,8 @@
       "Beruhigungsmittel",
       "Haltung",
       "Training",
-      "Stressarme Ausrüstung"
+      "Stressarme Ausrüstung",
+      "Verladen"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
