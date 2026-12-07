@@ -1,0 +1,180 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welche Temperaturtabelle hilft beim Eindecken von Pferden im Offenstall?",
+    "target_keyword": "Welche Temperaturtabelle zeigt, wie ein Pferd im Offenstall eingedeckt werden sollte?",
+    "category": "alltags-pferde-haltungsformen",
+    "article_type": "FAQ",
+    "plan_slot": "e891fdfa8938ad568736fbfb4242d031f5a4f859513a7bc6e79dff13431a772a"
+  },
+  "content_profile": {
+    "search_intent": "Temperaturtabelle als Entscheidungshilfe speziell für das Eindecken von Pferden im Offenstall; individuelle Faktoren und Grenzen fester Temperaturwerte berücksichtigen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare – Rugging horses"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension – Winter care"
+        }
+      ],
+      "claims": [
+        "Pferde können ihre Körpertemperatur häufig zwischen 5 und 25 Grad Celsius gut regulieren.",
+        "Ein verfügbarer Unterstand ist bei der Entscheidung über eine Decke zu berücksichtigen.",
+        "Eine Schur des Winterfells kann den Bedarf an einer Decke begründen.",
+        "Sehr alte und sehr junge Pferde können zusätzlichen Wärmeschutz benötigen.",
+        "Eine zu warme Decke kann dazu führen, dass das Pferd schwitzt."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Welche Temperaturtabelle zeigt, wie ein Pferd im Offenstall eingedeckt werden sollte?",
+      "topic": "Welche Temperaturtabelle hilft beim Eindecken von Pferden im Offenstall?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "alltags-pferde-haltungsformen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welche Temperaturtabelle hilft beim Eindecken von Pferden im Offenstall?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
+        "evidence_text": "between 5-25°C",
+        "evidence_text_sha256": "5d17b34069bf39ac2a24245263b720c361deb7ce08f76f3f07bfc7f506f14ac8",
+        "statement": "Pferde können ihre Körpertemperatur häufig zwischen 5 und 25 Grad Celsius gut regulieren.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
+        "evidence_text": "The availability of shelter",
+        "evidence_text_sha256": "f6d4f03eb4c964d4149e7da3d048ada4d7b0a0675d271e5b73e5c17dd93103c5",
+        "statement": "Ein verfügbarer Unterstand ist bei der Entscheidung über eine Decke zu berücksichtigen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Winter care",
+        "evidence_text": "The horse has had its winter coat clipped.",
+        "evidence_text_sha256": "b4e98cf087dd69dee26823d71c52327ca7310201d80af650956b542c3237bc6c",
+        "statement": "Eine Schur des Winterfells kann den Bedarf an einer Decke begründen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Winter care",
+        "evidence_text": "The horse is very young or very old.",
+        "evidence_text_sha256": "9e3b3f0cb8bbb1a5834fbca5e3841e9515374ea933dbc57295351d91b90cca45",
+        "statement": "Sehr alte und sehr junge Pferde können zusätzlichen Wärmeschutz benötigen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
+        "evidence_text": "become too hot and start sweating",
+        "evidence_text_sha256": "fb1d98b1afff32aafd161d51ec4d3dd942e46b3d06bf13ae4e63b9ede84bafa0",
+        "statement": "Eine zu warme Decke kann dazu führen, dass das Pferd schwitzt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/alltags-pferde-haltungsformen/",
+        "anchor": "alltags pferde haltungsformen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/stall/stall-offenstall/",
+        "anchor": "stall offenstall",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/alltags-pferde-haltungsformen/",
+        "active": true
+      },
+      {
+        "href": "/stall/stall-offenstall/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "alltags-pferde-haltungsformen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Temperatur",
+      "Offenstall",
+      "Decke",
+      "Winterfell",
+      "Schur",
+      "Unterstand",
+      "Wärme",
+      "Pferde"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "INCLUDE_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Eine kompakte Orientierung nach Temperaturbereich und individuellen Faktoren macht die Grenzen einer starren Deckentabelle sichtbar."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
