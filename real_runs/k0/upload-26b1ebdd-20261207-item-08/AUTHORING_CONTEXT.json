@@ -148,8 +148,8 @@
       },
       {
         "role": "further_information",
-        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
-        "anchor": "pferdehaltung grundlagen",
+        "href": "/wissen/wissen-versicherungen-und-recht/einstellvertrag-vorlagen/",
+        "anchor": "Einstellvertrag Vorlagen",
         "block": "further_information"
       }
     ],
@@ -159,7 +159,7 @@
         "active": true
       },
       {
-        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
+        "href": "/wissen/wissen-versicherungen-und-recht/einstellvertrag-vorlagen/",
         "active": true
       }
     ],
@@ -181,7 +181,8 @@
       "Stall",
       "Bau",
       "Anmeldung",
-      "Behörde"
+      "Behörde",
+      "Einstellvertrag"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
