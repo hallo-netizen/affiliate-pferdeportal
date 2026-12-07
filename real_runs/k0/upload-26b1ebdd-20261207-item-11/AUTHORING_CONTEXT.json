@@ -155,7 +155,7 @@
       {
         "role": "further_information",
         "href": "/wissen/wissen-versicherungen-und-recht/pferdekrankenversicherung/",
-        "anchor": "pferdekrankenversicherung",
+        "anchor": "Pferdekrankenversicherung",
         "block": "further_information"
       }
     ],
@@ -187,7 +187,13 @@
       "Gebühren",
       "Umsatzsteuer",
       "Tierarzt",
-      "Pferdekrankenversicherung"
+      "Pferdekrankenversicherung",
+      "Kosten",
+      "Krankenversicherung",
+      "Versicherung",
+      "Tierarztkosten",
+      "Diagnostik",
+      "Eigenanteil"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
