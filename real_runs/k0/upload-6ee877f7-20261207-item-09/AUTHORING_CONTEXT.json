@@ -24,14 +24,14 @@
           "source_title": "University of Minnesota Extension – Winter care"
         },
         {
-          "source_url": "https://www.horseware.com/en-us/size-guide",
-          "source_title": "Horseware – Size Guide"
+          "source_url": "https://www.equiva.com/pferd/pferdedecken/stalldecken",
+          "source_title": "Equiva – Stalldecken"
         }
       ],
       "claims": [
         "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
         "Schlecht sitzende Decken können Wunden und Scheuerstellen verursachen.",
-        "Die Gewichtsangabe einer Decke bezeichnet die Füllmenge, nicht das gesamte Deckengewicht.",
+        "Stalldecken sind im Unterschied zu Outdoor- und Weidedecken für den Stall vorgesehen.",
         "Die Pferdedecke sollte trocken bleiben.",
         "Die Pferdedecke sollte täglich abgenommen und kontrolliert werden."
       ],
@@ -84,11 +84,11 @@
         ]
       },
       "F3": {
-        "source_url": "https://www.horseware.com/en-us/size-guide",
-        "source_title": "Horseware – Size Guide",
-        "evidence_text": "Weight refers to the amount of fill inside the blanket",
-        "evidence_text_sha256": "0f66686fc9b68ac7dd402857555f3b4f631326e9eab308ec41643ca7f9bbd92d",
-        "statement": "Die Gewichtsangabe einer Decke bezeichnet die Füllmenge, nicht das gesamte Deckengewicht.",
+        "source_url": "https://www.equiva.com/pferd/pferdedecken/stalldecken",
+        "source_title": "Equiva – Stalldecken",
+        "evidence_text": "Stalldecken eignen sich anders als Outdoor-/Paddock- und Weidedecken nur für den Stall.",
+        "evidence_text_sha256": "5233cd2e4d8e5bdd0dd3f63a9c1cf5931323e7c1309158345d1b27119e4bb151",
+        "statement": "Stalldecken sind im Unterschied zu Outdoor- und Weidedecken für den Stall vorgesehen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
