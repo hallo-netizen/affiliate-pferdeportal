@@ -37,3 +37,11 @@
 3. Kein vollständiger erfolgreicher originaler GitHub-MINI-1DATEI-Lauf des neuen Suchmodus, kein WordPress Live-Reimport, keine öffentliche Live-Sichtabnahme. **Daher keine Installation und keine finale Freigabe.**
 
 **Nächster technisch notwendiger Weg:** ORIGINAL-EDITORIAL-Warenlagerzugriff verbinden, geänderten gepinnten Gate-Code nur nach dessen Original-GitHub-Tests übernehmen, einmal realen Positiv-/Negativdurchlauf bis zur WordPress-Kachel ausführen. Erst danach bereitgestellte Plugin-Pakete freigeben.
+
+## Aktualisierung: tatsächlich geprüfter GitHub-Stand 07.12.2026, 16:01 UTC
+
+- **PR #840** bleibt als Entwurf offen, ungemergt. Aktuell 4 Dateien geändert (einschließlich Testworkflow-Anpassung), 4 Commits vor dieser Protokollaktualisierung.
+- GitHub Actions **Run 47861161113 / Job 146775306051** zum PR-Branch `fix/hab-mini-editorial-search-20261207-pinned`: **SUCCESS**, Original-Gate-Paket `test_mini_gate.py` und `test_mini_single_release.py`: **38 Tests bestanden, 0 FAILED/ERROR**. GitHub-Quellartefakt `mini-1datei-tested-gate-source` erstellt. https://github.com/hallo-netizen/affiliate-pferdeportal/actions/runs/47861161113
+- Unverändert: Der **private** Ablauf `aje89/pbone-affiliate-prompts/.github/workflows/mini-externe-freigabe.yml` referenziert immer noch das alte feste Commit `27398ee496c91d7f983f6be1b9891e47c4fe447d`; kein Nachweis eines privaten Original-MINI-Laufs im neuen Suchmodus.
+- Die neueren Branchtests beweisen den **technischen Gate-Code**, **nicht** den authentifizierten externen Zugriff auf IONOS, echten idealo-Lagerabruf oder einen echten WordPress-Frontend-Gesamtlauf.
+- Daher **KEINE LIVE-FREIGABE**, trotz erfolgreich geprüftem öffentlichem GitHub-Gate.
