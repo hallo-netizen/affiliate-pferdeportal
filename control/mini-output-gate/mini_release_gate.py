@@ -65,6 +65,25 @@ def verify_existing_article_products(rows, original):
         verify_product_choices(row['choices'], original)
         if bool(row['choices']) != (row['status'] == 'MATCH'):
             raise ValueError('MINI_EXISTING_PRODUCTS_STATUS_INVALID')
+    # Original frozen completeness: decisions belong to the same EDITORIAL owner.
+    # Batches made before the product-pending field retain their old contract.
+    if 'existing_product_pending' in original:
+        pending = original['existing_product_pending']
+        if not isinstance(pending, list) or len(pending) > 1500:
+            raise ValueError('MINI_EXISTING_PENDING_ORIGINAL_INVALID')
+        required = {}
+        for entry in pending:
+            if (not isinstance(entry, dict)
+                    or list(entry) != ['article_id','article_title']
+                    or type(entry['article_id']) is not int
+                    or entry['article_id'] in required
+                    or entry['article_id'] not in posts
+                    or entry['article_title'] != posts[entry['article_id']].get('title')):
+                raise ValueError('MINI_EXISTING_PENDING_ORIGINAL_INVALID')
+            required[entry['article_id']] = entry['article_title']
+        delivered = {row['article_id']: row['article_title'] for row in rows}
+        if delivered != required:
+            raise ValueError('MINI_EXISTING_PRODUCT_COVERAGE_INCOMPLETE')
 
 
 ORIGINAL = 'ORIGINAL_MINI.json'
@@ -170,7 +189,12 @@ def gate(workspace):
         raise ValueError('Original ist nicht unverändert hashgebunden; Auftrag nicht freigeben')
     source = read(workspace / ORIGINAL)
     items = source.get('items', [])
-    if source.get('contract') != 'TEXTERSTELLUNG_SINGLE_EDITOR_BATCH_V1' or not items:
+    product_only = (isinstance(items, list) and not items
+                    and source.get('product_catalog_contract') == 'TXE_MINI_PRODUCT_CATALOG_V1'
+                    and isinstance(source.get('existing_product_pending'), list)
+                    and bool(source['existing_product_pending']))
+    if (source.get('contract') != 'TEXTERSTELLUNG_SINGLE_EDITOR_BATCH_V1'
+            or not isinstance(items, list) or (not items and not product_only)):
         raise ValueError('Originalauftrag fehlt oder ist kein MINI-Gesamtauftrag')
     if len(items) != len(source.get('resume_checkpoints', [])):
         raise ValueError('Originalauftrag: Themen/Checkpoints widersprechen sich')
@@ -222,6 +246,11 @@ def gate(workspace):
                     if row.get('box') != 'FREI' and row.get('product_choices'):
                         raise ValueError('MINI_PRODUCT_CHOICES_NON_FREE:'+str(i))
             loaded[stage] = rows
+
+    # No new JA keyword is needed to finish a real frozen WordPress product backlog.
+    # CATEGORY/TITLE have zero work, while existing EDITORIAL owns this decision.
+    if product_only and 'EDITORIAL' not in loaded:
+        issue('EDITORIAL', None, 'existing_article_products', 'BESTANDSPRODUKTE_EDITORIAL_FEHLT')
 
     for i, (original, cp) in enumerate(zip(items, source['resume_checkpoints'])):
         next_step = cp.get('next')
