@@ -348,5 +348,28 @@ class TestMiniGate(unittest.TestCase):
             self.assertEqual(r['status'],'FREIGEGEBEN_FUER_WP_IMPORTE')
             self.assertEqual([x['stage'] for x in r['files']],['CATEGORY'])
 
+class TestHabMiniEditorialInventoryContract(unittest.TestCase):
+    """Only Hab on-demand mode delegates exact selected identity to WordPress."""
+
+    def test_on_demand_claim_is_not_blocked_by_frozen_catalog(self):
+        from mini_release_gate import verify_product_choices
+        original = {'product_catalog': [],
+                    'product_catalog_handoff': {'mode': 'MINI_OWN_SEARCH_V1'}}
+        selected = [{'id': 123, 'title': 'Hochwassersperre',
+                     'source': 'idealo_product_feed_v1'}]
+        verify_product_choices(selected, original)
+        with self.assertRaises(ValueError):
+            verify_product_choices(selected * 2, original)
+        with self.assertRaises(ValueError):
+            verify_product_choices([dict(selected[0], id='not-a-number')], original)
+
+    def test_other_portals_remain_frozen_identity_only(self):
+        from mini_release_gate import verify_product_choices
+        chosen = [{'id': 123, 'title': 'Hochwassersperre',
+                   'source': 'idealo_product_feed_v1'}]
+        with self.assertRaises(ValueError):
+            verify_product_choices(chosen, {'product_catalog': []})
+
+
 if __name__=='__main__':
     unittest.main(verbosity=2)
