@@ -16,7 +16,7 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.gesetze-im-internet.de/tierschg/__2.html",
+          "source_url": "https://www.gesetze-im-internet.de/tierschg/BJNR012770972.html",
           "source_title": "Tierschutzgesetz § 2"
         },
         {
@@ -53,7 +53,7 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.gesetze-im-internet.de/tierschg/__2.html",
+        "source_url": "https://www.gesetze-im-internet.de/tierschg/BJNR012770972.html",
         "source_title": "Tierschutzgesetz § 2",
         "evidence_text": "angemessen ernähren, pflegen und verhaltensgerecht unterbringen",
         "evidence_text_sha256": "fb4eeaf9956ac2bfd7676f6d57acf5fd7278098c2ff54a73c6a11f37a93a9c2b",
@@ -64,7 +64,7 @@
         ]
       },
       "F2": {
-        "source_url": "https://www.gesetze-im-internet.de/tierschg/__2.html",
+        "source_url": "https://www.gesetze-im-internet.de/tierschg/BJNR012770972.html",
         "source_title": "Tierschutzgesetz § 2",
         "evidence_text": "erforderlichen Kenntnisse und Fähigkeiten verfügen",
         "evidence_text_sha256": "164f2dead0dd20967aadf7542e26e7a17bddceddaf2c39b52e273382a987097e",
