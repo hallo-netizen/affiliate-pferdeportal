@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Was braucht man alles für ein eigenes Pferd?",
+      "target_keyword": "Was braucht man für ein Pferd alles?",
+      "category": "pferdewissen-grundlagen",
+      "article_type": "FAQ",
+      "plan_slot": "30c30b8215a9f51f28fee5d575a4baf4cb552a59ef0ef2512d0f1ee373b86fbc"
+    }
+  ],
+  "batch_sha256": "edcf25458dfa4d8ee5ffed0cbc8fc9f50e19e8c8c4f2999f9d4ac97d94735a04"
+}
