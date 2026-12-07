@@ -20,10 +20,6 @@
           "source_title": "Pavo – Flohsamen in der Pferdefütterung"
         },
         {
-          "source_url": "https://www.msdvetmanual.com/en/horse-owners/digestive-disorders-of-horses/gastrointestinal-obstruction-blockages-in-horses",
-          "source_title": "MSD Veterinary Manual – Gastrointestinal Obstruction"
-        },
-        {
           "source_url": "https://www.msdvetmanual.com/digestive-system/miscellaneous-intestinal-diseases-in-horses/sand-enteropathy-in-horses",
           "source_title": "MSD Veterinary Manual – Sand Enteropathy"
         },
@@ -36,7 +32,7 @@
         "Ganze Flohsamen haben laut Hersteller Pavo einen höheren Nährwert; Flohsamenschalen bilden mehr Schleim.",
         "Lose Flohsamenschalen sollen nach Pavo vor der Fütterung eingeweicht werden.",
         "Bei der Fütterung von Flohsamen muss dem Pferd ausreichend Wasser zur Verfügung stehen.",
-        "Flohsamenprodukte bilden mit Wasser eine gelartige Masse.",
+        "Ganze Flohsamen quellen im Magen weniger stark als Flohsamenschalen.",
         "Flohsamenschalen können Bestandteil einer tierärztlichen Behandlung von Sandansammlungen sein.",
         "Die Wirksamkeit von Produkten mit Flohsamen zur Sandausscheidung ist nicht gut dokumentiert."
       ],
@@ -94,11 +90,11 @@
         ]
       },
       "F4": {
-        "source_url": "https://www.msdvetmanual.com/en/horse-owners/digestive-disorders-of-horses/gastrointestinal-obstruction-blockages-in-horses",
-        "source_title": "MSD Veterinary Manual – Gastrointestinal Obstruction",
-        "evidence_text": "When mixed with water, psyllium forms a gelatin-like mass",
-        "evidence_text_sha256": "447df7cd8a77b9c308042a05ed7d4bbd6997609d8cc9144165d2f7b5a77fb4df",
-        "statement": "Flohsamenprodukte bilden mit Wasser eine gelartige Masse.",
+        "source_url": "https://www.pavo-futter.de/beratung/flohsamen-in-der-pferdefutterung/",
+        "source_title": "Pavo – Flohsamen in der Pferdefütterung",
+        "evidence_text": "Da Flohsamen im Magen weniger stark quellen",
+        "evidence_text_sha256": "4a6fd16e825070a2f9932d26a0fbd4cb513607ec16695d5b60a8e27698c601b0",
+        "statement": "Ganze Flohsamen quellen im Magen weniger stark als Flohsamenschalen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
