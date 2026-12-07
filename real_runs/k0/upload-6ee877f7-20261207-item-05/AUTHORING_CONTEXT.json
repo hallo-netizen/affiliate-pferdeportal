@@ -1,0 +1,164 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Ist nächtlicher Weidegang für Pferde sinnvoll?",
+    "target_keyword": "Ist es gut für Pferde, nachts auf die Weide zu gehen?",
+    "category": "alltags-pferde-haltungsformen",
+    "article_type": "FAQ",
+    "plan_slot": "4155509ccdf3430c623bda4d76567b9a8bd9cef7d0746367aa49ccc6cbb3b012"
+  },
+  "content_profile": {
+    "search_intent": "Ob nächtlicher Weidegang für Pferde geeignet ist und welche Bedingungen dafür maßgeblich sind"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-during-hot-weather",
+          "source_title": "University of Minnesota Extension: Hot weather care"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-established-horse-pastures",
+          "source_title": "University of Minnesota Extension: Horse pastures"
+        }
+      ],
+      "claims": [
+        "Bei Hitze kann der Weidegang in den kühleren Nachtstunden sinnvoll sein.",
+        "Die Weide braucht eine sichere, dauerhafte Umzäunung.",
+        "Die Dauer des Weidegangs sollte bei der Anweidung schrittweise gesteigert werden.",
+        "Pferde benötigen jederzeit Zugang zu sauberem, kühlem Wasser."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Ist es gut für Pferde, nachts auf die Weide zu gehen?",
+      "topic": "Ist nächtlicher Weidegang für Pferde sinnvoll?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "alltags-pferde-haltungsformen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Ist nächtlicher Weidegang für Pferde sinnvoll?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-during-hot-weather",
+        "source_title": "University of Minnesota Extension: Hot weather care",
+        "evidence_text": "late at night or overnight",
+        "evidence_text_sha256": "3844fa7b5b5b48f18b702216699c77fe51a04da75668ae44fe21995908b9486f",
+        "statement": "Bei Hitze kann der Weidegang in den kühleren Nachtstunden sinnvoll sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-established-horse-pastures",
+        "source_title": "University of Minnesota Extension: Horse pastures",
+        "evidence_text": "the fence around the entire pasture should be permanent and safe",
+        "evidence_text_sha256": "e3ca9ee7bfc8e278e2b66ee385aca798168b7188aec4bdfe7638f08a8fae7c32",
+        "statement": "Die Weide braucht eine sichere, dauerhafte Umzäunung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-established-horse-pastures",
+        "source_title": "University of Minnesota Extension: Horse pastures",
+        "evidence_text": "Gradually increase the amount of time in the pastures",
+        "evidence_text_sha256": "e848d2493700e15c071e75b3568f9de0046e651fe572d778a60280d018156557",
+        "statement": "Die Dauer des Weidegangs sollte bei der Anweidung schrittweise gesteigert werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-during-hot-weather",
+        "source_title": "University of Minnesota Extension: Hot weather care",
+        "evidence_text": "cool, clean water at all times",
+        "evidence_text_sha256": "bad2ac84f59884256b549cef98734f63128b64ad512c187d68960bf82953883d",
+        "statement": "Pferde benötigen jederzeit Zugang zu sauberem, kühlem Wasser.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/alltags-pferde-haltungsformen/",
+        "anchor": "alltags pferde haltungsformen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "pferdegesundheit verstehen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/alltags-pferde-haltungsformen/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "alltags-pferde-haltungsformen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Weidegang",
+      "Nacht",
+      "Pferde",
+      "Weide",
+      "Wasser",
+      "Zaun"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Voraussetzungen für nächtlichen Weidegang werden anhand der tatsächlichen Haltungsbedingungen erklärt."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
