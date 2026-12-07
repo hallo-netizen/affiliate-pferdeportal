@@ -17,18 +17,19 @@
       "sources": [
         {
           "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-during-hot-weather",
-          "source_title": "University of Minnesota Extension: Hot weather care"
+          "source_title": "University of Minnesota Extension – Hot weather care"
         },
         {
           "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-established-horse-pastures",
-          "source_title": "University of Minnesota Extension: Horse pastures"
+          "source_title": "University of Minnesota Extension – Horse pastures"
         }
       ],
       "claims": [
-        "Bei Hitze kann der Weidegang in den kühleren Nachtstunden sinnvoll sein.",
+        "Bei Hitze kann Auslauf zu kühleren Tageszeiten sinnvoll sein.",
+        "Nächtlicher Auslauf ist eine Möglichkeit, die Tageshitze zu meiden.",
         "Die Weide braucht eine sichere, dauerhafte Umzäunung.",
         "Die Dauer des Weidegangs sollte bei der Anweidung schrittweise gesteigert werden.",
-        "Pferde benötigen jederzeit Zugang zu sauberem, kühlem Wasser."
+        "Pferde benötigen jederzeit Zugang zu sauberem Wasser."
       ],
       "fresh_research_reference_date": "2026-12-07"
     },
@@ -52,21 +53,21 @@
     "research_claims": {
       "F1": {
         "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-during-hot-weather",
-        "source_title": "University of Minnesota Extension: Hot weather care",
-        "evidence_text": "late at night or overnight",
-        "evidence_text_sha256": "3844fa7b5b5b48f18b702216699c77fe51a04da75668ae44fe21995908b9486f",
-        "statement": "Bei Hitze kann der Weidegang in den kühleren Nachtstunden sinnvoll sein.",
+        "source_title": "University of Minnesota Extension – Hot weather care",
+        "evidence_text": "Provide turnout during cooler times of the day",
+        "evidence_text_sha256": "7a23d09cddd0d8b8188ef289c978252a1a9bd0fb77de7b4ab1c01ef36a380842",
+        "statement": "Bei Hitze kann Auslauf zu kühleren Tageszeiten sinnvoll sein.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F2": {
-        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-established-horse-pastures",
-        "source_title": "University of Minnesota Extension: Horse pastures",
-        "evidence_text": "the fence around the entire pasture should be permanent and safe",
-        "evidence_text_sha256": "e3ca9ee7bfc8e278e2b66ee385aca798168b7188aec4bdfe7638f08a8fae7c32",
-        "statement": "Die Weide braucht eine sichere, dauerhafte Umzäunung.",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-during-hot-weather",
+        "source_title": "University of Minnesota Extension – Hot weather care",
+        "evidence_text": "late at night or overnight",
+        "evidence_text_sha256": "3844fa7b5b5b48f18b702216699c77fe51a04da75668ae44fe21995908b9486f",
+        "statement": "Nächtlicher Auslauf ist eine Möglichkeit, die Tageshitze zu meiden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -74,7 +75,18 @@
       },
       "F3": {
         "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-established-horse-pastures",
-        "source_title": "University of Minnesota Extension: Horse pastures",
+        "source_title": "University of Minnesota Extension – Horse pastures",
+        "evidence_text": "The fence around the entire pasture should be permanent and safe",
+        "evidence_text_sha256": "29500f184238681cc128c982570c191049bae6f6b2deb70fc7e343322ddebd67",
+        "statement": "Die Weide braucht eine sichere, dauerhafte Umzäunung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-established-horse-pastures",
+        "source_title": "University of Minnesota Extension – Horse pastures",
         "evidence_text": "Gradually increase the amount of time in the pastures",
         "evidence_text_sha256": "e848d2493700e15c071e75b3568f9de0046e651fe572d778a60280d018156557",
         "statement": "Die Dauer des Weidegangs sollte bei der Anweidung schrittweise gesteigert werden.",
@@ -83,12 +95,12 @@
           "FAQ"
         ]
       },
-      "F4": {
+      "F5": {
         "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-horses-during-hot-weather",
-        "source_title": "University of Minnesota Extension: Hot weather care",
-        "evidence_text": "cool, clean water at all times",
-        "evidence_text_sha256": "bad2ac84f59884256b549cef98734f63128b64ad512c187d68960bf82953883d",
-        "statement": "Pferde benötigen jederzeit Zugang zu sauberem, kühlem Wasser.",
+        "source_title": "University of Minnesota Extension – Hot weather care",
+        "evidence_text": "Always provide unlimited access to clean",
+        "evidence_text_sha256": "567c2a27435bea4e11766b4f7f2254bdd5798a33d2f61471b5235cadefc64b63",
+        "statement": "Pferde benötigen jederzeit Zugang zu sauberem Wasser.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -99,13 +111,15 @@
       "F1",
       "F2",
       "F3",
-      "F4"
+      "F4",
+      "F5"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
       "F3",
-      "F4"
+      "F4",
+      "F5"
     ],
     "bound_links": [
       {
@@ -116,8 +130,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/pferdegesundheit-verstehen/",
-        "anchor": "pferdegesundheit verstehen",
+        "href": "/weide/weide-weideausstattung/",
+        "anchor": "weide weideausstattung",
         "block": "further_information"
       }
     ],
@@ -127,7 +141,7 @@
         "active": true
       },
       {
-        "href": "/category/pferdegesundheit-verstehen/",
+        "href": "/weide/weide-weideausstattung/",
         "active": true
       }
     ],
@@ -147,7 +161,8 @@
       "Pferde",
       "Weide",
       "Wasser",
-      "Zaun"
+      "Zaun",
+      "Weideausstattung"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
