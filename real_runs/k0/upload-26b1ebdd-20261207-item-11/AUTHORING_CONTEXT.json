@@ -16,8 +16,20 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.gesetze-im-internet.de/got_2022/GOT.pdf",
-          "source_title": "Amtliche Tierärztegebührenordnung – PDF-Gesamtausgabe"
+          "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
+          "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte – Anlage"
+        },
+        {
+          "source_url": "https://www.gesetze-im-internet.de/got_2022/__2.html",
+          "source_title": "GOT § 2"
+        },
+        {
+          "source_url": "https://www.gesetze-im-internet.de/got_2022/BJNR140100022.html",
+          "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte"
+        },
+        {
+          "source_url": "https://www.gesetze-im-internet.de/got_2022/__10.html",
+          "source_title": "GOT § 10"
         }
       ],
       "claims": [
@@ -50,8 +62,8 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.gesetze-im-internet.de/got_2022/GOT.pdf",
-        "source_title": "Amtliche Tierärztegebührenordnung – PDF-Gesamtausgabe",
+        "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
+        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte – Anlage",
         "evidence_text": "Großes Blutbild, maschinell 23,52",
         "evidence_text_sha256": "87a66bb2c6bfd2ba715149fbd09aaffbbc8091098d0a25ef30f57468d1c0ee75",
         "statement": "Das maschinelle große Blutbild kostet 23,52 Euro netto im einfachen Gebührensatz, 47,04 Euro im zweifachen und 70,56 Euro im dreifachen.",
@@ -61,8 +73,8 @@
         ]
       },
       "F2": {
-        "source_url": "https://www.gesetze-im-internet.de/got_2022/GOT.pdf",
-        "source_title": "Amtliche Tierärztegebührenordnung – PDF-Gesamtausgabe",
+        "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
+        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte – Anlage",
         "evidence_text": "Blutprobenentnahme venös, bis zu vier Tieren, je Tier 10,26",
         "evidence_text_sha256": "113b41a55bf9a9f7caaebb683db1d4f50e9e722bac6bfb8584b3afd40e5f3967",
         "statement": "Die venöse Blutprobenentnahme kostet bei bis zu vier Tieren je Tier im einfachen Gebührensatz 10,26 Euro netto.",
@@ -72,8 +84,8 @@
         ]
       },
       "F3": {
-        "source_url": "https://www.gesetze-im-internet.de/got_2022/GOT.pdf",
-        "source_title": "Amtliche Tierärztegebührenordnung – PDF-Gesamtausgabe",
+        "source_url": "https://www.gesetze-im-internet.de/got_2022/__2.html",
+        "source_title": "GOT § 2",
         "evidence_text": "nach dem Einfachen bis Dreifachen des Gebührensatzes",
         "evidence_text_sha256": "b56f5c8bb84b776967673591a79b96d1679bdb8e418498f03d0e82cc0c536e61",
         "statement": "Die reguläre tierärztliche Gebühr bewegt sich grundsätzlich zwischen dem einfachen und dreifachen Gebührensatz.",
@@ -83,8 +95,8 @@
         ]
       },
       "F4": {
-        "source_url": "https://www.gesetze-im-internet.de/got_2022/GOT.pdf",
-        "source_title": "Amtliche Tierärztegebührenordnung – PDF-Gesamtausgabe",
+        "source_url": "https://www.gesetze-im-internet.de/got_2022/BJNR140100022.html",
+        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte",
         "evidence_text": "In den im Gebührenverzeichnis aufgeführten Gebührensätzen ist die Umsatzsteuer nicht enthalten.",
         "evidence_text_sha256": "deb0e94a481ce832836d8a2acf7372e7e74dc3a4bf05e5597d4bba7b47a09b87",
         "statement": "Die Gebührenbeträge im Verzeichnis enthalten keine Umsatzsteuer.",
@@ -94,8 +106,8 @@
         ]
       },
       "F5": {
-        "source_url": "https://www.gesetze-im-internet.de/got_2022/GOT.pdf",
-        "source_title": "Amtliche Tierärztegebührenordnung – PDF-Gesamtausgabe",
+        "source_url": "https://www.gesetze-im-internet.de/got_2022/anlage.html",
+        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte – Anlage",
         "evidence_text": "Allgemeine Untersuchung mit Beratung, Pferd, Hausequiden, Kameliden 30,78",
         "evidence_text_sha256": "8f871bac58366072dd67daff39430a1bc40114e5b913b3389c7304c72c7a32e9",
         "statement": "Die allgemeine Untersuchung mit Beratung beim Pferd kostet im einfachen Gebührensatz 30,78 Euro netto.",
@@ -105,8 +117,8 @@
         ]
       },
       "F6": {
-        "source_url": "https://www.gesetze-im-internet.de/got_2022/GOT.pdf",
-        "source_title": "Amtliche Tierärztegebührenordnung – PDF-Gesamtausgabe",
+        "source_url": "https://www.gesetze-im-internet.de/got_2022/__10.html",
+        "source_title": "GOT § 10",
         "evidence_text": "Das Wegegeld beträgt bei eigener Benutzung eines Kraftfahrzeuges je Doppelkilometer 3,50 Euro, insgesamt jedoch mindestens 13 Euro.",
         "evidence_text_sha256": "177cea2eca3b247980b699d88d7f83b839f1069e19232c414ab1a870562504cc",
         "statement": "Das Wegegeld beträgt bei Nutzung des eigenen Kraftfahrzeugs 3,50 Euro je Doppelkilometer, mindestens 13 Euro netto.",
@@ -116,8 +128,8 @@
         ]
       },
       "F7": {
-        "source_url": "https://www.gesetze-im-internet.de/got_2022/GOT.pdf",
-        "source_title": "Amtliche Tierärztegebührenordnung – PDF-Gesamtausgabe",
+        "source_url": "https://www.gesetze-im-internet.de/got_2022/BJNR140100022.html",
+        "source_title": "Gebührenordnung für Tierärztinnen und Tierärzte",
         "evidence_text": "Entgelte für Arzneimittel und für verbrauchtes sowie abgegebenes Material",
         "evidence_text_sha256": "fbb74747adcea8b684bcbff44b2af801beeeb39e0a1f5700113d8420e2faf853",
         "statement": "Arzneimittel und verbrauchtes oder abgegebenes Material können gesondert berechnet werden.",
