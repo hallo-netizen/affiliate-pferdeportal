@@ -1,0 +1,164 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wann brauchen alte Pferde eine Decke?",
+    "target_keyword": "Wann brauchen alte Pferde eine Decke?",
+    "category": "decken-fuer-seniorenpferde-faq",
+    "article_type": "FAQ",
+    "plan_slot": "8e7c1d59385bc7a480e845fc8fbab5ea503a3f5bc690b5ab84da8a9010e9088a"
+  },
+  "content_profile": {
+    "search_intent": "Wann ältere Pferde abhängig von ihrem altersbedingten Zustand eine Decke benötigen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://eu.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare: Rugging horses"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension: Winter care"
+        }
+      ],
+      "claims": [
+        "Ältere Pferde können häufiger eine Decke benötigen; die Entscheidung ist individuell.",
+        "Eine Schur des Winterfells kann den Bedarf an einer Decke begründen.",
+        "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
+        "Die Pferdedecke sollte täglich abgenommen und kontrolliert werden."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wann brauchen alte Pferde eine Decke?",
+      "topic": "Wann brauchen alte Pferde eine Decke?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "decken-fuer-seniorenpferde-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wann brauchen alte Pferde eine Decke?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://eu.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare: Rugging horses",
+        "evidence_text": "older horses may be more likely to need rugs",
+        "evidence_text_sha256": "2354fb3c24e41adf4d2b99ec47152999509b98ab590da5e5ab3492b04632de5b",
+        "statement": "Ältere Pferde können häufiger eine Decke benötigen; die Entscheidung ist individuell.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Winter care",
+        "evidence_text": "The horse has had its winter coat clipped.",
+        "evidence_text_sha256": "b4e98cf087dd69dee26823d71c52327ca7310201d80af650956b542c3237bc6c",
+        "statement": "Eine Schur des Winterfells kann den Bedarf an einer Decke begründen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://eu.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare: Rugging horses",
+        "evidence_text": "appropriate size, fit and weight",
+        "evidence_text_sha256": "f0db63298563c40079593e24e83c7d95f745d2c7152afc469aa1d1e62f0d405e",
+        "statement": "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension: Winter care",
+        "evidence_text": "Remove the blanket daily",
+        "evidence_text_sha256": "872d2255adfd862840337070c6811fefededea87f2183bb4a606849c8877e624",
+        "statement": "Die Pferdedecke sollte täglich abgenommen und kontrolliert werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/decken-fuer-seniorenpferde-faq/",
+        "anchor": "decken fuer seniorenpferde faq",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/alltags-pferde-haltungsformen/",
+        "anchor": "alltags pferde haltungsformen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/decken-fuer-seniorenpferde-faq/",
+        "active": true
+      },
+      {
+        "href": "/category/alltags-pferde-haltungsformen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "decken-fuer-seniorenpferde-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferde",
+      "Decke",
+      "Alter",
+      "Winterfell",
+      "Unterstand",
+      "Wärme"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Der Bedarf eines älteren Pferdes hängt von mehreren individuellen Merkmalen ab, nicht von einer festen Alters- oder Temperaturgrenze."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
