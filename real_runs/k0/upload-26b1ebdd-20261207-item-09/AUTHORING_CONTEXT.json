@@ -1,0 +1,183 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie viel kosten Reitstunden pro Monat?",
+    "target_keyword": "Wie viel Kosten Reitstunden pro Monat?",
+    "category": "recht-finanzen-organisation",
+    "article_type": "FAQ",
+    "plan_slot": "c41bf7cf6c1502e347be4acd8b56ede331824fd5dcf1c268c3c3c7b37acc90cb"
+  },
+  "content_profile": {
+    "search_intent": "Monatliche Kosten von Reitstunden abhängig von Häufigkeit, Dauer, Unterrichtsform und Einzelpreis."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://tierschutz.hessen.de/mit-dem-kauf-eines-pferdes-ist-es-nicht-getan",
+          "source_title": "Tierschutz Hessen – Mit dem Kauf eines Pferdes ist es nicht getan"
+        },
+        {
+          "source_url": "https://app.pferd-aktuell.de/breitensport/vereine-und-betriebe/schulpferde",
+          "source_title": "FN – Schulpferde"
+        },
+        {
+          "source_url": "https://app.pferd-aktuell.de/breitensport/reiten-lernen/reiten-lernen",
+          "source_title": "FN – Reiten lernen"
+        }
+      ],
+      "claims": [
+        "Tierschutz Hessen nennt 20 bis etwa 80 Euro pro Reitstunde als Orientierung; vier Stunden kosten rechnerisch 80 bis 320 Euro im Monat.",
+        "Die FN nennt die Sitzschulung im Einzelunterricht.",
+        "Der Wechsel vom Einzelunterricht zum Gruppenunterricht hängt von der Ausbildung ab.",
+        "Zur Reitausbildung gehören auch Kenntnisse im Umgang mit dem Pferd.",
+        "Eine Reitbeteiligung kann gegenüber dem Kauf eines eigenen Pferdes die vernünftigere Alternative sein."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wie viel Kosten Reitstunden pro Monat?",
+      "topic": "Wie viel kosten Reitstunden pro Monat?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "recht-finanzen-organisation",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wie viel kosten Reitstunden pro Monat?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://tierschutz.hessen.de/mit-dem-kauf-eines-pferdes-ist-es-nicht-getan",
+        "source_title": "Tierschutz Hessen – Mit dem Kauf eines Pferdes ist es nicht getan",
+        "evidence_text": "von 20bis ca. 80 € pro Einheit",
+        "evidence_text_sha256": "237f33d613bc7d9460ce9cfb9c9dbcdbddd7791590f5f85097ef36d5b53d613f",
+        "statement": "Tierschutz Hessen nennt 20 bis etwa 80 Euro pro Reitstunde als Orientierung; vier Stunden kosten rechnerisch 80 bis 320 Euro im Monat.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://app.pferd-aktuell.de/breitensport/vereine-und-betriebe/schulpferde",
+        "source_title": "FN – Schulpferde",
+        "evidence_text": "Sitzschulung im Einzelunterricht",
+        "evidence_text_sha256": "5d8a9a4c4ee9a3de830dd909be175733f8891c7fc5afd2c22fa7a17e48fccdd5",
+        "statement": "Die FN nennt die Sitzschulung im Einzelunterricht.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://app.pferd-aktuell.de/breitensport/vereine-und-betriebe/schulpferde",
+        "source_title": "FN – Schulpferde",
+        "evidence_text": "Wechsel der Unterrichtsform hin zum Gruppenunterricht",
+        "evidence_text_sha256": "39d02de85e8a0c9fe05576edbb3cd9531ccae31ae4053ceac868d647cffbff04",
+        "statement": "Der Wechsel vom Einzelunterricht zum Gruppenunterricht hängt von der Ausbildung ab.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://app.pferd-aktuell.de/breitensport/reiten-lernen/reiten-lernen",
+        "source_title": "FN – Reiten lernen",
+        "evidence_text": "Parallel zur Reitstunde lernt der Reiter auch die Grundlagen im Umgang mit dem Pferd kennen",
+        "evidence_text_sha256": "5992fdf92afb94742a019207f5de2a9a2c4da28073656ae8819c8f830eb060e7",
+        "statement": "Zur Reitausbildung gehören auch Kenntnisse im Umgang mit dem Pferd.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://tierschutz.hessen.de/mit-dem-kauf-eines-pferdes-ist-es-nicht-getan",
+        "source_title": "Tierschutz Hessen – Mit dem Kauf eines Pferdes ist es nicht getan",
+        "evidence_text": "Entscheidung für eine Reitbeteiligung durchaus die vernünftigere Alternative sein",
+        "evidence_text_sha256": "8c4331c4b475208621d62cc0af75204dcbf15d16dcd3fd3105e32b3540fa055c",
+        "statement": "Eine Reitbeteiligung kann gegenüber dem Kauf eines eigenen Pferdes die vernünftigere Alternative sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/recht-finanzen-organisation/",
+        "anchor": "recht finanzen organisation",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-versicherungen-und-recht/reitbeteiligungsvertrag/",
+        "anchor": "reitbeteiligungsvertrag",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/recht-finanzen-organisation/",
+        "active": true
+      },
+      {
+        "href": "/wissen/wissen-versicherungen-und-recht/reitbeteiligungsvertrag/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "recht-finanzen-organisation",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Reitstunden",
+      "Unterricht",
+      "Kosten",
+      "Einzelunterricht",
+      "Gruppenunterricht",
+      "Reitbeteiligung",
+      "Monat"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich mit einer klaren Erläuterung der Bedingungen, nachvollziehbaren Einzelangaben und einer praktischen Checkliste ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
