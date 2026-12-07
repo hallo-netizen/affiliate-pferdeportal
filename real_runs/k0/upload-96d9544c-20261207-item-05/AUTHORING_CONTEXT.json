@@ -32,8 +32,9 @@
         "Röntgenaufnahmen des Bauches können Sand im Dickdarm sichtbar machen.",
         "Das MSD Veterinary Manual nennt Flohsamenschalen als Bestandteil einer tierärztlichen Behandlung.",
         "Die tierärztliche Behandlung einer Sandverstopfung kann Schmerzmittel und intravenöse Flüssigkeit einschließen.",
-        "Futterraufen mit Matten darunter können die Sandaufnahme beim Heufressen vermindern.",
-        "Die Wirksamkeit von Psylliumprodukten zur Sandausscheidung ist laut MSD Veterinary Manual nicht gut dokumentiert."
+        "Heuraufen mit Matten darunter können die Sandaufnahme beim Heufressen vermindern.",
+        "Die Wirksamkeit von Psylliumprodukten zur Sandausscheidung ist laut MSD Veterinary Manual nicht gut dokumentiert.",
+        "Bei vollständigem Darmverschluss durch Sand kann eine Operation notwendig werden."
       ],
       "fresh_research_reference_date": "2026-12-07"
     },
@@ -93,7 +94,7 @@
         "source_title": "MSD Veterinary Manual – Feeding Practices",
         "evidence_text": "Hay should be offered in feeders with mats under them",
         "evidence_text_sha256": "7e2ee2972325398483c1d06354f1a8adbccaa0bba9850a66b8bde2af9bed8496",
-        "statement": "Futterraufen mit Matten darunter können die Sandaufnahme beim Heufressen vermindern.",
+        "statement": "Heuraufen mit Matten darunter können die Sandaufnahme beim Heufressen vermindern.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -109,6 +110,17 @@
         "article_types": [
           "FAQ"
         ]
+      },
+      "F6": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/intestinal-disorders-other-than-colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Intestinal Disorders",
+        "evidence_text": "Surgery is necessary if the sand completely obstructs the colon.",
+        "evidence_text_sha256": "3606f136da22f0bbb414f98a9211c435c29b953d51f50f045c35984e9929d44a",
+        "statement": "Bei vollständigem Darmverschluss durch Sand kann eine Operation notwendig werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
       }
     },
     "required_fact_ids": [
@@ -116,14 +128,16 @@
       "F2",
       "F3",
       "F4",
-      "F5"
+      "F5",
+      "F6"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
       "F3",
       "F4",
-      "F5"
+      "F5",
+      "F6"
     ],
     "bound_links": [
       {
@@ -134,8 +148,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/pferdeernaehrung-verstehen/",
-        "anchor": "pferdeernaehrung verstehen",
+        "href": "/fuetterung/fuetterung-raufutter/heuraufen/",
+        "anchor": "Heuraufen",
         "block": "further_information"
       }
     ],
@@ -145,7 +159,7 @@
         "active": true
       },
       {
-        "href": "/category/pferdeernaehrung-verstehen/",
+        "href": "/fuetterung/fuetterung-raufutter/heuraufen/",
         "active": true
       }
     ],
@@ -166,7 +180,8 @@
       "Behandlung",
       "Tierarzt",
       "Fütterung",
-      "Flohsamenschalen"
+      "Flohsamenschalen",
+      "Heuraufen"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
