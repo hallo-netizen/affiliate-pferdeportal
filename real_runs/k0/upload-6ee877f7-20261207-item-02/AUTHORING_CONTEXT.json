@@ -1,0 +1,168 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Bezahlt die OP Versicherung eine Gastroskopie beim Pferd?",
+    "target_keyword": "gastroskopie pferd op-versicherung",
+    "category": "pferde-op-versicherung-op-arten",
+    "article_type": "FAQ",
+    "plan_slot": "f4cb9f6ec4c7b5691cc812ab8e229bed86673073e9140bdb7cf11668838019fe"
+  },
+  "content_profile": {
+    "search_intent": "Ob und unter welchen Vertragsbedingungen eine Gastroskopie beim Pferd von einer OP-Versicherung bezahlt wird"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+          "source_title": "MSD Veterinary Manual: Gastric Ulcers in Horses"
+        },
+        {
+          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+          "source_title": "Uelzener: OP-Versicherung für Pferde"
+        },
+        {
+          "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
+          "source_title": "Allianz: OP-Versicherung für Pferde"
+        }
+      ],
+      "claims": [
+        "Eine Gastroskopie dient der sicheren Diagnose von Magengeschwüren beim Pferd.",
+        "Bei der Uelzener setzt die reine OP-Versicherung eine erfolgte Operation voraus.",
+        "Die Allianz nennt Leistungen im direkten Zusammenhang mit einer Operation als versichert.",
+        "Eine Pferdekrankenversicherung kann notwendige Behandlungen auch ohne anschließende Operation absichern."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "gastroskopie pferd op-versicherung",
+      "topic": "Bezahlt die OP Versicherung eine Gastroskopie beim Pferd?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-op-versicherung-op-arten",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Bezahlt die OP Versicherung eine Gastroskopie beim Pferd?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual: Gastric Ulcers in Horses",
+        "evidence_text": "definitive diagnosis requires endoscopic examination to identify ulceration.",
+        "evidence_text_sha256": "3e9d849df1835bd64aa2e4d14ca2a3cfdc82e62bdd1fdc7fe272d353f01f5024",
+        "statement": "Eine Gastroskopie dient der sicheren Diagnose von Magengeschwüren beim Pferd.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "source_title": "Uelzener: OP-Versicherung für Pferde",
+        "evidence_text": "wenn eine OP erfolgt ist",
+        "evidence_text_sha256": "ac714b69ce129ec0530bc7a38839bebb558b28c8dcbf082b5e6abbe632528917",
+        "statement": "Bei der Uelzener setzt die reine OP-Versicherung eine erfolgte Operation voraus.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
+        "source_title": "Allianz: OP-Versicherung für Pferde",
+        "evidence_text": "im direkten Zusammen­hang mit einer Operation",
+        "evidence_text_sha256": "6b733dc71128ae43f6a8062e1faff2eac3ad1fb4e0d30c831e97c73a2808449e",
+        "statement": "Die Allianz nennt Leistungen im direkten Zusammenhang mit einer Operation als versichert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "source_title": "Uelzener: OP-Versicherung für Pferde",
+        "evidence_text": "auch ohne darauf folgende Operation abgesichert",
+        "evidence_text_sha256": "58ced2345ec49c85d87017ca51f4dc429e7cc519988e835aef9c99f7e0cd89af",
+        "statement": "Eine Pferdekrankenversicherung kann notwendige Behandlungen auch ohne anschließende Operation absichern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-op-versicherung-op-arten/",
+        "anchor": "pferde op versicherung op arten",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferde-op-versicherung-faq/",
+        "anchor": "pferde op versicherung faq",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-op-versicherung-op-arten/",
+        "active": true
+      },
+      {
+        "href": "/category/pferde-op-versicherung-faq/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-op-versicherung-op-arten",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Gastroskopie",
+      "Magengeschwüre",
+      "Diagnostik",
+      "Operation",
+      "Versicherung",
+      "Vertrag"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Abgrenzung zwischen Diagnostik und versicherter Operation wird durch konkrete Vertragsbedingungen verständlicher als durch eine pauschale Vergleichstabelle."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
