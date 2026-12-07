@@ -33,7 +33,7 @@
         }
       ],
       "claims": [
-        "Kentucky bietet die Stalldecke Classic in mehreren Füllstärken von 0 bis 300 g an.",
+        "Kentucky bietet die Stalldecke Classic auch mit 0 g Füllung an.",
         "Die Herstellerangabe zur Füllung ist von der Größenangabe zu unterscheiden.",
         "Eine Decke mit 0 g Füllung kann dennoch ein Fleecefutter besitzen; Kavalkade nennt diese Kombination bei einer Outdoordecke.",
         "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
@@ -68,9 +68,9 @@
       "F1": {
         "source_url": "https://www.kentucky-horsewear.com/de-en/eur/52165-01-155/stable-rug-classic-black-155-6-9-200-gram/",
         "source_title": "Kentucky Horsewear – Stable Rug Classic",
-        "evidence_text": "0g 100g 200g 300g",
-        "evidence_text_sha256": "82ecb463d007987661d62b7321b0ab6443ff3cb0eff93dbce3e3708d8765d553",
-        "statement": "Kentucky bietet die Stalldecke Classic in mehreren Füllstärken von 0 bis 300 g an.",
+        "evidence_text": "0g",
+        "evidence_text_sha256": "0da6a307c3098dc26e53aebbaf7fb2ddb2cb152e99efa18c16d2a4f2e267c354",
+        "statement": "Kentucky bietet die Stalldecke Classic auch mit 0 g Füllung an.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
