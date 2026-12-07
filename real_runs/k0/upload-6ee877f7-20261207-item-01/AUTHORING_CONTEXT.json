@@ -1,0 +1,160 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Bietet Schütz und Thies eine OP Versicherung für Pferde an?",
+    "target_keyword": "schütz und thies pferde op versicherung",
+    "category": "pferde-op-versicherung-faq",
+    "article_type": "FAQ",
+    "plan_slot": "159dada905c23d556ae883477e39132a85edb0640161dd28326ff32789eccae5"
+  },
+  "content_profile": {
+    "search_intent": "Ob Schütz und Thies unter diesem Namen einen OP-Versicherungsschutz für Pferde anbietet"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.ipzv-versicherungen.de/pferde-op-versicherung",
+          "source_title": "Schütz & Thies Versicherungskontor KG: Pferde OP Versicherung"
+        }
+      ],
+      "claims": [
+        "Schütz & Thies Versicherungskontor KG bietet eine Pferde-OP-Versicherung an.",
+        "Das Angebot nennt freie Tierarztwahl.",
+        "Kolik-Operationen sind laut Anbieter in allen Tarifen mitversichert.",
+        "Im Tarif Premium nennt der Anbieter eine Nachsorge von sieben Tagen."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "schütz und thies pferde op versicherung",
+      "topic": "Bietet Schütz und Thies eine OP Versicherung für Pferde an?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-op-versicherung-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Bietet Schütz und Thies eine OP Versicherung für Pferde an?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.ipzv-versicherungen.de/pferde-op-versicherung",
+        "source_title": "Schütz & Thies Versicherungskontor KG: Pferde OP Versicherung",
+        "evidence_text": "Pferde OP Versicherung von Schütz & Thies Versicherungskontor KG",
+        "evidence_text_sha256": "608842a1af24a198fbb2b0e093bfa6e3ee3cf2c9ee47e06c529f22bbe32d0a86",
+        "statement": "Schütz & Thies Versicherungskontor KG bietet eine Pferde-OP-Versicherung an.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.ipzv-versicherungen.de/pferde-op-versicherung",
+        "source_title": "Schütz & Thies Versicherungskontor KG: Pferde OP Versicherung",
+        "evidence_text": "Freie Tierarztwahl",
+        "evidence_text_sha256": "0118bf555400e9acc87b41d8ef484ae9d9a2d46f8f6c502f1aa6a010e3caa77b",
+        "statement": "Das Angebot nennt freie Tierarztwahl.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.ipzv-versicherungen.de/pferde-op-versicherung",
+        "source_title": "Schütz & Thies Versicherungskontor KG: Pferde OP Versicherung",
+        "evidence_text": "Kolik-Operationen sind bei allen Tarifen mitversichert",
+        "evidence_text_sha256": "fd40cc1417b389a0dd530812649aa77c5765518f772a47f13b0d7fa5e0df5f58",
+        "statement": "Kolik-Operationen sind laut Anbieter in allen Tarifen mitversichert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.ipzv-versicherungen.de/pferde-op-versicherung",
+        "source_title": "Schütz & Thies Versicherungskontor KG: Pferde OP Versicherung",
+        "evidence_text": "Kosten für die Nachsorge für 7 Tage",
+        "evidence_text_sha256": "365ad8c72b85fa4f54f77c54a6e58900cf89eff552a1981d5ec00adf97a7bdeb",
+        "statement": "Im Tarif Premium nennt der Anbieter eine Nachsorge von sieben Tagen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-op-versicherung-faq/",
+        "anchor": "FAQ Pferde-OP-Versicherung",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferde-op-versicherung-op-arten/",
+        "anchor": "OP-Arten Pferde-OP-Versicherung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-op-versicherung-faq/",
+        "active": true
+      },
+      {
+        "href": "/category/pferde-op-versicherung-op-arten/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-op-versicherung-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Schütz",
+      "Thies",
+      "Pferde",
+      "OP",
+      "Versicherung",
+      "Tarif"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage nach dem Vorhandensein des Angebots lässt sich direkt beantworten; ein Tarifvergleich ist nicht Gegenstand der Suchfrage."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
