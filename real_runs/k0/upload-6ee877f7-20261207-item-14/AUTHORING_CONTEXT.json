@@ -1,0 +1,187 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Stalldecken aus Baumwolle für Pferde auswählen",
+    "target_keyword": "stalldecke baumwolle pferd",
+    "category": "pferdedecken-stalldecken-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "08856a3b7783d99f0a7daf2ceafc650365dbe25f83a66c0b2bd20da7b47a72e4"
+  },
+  "content_profile": {
+    "search_intent": "Worauf es bei der Auswahl einer Stalldecke aus Baumwolle für Pferde ankommt"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.kentucky-horsewear.com/be-de/eur/blog/canvas-sheet-vs-cotton-sheet-welche-kentucky-decke-braucht-dein-pferd-wirklich",
+          "source_title": "Kentucky Horsewear – Canvas Sheet und Cotton Sheet"
+        },
+        {
+          "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare – Rugging horses"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension – Winter care"
+        }
+      ],
+      "claims": [
+        "Die Cotton Sheet von Kentucky besteht laut Hersteller aus 65 Prozent Polyester und 35 Prozent Baumwolle.",
+        "Der Hersteller nennt eine Innenseite aus Baumwolle.",
+        "Kentucky beschreibt die Cotton Sheet als leichte Decke.",
+        "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
+        "Schlecht sitzende Decken können Wunden und Scheuerstellen verursachen."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "stalldecke baumwolle pferd",
+      "topic": "Stalldecken aus Baumwolle für Pferde auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdedecken-stalldecken-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Stalldecken aus Baumwolle für Pferde auswählen",
+      "decision_criteria": [
+        "Materialzusammensetzung",
+        "Innenfutter",
+        "Passform",
+        "Wärmebedarf"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.kentucky-horsewear.com/be-de/eur/blog/canvas-sheet-vs-cotton-sheet-welche-kentucky-decke-braucht-dein-pferd-wirklich",
+        "source_title": "Kentucky Horsewear – Canvas Sheet und Cotton Sheet",
+        "evidence_text": "65 % Polyester und 35 % Baumwolle",
+        "evidence_text_sha256": "5c9c27c89adfa1f689ae73ec51f41b8d9e83e697802de7efea2a238c12b5d069",
+        "statement": "Die Cotton Sheet von Kentucky besteht laut Hersteller aus 65 Prozent Polyester und 35 Prozent Baumwolle.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.kentucky-horsewear.com/be-de/eur/blog/canvas-sheet-vs-cotton-sheet-welche-kentucky-decke-braucht-dein-pferd-wirklich",
+        "source_title": "Kentucky Horsewear – Canvas Sheet und Cotton Sheet",
+        "evidence_text": "Innenseite aus Baumwolle",
+        "evidence_text_sha256": "1660fb3397ea8afe8e869e078b6615ae11c8ef93ec9d4a756ef0a6dec64bbb31",
+        "statement": "Der Hersteller nennt eine Innenseite aus Baumwolle.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.kentucky-horsewear.com/be-de/eur/blog/canvas-sheet-vs-cotton-sheet-welche-kentucky-decke-braucht-dein-pferd-wirklich",
+        "source_title": "Kentucky Horsewear – Canvas Sheet und Cotton Sheet",
+        "evidence_text": "Die Cotton Sheet ist eine leichte",
+        "evidence_text_sha256": "47474f84cdb98266c7f4c9c4ed6d64080aece1f00b01e6460b53f1138df79d3e",
+        "statement": "Kentucky beschreibt die Cotton Sheet als leichte Decke.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
+        "evidence_text": "appropriate size, fit and weight",
+        "evidence_text_sha256": "f0db63298563c40079593e24e83c7d95f745d2c7152afc469aa1d1e62f0d405e",
+        "statement": "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Winter care",
+        "evidence_text": "Poorly fitted blankets can cause sores and rub marks along the straps.",
+        "evidence_text_sha256": "e8643c0922c7874e12b39e32c3ea6d0c412446c062b7aa4ca84e7166b36eb6c0",
+        "statement": "Schlecht sitzende Decken können Wunden und Scheuerstellen verursachen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdedecken-stalldecken-beratung/",
+        "anchor": "pferdedecken stalldecken beratung",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdedecken-stalldecken-vergleich/",
+        "anchor": "pferdedecken stalldecken vergleich",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdedecken-stalldecken-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdedecken-stalldecken-vergleich/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdedecken-stalldecken-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Stalldecken",
+      "Baumwolle",
+      "Pferde",
+      "Material",
+      "Futter",
+      "Passform"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Bei Baumwolle kommt es auf die Materialdeklaration und Verarbeitung der jeweiligen Stalldecke an; pauschale Materialnoten wären irreführend."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
