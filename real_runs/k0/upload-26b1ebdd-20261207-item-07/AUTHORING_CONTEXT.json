@@ -1,0 +1,193 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Was braucht man alles für ein eigenes Pferd?",
+    "target_keyword": "Was braucht man für ein Pferd alles?",
+    "category": "pferdewissen-grundlagen",
+    "article_type": "FAQ",
+    "plan_slot": "30c30b8215a9f51f28fee5d575a4baf4cb552a59ef0ef2512d0f1ee373b86fbc"
+  },
+  "content_profile": {
+    "search_intent": "Grundbedarf für die Anschaffung und Haltung eines eigenen Pferdes, notwendige Ausstattung, Unterbringung und Versorgung."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.gesetze-im-internet.de/tierschg/__2.html",
+          "source_title": "Tierschutzgesetz § 2"
+        },
+        {
+          "source_url": "https://tierschutz.hessen.de/mit-dem-kauf-eines-pferdes-ist-es-nicht-getan",
+          "source_title": "Tierschutz Hessen – Mit dem Kauf eines Pferdes ist es nicht getan"
+        }
+      ],
+      "claims": [
+        "Pferde müssen angemessen ernährt, gepflegt und verhaltensgerecht untergebracht werden.",
+        "Tierhalter müssen die erforderlichen Kenntnisse und Fähigkeiten für die Versorgung besitzen.",
+        "Zu den Unterhaltskosten zählen Stallmiete, Futter, Versicherungen, Hufpflege, Tierarztkosten und Ausrüstung.",
+        "Zur typischen Ausrüstung zählen Zaumzeug, Sattel, Sattelunterlage, Halfter und Putzzeug.",
+        "Zur Reiterausrüstung gehören Helm, Reithose, Reitstiefel und Reithandschuhe.",
+        "Zur gesundheitlichen Versorgung gehören unter anderem Impfungen und ein bedarfsgerechtes Entwurmungsmanagement."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Was braucht man für ein Pferd alles?",
+      "topic": "Was braucht man alles für ein eigenes Pferd?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdewissen-grundlagen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Was braucht man alles für ein eigenes Pferd?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.gesetze-im-internet.de/tierschg/__2.html",
+        "source_title": "Tierschutzgesetz § 2",
+        "evidence_text": "angemessen ernähren, pflegen und verhaltensgerecht unterbringen",
+        "evidence_text_sha256": "fb4eeaf9956ac2bfd7676f6d57acf5fd7278098c2ff54a73c6a11f37a93a9c2b",
+        "statement": "Pferde müssen angemessen ernährt, gepflegt und verhaltensgerecht untergebracht werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.gesetze-im-internet.de/tierschg/__2.html",
+        "source_title": "Tierschutzgesetz § 2",
+        "evidence_text": "erforderlichen Kenntnisse und Fähigkeiten verfügen",
+        "evidence_text_sha256": "164f2dead0dd20967aadf7542e26e7a17bddceddaf2c39b52e273382a987097e",
+        "statement": "Tierhalter müssen die erforderlichen Kenntnisse und Fähigkeiten für die Versorgung besitzen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://tierschutz.hessen.de/mit-dem-kauf-eines-pferdes-ist-es-nicht-getan",
+        "source_title": "Tierschutz Hessen – Mit dem Kauf eines Pferdes ist es nicht getan",
+        "evidence_text": "Stallmiete, Futter, OP-/Haftpflichtversicherungen, Hufschmied, Tierarztkosten und Ausrüstung für Pferd und Reiter",
+        "evidence_text_sha256": "b176d1a645dd1449f19cb1d990b720d889569532a34e7758a996cbfc2d672eef",
+        "statement": "Zu den Unterhaltskosten zählen Stallmiete, Futter, Versicherungen, Hufpflege, Tierarztkosten und Ausrüstung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://tierschutz.hessen.de/mit-dem-kauf-eines-pferdes-ist-es-nicht-getan",
+        "source_title": "Tierschutz Hessen – Mit dem Kauf eines Pferdes ist es nicht getan",
+        "evidence_text": "Zaumzeug, Sattel, Sattelunterlage, Halfter, Putzzeug",
+        "evidence_text_sha256": "9fbb37ffbb0bf2c4ddd6c1233322c7bd67929fa90f92d2d265829a597431ad66",
+        "statement": "Zur typischen Ausrüstung zählen Zaumzeug, Sattel, Sattelunterlage, Halfter und Putzzeug.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://tierschutz.hessen.de/mit-dem-kauf-eines-pferdes-ist-es-nicht-getan",
+        "source_title": "Tierschutz Hessen – Mit dem Kauf eines Pferdes ist es nicht getan",
+        "evidence_text": "Helm, Reithose, Reitstiefel, Reithandschuhe",
+        "evidence_text_sha256": "95e8a4f943eb0ded8fb385a6cf06ffadc3bdc88385f56f2ce4ac1b45d4aafac2",
+        "statement": "Zur Reiterausrüstung gehören Helm, Reithose, Reitstiefel und Reithandschuhe.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_url": "https://tierschutz.hessen.de/mit-dem-kauf-eines-pferdes-ist-es-nicht-getan",
+        "source_title": "Tierschutz Hessen – Mit dem Kauf eines Pferdes ist es nicht getan",
+        "evidence_text": "Impfungen und regelmäßige Entwurmungen der Pferde",
+        "evidence_text_sha256": "9624c8981b61b794f2d7086f14b2a1a62e648d9aa999fc9cce3f55dd7ba02e1b",
+        "statement": "Zur gesundheitlichen Versorgung gehören unter anderem Impfungen und ein bedarfsgerechtes Entwurmungsmanagement.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdewissen-grundlagen/",
+        "anchor": "pferdewissen grundlagen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-buecher-und-ratgeber/ausruestung-grundlagen/",
+        "anchor": "ausruestung grundlagen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdewissen-grundlagen/",
+        "active": true
+      },
+      {
+        "href": "/wissen/wissen-buecher-und-ratgeber/ausruestung-grundlagen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdewissen-grundlagen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferd",
+      "Haltung",
+      "Stallmiete",
+      "Fütterung",
+      "Ausrüstung",
+      "Versorgung",
+      "Pflege"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage lässt sich mit einer klaren Erläuterung der Bedingungen, nachvollziehbaren Einzelangaben und einer praktischen Checkliste ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
