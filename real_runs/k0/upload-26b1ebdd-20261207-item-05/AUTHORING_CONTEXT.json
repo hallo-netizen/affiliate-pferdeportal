@@ -34,7 +34,7 @@
         "Bei bestimmten Behandlungen oder beim Verladen kann eine tierärztlich veranlasste Sedierung infrage kommen.",
         "Im Wettkampf werden Beruhigungsmittel als Dopingsubstanzen eingestuft.",
         "Ein Tierarzt kann bei Verhaltensauffälligkeiten medizinische und verhaltensbezogene Ursachen unterscheiden.",
-        "Pferde müssen angemessen ernährt, gepflegt und verhaltensgerecht untergebracht werden."
+        "Das Tierschutzgesetz verlangt eine angemessene Ernährung, Pflege und verhaltensgerechte Unterbringung."
       ],
       "fresh_research_reference_date": "2026-12-07"
     },
@@ -116,7 +116,7 @@
         "source_title": "Tierschutzgesetz § 2",
         "evidence_text": "angemessen ernähren, pflegen und verhaltensgerecht unterbringen",
         "evidence_text_sha256": "fb4eeaf9956ac2bfd7676f6d57acf5fd7278098c2ff54a73c6a11f37a93a9c2b",
-        "statement": "Pferde müssen angemessen ernährt, gepflegt und verhaltensgerecht untergebracht werden.",
+        "statement": "Das Tierschutzgesetz verlangt eine angemessene Ernährung, Pflege und verhaltensgerechte Unterbringung.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
