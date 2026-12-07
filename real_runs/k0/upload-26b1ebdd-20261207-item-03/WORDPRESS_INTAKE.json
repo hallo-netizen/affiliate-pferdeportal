@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie viel Flohsamen darf ein Pferd täglich bekommen?",
+      "target_keyword": "Wie viel Flohsamen am Tag Pferd?",
+      "category": "pferdeernaehrung-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "71ed2ce3acb217f27a978e36f46982504c83cd66877fe89937ccff7771670758"
+    }
+  ],
+  "batch_sha256": "8ffde673abd95ee185c67c742f17a0c70f7b4a53c733e2db0c05aac7c3b98c0c"
+}
