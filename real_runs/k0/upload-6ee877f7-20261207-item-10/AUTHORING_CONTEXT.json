@@ -1,0 +1,187 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Dünne Stalldecken für Pferde nach Material und Wärmebedarf wählen",
+    "target_keyword": "dünne stalldecke pferd",
+    "category": "pferdedecken-stalldecken-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "6900d0af21fd03ac74bd6a88c38c4031bdb87d29b913df548c34424df294fd6e"
+  },
+  "content_profile": {
+    "search_intent": "Wie man eine dünne Stalldecke für ein Pferd unabhängig von einer festgelegten Füllstärke auswählt"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.horseware.com/de-de/rambo-stable-sheet-with-microfiber-lining-0g-light",
+          "source_title": "Horseware – Rambo Stalldecke"
+        },
+        {
+          "source_url": "https://www.horseware.com/en-us/size-guide",
+          "source_title": "Horseware – Size Guide"
+        },
+        {
+          "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+          "source_title": "World Horse Welfare – Rugging horses"
+        }
+      ],
+      "claims": [
+        "Die ungefüllte Rambo-Stalldecke hat ein Mikrofaserfutter.",
+        "Die Rambo-Stalldecke verwendet Ripstop-Polyester als Obermaterial.",
+        "Die Gewichtsangabe einer Decke bezeichnet die Füllmenge, nicht das gesamte Deckengewicht.",
+        "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
+        "Eine zu warme Decke kann dazu führen, dass das Pferd schwitzt."
+      ],
+      "fresh_research_reference_date": "2026-12-07"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "dünne stalldecke pferd",
+      "topic": "Dünne Stalldecken für Pferde nach Material und Wärmebedarf wählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdedecken-stalldecken-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Dünne Stalldecken für Pferde nach Material und Wärmebedarf wählen",
+      "decision_criteria": [
+        "Füllung",
+        "Innenfutter",
+        "Obermaterial",
+        "Wärmebedarf"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.horseware.com/de-de/rambo-stable-sheet-with-microfiber-lining-0g-light",
+        "source_title": "Horseware – Rambo Stalldecke",
+        "evidence_text": "kuscheligen Mikrofaser-Futter",
+        "evidence_text_sha256": "acff648b485539717f16bbb3ac4e756e7855c324d4ef99c0770c47ae67aca9ee",
+        "statement": "Die ungefüllte Rambo-Stalldecke hat ein Mikrofaserfutter.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.horseware.com/de-de/rambo-stable-sheet-with-microfiber-lining-0g-light",
+        "source_title": "Horseware – Rambo Stalldecke",
+        "evidence_text": "1000D Ripstop-Polyester",
+        "evidence_text_sha256": "6fea1549d3ba7cc4ce94383a64263ab59092a304f4cb18a2aacf5b47cb58a60b",
+        "statement": "Die Rambo-Stalldecke verwendet Ripstop-Polyester als Obermaterial.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.horseware.com/en-us/size-guide",
+        "source_title": "Horseware – Size Guide",
+        "evidence_text": "Weight refers to the amount of fill inside the blanket",
+        "evidence_text_sha256": "0f66686fc9b68ac7dd402857555f3b4f631326e9eab308ec41643ca7f9bbd92d",
+        "statement": "Die Gewichtsangabe einer Decke bezeichnet die Füllmenge, nicht das gesamte Deckengewicht.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
+        "evidence_text": "appropriate size, fit and weight",
+        "evidence_text_sha256": "f0db63298563c40079593e24e83c7d95f745d2c7152afc469aa1d1e62f0d405e",
+        "statement": "Größe, Passform und Gewicht der Decke müssen zum Pferd passen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.worldhorsewelfare.org/advice/rugging-horses-when-does-your-horse-need-a-rug",
+        "source_title": "World Horse Welfare – Rugging horses",
+        "evidence_text": "become too hot and start sweating",
+        "evidence_text_sha256": "fb1d98b1afff32aafd161d51ec4d3dd942e46b3d06bf13ae4e63b9ede84bafa0",
+        "statement": "Eine zu warme Decke kann dazu führen, dass das Pferd schwitzt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdedecken-stalldecken-beratung/",
+        "anchor": "pferdedecken stalldecken beratung",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdedecken-stalldecken-vergleich/",
+        "anchor": "pferdedecken stalldecken vergleich",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdedecken-stalldecken-beratung/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdedecken-stalldecken-vergleich/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdedecken-stalldecken-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Stalldecken",
+      "dünne",
+      "Pferde",
+      "Futter",
+      "Material",
+      "Wärme"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Dünne Decken unterscheiden sich durch die Konstruktion und das Futter; die Eignung wird am konkreten Pferd beurteilt."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": []
+  },
+  "publish_allowed": false
+}
