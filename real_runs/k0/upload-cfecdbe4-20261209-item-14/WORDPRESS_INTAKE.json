@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welches Getreide dürfen Pferde nicht fressen?",
+      "target_keyword": "Welches Getreide dürfen Pferde nicht fressen?",
+      "category": "pferdeernaehrung-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "38bfc8cd88714d7c4546c546d1a4fa67f6129eb24b2311c8f0ab9d566692299a"
+    }
+  ],
+  "batch_sha256": "d37f621525795ec3ec3c48b9fddae428aa065a33a736e088fc0985dc14d8e827"
+}

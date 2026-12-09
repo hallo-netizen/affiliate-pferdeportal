@@ -1,0 +1,175 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welches Getreide dürfen Pferde nicht fressen?",
+    "target_keyword": "Welches Getreide dürfen Pferde nicht fressen?",
+    "category": "pferdeernaehrung-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "38bfc8cd88714d7c4546c546d1a4fa67f6129eb24b2311c8f0ab9d566692299a"
+  },
+  "content_profile": {
+    "search_intent": "Ungeeignete Getreidearten für Pferde und Grenzen ihrer Fütterung verstehen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Nutritional Requirements"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Feeding Practices in Horses"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/toxicology/mycotoxicoses/fumonisin-toxicosis-in-animals?autoredirectid=16893",
+          "source_title": "MSD Veterinary Manual – Fumonisin Toxicosis"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Nutritional Requirements of Horses"
+        }
+      ],
+      "claims": [
+        "Sorghum und Weizen sollten wegen ihrer Zusammensetzung und ihres Stärkegehalts vorsichtig eingesetzt werden; sie sind nicht pauschal in jeder Form verboten.",
+        "Schimmeliges Getreide und verdorbenes Kraftfutter dürfen nicht verfüttert werden.",
+        "Besonders mit Fumonisinen belasteter Mais kann schwere Vergiftungen verursachen.",
+        "Übliche Futtergetreide wie Mais, Hafer und Gerste benötigen einen Ausgleich in der Gesamtration.",
+        "Getreidehaltiges Kraftfutter muss in begrenzten Einzelmahlzeiten gefüttert werden, auch wenn die Getreideart grundsätzlich geeignet ist."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Welches Getreide dürfen Pferde nicht fressen?",
+      "topic": "Welches Getreide dürfen Pferde nicht fressen?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdeernaehrung-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welches Getreide dürfen Pferde nicht fressen?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Nutritional Requirements",
+        "evidence_text": "Sorghum grain (milo) and wheat should be fed with care",
+        "evidence_text_sha256": "01efa5586303bdbe45371fbc160fe6d101914bb4babf64b67437aff6fb4f7e88",
+        "statement": "Sorghum und Weizen sollten wegen ihrer Zusammensetzung und ihres Stärkegehalts vorsichtig eingesetzt werden; sie sind nicht pauschal in jeder Form verboten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
+        "evidence_text": "free of mold",
+        "evidence_text_sha256": "1c253b48fb14ce852de9ce0f5f20f949989e160befc6e9513fd0b5c81077db21",
+        "statement": "Schimmeliges Getreide und verdorbenes Kraftfutter dürfen nicht verfüttert werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/toxicology/mycotoxicoses/fumonisin-toxicosis-in-animals?autoredirectid=16893",
+        "source_title": "MSD Veterinary Manual – Fumonisin Toxicosis",
+        "evidence_text": "Avoidance of moldy corn is the only prevention",
+        "evidence_text_sha256": "1bee2cd23602acca40f15552a048ca8e8d49b7888ed582c4479c3c32a1821c32",
+        "statement": "Besonders mit Fumonisinen belasteter Mais kann schwere Vergiftungen verursachen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Nutritional Requirements of Horses",
+        "evidence_text": "All grains (ie, corn, oats, barley) are deficient in calcium",
+        "evidence_text_sha256": "1fda0a764137ed0653db47f9527a1edf17cfa7246bd306e0dc8645bf52297036",
+        "statement": "Übliche Futtergetreide wie Mais, Hafer und Gerste benötigen einen Ausgleich in der Gesamtration.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
+        "evidence_text": "0.5% of their body weight in any grain-based concentrates",
+        "evidence_text_sha256": "17569f885e35845fd198bc206f6985e6075aae543b5f133476701455fe1d99f8",
+        "statement": "Getreidehaltiges Kraftfutter muss in begrenzten Einzelmahlzeiten gefüttert werden, auch wenn die Getreideart grundsätzlich geeignet ist.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "Pferdeernährung verstehen",
+        "block": "answer"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdeernaehrung-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Getreide",
+      "Pferde",
+      "Weizen",
+      "Mais",
+      "Schimmel",
+      "Stärke"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort, erläuterten Einzelangaben und einer praktischen Zusammenfassung ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
