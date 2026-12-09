@@ -16,15 +16,15 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.equiva.com/heiniger-akku-schermaschine-xplorer-31-23-inkl.-2-akkus-443085",
-          "source_title": "EQUIVA – Heiniger Xplorer"
+          "source_url": "https://heiniger-large-animals.com/en/products/clippers/show/xplorer",
+          "source_title": "Heiniger – Xplorer"
         }
       ],
       "claims": [
-        "Für den Heiniger Xplorer mit Messersatz 31/23 nennt EQUIVA eine Akkulaufzeit von bis zu zwei Stunden.",
-        "Das konkrete Angebot enthält zwei Akkus für kabelloses Scheren.",
-        "Der mitgelieferte Messersatz 31/23 ist für sauberes Fell vorgesehen.",
-        "Die Akkuladezeit ist als Auswahlmerkmal neben der Laufzeit zu berücksichtigen."
+        "Heiniger nennt für den Xplorer eine Laufzeit von bis zu 120 Minuten.",
+        "Der Xplorer ist für kabellose Rinder- und Pferdeschur vorgesehen.",
+        "Der Hersteller nennt Koffer, Schermesser, Schraubendreher, Öl und Bürste im Lieferumfang.",
+        "Der Hersteller gibt eine Akkuladezeit von 60 bis 70 Minuten an."
       ],
       "fresh_research_reference_date": "2026-12-09"
     },
@@ -52,44 +52,44 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.equiva.com/heiniger-akku-schermaschine-xplorer-31-23-inkl.-2-akkus-443085",
-        "source_title": "EQUIVA – Heiniger Xplorer",
-        "evidence_text": "Akkulaufzeit bis zu 2 Stunden",
-        "evidence_text_sha256": "ff107b6608c2299147942c6a13058fadf5c4774505eff694b10778f656d6ea01",
-        "statement": "Für den Heiniger Xplorer mit Messersatz 31/23 nennt EQUIVA eine Akkulaufzeit von bis zu zwei Stunden.",
+        "source_url": "https://heiniger-large-animals.com/en/products/clippers/show/xplorer",
+        "source_title": "Heiniger – Xplorer",
+        "evidence_text": "Runtime up to 120 minutes",
+        "evidence_text_sha256": "5a3a612178d8e8931b431d68f6c8225a5f2dd51d425d8e8c0d7b5aad39a8ba1b",
+        "statement": "Heiniger nennt für den Xplorer eine Laufzeit von bis zu 120 Minuten.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://www.equiva.com/heiniger-akku-schermaschine-xplorer-31-23-inkl.-2-akkus-443085",
-        "source_title": "EQUIVA – Heiniger Xplorer",
-        "evidence_text": "Zwei Akkus für kontinuierliches, kabelloses Scheren",
-        "evidence_text_sha256": "b9cef4d8d29fc5a71eb48be75a25db52e6a39606064e43db2334f926036803d7",
-        "statement": "Das konkrete Angebot enthält zwei Akkus für kabelloses Scheren.",
+        "source_url": "https://heiniger-large-animals.com/en/products/clippers/show/xplorer",
+        "source_title": "Heiniger – Xplorer",
+        "evidence_text": "Cordless clipper for cattle and horse",
+        "evidence_text_sha256": "4d7902e4c643e817320f14ac08cf8a2b4d72d6489ffb8f7db05e819cccb7efb7",
+        "statement": "Der Xplorer ist für kabellose Rinder- und Pferdeschur vorgesehen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://www.equiva.com/heiniger-akku-schermaschine-xplorer-31-23-inkl.-2-akkus-443085",
-        "source_title": "EQUIVA – Heiniger Xplorer",
-        "evidence_text": "Mitgelieferter Messersatz eignet sich für sauberes Fell",
-        "evidence_text_sha256": "6eaa0b29e2d79bee3ec6defa067f691210de27e7e1b473c1d0586ea5de57b5b5",
-        "statement": "Der mitgelieferte Messersatz 31/23 ist für sauberes Fell vorgesehen.",
+        "source_url": "https://heiniger-large-animals.com/en/products/clippers/show/xplorer",
+        "source_title": "Heiniger – Xplorer",
+        "evidence_text": "Incl. carry case, cutter, screwdriver, oil, brush",
+        "evidence_text_sha256": "29a92458b326398636e358d3df670c1289571ddc3a897eafccfdceea75b7ed07",
+        "statement": "Der Hersteller nennt Koffer, Schermesser, Schraubendreher, Öl und Bürste im Lieferumfang.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F4": {
-        "source_url": "https://www.equiva.com/heiniger-akku-schermaschine-xplorer-31-23-inkl.-2-akkus-443085",
-        "source_title": "EQUIVA – Heiniger Xplorer",
-        "evidence_text": "Akkuladezeit",
-        "evidence_text_sha256": "75a0a82591a52492b1352fa4a287e90fd1eb3c7e198ae1629f97915ef8716aba",
-        "statement": "Die Akkuladezeit ist als Auswahlmerkmal neben der Laufzeit zu berücksichtigen.",
+        "source_url": "https://heiniger-large-animals.com/en/products/clippers/show/xplorer",
+        "source_title": "Heiniger – Xplorer",
+        "evidence_text": "Battery charging time: 60 – 70 minutes",
+        "evidence_text_sha256": "e78b60e0d12e5b6ae4460835b61d8f77f92ee6feebb96d9057d54f18287ebe4d",
+        "statement": "Der Hersteller gibt eine Akkuladezeit von 60 bis 70 Minuten an.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
