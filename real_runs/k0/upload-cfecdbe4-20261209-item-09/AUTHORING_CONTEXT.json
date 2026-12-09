@@ -28,8 +28,8 @@
           "source_title": "MSD Veterinary Manual – Providing a Home for a Horse"
         },
         {
-          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
-          "source_title": "MSD Veterinary Manual – Nutritional Requirements of Horses"
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Feeding Practices in Horses"
         }
       ],
       "claims": [
@@ -104,8 +104,8 @@
         ]
       },
       "F5": {
-        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
-        "source_title": "MSD Veterinary Manual – Nutritional Requirements of Horses",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
         "evidence_text": "All grains (ie, corn, oats, barley) are deficient in calcium",
         "evidence_text_sha256": "1fda0a764137ed0653db47f9527a1edf17cfa7246bd306e0dc8645bf52297036",
         "statement": "Hafer ersetzt kein ausgewogen mineralisiertes Futter; Getreide enthält relativ wenig Calcium.",
@@ -135,16 +135,27 @@
         "href": "/category/hafer-faq/",
         "anchor": "FAQ Hafer",
         "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-kraftfutter/hafer/",
+        "anchor": "Hafer",
+        "block": "further_information"
       }
     ],
     "link_registry": [
       {
         "href": "/category/hafer-faq/",
         "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-kraftfutter/hafer/",
+        "active": true
       }
     ],
     "runtime_link_roles": [
-      "parent_category"
+      "parent_category",
+      "further_information"
     ],
     "wordpress_category": {
       "id": 0,
@@ -157,7 +168,8 @@
       "Pferd",
       "Stärke",
       "Fütterung",
-      "Raufutter"
+      "Raufutter",
+      "Hafer"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
