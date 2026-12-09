@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Warum wird mein Pferd trotz Fütterung immer dünner?",
+      "target_keyword": "Warum wird mein Pferd trotz Futtern immer dünner?",
+      "category": "pferdegesundheit-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "b12af870ff3c327a646424a45d5ed4b1a2b49d6b94d2bdede0fb6a2c2697146c"
+    }
+  ],
+  "batch_sha256": "349f40f4010bdf19f145e63e9c71beaab314de21a423abb0db07b26cbcabefa9"
+}
