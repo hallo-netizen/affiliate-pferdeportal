@@ -16,19 +16,23 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.equiva.com/clipster-akkuschermaschine-delox-1249718-57544038",
-          "source_title": "EQUIVA – Clipster DeloX"
+          "source_url": "https://www.waldhausen.com/waldhausen-akku-schermaschine-klein/573200/",
+          "source_title": "Waldhausen – Akku-Schermaschine klein"
         },
         {
-          "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
-          "source_title": "EQUIVA – Pferdeschur"
+          "source_url": "https://eu.worldhorsewelfare.org/advice/clipping-horses",
+          "source_title": "World Horse Welfare – Clipping horses"
+        },
+        {
+          "source_url": "https://www.waldhausen.com/pflege-haltung/putzartikel/schermaschine-scheren/",
+          "source_title": "Waldhausen – Schermaschine & Scheren"
         }
       ],
       "claims": [
-        "Clipster DeloX ist laut EQUIVA für präzise Detailschurarbeiten an Pferden und Kleintieren vorgesehen.",
-        "Das DeloX-Gerät bietet laut EQUIVA fünf Stufen der Schurhöhe.",
-        "Eine digitale Anzeige des Akkustatus ist bei DeloX vorhanden.",
-        "Trimmer eignen sich für Detailarbeiten an Kopf und Beinen."
+        "Waldhausen bietet ein kleines Gerät mit Akku und Netzteil an.",
+        "Das kleine Waldhausen-Gerät dient empfindlichen Körperpartien und Kanten.",
+        "Die Temperatur der Schermesser sollte während der Schur kontrolliert werden.",
+        "Waldhausen führt einen Ersatzscherkopf für seine kleine Akku-Schermaschine."
       ],
       "fresh_research_reference_date": "2026-12-09"
     },
@@ -56,44 +60,44 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.equiva.com/clipster-akkuschermaschine-delox-1249718-57544038",
-        "source_title": "EQUIVA – Clipster DeloX",
-        "evidence_text": "präzise und schonende Detailschurarbeiten",
-        "evidence_text_sha256": "046e68ed38fdf546ae07fd3fd5644296b8d15bd2743aefb606ec9f68b4d5106d",
-        "statement": "Clipster DeloX ist laut EQUIVA für präzise Detailschurarbeiten an Pferden und Kleintieren vorgesehen.",
+        "source_url": "https://www.waldhausen.com/waldhausen-akku-schermaschine-klein/573200/",
+        "source_title": "Waldhausen – Akku-Schermaschine klein",
+        "evidence_text": "Praktische, handliche Schermaschine mit Akku- und Netzteil",
+        "evidence_text_sha256": "2e9ac2e4bcaa04d59af7edabd4afdd5414efec082270dbd463f116191df6ccde",
+        "statement": "Waldhausen bietet ein kleines Gerät mit Akku und Netzteil an.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://www.equiva.com/clipster-akkuschermaschine-delox-1249718-57544038",
-        "source_title": "EQUIVA – Clipster DeloX",
-        "evidence_text": "Fünfstufige Schurhöheneinstellung",
-        "evidence_text_sha256": "e08038c22e315c0caacf6031a998ffa167bdb20e66263ac4ac63b07823436844",
-        "statement": "Das DeloX-Gerät bietet laut EQUIVA fünf Stufen der Schurhöhe.",
+        "source_url": "https://www.waldhausen.com/waldhausen-akku-schermaschine-klein/573200/",
+        "source_title": "Waldhausen – Akku-Schermaschine klein",
+        "evidence_text": "empfindsamer Körperpartien oder Kanten",
+        "evidence_text_sha256": "818e56357f39aea79d10b7ba940ef7df0d28ffd06bc47f64246feb4bf98213a5",
+        "statement": "Das kleine Waldhausen-Gerät dient empfindlichen Körperpartien und Kanten.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://www.equiva.com/clipster-akkuschermaschine-delox-1249718-57544038",
-        "source_title": "EQUIVA – Clipster DeloX",
-        "evidence_text": "Digitale Anzeige für Akkustatus",
-        "evidence_text_sha256": "61200968d22ed15724090b0b2ccd5c9abd748fe4a41bca0d25f4ac71a5a55c34",
-        "statement": "Eine digitale Anzeige des Akkustatus ist bei DeloX vorhanden.",
+        "source_url": "https://eu.worldhorsewelfare.org/advice/clipping-horses",
+        "source_title": "World Horse Welfare – Clipping horses",
+        "evidence_text": "Check the temperature of the clipper blades",
+        "evidence_text_sha256": "2a0d0be447634c388d0cf18bdfef9a36375573a0b04fdd3650e6d31bf375d409",
+        "statement": "Die Temperatur der Schermesser sollte während der Schur kontrolliert werden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F4": {
-        "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
-        "source_title": "EQUIVA – Pferdeschur",
-        "evidence_text": "Trimmer eignet sich für Details an Kopf und Beinen",
-        "evidence_text_sha256": "134a11dd14ebf8bbf291160ede53f991c0aeca6fadb1298797621c107f3c6fd7",
-        "statement": "Trimmer eignen sich für Detailarbeiten an Kopf und Beinen.",
+        "source_url": "https://www.waldhausen.com/pflege-haltung/putzartikel/schermaschine-scheren/",
+        "source_title": "Waldhausen – Schermaschine & Scheren",
+        "evidence_text": "Ersatzscherkopf für kleine Akku-Schermaschine",
+        "evidence_text_sha256": "83cb04b30b645ea3c7c942117f707f2b079e991bf82e36cc84e228a795d9f19b",
+        "statement": "Waldhausen führt einen Ersatzscherkopf für seine kleine Akku-Schermaschine.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
