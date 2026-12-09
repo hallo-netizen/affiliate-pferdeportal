@@ -1,0 +1,179 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welche Akkuschermaschine für Pferde ist Testsieger?",
+    "target_keyword": "schermaschine pferd akku testsieger",
+    "category": "schermaschinen-vergleich",
+    "article_type": "FAQ",
+    "plan_slot": "4778ed06fe9154fc023a09139e515f5a35fa6cc9e02493e5005de3b0ca7201d1"
+  },
+  "content_profile": {
+    "search_intent": "Akku-Schermaschinen für Pferde anhand tatsächlich belegbarer Testergebnisse beurteilen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.equiva.com/heiniger-akku-schermaschine-xplorer-31-23-inkl.-2-akkus-443085",
+          "source_title": "EQUIVA – Heiniger Xplorer"
+        },
+        {
+          "source_url": "https://www.equiva.com/aesculap-schermaschinen-set-bonum-inkl.-1-akku-579457",
+          "source_title": "EQUIVA – Aesculap Bonum"
+        },
+        {
+          "source_url": "https://www.equiva.com/clipster-akkuschermaschine-delox-1249718-57544038",
+          "source_title": "EQUIVA – Clipster DeloX"
+        },
+        {
+          "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
+          "source_title": "EQUIVA – Pferdeschur"
+        }
+      ],
+      "claims": [
+        "EQUIVA nennt für den Heiniger Xplorer eine Akkulaufzeit bis zu zwei Stunden; dies ist eine Angebotsangabe, kein unabhängiger Testsieg.",
+        "Für das Aesculap Bonum Set nennt EQUIVA eine Laufzeit von 80 Minuten; diese Produktangabe ist kein unabhängiges Testergebnis.",
+        "Für Clipster DeloX wird eine fünfstufige Schurhöheneinstellung angegeben; daraus folgt kein Testsieg.",
+        "Ein Trimmer ist für Details an Kopf und Beinen gedacht, weshalb Vollschur- und Detailgeräte nicht ungeprüft gleichgesetzt werden sollten."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "schermaschine pferd akku testsieger",
+      "topic": "Welche Akkuschermaschine für Pferde ist Testsieger?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "schermaschinen-vergleich",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welche Akkuschermaschine für Pferde ist Testsieger?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.equiva.com/heiniger-akku-schermaschine-xplorer-31-23-inkl.-2-akkus-443085",
+        "source_title": "EQUIVA – Heiniger Xplorer",
+        "evidence_text": "Akkulaufzeit bis zu 2 Stunden",
+        "evidence_text_sha256": "ff107b6608c2299147942c6a13058fadf5c4774505eff694b10778f656d6ea01",
+        "statement": "EQUIVA nennt für den Heiniger Xplorer eine Akkulaufzeit bis zu zwei Stunden; dies ist eine Angebotsangabe, kein unabhängiger Testsieg.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.equiva.com/aesculap-schermaschinen-set-bonum-inkl.-1-akku-579457",
+        "source_title": "EQUIVA – Aesculap Bonum",
+        "evidence_text": "Lange Akkulaufzeit von 80 Minuten",
+        "evidence_text_sha256": "b15a486d9963748e971e764939029645a1fb246f8c3fb86fac03ba14e3e092b5",
+        "statement": "Für das Aesculap Bonum Set nennt EQUIVA eine Laufzeit von 80 Minuten; diese Produktangabe ist kein unabhängiges Testergebnis.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.equiva.com/clipster-akkuschermaschine-delox-1249718-57544038",
+        "source_title": "EQUIVA – Clipster DeloX",
+        "evidence_text": "Fünfstufige Schurhöheneinstellung",
+        "evidence_text_sha256": "e08038c22e315c0caacf6031a998ffa167bdb20e66263ac4ac63b07823436844",
+        "statement": "Für Clipster DeloX wird eine fünfstufige Schurhöheneinstellung angegeben; daraus folgt kein Testsieg.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
+        "source_title": "EQUIVA – Pferdeschur",
+        "evidence_text": "Trimmer eignet sich für Details an Kopf und Beinen",
+        "evidence_text_sha256": "134a11dd14ebf8bbf291160ede53f991c0aeca6fadb1298797621c107f3c6fd7",
+        "statement": "Ein Trimmer ist für Details an Kopf und Beinen gedacht, weshalb Vollschur- und Detailgeräte nicht ungeprüft gleichgesetzt werden sollten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/schermaschinen-vergleich/",
+        "anchor": "Vergleich Schermaschinen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/ausruestung/ausruestung-pflegezubehoer/schermaschinen/",
+        "anchor": "Schermaschinen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/schermaschinen-vergleich/",
+        "active": true
+      },
+      {
+        "href": "/ausruestung/ausruestung-pflegezubehoer/schermaschinen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "schermaschinen-vergleich",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Schermaschine",
+      "Schermaschinen",
+      "Akkuschermaschine",
+      "Akku",
+      "Schur",
+      "Laufzeit",
+      "Schermesser",
+      "Einsatzbereich",
+      "Trimmer",
+      "Gerät",
+      "Geräte",
+      "Auswahl",
+      "Zubehör"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort und erläuterten Einzelangaben ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}

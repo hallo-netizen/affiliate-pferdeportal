@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welche Akkuschermaschine für Pferde ist Testsieger?",
+      "target_keyword": "schermaschine pferd akku testsieger",
+      "category": "schermaschinen-vergleich",
+      "article_type": "FAQ",
+      "plan_slot": "4778ed06fe9154fc023a09139e515f5a35fa6cc9e02493e5005de3b0ca7201d1"
+    }
+  ],
+  "batch_sha256": "710997cebdd71399969e83456374cdc8618c0f8009eb3e1b7153e5b1c07fc567"
+}
