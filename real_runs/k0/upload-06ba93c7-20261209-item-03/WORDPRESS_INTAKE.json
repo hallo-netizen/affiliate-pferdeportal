@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie viele Haferflocken darf ein Pferd pro Tag bekommen?",
+      "target_keyword": "Wie viele Haferflocken pro Tag Pferd?",
+      "category": "hafer-anwendung",
+      "article_type": "FAQ",
+      "plan_slot": "7ffa6d9d66b808935a053477d10d6d239667d3edaccc9bd998c10a733d4b00a6"
+    }
+  ],
+  "batch_sha256": "bbc9f5ccbb362786c9dd8005c93e5fb4eaaefb8b7e5fc55128a09a2b06ac19ec"
+}

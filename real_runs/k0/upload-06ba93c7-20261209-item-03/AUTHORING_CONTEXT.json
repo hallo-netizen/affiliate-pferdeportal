@@ -1,0 +1,165 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie viele Haferflocken darf ein Pferd pro Tag bekommen?",
+    "target_keyword": "Wie viele Haferflocken pro Tag Pferd?",
+    "category": "hafer-anwendung",
+    "article_type": "FAQ",
+    "plan_slot": "7ffa6d9d66b808935a053477d10d6d239667d3edaccc9bd998c10a733d4b00a6"
+  },
+  "content_profile": {
+    "search_intent": "Geeignete tägliche Menge Haferflocken für Pferde bestimmen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.st-hippolyt.de/produkte/creal-basics-schwarzhaferflocken/",
+          "source_title": "St. Hippolyt – Schwarzhaferflocken"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/providing-carbohydrates-and-fats-in-your-horses-diet",
+          "source_title": "University of Minnesota Extension – Carbohydrates and fats"
+        }
+      ],
+      "claims": [
+        "St. Hippolyt empfiehlt für sein konkretes Schwarzhaferflockenprodukt 50 bis 500 g je 100 kg Körpergewicht und Tag.",
+        "Die Gesamtfuttermenge sollte auf mehrere Portionen verteilt werden.",
+        "Die University of Minnesota empfiehlt je einzelner Getreidemahlzeit höchstens 0,5 Prozent des Körpergewichts.",
+        "Raufutter kann häufig den Energiebedarf eines Pferdes decken."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wie viele Haferflocken pro Tag Pferd?",
+      "topic": "Wie viele Haferflocken darf ein Pferd pro Tag bekommen?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "hafer-anwendung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wie viele Haferflocken darf ein Pferd pro Tag bekommen?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.st-hippolyt.de/produkte/creal-basics-schwarzhaferflocken/",
+        "source_title": "St. Hippolyt – Schwarzhaferflocken",
+        "evidence_text": "50-500 g je 100 kg Körpergewicht und Tag",
+        "evidence_text_sha256": "1e78ec61e48d72021a7a0e254b7cbd6ecf4c24ffdb2af600aeb1af7ccd86ed2f",
+        "statement": "St. Hippolyt empfiehlt für sein konkretes Schwarzhaferflockenprodukt 50 bis 500 g je 100 kg Körpergewicht und Tag.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.st-hippolyt.de/produkte/creal-basics-schwarzhaferflocken/",
+        "source_title": "St. Hippolyt – Schwarzhaferflocken",
+        "evidence_text": "auf mehrere Rationen verteilt",
+        "evidence_text_sha256": "38545cd1bd5cf6a693b51a802ada1e5f798ea1d5e17d5c17b49698e93e50e2aa",
+        "statement": "Die Gesamtfuttermenge sollte auf mehrere Portionen verteilt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/providing-carbohydrates-and-fats-in-your-horses-diet",
+        "source_title": "University of Minnesota Extension – Carbohydrates and fats",
+        "evidence_text": "0.5 percent of your horse’s bodyweight in cereal grains at one time",
+        "evidence_text_sha256": "2478e01e4f7ffec7bce2968ebf5f6ed8bda2358eb433b643a01174ccd74f94e8",
+        "statement": "Die University of Minnesota empfiehlt je einzelner Getreidemahlzeit höchstens 0,5 Prozent des Körpergewichts.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/providing-carbohydrates-and-fats-in-your-horses-diet",
+        "source_title": "University of Minnesota Extension – Carbohydrates and fats",
+        "evidence_text": "Forages can often meet a horse’s energy needs",
+        "evidence_text_sha256": "ecbfe7a87f83b2e9a7967fcb789307b9d0f298eb38139a28c3127a54e674e47d",
+        "statement": "Raufutter kann häufig den Energiebedarf eines Pferdes decken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/hafer-anwendung/",
+        "anchor": "Anwendung Hafer",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-kraftfutter/hafer/",
+        "anchor": "Hafer",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/hafer-anwendung/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-kraftfutter/hafer/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "hafer-anwendung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Haferflocken",
+      "Hafer",
+      "Tagesmenge",
+      "Ration",
+      "Getreide",
+      "Kraftfutter",
+      "Mahlzeiten"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort und erläuterten Einzelangaben ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
