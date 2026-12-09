@@ -1,0 +1,166 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Was kostet eine Pferde OP Versicherung im Monat?",
+    "target_keyword": "Was kostet eine Pferde-OP-Versicherung im Monat?",
+    "category": "pferde-op-versicherung-tarife-und-kosten",
+    "article_type": "FAQ",
+    "plan_slot": "2ec17cf1ec2430696081998cd50f2997c0060c420f29b14adcbef8d42ab473b9"
+  },
+  "content_profile": {
+    "search_intent": "Monatlich anfallende Versicherungsbeiträge einschätzen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
+          "source_title": "Allianz – Pferde OP-Versicherung"
+        },
+        {
+          "source_url": "https://uelzener.de/versicherungen-preise/",
+          "source_title": "Uelzener – Preisinformationen"
+        }
+      ],
+      "claims": [
+        "Die Allianz nennt einen Einstiegspreis ab 15,23 Euro monatlich für ihren Basis-OP-Schutz; es handelt sich nicht um einen allgemeinen Marktpreis.",
+        "Das Allianz-Preisbeispiel gilt für ein weibliches zwei Monate altes Reitpony ohne Vorerkrankungen und mit 20 Prozent Selbstbeteiligung.",
+        "Die Uelzener nennt für ihre Pferde-OP-Versicherung einen Einstiegspreis ab 46,09 Euro im Monat.",
+        "Rasse und Alter beeinflussen bei der Allianz den Beitrag.",
+        "Eine höhere vereinbarte Selbstbeteiligung kann die monatlichen Beiträge senken."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Was kostet eine Pferde-OP-Versicherung im Monat?",
+      "topic": "Was kostet eine Pferde OP Versicherung im Monat?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-op-versicherung-tarife-und-kosten",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Was kostet eine Pferde OP Versicherung im Monat?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
+        "source_title": "Allianz – Pferde OP-Versicherung",
+        "evidence_text": "ab 15,23 € pro Monat",
+        "evidence_text_sha256": "8a5995d1ddb953b3a615a9262a65b8b45ed0fd1eff9f93d91fccc249dc10cca0",
+        "statement": "Die Allianz nennt einen Einstiegspreis ab 15,23 Euro monatlich für ihren Basis-OP-Schutz; es handelt sich nicht um einen allgemeinen Marktpreis.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
+        "source_title": "Allianz – Pferde OP-Versicherung",
+        "evidence_text": "Alter: 2 Monate",
+        "evidence_text_sha256": "f2f056921140ac153d38e75ec2cfacc1957eafd5cdfbe7a67761c48e36b45885",
+        "statement": "Das Allianz-Preisbeispiel gilt für ein weibliches zwei Monate altes Reitpony ohne Vorerkrankungen und mit 20 Prozent Selbstbeteiligung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://uelzener.de/versicherungen-preise/",
+        "source_title": "Uelzener – Preisinformationen",
+        "evidence_text": "ab 46,09 €/Monat",
+        "evidence_text_sha256": "e14ed02a1c934273c425bb36a293fed419cbacc9e44a8da334633961564dbb78",
+        "statement": "Die Uelzener nennt für ihre Pferde-OP-Versicherung einen Einstiegspreis ab 46,09 Euro im Monat.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
+        "source_title": "Allianz – Pferde OP-Versicherung",
+        "evidence_text": "Rasse und Alter",
+        "evidence_text_sha256": "5c8bef38181038ef2dd95948cb67709b326df2e5cc3b8d545dbb5ae087032006",
+        "statement": "Rasse und Alter beeinflussen bei der Allianz den Beitrag.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
+        "source_title": "Allianz – Pferde OP-Versicherung",
+        "evidence_text": "Selbstbeteiligung",
+        "evidence_text_sha256": "24bbc313034856374da29fcff02d1819e2421f2ee6e8cf9ab39fea9ddd183547",
+        "statement": "Eine höhere vereinbarte Selbstbeteiligung kann die monatlichen Beiträge senken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-op-versicherung-tarife-und-kosten/",
+        "anchor": "Tarife & Kosten Pferde-OP-Versicherung",
+        "block": "answer"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-op-versicherung-tarife-und-kosten/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-op-versicherung-tarife-und-kosten",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferde",
+      "OP",
+      "Versicherung",
+      "Monatsbeitrag",
+      "Selbstbeteiligung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort, erläuterten Einzelangaben und einer praktischen Zusammenfassung ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
