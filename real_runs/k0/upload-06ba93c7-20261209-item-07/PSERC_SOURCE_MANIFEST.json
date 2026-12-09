@@ -1,0 +1,342 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 17,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Welche Futtermittel sind Dickmacher für Pferde?",
+        "target_keyword": "Was sind Dickmacher für Pferde?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "7dcff8556b777a65912411b9144ed51ffd60dd77ec235625705596682746929b"
+      },
+      {
+        "title": "Wie viel Leinöl darf ein Pferd täglich bekommen?",
+        "target_keyword": "Wie viel Leinöl darf ein Pferd pro Tag?",
+        "category": "oele-fuer-pferde-anwendung",
+        "article_type": "FAQ",
+        "plan_slot": "4a845d1db56da912d2e6e0ae5d754979284328afc813bf7cfb71d0cc72aab4b5"
+      },
+      {
+        "title": "Wie viele Haferflocken darf ein Pferd pro Tag bekommen?",
+        "target_keyword": "Wie viele Haferflocken pro Tag Pferd?",
+        "category": "hafer-anwendung",
+        "article_type": "FAQ",
+        "plan_slot": "7ffa6d9d66b808935a053477d10d6d239667d3edaccc9bd998c10a733d4b00a6"
+      },
+      {
+        "title": "Sind Pferde im Offenstall glücklich?",
+        "target_keyword": "Sind Pferde im Offenstall glücklich?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "0ae1ef80520aa2d4a7c00e6fe8b15cf94147cecf3256b51998b5fcd743d3c0f3"
+      },
+      {
+        "title": "Wo schlafen Pferde im Offenstall?",
+        "target_keyword": "Wo schlafen Pferde im Offenstall?",
+        "category": "liegeflaechen-im-offenstall-faq",
+        "article_type": "FAQ",
+        "plan_slot": "c43fc75b8421b549fb3c343c5fed5c9ea57c1082c1162d3ef82401df89803519"
+      },
+      {
+        "title": "Kann jedes Pferd im Offenstall gehalten werden?",
+        "target_keyword": "Kann jedes Pferd in den Offenstall?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "c39cb95b8b65a50fdceb9fbbd18baf94b95821d488d3340c005090aed380c5b6"
+      },
+      {
+        "title": "Wie lange sollten Pferde täglich auf die Weide?",
+        "target_keyword": "Wie lange soll man Pferde auf die Weide lassen?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "3dc1caa29e7f01658c691dfe305659f5626bfdb0aeabcfa7bf74bfdad1130231"
+      },
+      {
+        "title": "Welche Nachteile hat die Offenstallhaltung für Pferde?",
+        "target_keyword": "Welche Nachteile hat die Offenstallhaltung für Pferde?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "6ea3247caaa7b51d13053ea39c7d0a37ea611ab426a59ec33734870f05a2c298"
+      },
+      {
+        "title": "Welche Vorschriften gelten für die Pferdehaltung im Offenstall?",
+        "target_keyword": "Welche Vorschriften gibt es für die Pferdehaltung in einem Offenstall?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "e2e4a44543b880fba5201607538706ab6320f63dec4ef0f8db8bad39766da09e"
+      },
+      {
+        "title": "Wie hoch sollte die Trennwand einer Pferdebox sein?",
+        "target_keyword": "Welche Höhe sollte die Trennwand einer Pferdebox haben?",
+        "category": "boxengitter-faq",
+        "article_type": "FAQ",
+        "plan_slot": "f0c65d5fe74d785d86d608a6c1313fa2646cb6cb3fda8039991add64e837b7be"
+      },
+      {
+        "title": "Akkuschermaschinen von Heiniger für Pferde nach Schur und Laufzeit auswählen",
+        "target_keyword": "heiniger akku schermaschine pferd",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "962cf7e7800d0958c0c787e3d9a5c1c115d44a3be88d0b33fb5d4c6346528038"
+      },
+      {
+        "title": "Schermaschinen von Hauptner für Pferde und ihre Auswahlkriterien",
+        "target_keyword": "hauptner schermaschine pferd",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "6c233906dc21e1beab20d05f7ee1ff789cbbee6f40f455a686b390129cedee36"
+      },
+      {
+        "title": "Schermaschinen für Pferde bei Amazon auswählen",
+        "target_keyword": "schermaschine pferd amazon",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "7f07a9435dc6b7998aaedf226d60ca2bca698c1780348cd0c3e38969d9642f19"
+      },
+      {
+        "title": "Akkuschermaschinen von Lister für Pferde nach Einsatzbereich auswählen",
+        "target_keyword": "akku schermaschine pferd lister",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "534289f5875829a22a5542e4310dbb92feb4a6bd0d513be6f1c4f802e5270753"
+      },
+      {
+        "title": "Welche Akkuschermaschine für Pferde ist Testsieger?",
+        "target_keyword": "schermaschine pferd akku testsieger",
+        "category": "schermaschinen-vergleich",
+        "article_type": "FAQ",
+        "plan_slot": "4778ed06fe9154fc023a09139e515f5a35fa6cc9e02493e5005de3b0ca7201d1"
+      },
+      {
+        "title": "Schermaschinen für Pferde bei Landi auswählen",
+        "target_keyword": "schermaschine pferd landi",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "1875226fdb5c43fff9d23be2b9b44b0179d5b28fe5df32676e53d2f179bbefaf"
+      },
+      {
+        "title": "Kleine Schermaschinen für Pferde nach Einsatzzweck auswählen",
+        "target_keyword": "kleine schermaschine pferd",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "8f9962e56f56dacb108a36a5614a668026a55a088835a83a2d8925346e0ead62"
+      }
+    ],
+    "batch_sha256": "06ba93c783add5495b8f411750d85026ec4b7417ae179edb92e481c935b29cb4"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Welche Futtermittel sind Dickmacher für Pferde?",
+        "target_keyword": "Was sind Dickmacher für Pferde?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "7dcff8556b777a65912411b9144ed51ffd60dd77ec235625705596682746929b"
+      },
+      "order_id": "TXE-4e004c543b419bb0af5d566dfac00746",
+      "article_id": "article:d7d336e9785734ec1fd28bda",
+      "search_intent": "Erkennen, welche Futtermittel bei Pferden besonders zur Gewichtszunahme beitragen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie viel Leinöl darf ein Pferd täglich bekommen?",
+        "target_keyword": "Wie viel Leinöl darf ein Pferd pro Tag?",
+        "category": "oele-fuer-pferde-anwendung",
+        "article_type": "FAQ",
+        "plan_slot": "4a845d1db56da912d2e6e0ae5d754979284328afc813bf7cfb71d0cc72aab4b5"
+      },
+      "order_id": "TXE-707e59175640e57c2764fab7910e919d",
+      "article_id": "article:19eb883444eee5458a5eb210",
+      "search_intent": "Bedarfsgerechte tägliche Menge Leinöl für Pferde einschätzen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie viele Haferflocken darf ein Pferd pro Tag bekommen?",
+        "target_keyword": "Wie viele Haferflocken pro Tag Pferd?",
+        "category": "hafer-anwendung",
+        "article_type": "FAQ",
+        "plan_slot": "7ffa6d9d66b808935a053477d10d6d239667d3edaccc9bd998c10a733d4b00a6"
+      },
+      "order_id": "TXE-6e89aa454b1638663d8d4b5674fb9036",
+      "article_id": "article:f47e85fd9de5e5159a7f41dc",
+      "search_intent": "Geeignete tägliche Menge Haferflocken für Pferde bestimmen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Sind Pferde im Offenstall glücklich?",
+        "target_keyword": "Sind Pferde im Offenstall glücklich?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "0ae1ef80520aa2d4a7c00e6fe8b15cf94147cecf3256b51998b5fcd743d3c0f3"
+      },
+      "order_id": "TXE-d8e434f2e4039d18090c1d4f5893ee11",
+      "article_id": "article:cd938f83d400da848b6c2029",
+      "search_intent": "Beurteilen, unter welchen Bedingungen Pferde im Offenstall zufrieden leben können"
+    },
+    {
+      "metadata_binding": {
+        "title": "Wo schlafen Pferde im Offenstall?",
+        "target_keyword": "Wo schlafen Pferde im Offenstall?",
+        "category": "liegeflaechen-im-offenstall-faq",
+        "article_type": "FAQ",
+        "plan_slot": "c43fc75b8421b549fb3c343c5fed5c9ea57c1082c1162d3ef82401df89803519"
+      },
+      "order_id": "TXE-f32c4de619680be482e6975d82142766",
+      "article_id": "article:45ad763f656348fc2c86a545",
+      "search_intent": "Verstehen, wo Pferde im Offenstall schlafen und welche Liegeplätze sie brauchen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Kann jedes Pferd im Offenstall gehalten werden?",
+        "target_keyword": "Kann jedes Pferd in den Offenstall?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "c39cb95b8b65a50fdceb9fbbd18baf94b95821d488d3340c005090aed380c5b6"
+      },
+      "order_id": "TXE-a8f75d3967913b6683c9b1837275539f",
+      "article_id": "article:158466cba3b504940210d548",
+      "search_intent": "Individuelle Eignung von Pferden für die Offenstallhaltung beurteilen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie lange sollten Pferde täglich auf die Weide?",
+        "target_keyword": "Wie lange soll man Pferde auf die Weide lassen?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "3dc1caa29e7f01658c691dfe305659f5626bfdb0aeabcfa7bf74bfdad1130231"
+      },
+      "order_id": "TXE-3f7d917a332f4c9c90d9eedb3e3c68c8",
+      "article_id": "article:5d310d50caa51a3c2951c316",
+      "search_intent": "Geeignete Dauer des täglichen Weidegangs für Pferde einschätzen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Welche Nachteile hat die Offenstallhaltung für Pferde?",
+        "target_keyword": "Welche Nachteile hat die Offenstallhaltung für Pferde?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "6ea3247caaa7b51d13053ea39c7d0a37ea611ab426a59ec33734870f05a2c298"
+      },
+      "order_id": "TXE-6a47e66615f75668ee335c9ffa56417a",
+      "article_id": "article:3bb4c0196921ec4c896ae1e4",
+      "search_intent": "Mögliche Nachteile und Grenzen der Offenstallhaltung für Pferde verstehen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Welche Vorschriften gelten für die Pferdehaltung im Offenstall?",
+        "target_keyword": "Welche Vorschriften gibt es für die Pferdehaltung in einem Offenstall?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "e2e4a44543b880fba5201607538706ab6320f63dec4ef0f8db8bad39766da09e"
+      },
+      "order_id": "TXE-7271807d16b5104d7f00f7542e8d9dd7",
+      "article_id": "article:057198c4a6911669bffab261",
+      "search_intent": "Rechtliche und tierschutzbezogene Vorgaben für die Offenstallhaltung verstehen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie hoch sollte die Trennwand einer Pferdebox sein?",
+        "target_keyword": "Welche Höhe sollte die Trennwand einer Pferdebox haben?",
+        "category": "boxengitter-faq",
+        "article_type": "FAQ",
+        "plan_slot": "f0c65d5fe74d785d86d608a6c1313fa2646cb6cb3fda8039991add64e837b7be"
+      },
+      "order_id": "TXE-7b45fa67d8cdeb21e4343f95b4016bd7",
+      "article_id": "article:260e3f1f58f9daabfcb88795",
+      "search_intent": "Geeignete Höhe einer Trennwand in einer Pferdebox einschätzen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Akkuschermaschinen von Heiniger für Pferde nach Schur und Laufzeit auswählen",
+        "target_keyword": "heiniger akku schermaschine pferd",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "962cf7e7800d0958c0c787e3d9a5c1c115d44a3be88d0b33fb5d4c6346528038"
+      },
+      "order_id": "TXE-a11a8ac62ce9712a3d4dde4d30d3e0af",
+      "article_id": "article:efa7fdf8ef0bbb450e1faef1",
+      "search_intent": "Akku-Schermaschinen der Marke Heiniger für Pferde passend auswählen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Schermaschinen von Hauptner für Pferde und ihre Auswahlkriterien",
+        "target_keyword": "hauptner schermaschine pferd",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "6c233906dc21e1beab20d05f7ee1ff789cbbee6f40f455a686b390129cedee36"
+      },
+      "order_id": "TXE-9b50896d38daef6a78159e5da4e9c757",
+      "article_id": "article:7485a8b7da9058f50ce2efed",
+      "search_intent": "Schermaschinen der Marke Hauptner für Pferde passend auswählen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Schermaschinen für Pferde bei Amazon auswählen",
+        "target_keyword": "schermaschine pferd amazon",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "7f07a9435dc6b7998aaedf226d60ca2bca698c1780348cd0c3e38969d9642f19"
+      },
+      "order_id": "TXE-7d72b12247b34c58ac474eaeb720b989",
+      "article_id": "article:2d3702b584e7903180ac467b",
+      "search_intent": "Schermaschinen für Pferde beim Anbieter Amazon auswählen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Akkuschermaschinen von Lister für Pferde nach Einsatzbereich auswählen",
+        "target_keyword": "akku schermaschine pferd lister",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "534289f5875829a22a5542e4310dbb92feb4a6bd0d513be6f1c4f802e5270753"
+      },
+      "order_id": "TXE-d02f681fe43fd61a931a4e6a41012b2e",
+      "article_id": "article:2562ea4b20eb708d92511477",
+      "search_intent": "Akku-Schermaschinen der Marke Lister für Pferde passend auswählen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Welche Akkuschermaschine für Pferde ist Testsieger?",
+        "target_keyword": "schermaschine pferd akku testsieger",
+        "category": "schermaschinen-vergleich",
+        "article_type": "FAQ",
+        "plan_slot": "4778ed06fe9154fc023a09139e515f5a35fa6cc9e02493e5005de3b0ca7201d1"
+      },
+      "order_id": "TXE-8c2f9ce30ff86b61da4be6619df79249",
+      "article_id": "article:45748d73e10402935f6f8756",
+      "search_intent": "Akku-Schermaschinen für Pferde anhand tatsächlich belegbarer Testergebnisse beurteilen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Schermaschinen für Pferde bei Landi auswählen",
+        "target_keyword": "schermaschine pferd landi",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "1875226fdb5c43fff9d23be2b9b44b0179d5b28fe5df32676e53d2f179bbefaf"
+      },
+      "order_id": "TXE-167e5655fb14c50c8cfc341493f4004d",
+      "article_id": "article:67ced287b3060e6ca5d8433b",
+      "search_intent": "Schermaschinen für Pferde beim Anbieter Landi auswählen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Kleine Schermaschinen für Pferde nach Einsatzzweck auswählen",
+        "target_keyword": "kleine schermaschine pferd",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "8f9962e56f56dacb108a36a5614a668026a55a088835a83a2d8925346e0ead62"
+      },
+      "order_id": "TXE-1c898db96faf1b3d1d1345a22b8662f9",
+      "article_id": "article:44c1c13446ca90fa3ed3919b",
+      "search_intent": "Kleine Schermaschinen für Pferde nach Größe und Eignung für Detailarbeiten auswählen"
+    }
+  ],
+  "manifest_sha256": "5b9e26c4478b2488e09a1bd86c74a144660baf4fb2634136886a9442135e0dd9"
+}

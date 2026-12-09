@@ -1,0 +1,161 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie lange sollten Pferde täglich auf die Weide?",
+    "target_keyword": "Wie lange soll man Pferde auf die Weide lassen?",
+    "category": "alltags-pferde-haltungsformen",
+    "article_type": "FAQ",
+    "plan_slot": "3dc1caa29e7f01658c691dfe305659f5626bfdb0aeabcfa7bf74bfdad1130231"
+  },
+  "content_profile": {
+    "search_intent": "Geeignete Dauer des täglichen Weidegangs für Pferde einschätzen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-established-horse-pastures",
+          "source_title": "University of Minnesota Extension – Managing established horse pastures"
+        }
+      ],
+      "claims": [
+        "Die University of Minnesota empfiehlt beim Anweiden eine schrittweise Verlängerung um 15 Minuten täglich.",
+        "Nach Erreichen von fünf Stunden Weidegang kann bei ausreichendem Weideangebot kontinuierliches Grasen möglich sein.",
+        "Bei Übergewicht, Hufrehe oder equinem metabolischem Syndrom sind Gras und Weidezeit besonders sorgfältig zu beurteilen.",
+        "Bei zu nasser Weide kann ein Ausweichpaddock genutzt werden."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wie lange soll man Pferde auf die Weide lassen?",
+      "topic": "Wie lange sollten Pferde täglich auf die Weide?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "alltags-pferde-haltungsformen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wie lange sollten Pferde täglich auf die Weide?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-established-horse-pastures",
+        "source_title": "University of Minnesota Extension – Managing established horse pastures",
+        "evidence_text": "15 minutes each day",
+        "evidence_text_sha256": "07e78cbf06cef5bf9a341df45724e3251ecd5146c4b3e39c77ddf0bea541f465",
+        "statement": "Die University of Minnesota empfiehlt beim Anweiden eine schrittweise Verlängerung um 15 Minuten täglich.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-established-horse-pastures",
+        "source_title": "University of Minnesota Extension – Managing established horse pastures",
+        "evidence_text": "Once you reach 5 hours of grazing",
+        "evidence_text_sha256": "f3861885aa3a2926915bda294862807d56c6aefd663c865c36991ff97717b98e",
+        "statement": "Nach Erreichen von fünf Stunden Weidegang kann bei ausreichendem Weideangebot kontinuierliches Grasen möglich sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-established-horse-pastures",
+        "source_title": "University of Minnesota Extension – Managing established horse pastures",
+        "evidence_text": "obesity, laminitis or Equine Metabolic Syndrome",
+        "evidence_text_sha256": "ecb8bca066a3a29d4b49b89d11ab7b6baa80816abdb4556d33b7f6ab6912ed70",
+        "statement": "Bei Übergewicht, Hufrehe oder equinem metabolischem Syndrom sind Gras und Weidezeit besonders sorgfältig zu beurteilen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-established-horse-pastures",
+        "source_title": "University of Minnesota Extension – Managing established horse pastures",
+        "evidence_text": "Are too wet",
+        "evidence_text_sha256": "8708bdf882818264d00cc267b96f38d1ae5d812d5a54d43178e132e8eb4f121e",
+        "statement": "Bei zu nasser Weide kann ein Ausweichpaddock genutzt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/alltags-pferde-haltungsformen/",
+        "anchor": "Pferdehaltung & Stallaltag",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/weide/weideausstattung/nachsaat-fuer-pferdeweiden/",
+        "anchor": "Nachsaat für Pferdeweiden",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/alltags-pferde-haltungsformen/",
+        "active": true
+      },
+      {
+        "href": "/weide/weideausstattung/nachsaat-fuer-pferdeweiden/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "alltags-pferde-haltungsformen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Weide",
+      "Weidegang",
+      "Weidezeit",
+      "Anweiden",
+      "Gras",
+      "Paddock",
+      "Dauer"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort und erläuterten Einzelangaben ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}

@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie lange sollten Pferde täglich auf die Weide?",
+      "target_keyword": "Wie lange soll man Pferde auf die Weide lassen?",
+      "category": "alltags-pferde-haltungsformen",
+      "article_type": "FAQ",
+      "plan_slot": "3dc1caa29e7f01658c691dfe305659f5626bfdb0aeabcfa7bf74bfdad1130231"
+    }
+  ],
+  "batch_sha256": "ce051fa8e932bcbca06b1e23d1423a03ba16b72c9de4247ee6baeb970d0a818f"
+}
