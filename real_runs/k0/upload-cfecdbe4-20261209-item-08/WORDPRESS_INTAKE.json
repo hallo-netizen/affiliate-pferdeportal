@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie viel Müsli sollte ein Pferd am Tag bekommen?",
+      "target_keyword": "Wie viel Müsli sollte ein Pferd am Tag bekommen?",
+      "category": "mueslis-fuer-pferde-anwendung",
+      "article_type": "FAQ",
+      "plan_slot": "b11bd90cf5c5da0e7c77366a5824a192d36500f29b45d111f50a01bed499902d"
+    }
+  ],
+  "batch_sha256": "5189a53d13188f909ed7f4d91b5f43d5d283f9ee376a401ca1a346c73e8037dc"
+}
