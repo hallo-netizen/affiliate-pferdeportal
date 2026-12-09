@@ -1,0 +1,11 @@
+# Amazon-Banner – PA 6.72.395 / HD009 0.1.53
+Stand 09.12.2026. Nur Amazon-Banner, keine Produktkacheln, kein Designumbau. Referenz HAB Zielvertrag 05.12.2026 und Fortsetzungsstand 43b61f8167625729638b64d63f702b688f8cea52.
+
+## Pferdeatelier
+Aus Original 6.72.394. Drei alte optionale Banner-Zuordnungsvetos entfernt: Artikelbanner, Kategorieslot und Kategorie-Loop. Exakt titel-/kategoriegebundener vorbereiteter Registereintrag hat Vorrang vor altem automatischem Metavorschlag. Globale Aktivierung, Amazon-Pause, andere Slots unverändert. Nur Haupt-PHP geändert; 66/67 ZIP-Einträge unverändert; ZIP-Prüfung und PHP-Syntax bestanden. Originalmethoden mit WordPress-Mocks: vorher 6/10, nachher 10/10. Bibliothek /pferdeatelier/PLUGINS/AMAZON_BANNER_20261209/PFERDEATELIER_AFFILIATE_6.72.395_AMAZON_NUR_TEST.zip und PFERDEATELIER_AMAZON_395_TEST.json.
+
+## Hobby Depot
+Aus 0.1.51. Pflichtbanner vor optionaler Zuordnungssperre behandeln. 0.1.52 ausdrücklich verworfen: redaktionelle Blattkategorien sind keine Produktbegriffe. 0.1.53 stellt ursprüngliche vorbereitete Kategorien-Produktfamilien wieder her. 42/43 ZIP-Einträge komprimiert unverändert, CRC der geänderten Hauptdatei geprüft. Korrektur des tatsächlichen Dispatch-Präfixes mit PHP und Mocks, unveränderter Rest als Sentinel: vorher 4/9, nachher 9/9. Testskript und Ergebnis dauerhaft in Bibliothek (HD0153_FOKUSTEST.php und HOBBY_DEPOT_AMAZON_0153_FOKUSTEST.json). Paket auf GitHub Commit 2d1f0eef730db1df5c90239ca6f30ff3b1873e41. Keine vollständige PHP-Syntaxprüfung des gesamten HD-Pakets im lokalen Container, keine WordPress-Abnahme.
+
+## Offen
+17 Pferdeatelier-Versicherungsfälle weiterhin nicht fachlich eindeutig zugeordnet; nicht mit beliebigen Produktthemen als erledigt erklären. Hobby Depot: künftige/neue bzw. geänderte Artikel haben weiterhin titelbasierte Frontend-Fallbacks; einmalige vorbereitete Themenentscheidung noch nicht durchgehend belegt. Kategorie-Produktthemen nicht pauschal durch redaktionelle Kategorienamen ersetzen. Gesamte echte WordPress-Kette und Live-Abnahme beider Portale fehlen. Kein Installations-PASS. Bestehende globale Amazon-Schalter und Anbieter-Pausen bleiben erhalten. Keine Änderung an eBay, idealo, Produktkacheln oder Design.
