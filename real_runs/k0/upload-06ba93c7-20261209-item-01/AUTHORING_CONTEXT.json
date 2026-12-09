@@ -116,8 +116,8 @@
       },
       {
         "role": "further_information",
-        "href": "/fuetterung/fuetterung-spezialfutter/oele-fuer-pferde/",
-        "anchor": "Öle für Pferde",
+        "href": "/fuetterung/fuetterung-kraftfutter/hafer/",
+        "anchor": "Hafer",
         "block": "further_information"
       }
     ],
@@ -127,7 +127,7 @@
         "active": true
       },
       {
-        "href": "/fuetterung/fuetterung-spezialfutter/oele-fuer-pferde/",
+        "href": "/fuetterung/fuetterung-kraftfutter/hafer/",
         "active": true
       }
     ],
