@@ -16,19 +16,15 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.landi.ch/shop/nutztierpflege-und-desinfektion_120201/schermaschine-akku-agraro_106071?eqrecqid=52cebae0-58de-11f1-839f-000094fb2c66",
+          "source_url": "https://www.landi.ch/shop/nutztierpflege-und-desinfektion_120201/schermaschine-akku-agraro_106071",
           "source_title": "LANDI – Akku-Schermaschine Agraro"
-        },
-        {
-          "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
-          "source_title": "EQUIVA – Pferdeschur"
         }
       ],
       "claims": [
         "LANDI nennt für die Akku-Schermaschine Agraro bis zu 120 Minuten Laufzeit.",
         "LANDI gibt für Agraro 2300 Doppelhübe pro Minute an.",
         "Das Gerät ist laut LANDI für die Schur von Rindern und Pferden vorgesehen.",
-        "Für Detailarbeiten an Kopf und Beinen sind Trimmer eine eigene Geräteklasse."
+        "LANDI weist darauf hin, dass das Gerät nur durch geschultes Personal bedient werden darf."
       ],
       "fresh_research_reference_date": "2026-12-09"
     },
@@ -56,7 +52,7 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.landi.ch/shop/nutztierpflege-und-desinfektion_120201/schermaschine-akku-agraro_106071?eqrecqid=52cebae0-58de-11f1-839f-000094fb2c66",
+        "source_url": "https://www.landi.ch/shop/nutztierpflege-und-desinfektion_120201/schermaschine-akku-agraro_106071",
         "source_title": "LANDI – Akku-Schermaschine Agraro",
         "evidence_text": "bis zu 120 Minuten Laufzeit",
         "evidence_text_sha256": "1576b6b287ebd6866716dd9f663dfa7b01a84db3a5d265d8ba3de519e12ac96d",
@@ -67,7 +63,7 @@
         ]
       },
       "F2": {
-        "source_url": "https://www.landi.ch/shop/nutztierpflege-und-desinfektion_120201/schermaschine-akku-agraro_106071?eqrecqid=52cebae0-58de-11f1-839f-000094fb2c66",
+        "source_url": "https://www.landi.ch/shop/nutztierpflege-und-desinfektion_120201/schermaschine-akku-agraro_106071",
         "source_title": "LANDI – Akku-Schermaschine Agraro",
         "evidence_text": "2300 Doppelhüben pro Minute",
         "evidence_text_sha256": "7b249b0dba83c6bdad586c6c73f93b7601dd148f3035a2dbf4bac398836ad082",
@@ -78,7 +74,7 @@
         ]
       },
       "F3": {
-        "source_url": "https://www.landi.ch/shop/nutztierpflege-und-desinfektion_120201/schermaschine-akku-agraro_106071?eqrecqid=52cebae0-58de-11f1-839f-000094fb2c66",
+        "source_url": "https://www.landi.ch/shop/nutztierpflege-und-desinfektion_120201/schermaschine-akku-agraro_106071",
         "source_title": "LANDI – Akku-Schermaschine Agraro",
         "evidence_text": "Schur von Rindern und Pferden",
         "evidence_text_sha256": "f2546a7138f67521843a8510cc3c903d1482b36405651fc60b25b293e062fefc",
@@ -89,11 +85,11 @@
         ]
       },
       "F4": {
-        "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
-        "source_title": "EQUIVA – Pferdeschur",
-        "evidence_text": "Trimmer eignet sich für Details an Kopf und Beinen",
-        "evidence_text_sha256": "134a11dd14ebf8bbf291160ede53f991c0aeca6fadb1298797621c107f3c6fd7",
-        "statement": "Für Detailarbeiten an Kopf und Beinen sind Trimmer eine eigene Geräteklasse.",
+        "source_url": "https://www.landi.ch/shop/nutztierpflege-und-desinfektion_120201/schermaschine-akku-agraro_106071",
+        "source_title": "LANDI – Akku-Schermaschine Agraro",
+        "evidence_text": "Bedienung nur durch geschultes Personal",
+        "evidence_text_sha256": "27b8e5db1136d41a1338c0d6f591a144af80fc083849432072dbf2c4e6cae825",
+        "statement": "LANDI weist darauf hin, dass das Gerät nur durch geschultes Personal bedient werden darf.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
