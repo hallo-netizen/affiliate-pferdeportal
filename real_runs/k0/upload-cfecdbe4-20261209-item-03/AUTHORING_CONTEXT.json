@@ -1,0 +1,148 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie lange dauert eine Kolikoperation beim Pferd?",
+    "target_keyword": "Wie lange dauert eine Kolik-Operation beim Pferd?",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "16bdfcc6b5998b3e6ea4563c26fd73a597051b52172adf2f2b45702c5081030c"
+  },
+  "content_profile": {
+    "search_intent": "Zeitliche Dauer einer Kolikoperation beim Pferd verstehen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.tierspital.uzh.ch/pferdekliniken/fachgebiete-behandlungen/kolikoperationen-pferd/",
+          "source_title": "Universitäres Tierspital Zürich – Kolikoperationen"
+        }
+      ],
+      "claims": [
+        "Das Universitäre Tierspital Zürich nennt als Orientierungswert für eine Kolikoperation etwa zwei bis vier Stunden.",
+        "Die Operation erfolgt unter Vollnarkose; Vorbereitung und Aufwachen sind von der eigentlichen Eingriffsdauer zu unterscheiden.",
+        "Der notwendige Eingriff hängt von der Kolikursache ab; eine Darmteilentfernung kann erforderlich sein.",
+        "Das Tierspital Zürich nennt sieben bis zehn Tage als Orientierungswert für den stationären Aufenthalt, nicht für die OP-Dauer."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wie lange dauert eine Kolik-Operation beim Pferd?",
+      "topic": "Wie lange dauert eine Kolikoperation beim Pferd?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wie lange dauert eine Kolikoperation beim Pferd?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.tierspital.uzh.ch/pferdekliniken/fachgebiete-behandlungen/kolikoperationen-pferd/",
+        "source_title": "Universitäres Tierspital Zürich – Kolikoperationen",
+        "evidence_text": "Operation: ca. 2-4 Stunden",
+        "evidence_text_sha256": "d22192caa0069d07ebeaf6e299d5925c37134006a56d94d275b43f57a6349b41",
+        "statement": "Das Universitäre Tierspital Zürich nennt als Orientierungswert für eine Kolikoperation etwa zwei bis vier Stunden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.tierspital.uzh.ch/pferdekliniken/fachgebiete-behandlungen/kolikoperationen-pferd/",
+        "source_title": "Universitäres Tierspital Zürich – Kolikoperationen",
+        "evidence_text": "Eine Kolikoperation benötigt eine Vollnarkose.",
+        "evidence_text_sha256": "4faa65e145b0785bb0e32c19466aea88c428b3335e1a3ef007aba71ab60954d4",
+        "statement": "Die Operation erfolgt unter Vollnarkose; Vorbereitung und Aufwachen sind von der eigentlichen Eingriffsdauer zu unterscheiden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.tierspital.uzh.ch/pferdekliniken/fachgebiete-behandlungen/kolikoperationen-pferd/",
+        "source_title": "Universitäres Tierspital Zürich – Kolikoperationen",
+        "evidence_text": "ein Darmteil entfernt werden muss",
+        "evidence_text_sha256": "1e38d3fa24417c8e709f5b901476a7b6983c1572f99c97901d30798dca910824",
+        "statement": "Der notwendige Eingriff hängt von der Kolikursache ab; eine Darmteilentfernung kann erforderlich sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.tierspital.uzh.ch/pferdekliniken/fachgebiete-behandlungen/kolikoperationen-pferd/",
+        "source_title": "Universitäres Tierspital Zürich – Kolikoperationen",
+        "evidence_text": "Stationärer Spitalaufenthalt: 7-10 Tage",
+        "evidence_text_sha256": "e6d0928be9eda4082587cc2be1c09e20f64fc84d9dbeb422b17e30914524bc4d",
+        "statement": "Das Tierspital Zürich nennt sieben bis zehn Tage als Orientierungswert für den stationären Aufenthalt, nicht für die OP-Dauer.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "Pferdegesundheit verstehen",
+        "block": "answer"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Kolikoperation",
+      "Dauer",
+      "Narkose",
+      "Aufwachphase",
+      "Darm"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort, erläuterten Einzelangaben und einer praktischen Zusammenfassung ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
