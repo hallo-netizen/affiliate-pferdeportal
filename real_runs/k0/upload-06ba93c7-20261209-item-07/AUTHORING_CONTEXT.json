@@ -112,8 +112,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/weidecheckliste-faq/",
-        "anchor": "FAQ Weidecheckliste",
+        "href": "/wissen/wissen-vorlagen-und-planung/weidecheckliste/",
+        "anchor": "Weidecheckliste",
         "block": "further_information"
       }
     ],
@@ -123,7 +123,7 @@
         "active": true
       },
       {
-        "href": "/category/weidecheckliste-faq/",
+        "href": "/wissen/wissen-vorlagen-und-planung/weidecheckliste/",
         "active": true
       }
     ],
