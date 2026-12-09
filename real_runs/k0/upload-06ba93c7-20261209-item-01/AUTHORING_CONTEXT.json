@@ -1,0 +1,166 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welche Futtermittel sind Dickmacher für Pferde?",
+    "target_keyword": "Was sind Dickmacher für Pferde?",
+    "category": "pferdeernaehrung-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "7dcff8556b777a65912411b9144ed51ffd60dd77ec235625705596682746929b"
+  },
+  "content_profile": {
+    "search_intent": "Erkennen, welche Futtermittel bei Pferden besonders zur Gewichtszunahme beitragen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/providing-carbohydrates-and-fats-in-your-horses-diet",
+          "source_title": "University of Minnesota Extension – Carbohydrates and fats"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-underweight-horse",
+          "source_title": "University of Minnesota Extension – Caring for the underweight horse"
+        }
+      ],
+      "claims": [
+        "Fett enthält konzentrierte Energie und kann bei einem Energieüberschuss zur Gewichtszunahme beitragen.",
+        "Hafer, Mais und Gerste sind stärkereiche Getreidearten, die zusätzliche Energie liefern.",
+        "Bei untergewichtigen Pferden kann ein geeignetes Leistungsfutter mit zehn bis zwölf Prozent Fett eine Alternative zur Erhöhung der Getreidemenge sein.",
+        "Übermäßige Energiezufuhr durch Fett kann Übergewicht fördern."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Was sind Dickmacher für Pferde?",
+      "topic": "Welche Futtermittel sind Dickmacher für Pferde?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdeernaehrung-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welche Futtermittel sind Dickmacher für Pferde?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/providing-carbohydrates-and-fats-in-your-horses-diet",
+        "source_title": "University of Minnesota Extension – Carbohydrates and fats",
+        "evidence_text": "Fat is dense in calories",
+        "evidence_text_sha256": "3190e527aecd9c066e5b7584ff6e45f01a1abebc4460de7685239c102d379a2f",
+        "statement": "Fett enthält konzentrierte Energie und kann bei einem Energieüberschuss zur Gewichtszunahme beitragen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/providing-carbohydrates-and-fats-in-your-horses-diet",
+        "source_title": "University of Minnesota Extension – Carbohydrates and fats",
+        "evidence_text": "oats, corn and barley, are high in starch",
+        "evidence_text_sha256": "97145ffea804fbef5ace93f2fc3d5c7381802815217a3c636def8051b9499953",
+        "statement": "Hafer, Mais und Gerste sind stärkereiche Getreidearten, die zusätzliche Energie liefern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-underweight-horse",
+        "source_title": "University of Minnesota Extension – Caring for the underweight horse",
+        "evidence_text": "10 to 12 percent fat",
+        "evidence_text_sha256": "4e6b358d3eebad3663027f200a20f121d4032d08fb0c0366ca315f60c57dc35c",
+        "statement": "Bei untergewichtigen Pferden kann ein geeignetes Leistungsfutter mit zehn bis zwölf Prozent Fett eine Alternative zur Erhöhung der Getreidemenge sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/providing-carbohydrates-and-fats-in-your-horses-diet",
+        "source_title": "University of Minnesota Extension – Carbohydrates and fats",
+        "evidence_text": "Avoid feeding excess fat to prevent obesity",
+        "evidence_text_sha256": "f662d8326d6e7437ebd58bbddcd4c9787024c45ebe73d8732e8d00cf07704082",
+        "statement": "Übermäßige Energiezufuhr durch Fett kann Übergewicht fördern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "Pferdeernährung verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/oele-fuer-pferde/",
+        "anchor": "Öle für Pferde",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/oele-fuer-pferde/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdeernaehrung-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Futter",
+      "Futtermittel",
+      "Energie",
+      "Fett",
+      "Getreide",
+      "Raufutter",
+      "Gewicht",
+      "Gewichtszunahme"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort und erläuterten Einzelangaben ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
