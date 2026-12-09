@@ -16,19 +16,19 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.lister-global.com/products/clippers-trimmers-and-handpieces/lister-eclipse/",
-          "source_title": "Lister – Eclipse"
+          "source_url": "https://lister-global.com/product/clippers/lister-eclipse/",
+          "source_title": "Lister – Eclipse 2.0"
         },
         {
-          "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
-          "source_title": "EQUIVA – Pferdeschur"
+          "source_url": "https://eu.worldhorsewelfare.org/advice/clipping-horses",
+          "source_title": "World Horse Welfare – Clipping horses"
         }
       ],
       "claims": [
-        "Lister nennt für den Eclipse einen Lithium-Ionen-Akku im Lieferumfang.",
-        "Der Eclipse wird mit Reinigungsbürste und feinem Schermesser angeboten.",
-        "Lister beschreibt den Eclipse 2.0 mit verbesserter Geräusch- und Vibrationsreduzierung.",
-        "Für Detailarbeiten an Kopf und Beinen ist ein Trimmer eine eigene Geräteklasse."
+        "Lister nennt für den Eclipse 2.0 einen Lithium-Ionen-Akku im Lieferumfang.",
+        "Lister nennt eine Reinigungsbürste und ein feines Schermesser im Lieferumfang.",
+        "Lister beschreibt den Eclipse 2.0 mit einer Technik zur Verringerung von Vibrationen.",
+        "Die Temperatur der Schermesser sollte während der Schur kontrolliert werden."
       ],
       "fresh_research_reference_date": "2026-12-09"
     },
@@ -56,44 +56,44 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.lister-global.com/products/clippers-trimmers-and-handpieces/lister-eclipse/",
-        "source_title": "Lister – Eclipse",
+        "source_url": "https://lister-global.com/product/clippers/lister-eclipse/",
+        "source_title": "Lister – Eclipse 2.0",
         "evidence_text": "Eclipse Clipper, one lithium ion battery",
         "evidence_text_sha256": "18886f16681582d899793634cfc8562dd6bb1885f548133b8f35145e184fda02",
-        "statement": "Lister nennt für den Eclipse einen Lithium-Ionen-Akku im Lieferumfang.",
+        "statement": "Lister nennt für den Eclipse 2.0 einen Lithium-Ionen-Akku im Lieferumfang.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://www.lister-global.com/products/clippers-trimmers-and-handpieces/lister-eclipse/",
-        "source_title": "Lister – Eclipse",
+        "source_url": "https://lister-global.com/product/clippers/lister-eclipse/",
+        "source_title": "Lister – Eclipse 2.0",
         "evidence_text": "cleaning brush, fine blade",
         "evidence_text_sha256": "122591da9858359dfe9daef3607214e6b6878c14b9fd0987bc364865af40e2ab",
-        "statement": "Der Eclipse wird mit Reinigungsbürste und feinem Schermesser angeboten.",
+        "statement": "Lister nennt eine Reinigungsbürste und ein feines Schermesser im Lieferumfang.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://www.lister-global.com/products/clippers-trimmers-and-handpieces/lister-eclipse/",
-        "source_title": "Lister – Eclipse",
-        "evidence_text": "advanced noise reduction, lower vibration",
-        "evidence_text_sha256": "cee6bb0708d2cf5417caa87072f459eb06185187a01b2bc9137ce677e832a25f",
-        "statement": "Lister beschreibt den Eclipse 2.0 mit verbesserter Geräusch- und Vibrationsreduzierung.",
+        "source_url": "https://lister-global.com/product/clippers/lister-eclipse/",
+        "source_title": "Lister – Eclipse 2.0",
+        "evidence_text": "Low Vibration Technology",
+        "evidence_text_sha256": "0d88c30e1e990c2b9636a68e5911360280fbf60685920d2ae05e908cd6ae6773",
+        "statement": "Lister beschreibt den Eclipse 2.0 mit einer Technik zur Verringerung von Vibrationen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F4": {
-        "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
-        "source_title": "EQUIVA – Pferdeschur",
-        "evidence_text": "Trimmer eignet sich für Details an Kopf und Beinen",
-        "evidence_text_sha256": "134a11dd14ebf8bbf291160ede53f991c0aeca6fadb1298797621c107f3c6fd7",
-        "statement": "Für Detailarbeiten an Kopf und Beinen ist ein Trimmer eine eigene Geräteklasse.",
+        "source_url": "https://eu.worldhorsewelfare.org/advice/clipping-horses",
+        "source_title": "World Horse Welfare – Clipping horses",
+        "evidence_text": "Check the temperature of the clipper blades",
+        "evidence_text_sha256": "2a0d0be447634c388d0cf18bdfef9a36375573a0b04fdd3650e6d31bf375d409",
+        "statement": "Die Temperatur der Schermesser sollte während der Schur kontrolliert werden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
