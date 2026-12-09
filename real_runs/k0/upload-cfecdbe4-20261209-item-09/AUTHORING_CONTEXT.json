@@ -28,8 +28,8 @@
           "source_title": "MSD Veterinary Manual – Providing a Home for a Horse"
         },
         {
-          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
-          "source_title": "MSD Veterinary Manual – Feeding Practices in Horses"
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+          "source_title": "University of Minnesota Extension – Providing your horse vitamins and minerals"
         }
       ],
       "claims": [
@@ -37,7 +37,7 @@
         "St. Hippolyt bietet verarbeitete Schwarzhaferflocken ausdrücklich als Pferdefutter an.",
         "Verarbeiteter Hafer muss frisch und trocken gelagert werden, weil er leicht verdirbt.",
         "Hafer ist für Pferde gut verdaulich, aber als Kraftfutter an den Energiebedarf anzupassen.",
-        "Hafer ersetzt kein ausgewogen mineralisiertes Futter; Getreide enthält relativ wenig Calcium."
+        "Zusätzlicher Hafer kann die Mineralstoffversorgung einer fertigen Futtermischung verändern; die gesamte Ration muss berücksichtigt werden."
       ],
       "fresh_research_reference_date": "2026-12-09"
     },
@@ -104,11 +104,11 @@
         ]
       },
       "F5": {
-        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
-        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
-        "evidence_text": "All grains (ie, corn, oats, barley) are deficient in calcium",
-        "evidence_text_sha256": "1fda0a764137ed0653db47f9527a1edf17cfa7246bd306e0dc8645bf52297036",
-        "statement": "Hafer ersetzt kein ausgewogen mineralisiertes Futter; Getreide enthält relativ wenig Calcium.",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/feeding-your-horse-a-ration-balancer",
+        "source_title": "University of Minnesota Extension – Providing your horse vitamins and minerals",
+        "evidence_text": "Don’t add other feedstuffs (oat, wheat bran etc) to a commercially prepared grain mix without understanding how it will affect the mineral content.",
+        "evidence_text_sha256": "428d2cfa83905b0b80f157e6432f005dc1f00d285eccea21a3d99db82c414412",
+        "statement": "Zusätzlicher Hafer kann die Mineralstoffversorgung einer fertigen Futtermischung verändern; die gesamte Ration muss berücksichtigt werden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
