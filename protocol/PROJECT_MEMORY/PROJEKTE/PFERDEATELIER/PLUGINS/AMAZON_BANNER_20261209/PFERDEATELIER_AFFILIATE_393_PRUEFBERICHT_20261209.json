@@ -1,0 +1,107 @@
+{
+  "status": "LOKALE_REKONSTRUKTION_TEST_NICHT_INSTALLIEREN",
+  "date": "2026-12-09",
+  "reference_contract": "HAB-ZIELVERTRAG-AMAZON-BANNER-UND-PRODUKTZUORDNUNG-20261205.md",
+  "reference_rc73_report": "HAB-RC73-AMAZON-BANNER-KISS-VOLLKETTE-SIMULATIONSBERICHT-20261207.json",
+  "reference_rc73_original_filename": "HAB-Affiliate-0.1.69-rc73-KISS-AMAZON-BANNER-GESAMTSIMULATION-NICHT-LIVE.zip",
+  "reference_rc73_original_loaded": false,
+  "original_392_recovered": false,
+  "original_392_eleven_exact_changes_recovered": false,
+  "base": {
+    "file": "PFERDEATELIER_AFFILIATE_6.72.391_AMAZON_BANNER_NUR_TEST.zip",
+    "sha256": "0606b78944b73bc4ea47f080414cf97679a3a8363334d243389fdcf5118267f0",
+    "entries": 66
+  },
+  "candidate": {
+    "file": "PFERDEATELIER_AFFILIATE_6.72.393_AMAZON_THEMEN_REKONSTRUKTION_NUR_TEST.zip",
+    "sha256": "39c7cb081ab75a4e4cee474f46f38bb6aa85799866531ef5afb74f83b66a4977",
+    "entries": 67
+  },
+  "changes": [
+    "affiliate-portal-router/includes/trait-ppar-article-plans.php",
+    "affiliate-portal-router/pferdeportal-affiliate-router.php"
+  ],
+  "added": [
+    "affiliate-portal-router/assets/pa-amazon-article-topics-v1.json"
+  ],
+  "unchanged_original_entries": 64,
+  "php_lint_pass": 23,
+  "zip_crc_pass": true,
+  "real_wordpress_export": "Pferd-Mini-Export-261209-105629.json",
+  "export_batch": "mini-20261209105628-bd34055a24c6",
+  "published_articles": 534,
+  "category_count": 1176,
+  "subject_status": {
+    "candidate_category": 163,
+    "candidate_literature": 134,
+    "candidate_title": 189,
+    "needs_review_service": 48
+  },
+  "tests_before": {
+    "published_article_exact_prepared_topic": {
+      "pass": 31,
+      "fail": 503
+    },
+    "real_category_exact_topic": {
+      "pass": 1165,
+      "fail": 11
+    },
+    "gates": {
+      "pass": 8,
+      "fail": 1
+    },
+    "article_full_filter_fixture": {
+      "pass": 17,
+      "fail": 1
+    },
+    "article_products_separate": {
+      "pass": 4,
+      "fail": 0
+    }
+  },
+  "tests_after": {
+    "published_article_exact_prepared_topic": {
+      "pass": 534,
+      "fail": 0
+    },
+    "real_category_exact_topic": {
+      "pass": 1176,
+      "fail": 0
+    },
+    "gates": {
+      "pass": 9,
+      "fail": 0
+    },
+    "article_full_filter_fixture": {
+      "pass": 18,
+      "fail": 0
+    },
+    "article_products_separate": {
+      "pass": 4,
+      "fail": 0
+    },
+    "future_single_owner": {
+      "pass": 5,
+      "fail": 0
+    }
+  },
+  "total_pass": 1746,
+  "total_fail": 0,
+  "scope": "Actual extracted PHP methods with mocked WordPress, plan/marketplace dependencies, actual exported 534 posts and 1176 categories; no live WordPress, no semantic or real product availability guarantee",
+  "explicit_limitations": [
+    "The 503 prior article-label differences compare to newly proposed labels; not 503 independently established semantic defects.",
+    "48 insurance-service articles are explicitly open; a relevant guide-book search is only a provisional topic, not an insurance offer.",
+    "134 literature topic decisions for non-commercial articles are candidates, not a confirmed Amazon catalogue or human editorial acceptance.",
+    "New or changed posts store one proposed topic on wp_after_insert_post; exact semantic/brand/qualifier review remains open and is shown in the existing settings view.",
+    "No complete real WordPress, actual product data or integrated browser acceptance for both portals.",
+    "Original 6.72.392 and 1.50.644 were not recovered. No claim of identical reconstruction.",
+    "No live changes, no GitHub Actions."
+  ],
+  "regression_scope": "Actual original article output methods with simulated product renderer; all eBay/idealo/provider files unchanged relative to 6.72.391. Product-plan save method unchanged; only duplicate search banner guard in article plan output.",
+  "open": [
+    "Reconcile missing exact 392 and RC73 original changes if recoverable.",
+    "Review proposed product topics and literature cases, resolve 48 service cases; future exact semantic topic prep.",
+    "Verify both packages together on actual WordPress test site, all banner placements and actual product cards.",
+    "Hobby Depot 0.1.50 remains existing test candidate, integrated verification pending."
+  ]
+}

@@ -1,0 +1,4826 @@
+{
+  "contract": "PA_AMAZON_BANNER_PREPARED_TOPIC_V1",
+  "source": "Pferd-Mini-Export-261209-105629.json",
+  "source_batch": "mini-20261209105628-bd34055a24c6",
+  "records": {
+    "8841": {
+      "title": "Ist ein 1,5er Pferdeanhänger für ein einzelnes Pferd sinnvoll?",
+      "slugs": [
+        "1-5er-pferdeanhaenger-faq"
+      ],
+      "subject": "1,5er Pferdeanhänger",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "8869": {
+      "title": "Worauf kommt es bei einem Alu-Pferdeanhänger an?",
+      "slugs": [
+        "alu-pferdeanhaenger-faq"
+      ],
+      "subject": "Alu-Pferdeanhänger",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "8870": {
+      "title": "Welche Vor- und Nachteile hat ein Holz-Poly-Pferdeanhänger?",
+      "slugs": [
+        "holz-poly-pferdeanhaenger-faq"
+      ],
+      "subject": "Holz-Poly-Pferdeanhänger",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "8871": {
+      "title": "Wann lohnt sich ein Pferdeanhänger mit Sattelkammer?",
+      "slugs": [
+        "pferdeanhaenger-mit-sattelkammer-faq"
+      ],
+      "subject": "Pferdeanhänger mit Sattelkammer",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "8872": {
+      "title": "Welche Checklisten für Pferdeanhänger helfen vor dem Kauf?",
+      "slugs": [
+        "checklisten-fuer-pferdeanhaenger-faq"
+      ],
+      "subject": "Ratgeber Pferdeanhänger Kauf",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_literature"
+    },
+    "8873": {
+      "title": "Was muss man beim TÜV für Pferdeanhänger beachten?",
+      "slugs": [
+        "tuev-beim-pferdeanhaenger-faq"
+      ],
+      "subject": "Ratgeber Pferdeanhänger Wartung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "8917": {
+      "title": "Alu-Pferdeanhänger vor dem Kauf nach Nutzlast und Boden sicher auswählen",
+      "slugs": [
+        "alu-pferdeanhaenger-beratung"
+      ],
+      "subject": "Alu-Pferdeanhänger",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "8985": {
+      "title": "Alu-Pferdeanhänger und Holz-Poly-Pferdeanhänger vor dem Kauf vergleichen",
+      "slugs": [
+        "alu-pferdeanhaenger-vergleich"
+      ],
+      "subject": "Alu- und Holz-Poly-Pferdeanhänger",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "8997": {
+      "title": "Regendecken richtig reinigen pflegen und trocknen",
+      "slugs": [
+        "pferdedecken-regendecken-pflege"
+      ],
+      "subject": "Regendecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "9097": {
+      "title": "Wann sind Regendecken sinnvoll und worauf muss man achten?",
+      "slugs": [
+        "pferdedecken-regendecken-faq"
+      ],
+      "subject": "Regendecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "9108": {
+      "title": "Die passende Regendecke für Wetter und Pferd auswählen",
+      "slugs": [
+        "pferdedecken-regendecken-beratung"
+      ],
+      "subject": "Regendecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "9120": {
+      "title": "Wann eine Regendecke sinnvoll ist und wann das Pferd ohne Decke bleiben kann",
+      "slugs": [
+        "pferdedecken-regendecken-vergleich"
+      ],
+      "subject": "Regendecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10222": {
+      "title": "Zugfahrzeug und Pferdeanhänger sicher aufeinander abstimmen",
+      "slugs": [
+        "checklisten-fuer-pferdeanhaenger-beratung"
+      ],
+      "subject": "Ratgeber Pferdeanhänger und Gespann",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "10223": {
+      "title": "Pferdeanhänger-Gespann grob oder vollständig prüfen",
+      "slugs": [
+        "checklisten-fuer-pferdeanhaenger-vergleich"
+      ],
+      "subject": "Ratgeber Pferdeanhänger und Gespann",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "10224": {
+      "title": "Ein Pferdegebiss nach dem Reiten richtig reinigen und prüfen",
+      "slugs": [
+        "gebisse-pflege"
+      ],
+      "subject": "Pferdegebisse",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10334": {
+      "title": "Wann sind Winterdecken sinnvoll und wann eher nicht?",
+      "slugs": [
+        "pferdedecken-winterdecken-faq"
+      ],
+      "subject": "Winterdecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10335": {
+      "title": "Welche Variante von Winterdecken passt zu welchem Bedarf?",
+      "slugs": [
+        "pferdedecken-winterdecken-beratung"
+      ],
+      "subject": "Winterdecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10336": {
+      "title": "Günstige oder hochwertige Winterdecken – was unterscheidet sie?",
+      "slugs": [
+        "pferdedecken-winterdecken-vergleich"
+      ],
+      "subject": "Winterdecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10337": {
+      "title": "Winterdecken kontrollieren – Verschleiß und Schäden erkennen",
+      "slugs": [
+        "pferdedecken-winterdecken-pflege"
+      ],
+      "subject": "Winterdecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10351": {
+      "title": "Welche Fehler treten bei Winterdecken häufig auf?",
+      "slugs": [
+        "pferdedecken-winterdecken-faq"
+      ],
+      "subject": "Winterdecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10352": {
+      "title": "Winterdecken für Einsteiger sinnvoll auswählen",
+      "slugs": [
+        "pferdedecken-winterdecken-beratung"
+      ],
+      "subject": "Winterdecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10353": {
+      "title": "Winterdecken nach Material und Ausstattung vergleichen",
+      "slugs": [
+        "pferdedecken-winterdecken-vergleich"
+      ],
+      "subject": "Winterdecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10354": {
+      "title": "Winterdecken richtig trocknen und aufbewahren",
+      "slugs": [
+        "pferdedecken-winterdecken-pflege"
+      ],
+      "subject": "Winterdecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10366": {
+      "title": "Was sollte man über Übergangsdecken grundsätzlich wissen?",
+      "slugs": [
+        "pferdedecken-uebergangsdecken-faq"
+      ],
+      "subject": "Übergangsdecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10367": {
+      "title": "Stallbeleuchtung auswählen – die wichtigsten Entscheidungskriterien",
+      "slugs": [
+        "stallbeleuchtung-beratung"
+      ],
+      "subject": "Stallbeleuchtung Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10368": {
+      "title": "Weidezaungeräte im Vergleich – wichtige Bauarten und Unterschiede",
+      "slugs": [
+        "weidezaungeraete-vergleich"
+      ],
+      "subject": "Weidezaungeräte für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10369": {
+      "title": "Mineralbar im Stall richtig reinigen und pflegen",
+      "slugs": [
+        "mineralbar-im-stall-pflege"
+      ],
+      "subject": "Mineralbar für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10381": {
+      "title": "Übergangsdecken auswählen – die wichtigsten Entscheidungskriterien",
+      "slugs": [
+        "pferdedecken-uebergangsdecken-beratung"
+      ],
+      "subject": "Übergangsdecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10382": {
+      "title": "Was sollte man über Stallbeleuchtung grundsätzlich wissen?",
+      "slugs": [
+        "stallbeleuchtung-faq"
+      ],
+      "subject": "Stallbeleuchtung Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10383": {
+      "title": "Geräte für die Weidepflege im Vergleich – Bauarten und Unterschiede",
+      "slugs": [
+        "weidepflegegeraete-vergleich"
+      ],
+      "subject": "Weidepflegegeräte für Pferdeweiden",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10384": {
+      "title": "Seniorenfutter hygienisch lagern und Futterbehälter reinigen",
+      "slugs": [
+        "gesundheit-senioren-seniorenfutter-pflege"
+      ],
+      "subject": "Seniorenfutter für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10399": {
+      "title": "Übergangsdecken im Vergleich – Füllung, Wetterschutz und Einsatzbereiche",
+      "slugs": [
+        "pferdedecken-uebergangsdecken-vergleich"
+      ],
+      "subject": "Übergangsdecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10498": {
+      "title": "Kann ich eine Regendecke mit Fleece auf ein nasses Pferd legen?",
+      "slugs": [
+        "pferdedecken-regendecken-faq"
+      ],
+      "subject": "Regendecken mit Fleece für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "10499": {
+      "title": "Welche Regendecke mit Abschwitzfunktion ist die beste?",
+      "slugs": [
+        "pferdedecken-regendecken-vergleich"
+      ],
+      "subject": "Regendecken mit Abschwitzfunktion für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "10500": {
+      "title": "Wie kann man Regendecken imprägnieren?",
+      "slugs": [
+        "pferdedecken-regendecken-pflege"
+      ],
+      "subject": "Imprägniermittel für Pferdedecken",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "10669": {
+      "title": "2er Pferdeanhänger für zwei Pferde richtig auswählen",
+      "slugs": [
+        "2er-pferdeanhaenger-beratung"
+      ],
+      "subject": "2er Pferdeanhänger",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "10670": {
+      "title": "Welche Regendecken haben eine Abschwitzfunktion für Pferde?",
+      "slugs": [
+        "pferdedecken-regendecken-faq"
+      ],
+      "subject": "Regendecken mit Abschwitzfunktion für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "15493": {
+      "title": "Regendecken mit Halsteil richtig auswählen",
+      "slugs": [
+        "pferdedecken-regendecken-beratung"
+      ],
+      "subject": "Regendecken mit Halsteil für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "15617": {
+      "title": "Schritt für Schritt Regendecken reparieren",
+      "slugs": [
+        "pferdedecken-regendecken-pflege"
+      ],
+      "subject": "Reparatursets für Pferdedecken",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "15618": {
+      "title": "Wie warm ist eine Regendecke mit Fleece?",
+      "slugs": [
+        "pferdedecken-regendecken-faq"
+      ],
+      "subject": "Regendecken mit Fleece für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "15628": {
+      "title": "Passende Anbindebalken für Pferde richtig auswählen",
+      "slugs": [
+        "anbindebalken-beratung"
+      ],
+      "subject": "Anbindebalken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "15632": {
+      "title": "Passende Bahnplaner für Pferde richtig auswählen",
+      "slugs": [
+        "bahnplaner-beratung"
+      ],
+      "subject": "Bahnplaner Reitplatz",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "15974": {
+      "title": "Wie alt werden Pferde?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Ratgeber alte Pferde",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "16029": {
+      "title": "Können Pferde schwimmen?",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Bücher über Pferde und Schwimmen",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "16064": {
+      "title": "Boxengitter für Pferde passend auswählen",
+      "slugs": [
+        "boxengitter-beratung"
+      ],
+      "subject": "Boxengitter für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "16065": {
+      "title": "Gebisse für Pferde anhand wichtiger Kriterien auswählen",
+      "slugs": [
+        "gebisse-beratung"
+      ],
+      "subject": "Pferdegebisse",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "16066": {
+      "title": "Hafer für Pferde passend auswählen",
+      "slugs": [
+        "hafer-beratung"
+      ],
+      "subject": "Hafer für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "16067": {
+      "title": "Striegel für Pferde nach wichtigen Kriterien auswählen",
+      "slugs": [
+        "striegel-beratung"
+      ],
+      "subject": "Pferdestriegel",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "16068": {
+      "title": "Winterdecken für Pferde anhand wichtiger Kriterien auswählen",
+      "slugs": [
+        "pferdedecken-winterdecken-beratung"
+      ],
+      "subject": "Winterdecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "16241": {
+      "title": "Boxenmatten für Pferde – worauf es bei der Auswahl ankommt",
+      "slugs": [
+        "boxenmatten-beratung"
+      ],
+      "subject": "Boxenmatten für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "16253": {
+      "title": "Futterautomaten für Pferde – Auswahl nach Nutzung und Bedarf",
+      "slugs": [
+        "futterautomaten-beratung"
+      ],
+      "subject": "Futterautomaten für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "16254": {
+      "title": "Hafer für Pferde – Auswahlkriterien nach Einsatzbereich",
+      "slugs": [
+        "hafer-beratung"
+      ],
+      "subject": "Hafer für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "16326": {
+      "title": "Das solltest du über Bahnplaner für Pferde wissen",
+      "slugs": [
+        "bahnplaner-beratung"
+      ],
+      "subject": "Bahnplaner Reitplatz",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "16327": {
+      "title": "So wählst du Boxenmatten für Pferde",
+      "slugs": [
+        "boxenmatten-beratung"
+      ],
+      "subject": "Boxenmatten für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "16328": {
+      "title": "Vor der Entscheidung solltest du Anbindebalken für Pferde prüfen",
+      "slugs": [
+        "anbindebalken-beratung"
+      ],
+      "subject": "Anbindebalken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "17123": {
+      "title": "Schritt für Schritt Pferdebürsten reinigen",
+      "slugs": [
+        "pferdebuersten-pflege"
+      ],
+      "subject": "Pferdebürsten",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "17124": {
+      "title": "So findest du die geeigneten Rampenmatten für Pferdeanhänger",
+      "slugs": [
+        "rampenmatten-beratung"
+      ],
+      "subject": "Rampenmatten für Pferdeanhänger",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "17125": {
+      "title": "Schritt für Schritt Pferdebürsten waschen",
+      "slugs": [
+        "pferdebuersten-pflege"
+      ],
+      "subject": "Pferdebürsten",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "17126": {
+      "title": "So findest du ideale Heuraufen für Pferde",
+      "slugs": [
+        "heuraufen-beratung"
+      ],
+      "subject": "Heuraufen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "17127": {
+      "title": "So wählst du geeignete Ekzemerdecken für Pferde",
+      "slugs": [
+        "ekzemerdecken-beratung"
+      ],
+      "subject": "Ekzemerdecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "17128": {
+      "title": "Wissenswertes über Weidetore für Pferde",
+      "slugs": [
+        "weidetore-beratung"
+      ],
+      "subject": "Weidetore für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "971939": {
+      "title": "Das Wichtigste über Hindernisstangen für Pferde",
+      "slugs": [
+        "hindernisstangen-beratung"
+      ],
+      "subject": "Hindernisstangen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "971940": {
+      "title": "Eine richtige Reitplatzbeleuchtung ohne Mast finden",
+      "slugs": [
+        "reitplatzbeleuchtung-beratung"
+      ],
+      "subject": "Reitplatzbeleuchtung ohne Mast",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "971941": {
+      "title": "So findest du den richtigen Mistcontainer mit Deckel",
+      "slugs": [
+        "mistcontainer-beratung"
+      ],
+      "subject": "Mistcontainer mit Deckel",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "971942": {
+      "title": "So findest du die passende Pferdehaftpflicht mit Fremdreiter",
+      "slugs": [
+        "pferdehaftpflicht-beratung"
+      ],
+      "subject": "Ratgeber Pferdehaftpflicht",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "971943": {
+      "title": "So findest du Huffett für Pferde",
+      "slugs": [
+        "huffett-beratung"
+      ],
+      "subject": "Huffett für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "971944": {
+      "title": "So wählst du geeignete Fliegenmasken für Pferde",
+      "slugs": [
+        "fliegenmasken-beratung"
+      ],
+      "subject": "Fliegenmasken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "971945": {
+      "title": "Wissenswertes über Pellets für Pferde",
+      "slugs": [
+        "pellets-beratung"
+      ],
+      "subject": "Futterpellets für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972415": {
+      "title": "Wie longiert man ein Pferd mit einem Kappzaum?",
+      "slugs": [
+        "kappzaum-faq"
+      ],
+      "subject": "Kappzaum für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972425": {
+      "title": "Die idealen Heutaschen für Pferde finden",
+      "slugs": [
+        "heutaschen-beratung"
+      ],
+      "subject": "Heutaschen",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972426": {
+      "title": "Was ist eine Longierpeitsche?",
+      "slugs": [
+        "longierpeitschen-faq"
+      ],
+      "subject": "Longierpeitschen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972427": {
+      "title": "Wie hoch muss ein Heunetz hängen?",
+      "slugs": [
+        "heunetze-faq"
+      ],
+      "subject": "Heunetze für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972447": {
+      "title": "Ist Mash bei Magenproblemen für Pferde geeignet?",
+      "slugs": [
+        "mash-faq"
+      ],
+      "subject": "Mash für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972448": {
+      "title": "Ist ein Sperrriemen für Pferde sinnvoll oder sollte man darauf verzichten?",
+      "slugs": [
+        "sperrriemen-faq"
+      ],
+      "subject": "Sperrriemen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972449": {
+      "title": "Wie wird der Sperrriemen richtig verschnallt?",
+      "slugs": [
+        "sperrriemen-faq"
+      ],
+      "subject": "Sperrriemen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972558": {
+      "title": "Pferdehaftpflicht mit Fremdreiterrisiko auswählen",
+      "slugs": [
+        "pferdehaftpflicht-beratung"
+      ],
+      "subject": "Ratgeber Pferdehaftpflicht",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "972559": {
+      "title": "Sind Kühlgamaschen für Pferde sinnvoll?",
+      "slugs": [
+        "gesundheit-regeneration-kuehlgamaschen-faq"
+      ],
+      "subject": "Kühlgamaschen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972630": {
+      "title": "Das Wichtigste über Reitplatzplaner für Pferde",
+      "slugs": [
+        "reitplatzplaner-beratung"
+      ],
+      "subject": "Reitplatzplaner",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972631": {
+      "title": "Frieren Pferde unter Regendecken?",
+      "slugs": [
+        "pferdedecken-regendecken-faq"
+      ],
+      "subject": "Regendecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972632": {
+      "title": "Ist eine Reitplatzbewässerung von unten möglich?",
+      "slugs": [
+        "reitplatzbewaesserung-faq"
+      ],
+      "subject": "Reitplatzbewässerung",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972633": {
+      "title": "Kann man mit Kappzaum spazieren gehen?",
+      "slugs": [
+        "kappzaum-faq"
+      ],
+      "subject": "Kappzaum für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972634": {
+      "title": "Longiergurte mit Bogen im Ratgeber",
+      "slugs": [
+        "longiergurte-beratung"
+      ],
+      "subject": "Longiergurte mit Bogen",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "972635": {
+      "title": "Passende Kühlgamaschen für Pferde wählen",
+      "slugs": [
+        "gesundheit-regeneration-kuehlgamaschen-beratung"
+      ],
+      "subject": "Kühlgamaschen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972636": {
+      "title": "So findest du einen passenden Kappzaum für dein Pferd",
+      "slugs": [
+        "kappzaum-beratung"
+      ],
+      "subject": "Kappzaum für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972637": {
+      "title": "So wählst du passende Schermaschinen für Pferde",
+      "slugs": [
+        "schermaschinen-beratung"
+      ],
+      "subject": "Schermaschinen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972638": {
+      "title": "Warum sagt man eigentlich „alte Schabracke“?",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Pferdewissen Ratgeber",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "972639": {
+      "title": "Was ist der Unterschied zwischen Schabracke und Satteldecke?",
+      "slugs": [
+        "schabracken-faq"
+      ],
+      "subject": "Schabracken und Satteldecken",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "972640": {
+      "title": "Was ist ein Reitplatzplaner?",
+      "slugs": [
+        "reitplatzplaner-faq"
+      ],
+      "subject": "Reitplatzplaner",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972641": {
+      "title": "Welche Magnetfelddecke ist besser geeignet BEMER oder ActivoMed?",
+      "slugs": [
+        "magnetfelddecken-faq"
+      ],
+      "subject": "BEMER und ActivoMed Magnetfelddecken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "972642": {
+      "title": "Wie lege ich einen Longiergurt an?",
+      "slugs": [
+        "longiergurte-faq"
+      ],
+      "subject": "Longiergurte für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972643": {
+      "title": "Wie oft muss ein Pferdeanhänger zum TÜV?",
+      "slugs": [
+        "tuev-beim-pferdeanhaenger-faq"
+      ],
+      "subject": "Ratgeber Pferdeanhänger Wartung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "972644": {
+      "title": "Wie teuer ist der TÜV beim Pferdeanhänger?",
+      "slugs": [
+        "tuev-beim-pferdeanhaenger-faq"
+      ],
+      "subject": "Ratgeber Pferdeanhänger Wartung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "972910": {
+      "title": "Reitplatzbau finanzieren und das Gesamtprojekt solide planen",
+      "slugs": [
+        "reitplatzbau-kosten"
+      ],
+      "subject": "Ratgeber Reitplatzbau",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_literature"
+    },
+    "972911": {
+      "title": "Reitplatzboden finanzieren und Folgekosten im Blick behalten",
+      "slugs": [
+        "reitplatzboden-kosten"
+      ],
+      "subject": "Reitplatzboden Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972912": {
+      "title": "Reitplatzdrainage finanzieren mit sauberem Budget für den Unterbau",
+      "slugs": [
+        "reitplatzdrainage-kosten"
+      ],
+      "subject": "Reitplatzdrainage",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972913": {
+      "title": "Reitplatzbeleuchtung finanzieren und laufende Kosten mitdenken",
+      "slugs": [
+        "reitplatzbeleuchtung-kosten"
+      ],
+      "subject": "Reitplatzbeleuchtung",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972914": {
+      "title": "Paddockbau finanzieren ohne wichtige Bauposten zu übersehen",
+      "slugs": [
+        "paddockbau-kosten"
+      ],
+      "subject": "Ratgeber Paddockbau",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_literature"
+    },
+    "972915": {
+      "title": "Offenstallbau finanzieren und Investitionen sinnvoll aufteilen",
+      "slugs": [
+        "offenstallbau-kosten"
+      ],
+      "subject": "Ratgeber Offenstallbau",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_literature"
+    },
+    "972916": {
+      "title": "Offenstall Bodenbefestigung finanzieren mit Blick auf Nutzung und Folgekosten",
+      "slugs": [
+        "offenstall-bodenbefestigung-kosten"
+      ],
+      "subject": "Offenstall-Bodenbefestigung",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972917": {
+      "title": "Waschplatz für Pferde finanzieren und Technik von Ausstattung trennen",
+      "slugs": [
+        "waschplatz-fuer-pferde-kosten"
+      ],
+      "subject": "Waschplatz-Zubehör für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972918": {
+      "title": "Mistlagerung finanzieren und den Stallumbau realistisch kalkulieren",
+      "slugs": [
+        "mistlagerung-kosten"
+      ],
+      "subject": "Ratgeber Pferdestall Mistlagerung",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_literature"
+    },
+    "972919": {
+      "title": "Wasserleitungen im Stall finanzieren und Reserven für die Installation einplanen",
+      "slugs": [
+        "wasserleitungen-im-stall-kosten"
+      ],
+      "subject": "Wasserleitungen für Pferdeställe",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972920": {
+      "title": "Hoftraktor finanzieren und die Anschaffung zum Betrieb passend rechnen",
+      "slugs": [
+        "hoftraktoren-kosten"
+      ],
+      "subject": "Hoftraktoren",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972921": {
+      "title": "Pferdesattel finanzieren ohne Anpassungen aus dem Budget zu streichen",
+      "slugs": [
+        "pferdesaettel-kosten"
+      ],
+      "subject": "Pferdesättel",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972922": {
+      "title": "1,5er Pferdeanhänger finanzieren und Gesamtkosten nüchtern vergleichen",
+      "slugs": [
+        "1-5er-pferdeanhaenger-kosten"
+      ],
+      "subject": "1,5er Pferdeanhänger",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972923": {
+      "title": "2er Pferdeanhänger finanzieren mit tragbarer Rate und passender Laufzeit",
+      "slugs": [
+        "2er-pferdeanhaenger-kosten"
+      ],
+      "subject": "2er Pferdeanhänger",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972924": {
+      "title": "Alu Pferdeanhänger finanzieren und Ausstattung getrennt bewerten",
+      "slugs": [
+        "alu-pferdeanhaenger-kosten"
+      ],
+      "subject": "Alu-Pferdeanhänger",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "972925": {
+      "title": "Holz Poly Pferdeanhänger finanzieren und Kaufpreis plus Folgekosten einordnen",
+      "slugs": [
+        "holz-poly-pferdeanhaenger-kosten"
+      ],
+      "subject": "Holz-Poly-Pferdeanhänger",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973062": {
+      "title": "Warum nicht jeden Tag Mash füttern?",
+      "slugs": [
+        "mash-faq"
+      ],
+      "subject": "Mash für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973063": {
+      "title": "Warum schert meine Schermaschine plötzlich nicht mehr?",
+      "slugs": [
+        "schermaschinen-faq"
+      ],
+      "subject": "Schermaschinen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973064": {
+      "title": "Welche Schabracke passt zu meinem Pferd?",
+      "slugs": [
+        "schabracken-faq"
+      ],
+      "subject": "Schabracken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973065": {
+      "title": "Welcher Sattelgurt ist besser - breiter oder schmaler?",
+      "slugs": [
+        "sattelgurte-faq"
+      ],
+      "subject": "Sattelgurte für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973066": {
+      "title": "Wie finde ich den richtigen Sattelgurt für mein Pferd?",
+      "slugs": [
+        "sattelgurte-faq"
+      ],
+      "subject": "Sattelgurte für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973067": {
+      "title": "Wie groß ist eine normale Schubkarre?",
+      "slugs": [
+        "schubkarren-faq"
+      ],
+      "subject": "Stall-Schubkarren",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973068": {
+      "title": "Wie groß muss eine Schabracke sein?",
+      "slugs": [
+        "schabracken-faq"
+      ],
+      "subject": "Schabracken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973069": {
+      "title": "Wie kann ich Müsli für mein Pferd selbst machen?",
+      "slugs": [
+        "mueslis-fuer-pferde-faq"
+      ],
+      "subject": "Pferdemüsli",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973070": {
+      "title": "Wie kann ich den Reitplatzboden verbessern?",
+      "slugs": [
+        "reitplatzboden-faq"
+      ],
+      "subject": "Reitplatzboden Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973071": {
+      "title": "Wie kann ich selbst eine frostsichere Pferdetränke bauen?",
+      "slugs": [
+        "traenken-und-wasser-frostsichere-pferdetraenken-faq"
+      ],
+      "subject": "Frostsichere Pferdetränken",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973072": {
+      "title": "Wie lang muss eine Longierpeitsche sein?",
+      "slugs": [
+        "longierpeitschen-faq"
+      ],
+      "subject": "Longierpeitschen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973073": {
+      "title": "Wie oft muss man eine Schermaschine ölen?",
+      "slugs": [
+        "schermaschinen-faq"
+      ],
+      "subject": "Schermaschinenöl für Pferdeschermaschinen",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "973074": {
+      "title": "Wie schwer ist eine volle Schubkarre?",
+      "slugs": [
+        "schubkarren-faq"
+      ],
+      "subject": "Stall-Schubkarren",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973075": {
+      "title": "Wie striegelt man Pferde am besten?",
+      "slugs": [
+        "striegel-faq"
+      ],
+      "subject": "Pferdestriegel",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973076": {
+      "title": "Wie viel Schubkarren sind 1 m3 Holz?",
+      "slugs": [
+        "schubkarren-faq"
+      ],
+      "subject": "Stall-Schubkarren",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973077": {
+      "title": "Wie viele Schubkarren sind 1 Kubikmeter Erde?",
+      "slugs": [
+        "schubkarren-faq"
+      ],
+      "subject": "Stall-Schubkarren",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973078": {
+      "title": "Wie wäscht man eine Schabracke für ein Pferd?",
+      "slugs": [
+        "schabracken-faq"
+      ],
+      "subject": "Schabracken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973151": {
+      "title": "Ist ein Sattelgurt mit Gummi oder ohne Gummi besser für mein Pferd?",
+      "slugs": [
+        "sattelgurte-faq"
+      ],
+      "subject": "Sattelgurte für Pferde mit und ohne Elastik",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "973152": {
+      "title": "Welche Nachteile hat ein elastischer Sattelgurt?",
+      "slugs": [
+        "sattelgurte-faq"
+      ],
+      "subject": "Elastische Sattelgurte",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "973153": {
+      "title": "Wie viel Kilo Sand passt in eine Schubkarre?",
+      "slugs": [
+        "schubkarren-faq"
+      ],
+      "subject": "Stall-Schubkarren",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973171": {
+      "title": "Ist Mash gut für alte Pferde?",
+      "slugs": [
+        "mash-faq"
+      ],
+      "subject": "Mash für alte Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "973172": {
+      "title": "Ist ein Salzleckstein schädlich für Pferde?",
+      "slugs": [
+        "salzlecksteine-faq"
+      ],
+      "subject": "Salzlecksteine für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973173": {
+      "title": "Ist es möglich ohne Steigbügel zu Reiten?",
+      "slugs": [
+        "steigbuegel-faq"
+      ],
+      "subject": "Steigbügel für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973174": {
+      "title": "Mineralfutter für Pferde im Vergleich",
+      "slugs": [
+        "mineralfutter-fuer-pferde-vergleich"
+      ],
+      "subject": "Mineralfutter für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973175": {
+      "title": "So findest du die geeigneten Minerallecksteine für Pferde",
+      "slugs": [
+        "minerallecksteine-beratung"
+      ],
+      "subject": "Minerallecksteine für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973176": {
+      "title": "Wann braucht ein Pferd eine Stalldecke?",
+      "slugs": [
+        "pferdedecken-stalldecken-faq"
+      ],
+      "subject": "Stalldecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973177": {
+      "title": "Wann sollte man Mash füttern?",
+      "slugs": [
+        "mash-faq"
+      ],
+      "subject": "Mash für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973178": {
+      "title": "Warum frisst mein Pferd kein Mineralfutter?",
+      "slugs": [
+        "mineralfutter-fuer-pferde-faq"
+      ],
+      "subject": "Mineralfutter für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973179": {
+      "title": "Warum kein Knotenhalfter?",
+      "slugs": [
+        "halfter-und-stricke-knotenhalfter-faq"
+      ],
+      "subject": "Knotenhalfter für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973180": {
+      "title": "Warum muss ein Weidezaungerät geerdet werden?",
+      "slugs": [
+        "weidezaungeraete-faq"
+      ],
+      "subject": "Erdungszubehör für Weidezaungeräte",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "973181": {
+      "title": "Warum reitet man mit Sperrriemen?",
+      "slugs": [
+        "sperrriemen-faq"
+      ],
+      "subject": "Sperrriemen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973182": {
+      "title": "Was ist besser Heucobs oder Mash?",
+      "slugs": [
+        "mash-faq"
+      ],
+      "subject": "Heucobs und Mash für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "973183": {
+      "title": "Was ist der Unterschied zwischen Salz und Mineralleckstein?",
+      "slugs": [
+        "minerallecksteine-faq"
+      ],
+      "subject": "Minerallecksteine und Salzlecksteine für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "973184": {
+      "title": "Was ist ein Steigbügel?",
+      "slugs": [
+        "steigbuegel-faq"
+      ],
+      "subject": "Steigbügel für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973185": {
+      "title": "Was ist eine Unterdecke?",
+      "slugs": [
+        "pferdedecken-unterdecken-faq"
+      ],
+      "subject": "Unterdecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973186": {
+      "title": "Was kostet eine Pferdehaftpflicht im Monat?",
+      "slugs": [
+        "pferdehaftpflicht-faq"
+      ],
+      "subject": "Ratgeber Pferdehaftpflicht",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "973629": {
+      "title": "Brauche ich eine Genehmigung für ein Weidezelt für Pferde?",
+      "slugs": [
+        "weidezelt-faq"
+      ],
+      "subject": "Weidezelte für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973630": {
+      "title": "Warum leckt mein Pferd viel am Salzleckstein?",
+      "slugs": [
+        "salzlecksteine-faq"
+      ],
+      "subject": "Salzlecksteine für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973631": {
+      "title": "Was bewirkt eine Magnetfelddecke beim Pferd?",
+      "slugs": [
+        "magnetfelddecken-faq"
+      ],
+      "subject": "Magnetfelddecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973632": {
+      "title": "Was bringt ein Longiergurt?",
+      "slugs": [
+        "longiergurte-faq"
+      ],
+      "subject": "Longiergurte für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973633": {
+      "title": "Was ist der beste Reitplatzboden?",
+      "slugs": [
+        "reitplatzboden-faq"
+      ],
+      "subject": "Reitplatzboden Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973634": {
+      "title": "Was kann ich tun, wenn mein Pferd nicht auf Zügel reagiert?",
+      "slugs": [
+        "zuegel-faq"
+      ],
+      "subject": "Zügel für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973635": {
+      "title": "Was prüft der TÜV bei einem Pferdeanhänger?",
+      "slugs": [
+        "tuev-beim-pferdeanhaenger-faq"
+      ],
+      "subject": "Ratgeber Pferdeanhänger Wartung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "973636": {
+      "title": "Welche Größe Longiergurt brauche ich für mein Pferd?",
+      "slugs": [
+        "longiergurte-faq"
+      ],
+      "subject": "Longiergurte für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973637": {
+      "title": "Welche Longierpeitsche ist die beste?",
+      "slugs": [
+        "longierpeitschen-faq"
+      ],
+      "subject": "Longierpeitschen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973638": {
+      "title": "Welche Schermaschine für Pferde ist die leiseste?",
+      "slugs": [
+        "schermaschinen-faq"
+      ],
+      "subject": "Leise Schermaschinen für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "973639": {
+      "title": "Welchen Kappzaum am besten fürs Pferd?",
+      "slugs": [
+        "kappzaum-faq"
+      ],
+      "subject": "Kappzaum für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973640": {
+      "title": "Welcher Sattelgurt für empfindliche Pferde?",
+      "slugs": [
+        "sattelgurte-faq"
+      ],
+      "subject": "Sattelgurte für empfindliche Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "973641": {
+      "title": "Welches Gebiss liegt am ruhigsten im Maul?",
+      "slugs": [
+        "gebisse-faq"
+      ],
+      "subject": "Pferdegebisse",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973642": {
+      "title": "Wie heißt der Sperrriemen jetzt?",
+      "slugs": [
+        "sperrriemen-faq"
+      ],
+      "subject": "Sperrriemen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973643": {
+      "title": "Wie heißt die Decke unterm Sattel beim Pferd?",
+      "slugs": [
+        "pferdedecken-unterdecken-faq"
+      ],
+      "subject": "Satteldecken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "973644": {
+      "title": "Wie lange hält eine Magnetfelddecke bei einem Pferd?",
+      "slugs": [
+        "magnetfelddecken-faq"
+      ],
+      "subject": "Magnetfelddecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973645": {
+      "title": "Wie lenkt man ein Pferd mit Zügeln?",
+      "slugs": [
+        "zuegel-faq"
+      ],
+      "subject": "Zügel für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973646": {
+      "title": "Wie reitet man ein Pferd am äußeren Zügel?",
+      "slugs": [
+        "zuegel-faq"
+      ],
+      "subject": "Zügel für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "973647": {
+      "title": "Wo muss der Longiergurt sitzen?",
+      "slugs": [
+        "longiergurte-faq"
+      ],
+      "subject": "Longiergurte für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "974713": {
+      "title": "Horseware-Regendecken und ihre Unterschiede bei Schnitt und Ausstattung",
+      "slugs": [
+        "pferdedecken-regendecken-vergleich"
+      ],
+      "subject": "Horseware-Regendecken",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974714": {
+      "title": "Welches Pferd gilt als das teuerste Deutschlands?",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Pferdewissen Ratgeber",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974715": {
+      "title": "Wasserführanlagen für Pferde und ihre Einsatzmöglichkeiten",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Wasserführanlagen für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974725": {
+      "title": "Hilft Lebermoos tatsächlich gegen Pilzprobleme beim Pferd?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdekrankheiten Pilzbefall",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974726": {
+      "title": "Pfriemenschwanz-Eier beim Pferd erkennen und einen Befall abklären",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdeparasiten",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974735": {
+      "title": "Weidehaltung für das eigene Pferd Schritt für Schritt organisieren",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Ratgeber Pferdeweide und Weidehaltung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974743": {
+      "title": "Aufbau und Funktion der Eierstöcke bei der Stute",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Pferdeanatomie Fachbücher",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974744": {
+      "title": "Die Verbreitung des West-Nil-Virus bei Pferden in Deutschland",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher West-Nil-Virus Pferde",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974745": {
+      "title": "Dünger für Pferdeweiden bei Raiffeisen auswählen",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Raiffeisen Dünger für Pferdeweiden",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974750": {
+      "title": "Unkraut auf Pferdeweiden erkennen und zurückdrängen",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Ratgeber Pferdeweide und Weidehaltung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974751": {
+      "title": "Geeignete Bäume als Schattenspender auf Pferdeweiden",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Ratgeber Pferdeweide und Weidehaltung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974752": {
+      "title": "Gefährliche Giftpflanzen auf Pferdeweiden erkennen",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Bücher über Giftpflanzen für Pferde",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974753": {
+      "title": "Den passenden Wassertrog für Pferde kaufen",
+      "slugs": [
+        "wassertroege-fuer-weiden-beratung"
+      ],
+      "subject": "Wassertröge für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974754": {
+      "title": "Beheizbare Wassertröge für Pferde sicher auswählen",
+      "slugs": [
+        "traenken-und-wasser-frostsichere-pferdetraenken-beratung"
+      ],
+      "subject": "Beheizbare Wassertröge für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974776": {
+      "title": "Wann und womit sollte man eine Pferdeweide düngen?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Dünger für Pferdeweiden",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974777": {
+      "title": "Geeignete Rasensaat für die Nachsaat von Pferdeweiden",
+      "slugs": [
+        "nachsaat-fuer-pferdeweiden-beratung"
+      ],
+      "subject": "Nachsaat Gräsermischung für Pferdeweiden",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974778": {
+      "title": "Gülle auf Pferdeweiden und mögliche Risiken für Pferde",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Ratgeber Pferdeweide und Weidehaltung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974779": {
+      "title": "Giftige Gräser auf Pferdeweiden erkennen und Risiken einschätzen",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Bücher über Giftpflanzen für Pferde",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974780": {
+      "title": "Mineraldünger für Pferdeweiden bedarfsgerecht einsetzen",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Mineraldünger für Pferdeweiden",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974792": {
+      "title": "Darf man Pferdeweiden mit Gülle düngen?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdehaltung Recht",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974793": {
+      "title": "Die passende Gräsermischung für eine Pferdeweide finden",
+      "slugs": [
+        "nachsaat-fuer-pferdeweiden-beratung"
+      ],
+      "subject": "Nachsaat Gräsermischung für Pferdeweiden",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974794": {
+      "title": "Worauf sollte ich achten, bevor ich ein Pferd kaufe?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdekauf und Pferdehaltung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974795": {
+      "title": "Ein Pferd mit stimmigen Proportionen Schritt für Schritt zeichnen",
+      "slugs": [
+        "reiterleben-community"
+      ],
+      "subject": "Pferde zeichnen Lernbücher",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974796": {
+      "title": "Fellfarben und Bewegung beim Malen von Pferden darstellen",
+      "slugs": [
+        "reiterleben-community"
+      ],
+      "subject": "Pferde malen Lernbücher",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974797": {
+      "title": "Herkunft und Eigenschaften des Westfälischen Warmbluts",
+      "slugs": [
+        "pferderassen-pferdetypen"
+      ],
+      "subject": "Bücher über Pferderassen",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974798": {
+      "title": "Pferde-Malvorlagen für Kinder auswählen und nutzen",
+      "slugs": [
+        "reiterleben-community"
+      ],
+      "subject": "Pferde-Malbücher für Kinder",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974799": {
+      "title": "Gamaschen fürs Pferd sicher anpassen und sinnvoll einsetzen",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Gamaschen für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974800": {
+      "title": "Welches Pferd war das teuerste der Welt?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Pferdewissen Ratgeber",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974801": {
+      "title": "Das Gewicht eines Pferdes ohne Waage einschätzen",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Gewichtsmaßband für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974826": {
+      "title": "Heucobs für Pferde richtig einweichen und füttern",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Heucobs für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974827": {
+      "title": "Wie entwickelt sich die Fellfarbe eines Apfelschimmels?",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Bücher über Pferdefellfarben",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974828": {
+      "title": "Körperbau und Anatomie des Pferdes verständlich erklärt",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Pferdeanatomie Fachbücher",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974829": {
+      "title": "Spat beim Pferd erkennen und tierärztlich abklären lassen",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdekrankheiten Spat",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974830": {
+      "title": "Regendecken ohne Füllung für Pferde richtig einsetzen",
+      "slugs": [
+        "pferdedecken-regendecken-beratung"
+      ],
+      "subject": "Regendecken ohne Füllung für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974831": {
+      "title": "Kombinierte Fliegen- und Regendecken für Pferde sinnvoll nutzen",
+      "slugs": [
+        "pferdedecken-regendecken-beratung"
+      ],
+      "subject": "Kombinierte Fliegen- und Regendecken",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974848": {
+      "title": "Leergewicht und Zuladung beim Pferdeanhänger verstehen",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdeanhänger Zuladung",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974849": {
+      "title": "Was sollte ich beachten, wenn ich einen Pferdeanhänger miete?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdeanhänger und Transport",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974887": {
+      "title": "Warum wehrt sich mein Pferd in der Herde?",
+      "slugs": [
+        "pferde-verstehen"
+      ],
+      "subject": "Bücher über Pferdeverhalten",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974888": {
+      "title": "Welche Symptome zeigen Pferde bei Mineralstoffmangel?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdefütterung Mineralstoffe",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974889": {
+      "title": "Zuckerfreien Leckstein für Pferde selber machen",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Zuckerfreie Lecksteine für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974890": {
+      "title": "Sind Äpfel gut für Pferde?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Ratgeber Pferdeernährung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974891": {
+      "title": "Welches Futter ist für Pferde am gesündesten?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Ratgeber Pferdeernährung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974892": {
+      "title": "Soll man Pferde jeden Tag reiten?",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Fachbücher zum Pferdetraining",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974893": {
+      "title": "Welche Fütterungsfehler kommen bei Pferden häufig vor?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Ratgeber Pferdeernährung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974894": {
+      "title": "Ist Gurke gut für Pferde?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Ratgeber Pferdeernährung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974895": {
+      "title": "Minerallecksteine von Krämer für Pferde auswählen",
+      "slugs": [
+        "minerallecksteine-beratung"
+      ],
+      "subject": "Krämer Minerallecksteine für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974896": {
+      "title": "Sind Minerallecksteine für Pferde sinnvoll?",
+      "slugs": [
+        "minerallecksteine-faq"
+      ],
+      "subject": "Minerallecksteine für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "974897": {
+      "title": "Was machen Pferde, wenn sie traurig sind?",
+      "slugs": [
+        "pferde-verstehen"
+      ],
+      "subject": "Bücher über Pferdeverhalten und Abschied",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974898": {
+      "title": "Ist es schlimm, wenn Pferde im Regen stehen?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Regendecken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974899": {
+      "title": "Ab welchem Alter gilt ein Pferd als alt?",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Ratgeber alte Pferde",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974900": {
+      "title": "Wie lange erinnern sich Pferde an ihre Besitzer?",
+      "slugs": [
+        "pferde-verstehen"
+      ],
+      "subject": "Bücher über Pferdeverhalten Mensch und Pferd",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974901": {
+      "title": "In welchem Alter sind Pferde am schwierigsten?",
+      "slugs": [
+        "pferde-verstehen"
+      ],
+      "subject": "Bücher über Pferdeverhalten",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974902": {
+      "title": "Wie zeigen Pferde, dass sie einen Menschen mögen?",
+      "slugs": [
+        "pferde-verstehen"
+      ],
+      "subject": "Bücher über Pferdeverhalten Mensch und Pferd",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974903": {
+      "title": "Wann sollte ich mein Pferd eindecken?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Pferdedecken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974963": {
+      "title": "Wie verabschieden sich Pferde?",
+      "slugs": [
+        "pferde-verstehen"
+      ],
+      "subject": "Bücher über Pferdeverhalten und Abschied",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974964": {
+      "title": "Vermissen Pferde ihre Besitzer?",
+      "slugs": [
+        "pferde-verstehen"
+      ],
+      "subject": "Bücher über Pferdeverhalten Mensch und Pferd",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974965": {
+      "title": "Dürfen Pferde Regenwasser trinken?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Wassertröge für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "974966": {
+      "title": "Welche Wirkung hat Weidenrinde auf Pferde?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Bücher über Pferdeheilpflanzen",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974967": {
+      "title": "Kann man ein 30 Jahre altes Pferd noch reiten?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Ratgeber alte Pferde",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974997": {
+      "title": "Wie alt ist das älteste Pferd in Deutschland?",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Ratgeber alte Pferde",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974998": {
+      "title": "Wie alt ist ein elfjähriges Pferd in Menschenjahren?",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Ratgeber alte Pferde",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "974999": {
+      "title": "Werden Pferde gerne gestreichelt?",
+      "slugs": [
+        "pferde-verstehen"
+      ],
+      "subject": "Bücher über Pferdeverhalten Mensch und Pferd",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975000": {
+      "title": "Warum ist der Weidegang für Pferde im Winter manchmal eingeschränkt?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Ratgeber Pferdeweide und Weidehaltung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975001": {
+      "title": "Wie viele Hektar Weidefläche braucht ein Pferd?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Ratgeber Pferdeweide und Weidehaltung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975002": {
+      "title": "Können Pferde bei Regen auf die Weide?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Regendecken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975003": {
+      "title": "Was kostet die Miete einer Pferdebox?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdekauf und Pferdehaltung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975004": {
+      "title": "Was kostet ein Reitplatz mit 20 mal 40 Metern?",
+      "slugs": [
+        "reitplatzbau-kosten"
+      ],
+      "subject": "Ratgeber Reitplatzbau",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_literature"
+    },
+    "975005": {
+      "title": "Wie groß muss ein Grundstück für private Pferdehaltung sein?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Ratgeber Pferdehaltung und Stallbau",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975006": {
+      "title": "Wie viele Pferde darf man privat halten?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdehaltung Recht",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975037": {
+      "title": "Ab wann gilt eine Pferdehaltung als gewerblich?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdehaltung Recht",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975038": {
+      "title": "Darf man ein Pferd im eigenen Garten halten?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdehaltung Recht",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975039": {
+      "title": "Was kontrolliert das Veterinäramt bei der Pferdehaltung?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdehaltung Recht",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975040": {
+      "title": "Was kostet ein Pferd im Monat mit Stallmiete?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdekauf und Pferdehaltung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975041": {
+      "title": "Welche Strafen drohen bei der Nutzung eines Reitplatzes ohne Genehmigung?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdehaltung Recht",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975042": {
+      "title": "Kann ein Nachbar die Pferdehaltung verbieten?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdehaltung Recht",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975043": {
+      "title": "Muss man Einnahmen aus der Vermietung von Pferdeboxen versteuern?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdehaltung Recht",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975044": {
+      "title": "Ist eine Pferdebox genehmigungsfrei?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdehaltung Recht",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975045": {
+      "title": "Wie hoch sind die monatlichen Unterhaltskosten für ein Pferd?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdekauf und Pferdehaltung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975046": {
+      "title": "Welche Maße sind bei Reithallen üblich?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Ratgeber Pferdehaltung und Stallbau",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975077": {
+      "title": "Was kostet es, einen Pferdestall zu bauen?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdehaltung und Stallbau",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975078": {
+      "title": "Was passiert, wenn ein Pferd zu kalt eingedeckt ist?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Pferdedecken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975079": {
+      "title": "Wie oft sollte man Pferdedecken waschen?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Waschmittel für Pferdedecken",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975080": {
+      "title": "Pferdedecken richtig waschen und trocknen",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Waschmittel für Pferdedecken",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975081": {
+      "title": "Sollte man Pferde nachts eindecken?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Pferdedecken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975082": {
+      "title": "Ab welcher Temperatur frieren Pferde?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Pferdedecken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975083": {
+      "title": "Kann man Pferdedecken im Waschsalon waschen?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Waschmittel für Pferdedecken",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975084": {
+      "title": "Was kostet die Pferdedeckenwäsche bei Equiva?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdedecken Pflege",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975085": {
+      "title": "Was kostet es, eine Pferdedecke waschen zu lassen?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Waschmittel für Pferdedecken",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975086": {
+      "title": "Simprax zur Imprägnierung von Pferdedecken richtig anwenden",
+      "slugs": [
+        "pferdedecken-regendecken-pflege"
+      ],
+      "subject": "Simprax Imprägnierung für Pferdedecken",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975116": {
+      "title": "Müssen Pferdedecken nach dem Waschen imprägniert werden?",
+      "slugs": [
+        "pferdedecken-regendecken-pflege"
+      ],
+      "subject": "Imprägniermittel für Pferdedecken",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975117": {
+      "title": "Ist normales Waschmittel für Pferdedecken geeignet?",
+      "slugs": [
+        "waschmittel-fuer-pferdedecken-faq"
+      ],
+      "subject": "Waschmittel für Pferdedecken",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975118": {
+      "title": "Bei wie viel Grad darf man eine Pferdedecke waschen?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Waschmittel für Pferdedecken",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975119": {
+      "title": "Welche Waschmaschinengröße braucht man für Pferdedecken?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Waschmaschinen für Pferdedecken",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975120": {
+      "title": "Imprägnierspray für Pferdedecken richtig auswählen",
+      "slugs": [
+        "pferdedecken-regendecken-beratung"
+      ],
+      "subject": "Imprägnierspray für Pferdedecken",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975121": {
+      "title": "Was kostet eine Zahnbehandlung beim Pferd im Jahr 2026?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Fachbücher Pferdezähne und Zahnbehandlung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975122": {
+      "title": "Woran erkennt man Zahnprobleme bei Pferden?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdezähne und Zahnbehandlung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975123": {
+      "title": "Welche Grundausrüstung braucht ein Reiter wirklich?",
+      "slugs": [
+        "ausruestung-grundlagen-beratung"
+      ],
+      "subject": "Reitausrüstung",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975124": {
+      "title": "Was gehört zum Zaumzeug eines Pferdes?",
+      "slugs": [
+        "trensen-faq"
+      ],
+      "subject": "Zaumzeug für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975125": {
+      "title": "Wie oft brauchen Pferde eine Zahnbehandlung?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdezähne und Zahnbehandlung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975126": {
+      "title": "Was ist die häufigste Todesursache beim Pferd?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdegesundheit",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975127": {
+      "title": "Trensen für Pferde nach Einsatz und Passform auswählen",
+      "slugs": [
+        "trensen-beratung"
+      ],
+      "subject": "Trensen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975128": {
+      "title": "Anatomische Trensen für Pferde passend auswählen",
+      "slugs": [
+        "trensen-beratung"
+      ],
+      "subject": "Anatomische Trensen für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975129": {
+      "title": "Welche Arten von Trensen gibt es für Pferde?",
+      "slugs": [
+        "trensen-vergleich"
+      ],
+      "subject": "Trensen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975130": {
+      "title": "Ein Pferd Schritt für Schritt richtig trensen",
+      "slugs": [
+        "trensen-faq"
+      ],
+      "subject": "Trensen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975131": {
+      "title": "Trensengebisse passend zum Pferd auswählen",
+      "slugs": [
+        "gebisse-beratung"
+      ],
+      "subject": "Pferdegebisse",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975132": {
+      "title": "Ein Pferd Schritt für Schritt richtig satteln und trensen",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Sattel und Trense für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975133": {
+      "title": "Passendes Trensenzubehör für Pferde auswählen",
+      "slugs": [
+        "trensen-beratung"
+      ],
+      "subject": "Trensenzubehör für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975189": {
+      "title": "Wie heißt eine Trense für Pferde auf Englisch?",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Trensen für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975190": {
+      "title": "Trensen für empfindliche Pferde nach Passform auswählen",
+      "slugs": [
+        "trensen-beratung"
+      ],
+      "subject": "Trensen für empfindliche Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975191": {
+      "title": "Westerntrensen für Pferde nach Bauart und Einsatz auswählen",
+      "slugs": [
+        "trensen-beratung"
+      ],
+      "subject": "Westerntrensen für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975192": {
+      "title": "Warum gähnen Pferde beim Anlegen einer Trense?",
+      "slugs": [
+        "pferde-verstehen"
+      ],
+      "subject": "Trensen für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975193": {
+      "title": "Merken Pferde, wenn ein anderes Pferd stirbt?",
+      "slugs": [
+        "pferde-verstehen"
+      ],
+      "subject": "Bücher über Pferdeverhalten und Abschied",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975194": {
+      "title": "Brauchen Pferde auf der Weide ständig Wasser?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Weidetränken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975195": {
+      "title": "Merken Pferde, wenn Menschen sie lieben?",
+      "slugs": [
+        "pferde-verstehen"
+      ],
+      "subject": "Bücher über Pferdeverhalten Mensch und Pferd",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975196": {
+      "title": "Welche Symptome können bei Pferden auf eine Depression hindeuten?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Bücher über Pferdeverhalten",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975197": {
+      "title": "Sollte man Pferde morgens auf die Weide stellen?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Ratgeber Pferdeweide und Weidehaltung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975198": {
+      "title": "Mullwatterollen für Pferdeverbände richtig auswählen und verwenden",
+      "slugs": [
+        "verbandsmaterial-beratung"
+      ],
+      "subject": "Mullwatterollen für Pferdeverbände",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975230": {
+      "title": "Klebepflaster für Pferde richtig auswählen",
+      "slugs": [
+        "verbandsmaterial-beratung"
+      ],
+      "subject": "Klebepflaster für Pferdeverbände",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975231": {
+      "title": "Hufverband beim Pferd richtig anlegen",
+      "slugs": [
+        "verbandsmaterial-anwendung"
+      ],
+      "subject": "Hufverbandmaterial für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975232": {
+      "title": "Stallapotheke für Pferde sinnvoll ausstatten",
+      "slugs": [
+        "verbandskoffer-beratung"
+      ],
+      "subject": "Stallapotheke für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975233": {
+      "title": "Verbandwatte für Pferde aus der Apotheke auswählen",
+      "slugs": [
+        "verbandsmaterial-beratung"
+      ],
+      "subject": "Verbandwatte für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975234": {
+      "title": "Verbandsmaterial für Pferde richtig zusammenstellen",
+      "slugs": [
+        "verbandsmaterial-beratung"
+      ],
+      "subject": "Verbandsmaterial für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975235": {
+      "title": "Günstiges Verbandsmaterial für Pferde auswählen",
+      "slugs": [
+        "verbandsmaterial-beratung"
+      ],
+      "subject": "Verbandsmaterial für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975236": {
+      "title": "Verbandsmaterial für Pferde bei Krämer auswählen",
+      "slugs": [
+        "verbandsmaterial-beratung"
+      ],
+      "subject": "Krämer Verbandsmaterial für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975237": {
+      "title": "Welche Anzeichen deuten auf Nierenprobleme bei Pferden hin?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdekrankheiten Nieren",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975238": {
+      "title": "Welche Symptome zeigen Pferde bei Calciummangel?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdefütterung Mineralstoffe",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975265": {
+      "title": "In welchem Pferdefutter ist besonders viel Eiweiß?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Eiweißreiches Pferdefutter",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975266": {
+      "title": "Welche Symptome zeigen Pferde bei einem Eiweißüberschuss?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdefütterung Eiweiß",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975267": {
+      "title": "Mineralfutter für Ekzemerpferde gezielt auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für Ekzemerpferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975268": {
+      "title": "Mineralfutter für übergewichtige Pferde bedarfsgerecht wählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für übergewichtige Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975269": {
+      "title": "Mineralfutter für spanische Pferde nach Bedarf auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für spanische Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975270": {
+      "title": "Mineralfutter für Pferde passend zur Futterration wählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975271": {
+      "title": "Mineralfutter für alte Pferde sinnvoll auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für alte Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975272": {
+      "title": "Mineralfutter für stoffwechselempfindliche Pferde auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für stoffwechselempfindliche Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975273": {
+      "title": "Mineralfutter für Pferde mit EMS richtig wählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für Pferde mit EMS",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975274": {
+      "title": "Mineralfutter für Pferde mit Hufrehe bedarfsgerecht auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für Pferde mit Hufrehe",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975275": {
+      "title": "Mineralfutter für Pferde mit Cushing sorgfältig auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für Pferde mit Cushing",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975276": {
+      "title": "Mineralfutter mit Selen für Pferde passend dosiert auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter mit Selen für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975277": {
+      "title": "Mineralfutter für Pferde mit PSSM2 gezielt auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für Pferde mit PSSM2",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975278": {
+      "title": "Mineralfutter für Pferde mit PSSM bedarfsgerecht auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für Pferde mit PSSM",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975322": {
+      "title": "Rein organisches Mineralfutter für Pferde richtig einordnen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Organisches Mineralfutter für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975323": {
+      "title": "Flüssiges Mineralfutter für Pferde gezielt auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Flüssiges Mineralfutter für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975324": {
+      "title": "Wie viel Mineralfutter braucht ein Pferd pro Tag?",
+      "slugs": [
+        "mineralfutter-fuer-pferde-faq"
+      ],
+      "subject": "Mineralfutter für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975325": {
+      "title": "Bio-Mineralfutter für Pferde erkennen und auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Bio-Mineralfutter für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975326": {
+      "title": "PerNaturam Mineralfutter für Pferde passend auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "PerNaturam Mineralfutter für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975327": {
+      "title": "Höveler Mineralfutter für Pferde bedarfsgerecht auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Höveler Mineralfutter für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975328": {
+      "title": "AGROBS Mineralfutter für Pferde gezielt auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "AGROBS Mineralfutter für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975329": {
+      "title": "Mineralfutter für Pferde ohne Zucker richtig einordnen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter ohne Zucker für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975340": {
+      "title": "Eggersmann Golden Mineral 25 kg für Pferde richtig einordnen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Eggersmann Golden Mineral 25 kg",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975341": {
+      "title": "AGROBS Naturmineral 3 kg für Pferde passend auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "AGROBS Naturmineral 3 kg",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975342": {
+      "title": "Mineralfutter für Pferde in 25 kg Gebinden auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für Pferde 25 kg",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975343": {
+      "title": "Mineralfutter für Pferde ohne Melasse und Getreide auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter ohne Melasse und Getreide für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975344": {
+      "title": "Welche Anzeichen kann zu viel Mineralfutter beim Pferd verursachen?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdefütterung Mineralstoffe",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975345": {
+      "title": "Anorganisches Mineralfutter für Pferde sachlich einordnen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Anorganisches Mineralfutter für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975346": {
+      "title": "Mineralfutter für Pferde bei Raiffeisen auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für Pferde Raiffeisen",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975347": {
+      "title": "Mineralfutter-Bricks für Pferde passend auswählen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter-Bricks für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975383": {
+      "title": "Mineralfutter für Pferde und die Hufgesundheit",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975384": {
+      "title": "Wurzelbürsten für die Pferdepflege",
+      "slugs": [
+        "pferdebuersten-beratung"
+      ],
+      "subject": "Wurzelbürsten für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975385": {
+      "title": "Wie wird Traumeel bei Pferden dosiert?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdegesundheit Medikamente",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975386": {
+      "title": "Was darf ein Pferd mit Sehnenschaden fressen?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferde-Sehnenverletzungen",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975387": {
+      "title": "Was unterstützt Sehnen und Bänder beim Pferd?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferde-Sehnenverletzungen",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975388": {
+      "title": "Nadelstriegel für die Pferdepflege",
+      "slugs": [
+        "striegel-beratung"
+      ],
+      "subject": "Nadelstriegel für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975389": {
+      "title": "Kardätschen für die Pferdepflege",
+      "slugs": [
+        "kardaetschen-beratung"
+      ],
+      "subject": "Kardätschen für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975390": {
+      "title": "Striegel für Kinder bei der Pferdepflege",
+      "slugs": [
+        "striegel-beratung"
+      ],
+      "subject": "Pferdestriegel für Kinder",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975391": {
+      "title": "Metallstriegel für Pferde und ihre Verwendung",
+      "slugs": [
+        "striegel-beratung"
+      ],
+      "subject": "Metallstriegel für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975416": {
+      "title": "Gummistriegel für Pferde",
+      "slugs": [
+        "striegel-beratung"
+      ],
+      "subject": "Gummistriegel für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975417": {
+      "title": "Striegel und Bürste bei Pferden im Vergleich",
+      "slugs": [
+        "striegel-vergleich"
+      ],
+      "subject": "Striegel und Pferdebürsten",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975418": {
+      "title": "Federstriegel für Pferde",
+      "slugs": [
+        "striegel-beratung"
+      ],
+      "subject": "Federstriegel für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975419": {
+      "title": "Wie muss eine Pferdekoppel eingezäunt werden?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Pferdeweidezäune",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975420": {
+      "title": "Ist eine Pferdekoppel genehmigungspflichtig?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdehaltung Recht",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975421": {
+      "title": "Warum kann Stroh für Pferde problematisch sein?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Futterstroh für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975422": {
+      "title": "Welche Nachteile kann Grummet für Pferde haben?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Grummet für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975423": {
+      "title": "Wie hoch sollte ein Zaun für Pferde sein?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Pferdeweidezäune",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975424": {
+      "title": "Was kostet Heu für ein Pferd im Monat?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Heu für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975425": {
+      "title": "Ist langes oder kurzes Heu für Pferde besser?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Heu für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975426": {
+      "title": "Was mögen Pferde gar nicht?",
+      "slugs": [
+        "pferde-verstehen"
+      ],
+      "subject": "Bücher über Pferdeverhalten",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975427": {
+      "title": "Ist Reiten der härteste Sport?",
+      "slugs": [
+        "reiterleben-community"
+      ],
+      "subject": "Ratgeber Reitsport",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975428": {
+      "title": "Wie viele Kilometer sollte ein Pferd täglich laufen?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Ratgeber Pferdehaltung und Stallbau",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975429": {
+      "title": "Wie viel Heu braucht ein Pferd mit 500 Kilogramm?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Heu für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975430": {
+      "title": "Einen Trainingsplan für das eigene Pferd erstellen",
+      "slugs": [
+        "trainingsplan-vorlage-uebungen"
+      ],
+      "subject": "Ratgeber Trainingsplanung Pferde",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975431": {
+      "title": "Ist feines oder grobes Heu für Pferde besser?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Heu für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975432": {
+      "title": "Wie oft sollten Pferde zum Muskelaufbau longiert werden?",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Longierbücher für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975483": {
+      "title": "Gibt es kostenlose Apps für den Trainingsplan eines Pferdes?",
+      "slugs": [
+        "trainingsplan-vorlage-faq"
+      ],
+      "subject": "Ratgeber Trainingsplanung Pferde",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975484": {
+      "title": "Ist Heu rund um die Uhr für Pferde sinnvoll?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Heunetze und Slowfeeder für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975485": {
+      "title": "Wie lange dürfen Pferde ohne Heu bleiben?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Heunetze und Slowfeeder für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975486": {
+      "title": "Bis zu welcher Temperatur dürfen Pferde draußen bleiben?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Ratgeber Pferdehaltung und Stallbau",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975487": {
+      "title": "Können Pferde Rotlicht sehen?",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Bücher über Pferdeanatomie und Sinne",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975488": {
+      "title": "Warum pinkelt mein Pferd beim Reiten so häufig?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdegesundheit Wasserhaushalt",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975489": {
+      "title": "Welches Salz ist für Pferde geeignet?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Salzlecksteine für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975490": {
+      "title": "Warum trinkt mein Pferd so viel Wasser?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdegesundheit Wasserhaushalt",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975491": {
+      "title": "Was trinken Pferde?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Wassertröge für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975492": {
+      "title": "Welche Nachteile haben Rübenschnitzel für Pferde?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Rübenschnitzel für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975493": {
+      "title": "Wie viel Wasser braucht ein Pferd durchschnittlich am Tag?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Wassertröge für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975494": {
+      "title": "Wie oft am Tag pinkeln Pferde?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdegesundheit Wasserhaushalt",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975495": {
+      "title": "Welche Anzeichen zeigen Pferde, die zu wenig trinken?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdegesundheit Wasserhaushalt",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975496": {
+      "title": "Wie hoch ist der tägliche Salzbedarf eines Pferdes?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Salzlecksteine für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975497": {
+      "title": "Welche Mineralien brauchen Pferde?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Mineralfutter für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975498": {
+      "title": "Warum muss mein Pferd ständig Wasser lassen?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdegesundheit Wasserhaushalt",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975499": {
+      "title": "Wie gewöhne ich meinem Pferd das Steigen ab?",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Fachbücher zum Pferdetraining",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975548": {
+      "title": "Wo sollte man beim Longieren stehen?",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Longierbücher für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975549": {
+      "title": "Welche Fehler sollte man beim Longieren vermeiden?",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Longierbücher für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975550": {
+      "title": "Wie lange sollte man ein Pferd zum Muskelaufbau longieren?",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Longierbücher für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975551": {
+      "title": "Sollte man beim Longieren Ausbinder verwenden?",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Ausbinder für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975552": {
+      "title": "Ausbinder beim Longieren richtig anbringen",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Ausbinder für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975553": {
+      "title": "Steigbügel für das Reiten auswählen",
+      "slugs": [
+        "steigbuegel-beratung"
+      ],
+      "subject": "Steigbügel für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975554": {
+      "title": "Ein Pferd beim Longieren auf den Zirkel schicken",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Longierbücher für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975555": {
+      "title": "Ab welchem Alter darf ein Jungpferd longiert werden?",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Longierbücher für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975556": {
+      "title": "Wie oft sollte man ein Pferd pro Woche longieren?",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Longierbücher für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975557": {
+      "title": "Steigbügel für die Dressur auswählen",
+      "slugs": [
+        "steigbuegel-beratung"
+      ],
+      "subject": "Dressursteigbügel",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975558": {
+      "title": "Pferdesattel und Steigbügel passend kombinieren",
+      "slugs": [
+        "pferdesaettel-beratung"
+      ],
+      "subject": "Pferdesättel und Steigbügel",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975559": {
+      "title": "Welche Risiken hat Longieren mit Halfter?",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Halfter für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975560": {
+      "title": "Wie wirkt ein Stoßzügel beim Pferd?",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Stoßzügel für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975598": {
+      "title": "Welche Pferderasse hat die höchste Lebenserwartung?",
+      "slugs": [
+        "pferderassen-pferdetypen"
+      ],
+      "subject": "Bücher über Pferderassen",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975599": {
+      "title": "Wie vielen Menschenjahren entsprechen 33 Pferdejahre?",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Ratgeber alte Pferde",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975600": {
+      "title": "Welche Pferderasse ist am schwierigsten?",
+      "slugs": [
+        "pferderassen-pferdetypen"
+      ],
+      "subject": "Bücher über Pferderassen",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975601": {
+      "title": "Ist eine Haftpflicht für Pferde Pflicht?",
+      "slugs": [
+        "pferdehaftpflicht-faq"
+      ],
+      "subject": "Ratgeber Pferdehaftpflicht",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975602": {
+      "title": "Wie oft muss ein Pferd im Jahr zum Tierarzt?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Ratgeber Tierarztkosten Pferde",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975604": {
+      "title": "Was kostet eine Pferde OP Versicherung?",
+      "slugs": [
+        "pferde-op-versicherung-tarife-und-kosten"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975605": {
+      "title": "Was sagt Stiftung Warentest zur Pferde OP Versicherung?",
+      "slugs": [
+        "pferde-op-versicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975610": {
+      "title": "Pferdekrankenversicherung Testsieger und Auswahlkriterien",
+      "slugs": [
+        "pferdekrankenversicherung-vergleich"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975611": {
+      "title": "Erfahrungen mit Pferde OP Versicherungen",
+      "slugs": [
+        "pferde-op-versicherung-beratung"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975613": {
+      "title": "Anbieter von Pferdekrankenversicherungen vergleichen",
+      "slugs": [
+        "pferdekrankenversicherung-vergleich"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975647": {
+      "title": "Pferdekrankenversicherung für ältere Pferde und Altersgrenzen",
+      "slugs": [
+        "pferdekrankenversicherung-beratung"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975648": {
+      "title": "Günstige Pferde OP Versicherungen im Vergleich",
+      "slugs": [
+        "pferde-op-versicherung-tarife-und-kosten"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975649": {
+      "title": "Bietet die Allianz eine Pferdekrankenversicherung?",
+      "slugs": [
+        "pferdekrankenversicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975650": {
+      "title": "Pferdekrankenversicherungen im Preisvergleich",
+      "slugs": [
+        "pferdekrankenversicherung-vergleich"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975651": {
+      "title": "Kann man eine Pferdekrankenversicherung ohne separate OP Versicherung abschließen?",
+      "slugs": [
+        "pferdekrankenversicherung-leistungen"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975652": {
+      "title": "Kann man Pferdekrankenversicherungen über Check24 vergleichen?",
+      "slugs": [
+        "pferdekrankenversicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975690": {
+      "title": "Gibt es eine Pferdekrankenversicherung ohne Wartezeit?",
+      "slugs": [
+        "pferdekrankenversicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975691": {
+      "title": "Pferdekrankenversicherung Leistungen und Schutz im Überblick",
+      "slugs": [
+        "pferdekrankenversicherung-beratung"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975692": {
+      "title": "Wann ist eine Pferdekrankenversicherung sinnvoll?",
+      "slugs": [
+        "pferdekrankenversicherung-beratung"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975693": {
+      "title": "Welche Pferdekrankenversicherung gibt es in Österreich?",
+      "slugs": [
+        "pferdekrankenversicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975701": {
+      "title": "Kosten der wichtigsten Versicherungen für Pferde",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975702": {
+      "title": "Bietet Helvetia eine Krankenversicherung für Pferde an?",
+      "slugs": [
+        "pferdekrankenversicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975703": {
+      "title": "Krankenversicherung und Operationsversicherung für Pferde im Vergleich",
+      "slugs": [
+        "pferdekrankenversicherung-vergleich"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975704": {
+      "title": "Versichert Adcuri Operationen bei Pferden?",
+      "slugs": [
+        "pferde-op-versicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975705": {
+      "title": "Welche ambulanten Tierarztkosten übernimmt eine Pferdekrankenversicherung?",
+      "slugs": [
+        "pferdekrankenversicherung-leistungen"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975706": {
+      "title": "Versichert R und V Operationen bei Pferden?",
+      "slugs": [
+        "pferde-op-versicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975707": {
+      "title": "Welche Pferdekrankenversicherungen gibt es in der Schweiz?",
+      "slugs": [
+        "pferdekrankenversicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975708": {
+      "title": "Was kostet eine Pferdekrankenversicherung mit Vollschutz?",
+      "slugs": [
+        "pferdekrankenversicherung-kosten"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975709": {
+      "title": "Welche Leistungen umfasst der Vollschutz einer Pferdekrankenversicherung?",
+      "slugs": [
+        "pferdekrankenversicherung-leistungen"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975719": {
+      "title": "Bietet die GHV eine Pferde OP Versicherung an?",
+      "slugs": [
+        "pferde-op-versicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "975720": {
+      "title": "Trailhindernisse für Pferde und ihre Einsatzmöglichkeiten",
+      "slugs": [
+        "trail-hindernisse-beratung"
+      ],
+      "subject": "Trailhindernisse für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975721": {
+      "title": "Welche Hindernisse gehören zum Extreme Trail für Pferde?",
+      "slugs": [
+        "trail-hindernisse-faq"
+      ],
+      "subject": "Trailhindernisse für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975722": {
+      "title": "Trailhindernisse für Pferde kaufen und auf Sicherheit achten",
+      "slugs": [
+        "trail-hindernisse-beratung"
+      ],
+      "subject": "Trailhindernisse für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975723": {
+      "title": "Was kann man bei einem Pferd mit EOTRH tun?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdezahnkrankheiten EOTRH",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975724": {
+      "title": "Getreidefreies Seniorenfutter für Pferde",
+      "slugs": [
+        "gesundheit-senioren-seniorenfutter-beratung"
+      ],
+      "subject": "Getreidefreies Seniorenfutter für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975774": {
+      "title": "Futter für alte Pferde mit Zahnproblemen auswählen",
+      "slugs": [
+        "gesundheit-senioren-seniorenfutter-beratung"
+      ],
+      "subject": "Seniorenfutter für Pferde mit Zahnproblemen",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975775": {
+      "title": "Wie viel kostet das Einschläfern eines Pferdes?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Abschied vom Pferd",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975776": {
+      "title": "Seniorenfutter für Pferde anhand von Tests vergleichen",
+      "slugs": [
+        "gesundheit-senioren-seniorenfutter-beratung"
+      ],
+      "subject": "Seniorenfutter für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975777": {
+      "title": "Was tun, wenn ein altes Pferd nicht mehr frisst?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Ratgeber alte Pferde Fütterung",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975778": {
+      "title": "Günstiges Seniorenfutter für Pferde nach Tageskosten auswählen",
+      "slugs": [
+        "gesundheit-senioren-seniorenfutter-beratung"
+      ],
+      "subject": "Seniorenfutter für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975779": {
+      "title": "Wie hoch sind die Kosten für ein MRT beim Pferd?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Fachbücher Pferdemedizin Diagnostik",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975780": {
+      "title": "Wie viel kostet die Einäscherung eines Pferdes?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Abschied vom Pferd",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975781": {
+      "title": "Seniorenfutter für Pferde zur gesunden Gewichtszunahme auswählen",
+      "slugs": [
+        "gesundheit-senioren-seniorenfutter-beratung"
+      ],
+      "subject": "Seniorenfutter zur Gewichtszunahme für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975782": {
+      "title": "Welche Operation ist beim Pferd am teuersten?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Fachbücher Pferdemedizin Chirurgie",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975783": {
+      "title": "Wie alt ist ein fünfzehnjähriges Pferd in Menschenjahren?",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Ratgeber alte Pferde",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975784": {
+      "title": "Wann sollte man ein altes Pferd einschläfern lassen?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Ratgeber Abschied vom Pferd",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975785": {
+      "title": "Wie teuer ist ein Tag in der Pferdeklinik?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Tierarztkosten Pferde",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975786": {
+      "title": "Seniorenfutter für Pferde nach Nährstoffbedarf auswählen",
+      "slugs": [
+        "gesundheit-senioren-seniorenfutter-beratung"
+      ],
+      "subject": "Seniorenfutter für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975800": {
+      "title": "Seniorenmüsli von Höveler für Pferde beurteilen",
+      "slugs": [
+        "gesundheit-senioren-seniorenfutter-beratung"
+      ],
+      "subject": "Höveler Seniorenmüsli für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975801": {
+      "title": "Günstiges Seniorenmüsli für Pferde nach Tageskosten auswählen",
+      "slugs": [
+        "gesundheit-senioren-seniorenfutter-beratung"
+      ],
+      "subject": "Seniorenmüsli für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975802": {
+      "title": "Seniorenmüsli für Pferde anhand von Tests vergleichen",
+      "slugs": [
+        "gesundheit-senioren-seniorenfutter-beratung"
+      ],
+      "subject": "Seniorenmüsli für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975803": {
+      "title": "Was neutralisiert die Magensäure beim Pferd?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdeernährung Magen",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975804": {
+      "title": "Was dürfen Pferde mit Magenproblemen nicht fressen?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Fachbücher Pferdeernährung Magen",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975805": {
+      "title": "Mash für Pferde ohne Zuckerzusatz und mit wenig Zucker",
+      "slugs": [
+        "mash-beratung"
+      ],
+      "subject": "Zuckerarmes Mash für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975806": {
+      "title": "Wie viel Wasser braucht Mash für Pferde?",
+      "slugs": [
+        "mash-faq"
+      ],
+      "subject": "Mash für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975807": {
+      "title": "Mash für Pferde zubereiten und sicher verfüttern",
+      "slugs": [
+        "mash-anwendung"
+      ],
+      "subject": "Mash für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975808": {
+      "title": "Kräutermash für Pferde nach Zusammensetzung auswählen",
+      "slugs": [
+        "mash-beratung"
+      ],
+      "subject": "Kräutermash für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975809": {
+      "title": "Mash für dünne Pferde zur Gewichtszunahme auswählen",
+      "slugs": [
+        "mash-beratung"
+      ],
+      "subject": "Mash für dünne Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975810": {
+      "title": "Mash für alte Pferde nach Futterstruktur und Nährstoffbedarf auswählen",
+      "slugs": [
+        "mash-beratung"
+      ],
+      "subject": "Mash für alte Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975813": {
+      "title": "Regendecken für Ponys mit der richtigen Größe und Passform finden",
+      "slugs": [
+        "pferdedecken-regendecken-beratung"
+      ],
+      "subject": "Regendecken für Ponys",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975814": {
+      "title": "Günstige Regendecken für Pferde und worauf es beim Kauf ankommt",
+      "slugs": [
+        "pferdedecken-regendecken-kosten"
+      ],
+      "subject": "Regendecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975815": {
+      "title": "Regendecken für Pferde im Sale kaufen und Fehlkäufe vermeiden",
+      "slugs": [
+        "pferdedecken-regendecken-beratung"
+      ],
+      "subject": "Regendecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975816": {
+      "title": "Regendecken von Krämer nach Passform und Ausstattung auswählen",
+      "slugs": [
+        "pferdedecken-regendecken-beratung"
+      ],
+      "subject": "Krämer Regendecken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975817": {
+      "title": "Die Unterschiede zwischen Regendecken und anderen Pferdedecken",
+      "slugs": [
+        "pferdedecken-regendecken-vergleich"
+      ],
+      "subject": "Regendecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975818": {
+      "title": "Gut sitzende Regendecken für Shetlandponys finden",
+      "slugs": [
+        "pferdedecken-regendecken-beratung"
+      ],
+      "subject": "Regendecken für Shetlandponys",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975819": {
+      "title": "Magnetfeld-Gamaschen für Pferde und was über ihre Wirkung bekannt ist",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Magnetfeld-Gamaschen für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975820": {
+      "title": "Eine Pferdefigur aus Bronze als Geschenk oder Dekoration auswählen",
+      "slugs": [
+        "reiterleben-community"
+      ],
+      "subject": "Pferdefigur Bronze",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975821": {
+      "title": "Eine passende Überwachungskamera für den Pferdestall finden",
+      "slugs": [
+        "kameras-im-stall-beratung"
+      ],
+      "subject": "Überwachungskameras für Pferdeställe",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975822": {
+      "title": "Ein zuverlässiges Transportunternehmen für Pferde finden",
+      "slugs": [
+        "reiterleben-community"
+      ],
+      "subject": "Ratgeber Pferdeanhänger und Transport",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975917": {
+      "title": "Wie reitet man ohne Steigbügel?",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Steigbügel für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975918": {
+      "title": "Mineralleckstein oder Salzleckstein für Pferde nach Bedarf auswählen",
+      "slugs": [
+        "minerallecksteine-vergleich"
+      ],
+      "subject": "Minerallecksteine und Salzlecksteine für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975919": {
+      "title": "Ist ein Salzleckstein gut oder schlecht für Pferde?",
+      "slugs": [
+        "salzlecksteine-faq"
+      ],
+      "subject": "Salzlecksteine für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975920": {
+      "title": "Was sind Minerallecksteine für Pferde?",
+      "slugs": [
+        "minerallecksteine-faq"
+      ],
+      "subject": "Minerallecksteine für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975921": {
+      "title": "Regendecken für nasse Pferde nach Fellzustand auswählen",
+      "slugs": [
+        "pferdedecken-regendecken-beratung"
+      ],
+      "subject": "Regendecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975936": {
+      "title": "Pferdesolarium selber bauen und mögliche Sicherheitsrisiken kennen",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Pferdesolarien",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975937": {
+      "title": "Fliegeneier beim Pferd erkennen und entfernen",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fliegeneiermesser für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975938": {
+      "title": "Gebrauchte Pferdeeinstreu richtig kompostieren",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Komposter für Pferdemist",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975939": {
+      "title": "Einen sicheren Wassertrog für Pferde selber bauen",
+      "slugs": [
+        "wassertroege-fuer-weiden-installation"
+      ],
+      "subject": "Wassertröge für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975940": {
+      "title": "Woran erkenne ich eine Kolik beim Pferd und was muss ich tun?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdegesundheit Kolik",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975942": {
+      "title": "Worauf sollte ich beim Kauf eines gebrauchten Böckmann-Pferdeanhängers achten?",
+      "slugs": [
+        "checklisten-fuer-pferdeanhaenger-faq"
+      ],
+      "subject": "Böckmann Pferdeanhänger",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975957": {
+      "title": "Wie zeigen Pferde Trauer nach einem Verlust?",
+      "slugs": [
+        "pferde-verstehen"
+      ],
+      "subject": "Bücher über Pferdeverhalten und Abschied",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "975958": {
+      "title": "Mineralfutter für ältere Pferde bei veränderter Futteraufnahme",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für alte Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975959": {
+      "title": "Gutes Mineralfutter für Pferde an der Deklaration erkennen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975960": {
+      "title": "Mineralfutter für Pferde anhand der Tagesportion vergleichen",
+      "slugs": [
+        "mineralfutter-fuer-pferde-vergleich"
+      ],
+      "subject": "Mineralfutter für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975961": {
+      "title": "Woran man hochwertiges Mineralfutter für Pferde erkennt",
+      "slugs": [
+        "mineralfutter-fuer-pferde-beratung"
+      ],
+      "subject": "Mineralfutter für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "975962": {
+      "title": "Welches Mineralfutter eignet sich für übergewichtige Pferde bei einer Diät?",
+      "slugs": [
+        "mineralfutter-fuer-pferde-faq"
+      ],
+      "subject": "Mineralfutter für übergewichtige Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975963": {
+      "title": "Welches Mineralfutter eignet sich für Pferde mit EMS bei energiebegrenzter Fütterung?",
+      "slugs": [
+        "mineralfutter-fuer-pferde-faq"
+      ],
+      "subject": "Mineralfutter für Pferde mit EMS",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "975977": {
+      "title": "Wie füttert man ein altes Pferd mit Untergewicht auf?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Seniorenfutter zur Gewichtszunahme für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976017": {
+      "title": "Was ist Mash als Pferdefutter?",
+      "slugs": [
+        "mash-faq"
+      ],
+      "subject": "Mash für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "976018": {
+      "title": "Apfel-Mash für Pferde anhand der Zusammensetzung auswählen",
+      "slugs": [
+        "mash-beratung"
+      ],
+      "subject": "Apfel-Mash für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976019": {
+      "title": "Mash für Pferde nach eigenen Rezepten zubereiten",
+      "slugs": [
+        "mash-anwendung"
+      ],
+      "subject": "Mash für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "976020": {
+      "title": "Mash für Pferde mit Hufrehe bedarfsgerecht auswählen",
+      "slugs": [
+        "mash-beratung"
+      ],
+      "subject": "Mash für Pferde mit Hufrehe",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976021": {
+      "title": "Mash von St Hippolyt für Pferde nach Zusammensetzung auswählen",
+      "slugs": [
+        "mash-beratung"
+      ],
+      "subject": "St. Hippolyt Mash für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976022": {
+      "title": "Das passende Mash für das eigene Pferd auswählen",
+      "slugs": [
+        "mash-beratung"
+      ],
+      "subject": "Mash für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "976023": {
+      "title": "Mash für leichtfuttrige und übergewichtige Pferde auswählen",
+      "slugs": [
+        "mash-beratung"
+      ],
+      "subject": "Mash für leichtfuttrige Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976024": {
+      "title": "Pferdekuchen aus Mash selbst zubereiten",
+      "slugs": [
+        "mash-anwendung"
+      ],
+      "subject": "Mash für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "976025": {
+      "title": "Welche Rolle spielt Mash für die Magen-Darm-Verdauung von Pferden?",
+      "slugs": [
+        "mash-faq"
+      ],
+      "subject": "Mash für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "976026": {
+      "title": "Natürliches Mash für Pferde anhand der Zutaten beurteilen",
+      "slugs": [
+        "mash-beratung"
+      ],
+      "subject": "Mash für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "976027": {
+      "title": "Getreidefreies Mash für Pferde passend zur Ration auswählen",
+      "slugs": [
+        "mash-beratung"
+      ],
+      "subject": "Getreidefreies Mash für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976042": {
+      "title": "Mash für Pferde mit Cushing passend zur Ration auswählen",
+      "slugs": [
+        "mash-beratung"
+      ],
+      "subject": "Mash für Pferde mit Cushing",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976043": {
+      "title": "Ein Pferd als Anfänger richtig longieren",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Longierbücher für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976044": {
+      "title": "Wie reagiert man auf das Ziehen nach außen beim Longieren?",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Longierbücher für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976045": {
+      "title": "Ein Pferd ruhig und sicher begrüßen",
+      "slugs": [
+        "pferde-verstehen"
+      ],
+      "subject": "Bücher über Pferdeverhalten Mensch und Pferd",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976046": {
+      "title": "Welche Körpersprache ist beim Longieren wichtig?",
+      "slugs": [
+        "ausbildung-reitweisen"
+      ],
+      "subject": "Longierbücher für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976047": {
+      "title": "Was kostet eine Kolikoperation beim Pferd im Jahr 2026?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdegesundheit Kolik",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976048": {
+      "title": "Die passende Pferde-OP-Versicherung auswählen",
+      "slugs": [
+        "pferde-op-versicherung-beratung"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976049": {
+      "title": "Welche Wartezeiten gelten bei einer Pferde-OP-Versicherung?",
+      "slugs": [
+        "pferde-op-versicherung-leistungen"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976050": {
+      "title": "Gibt es eine Pferde-OP-Versicherung ohne Wartezeit?",
+      "slugs": [
+        "pferde-op-versicherung-leistungen"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976051": {
+      "title": "Pferde-OP-Versicherungen mit vierfachem GOT-Satz beurteilen",
+      "slugs": [
+        "pferde-op-versicherung-leistungen"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976052": {
+      "title": "Bietet die Basler eine OP-Versicherung für Pferde an?",
+      "slugs": [
+        "pferde-op-versicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976053": {
+      "title": "Pferdehaftpflicht und OP-Versicherung sinnvoll kombinieren",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976054": {
+      "title": "Was übernimmt eine Pferde-OP-Versicherung?",
+      "slugs": [
+        "pferde-op-versicherung-leistungen"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976116": {
+      "title": "Lohnt sich eine OP Versicherung für Pferde?",
+      "slugs": [
+        "pferde-op-versicherung-beratung"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976117": {
+      "title": "Übernimmt die OP Versicherung für Pferde eine Kastration?",
+      "slugs": [
+        "pferde-op-versicherung-op-arten"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976118": {
+      "title": "Welche OP Versicherungen für Pferde gibt es in Österreich?",
+      "slugs": [
+        "pferde-op-versicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976119": {
+      "title": "Bietet AGILA eine OP Versicherung für Pferde an?",
+      "slugs": [
+        "pferde-op-versicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976120": {
+      "title": "OP Versicherungen für Pferde in Österreich im Vergleich",
+      "slugs": [
+        "pferde-op-versicherung-tarife-und-kosten"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976121": {
+      "title": "Die besten OP Versicherungen für Pferde im Leistungsvergleich",
+      "slugs": [
+        "pferde-op-versicherung-tarife-und-kosten"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976122": {
+      "title": "Gibt es einen Testsieger bei OP Versicherungen für Pferde?",
+      "slugs": [
+        "pferde-op-versicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976123": {
+      "title": "Bietet Aeguron eine OP Versicherung für Pferde an?",
+      "slugs": [
+        "pferde-op-versicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976124": {
+      "title": "Bietet Die Bayerische eine OP Versicherung für Pferde an?",
+      "slugs": [
+        "pferde-op-versicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976125": {
+      "title": "Bezahlt die OP Versicherung eine Szintigraphie beim Pferd?",
+      "slugs": [
+        "pferde-op-versicherung-op-arten"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976126": {
+      "title": "Welche Altersbegrenzung gilt bei der OP Versicherung für Pferde?",
+      "slugs": [
+        "pferde-op-versicherung-leistungen"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976306": {
+      "title": "Bietet Schütz und Thies eine OP Versicherung für Pferde an?",
+      "slugs": [
+        "pferde-op-versicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976307": {
+      "title": "Bezahlt die OP Versicherung eine Gastroskopie beim Pferd?",
+      "slugs": [
+        "pferde-op-versicherung-op-arten"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976308": {
+      "title": "Bietet die Provinzial eine OP Versicherung für Pferde an?",
+      "slugs": [
+        "pferde-op-versicherung-faq"
+      ],
+      "subject": "Ratgeber Pferdeversicherungen",
+      "reason": "Versicherungsfrage; thematisches Ratgeber-Suchziel, kein Versicherungsvertrag bei Amazon",
+      "status": "needs_review_service"
+    },
+    "976309": {
+      "title": "Wann brauchen alte Pferde eine Decke?",
+      "slugs": [
+        "decken-fuer-seniorenpferde-faq"
+      ],
+      "subject": "Pferdedecken für Seniorenpferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "976310": {
+      "title": "Ist nächtlicher Weidegang für Pferde sinnvoll?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Ratgeber Pferdeweide und Weidehaltung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976311": {
+      "title": "In welchem Alter sollte man eine Stute decken lassen?",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Fachbücher Pferdezucht",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976312": {
+      "title": "Muss ich mein Pferd bei 10 Grad eindecken?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Pferdedecken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976313": {
+      "title": "Was passiert, wenn ein Pferd zu warm eingedeckt ist?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Pferdedecken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976314": {
+      "title": "Stalldecken für Pferde passend zum Einsatz auswählen",
+      "slugs": [
+        "pferdedecken-stalldecken-beratung"
+      ],
+      "subject": "Stalldecken für Pferde",
+      "reason": "Tatsächliche WordPress-Produktkategorie; Titel in dieser Produktfamilie",
+      "status": "candidate_category"
+    },
+    "976315": {
+      "title": "Dünne Stalldecken für Pferde nach Material und Wärmebedarf wählen",
+      "slugs": [
+        "pferdedecken-stalldecken-beratung"
+      ],
+      "subject": "Dünne Stalldecken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976316": {
+      "title": "Stalldecken für Pferde mit 0 g Füllung auswählen",
+      "slugs": [
+        "pferdedecken-stalldecken-beratung"
+      ],
+      "subject": "Stalldecken 0 g für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976317": {
+      "title": "Stalldecken für Pferde mit 50 g Füllung auswählen",
+      "slugs": [
+        "pferdedecken-stalldecken-beratung"
+      ],
+      "subject": "Stalldecken 50 g für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976318": {
+      "title": "Benötigen Pferde im Offenstall eine Decke?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Pferdedecken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976319": {
+      "title": "Stalldecken aus Baumwolle für Pferde auswählen",
+      "slugs": [
+        "pferdedecken-stalldecken-beratung"
+      ],
+      "subject": "Baumwoll-Stalldecken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976320": {
+      "title": "Welche Temperaturtabelle hilft beim Eindecken von Pferden im Offenstall?",
+      "slugs": [
+        "alltags-pferde-haltungsformen"
+      ],
+      "subject": "Pferdedecken für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976321": {
+      "title": "Stalldecken mit 100 g Füllung für Pferde",
+      "slugs": [
+        "pferdedecken-stalldecken-beratung"
+      ],
+      "subject": "Stalldecken 100 g für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976322": {
+      "title": "Kann man Leinsamen und Flohsamen beim Pferd kombinieren?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Leinsamen und Flohsamen für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976323": {
+      "title": "Welche Symptome zeigen Pferde mit Sand im Darm?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdeverdauung Sandkolik",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976324": {
+      "title": "Wie lässt sich Sand aus dem Pferdedarm entfernen?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdeverdauung Sandkolik",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976325": {
+      "title": "Sind Flohsamenschalen für Pferde mit Kotwasser sinnvoll?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Flohsamenschalen für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976326": {
+      "title": "Flohsamen und Flohsamenschalen bei Sand im Pferdedarm im Vergleich",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Flohsamen und Flohsamenschalen für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976327": {
+      "title": "Wie füttert man Flohsamenschalen beim Pferd?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Flohsamenschalen für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976351": {
+      "title": "Was bewirken Flohsamenschalen beim Pferd?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Flohsamenschalen für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976352": {
+      "title": "Warum frisst mein Pferd Sand?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Fachbücher Pferdeverdauung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976353": {
+      "title": "Wie viel Flohsamen darf ein Pferd täglich bekommen?",
+      "slugs": [
+        "pferdeernaehrung-verstehen"
+      ],
+      "subject": "Flohsamen für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976354": {
+      "title": "Welcher Sand eignet sich für einen Pferdepaddock?",
+      "slugs": [
+        "paddockbau-faq"
+      ],
+      "subject": "Paddocksand für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976355": {
+      "title": "Was kann man einem Pferd zur Beruhigung geben?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Bücher über Stress und Angst bei Pferden",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976356": {
+      "title": "Welche Pferderassen eignen sich fürs Voltigieren?",
+      "slugs": [
+        "pferderassen-pferdetypen"
+      ],
+      "subject": "Bücher über Pferderassen",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976357": {
+      "title": "Was braucht man alles für ein eigenes Pferd?",
+      "slugs": [
+        "pferdewissen-grundlagen"
+      ],
+      "subject": "Grundausrüstung für Pferde",
+      "reason": "Konkreter Gegenstand im Titel",
+      "status": "candidate_title"
+    },
+    "976358": {
+      "title": "Ist private Pferdehaltung genehmigungspflichtig?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdehaltung Recht",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976359": {
+      "title": "Wie viel kosten Reitstunden pro Monat?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdekauf und Pferdehaltung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976360": {
+      "title": "Kann man sich als Normalverdiener ein Pferd leisten?",
+      "slugs": [
+        "recht-finanzen-organisation"
+      ],
+      "subject": "Ratgeber Pferdekauf und Pferdehaltung",
+      "reason": "Sachlich zum Artikel passender Literatur-Suchbegriff; keine Produkt- oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976361": {
+      "title": "Was kostet ein großes Blutbild beim Pferd im Jahr 2026?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdemedizin Diagnostik",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976362": {
+      "title": "Wie hoch sind die Tierarztkosten für ein Pferd?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Ratgeber Tierarztkosten Pferde",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976363": {
+      "title": "Was kostet eine Röntgenuntersuchung beim Pferd?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdemedizin Diagnostik",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    },
+    "976364": {
+      "title": "Was kostet eine Operation beim Pferd?",
+      "slugs": [
+        "pferdegesundheit-verstehen"
+      ],
+      "subject": "Fachbücher Pferdemedizin Chirurgie",
+      "reason": "Sachlich zum konkreten Artikel passender Literatur-Suchbegriff; keine Behandlungsempfehlung oder Lieferbarkeitszusage",
+      "status": "candidate_literature"
+    }
+  },
+  "category_topics": {
+    "ausbildung-reitweisen": "Fachbücher Pferdeausbildung und Reitweisen",
+    "glossar": "Pferdelexika",
+    "pferde-verstehen": "Bücher über Pferdeverhalten",
+    "pferdeernaehrung-verstehen": "Ratgeber Pferdeernährung",
+    "pferdegesundheit-verstehen": "Fachbücher Pferdegesundheit",
+    "alltags-pferde-haltungsformen": "Ratgeber Pferdehaltung und Stall",
+    "pferderassen-pferdetypen": "Bücher über Pferderassen",
+    "pferdewissen-grundlagen": "Pferdewissen Ratgeber",
+    "recht-finanzen-organisation": "Ratgeber Pferdehaltung Recht und Finanzen",
+    "reiterleben-community": "Bücher über Reitsport",
+    "uncategorized": "Pferde-Ratgeber"
+  }
+}

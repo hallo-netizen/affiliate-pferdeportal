@@ -1,0 +1,216 @@
+--- a/affiliate-portal-router/pferdeportal-affiliate-router.php
++++ b/affiliate-portal-router/pferdeportal-affiliate-router.php
+@@ -2,7 +2,7 @@
+ /**
+  * Plugin Name: Affiliate-Zentrale (Portal-kompatibel)
+  * Description: Zentrale, allgemeingültige Verwaltung und automatische Zuordnung von Affiliate-Kampagnen für Portal-Slots. Das Designplugin bleibt getrennt.
+- * Version: 6.72.391
++ * Version: 6.72.393
+  * Author: OpenAI
+  * Requires at least: 6.0
+  * Requires PHP: 7.4
+@@ -352,7 +352,7 @@
+     use PPAR_DFS_Amazon_Trait;
+     use PPAR_Digistore24_Trait;
+     use PPAR_Housekeeping_Trait;
+-    const VERSION = '6.72.391';
++    const VERSION = '6.72.393';
+     const EBAY_RUNTIME_BUILD = '6.63.8-self-driven-canonical-orchestrator-rootfix-20260829';
+     const CONTRACT_VERSION = '1.0';
+     const PROVIDER_CONTRACT_VERSION = '2.0';
+@@ -658,6 +658,7 @@
+         if (!$is_ajax_request) { add_action('init', array($this, 'maybe_apply_article_plan_schema_v13_upgrade'), 12); }
+         if (!$is_ajax_request) { add_action('init', array($this, 'maybe_schedule_product_priority_refresh'), 13); }
+         add_action('save_post_post', array($this, 'handle_article_plan_post_save'), 40, 3);
++        add_action('wp_after_insert_post', array($this, 'amazon_prepare_saved_article_banner_topic'), 40, 4);
+         add_action(self::ARTICLE_REBUILD_HOOK, array($this, 'run_article_plan_rebuild_worker'));
+         if (!$is_ajax_request) { add_action('init', array($this, 'maybe_apply_automation_safety_upgrade'), 7); }
+         if (!$is_ajax_request) { add_action('init', array($this, 'maybe_upgrade_background_schedule_v67264'), 7); }
+@@ -2634,6 +2635,74 @@
+     }
+ 
+     /** Only one image per topic, bundled in the plugin; no runtime image search. */
++    private function amazon_banner_normalized_title($title) {
++        return trim(preg_replace('/\s+/u', ' ', html_entity_decode(wp_strip_all_tags((string)$title), ENT_QUOTES, 'UTF-8')));
++    }
++
++    private function amazon_prepared_banner_registry() {
++        static $data = null;
++        if ($data === null) {
++            $path = __DIR__.'/assets/pa-amazon-article-topics-v1.json';
++            $parsed = is_readable($path) ? json_decode((string)file_get_contents($path), true) : null;
++            $data = is_array($parsed) && ($parsed['contract'] ?? '') === 'PA_AMAZON_BANNER_PREPARED_TOPIC_V1' ? $parsed : array();
++        }
++        return $data;
++    }
++
++    private function amazon_banner_post_slugs($post_id) {
++        $slugs = array();
++        foreach ((array)get_the_category($post_id) as $term) {
++            if (is_object($term) && !empty($term->slug)) { $slugs[] = (string)$term->slug; }
++        }
++        $slugs = array_values(array_unique($slugs));
++        sort($slugs, SORT_STRING);
++        return $slugs;
++    }
++
++    private function amazon_prepared_banner_record($post_id, $title, $slugs) {
++        $title = $this->amazon_banner_normalized_title($title);
++        $record = get_post_meta($post_id, '_ppar_amazon_banner_topic_v1', true);
++        // A saved decision belongs to exactly this article version, never to
++        // a different post, an old title or another category assignment.
++        if (is_array($record) && ($record['title'] ?? '') === $title && ($record['slugs'] ?? null) === $slugs && !empty($record['subject'])) { return $record; }
++        $data = $this->amazon_prepared_banner_registry();
++        $record = $data['records'][(string)$post_id] ?? null;
++        if (is_array($record) && ($record['title'] ?? '') === $title && ($record['slugs'] ?? null) === $slugs && !empty($record['subject'])) { return $record; }
++        return null;
++    }
++
++    // One normal WordPress post-save event, after the post's terms/meta have
++    // been saved. No worker, frontend write or change to the product decision.
++    public function amazon_prepare_saved_article_banner_topic($post_id, $post, $update, $post_before = null) {
++        if (!$post instanceof WP_Post || $post->post_type !== 'post' || wp_is_post_revision($post_id) || wp_is_post_autosave($post_id)) { return; }
++        if (in_array($post->post_status, array('trash','auto-draft'), true)) { return; }
++        $this->amazon_prepare_article_banner_topic($post_id, $post->post_title);
++    }
++
++    private function amazon_prepare_article_banner_topic($post_id, $title) {
++        $title = $this->amazon_banner_normalized_title($title);
++        $slugs = $this->amazon_banner_post_slugs($post_id);
++        if ($this->amazon_prepared_banner_record($post_id, $title, $slugs)) { return; }
++        $subject = $this->amazon_banner_subject($title, $slugs, true);
++        if ($subject === 'Pferdezubehör' || $subject === '') {
++            $subject = $this->amazon_banner_subject('', $slugs, false);
++        }
++        // The resolver can propose a relevant family, but cannot certify the
++        // exact meaning of a new title. Persist the open editorial status.
++        $record = array('title'=>$title, 'slugs'=>$slugs, 'subject'=>$subject !== '' && $subject !== 'Pferdezubehör' ? $subject : 'Pferde-Ratgeber', 'status'=>'needs_review_new', 'reason'=>'Neu oder geändert: konkretes Produktthema noch nicht redaktionell bestätigt.');
++        update_post_meta($post_id, '_ppar_amazon_banner_topic_v1', $record);
++    }
++
++    private function amazon_article_banner_topic_record($post_id) {
++        $slugs = $this->amazon_banner_post_slugs($post_id);
++        $record = $this->amazon_prepared_banner_record($post_id, get_the_title($post_id), $slugs);
++        if (is_array($record)) { return $record; }
++        // Defensive output if an importer skipped the original save hook.
++        // A fixed category lookup is not an article-title interpretation.
++        $subject = $this->amazon_banner_subject('', $slugs, false);
++        return array('subject'=>$subject !== '' && $subject !== 'Pferdezubehör' ? $subject : 'Pferde-Ratgeber', 'status'=>'needs_review_missing', 'reason'=>'Keine passende gespeicherte Entscheidung vorhanden.');
++    }
++
+     private function amazon_banner_subject($title, $slugs = array(), $article = false) {
+         $title = trim(html_entity_decode(wp_strip_all_tags((string)$title), ENT_QUOTES, 'UTF-8'));
+         static $families = null;
+@@ -2662,6 +2731,10 @@
+         }
+         foreach ((array)$slugs as $slug) {
+             if (!empty($families[$slug])) { return $families[$slug]; }
++        }
++        $prepared = $this->amazon_prepared_banner_registry();
++        foreach ((array)$slugs as $slug) {
++            if (!empty($prepared['category_topics'][$slug])) { return $prepared['category_topics'][$slug]; }
+         }
+         if (!$article) {
+             $label = trim(preg_replace('~^(?:FAQ|Beratung|Kosten|Vergleich|Sicherheit)\s+~iu', '', $title));
+@@ -2763,13 +2836,14 @@
+         if (!$this->is_enabled() || !$settings['enabled'] || !$settings['posts'] || $this->provider_channel_pause_gate('amazon') !== true) { return $rendered[$post_id] = ''; }
+         $assignment = $this->assignment_for_context($this->get_content_context($post_id));
+         if (($assignment['data']['banner_mode'] ?? '') === 'none') { return $rendered[$post_id] = ''; }
+-        $slugs = array();
+-        foreach ((array)get_the_category($post_id) as $term) { if (is_object($term)) { $slugs[] = (string)$term->slug; } }
+-        $subject = $this->amazon_banner_subject(get_the_title($post_id), $slugs, true);
++        $record = $this->amazon_article_banner_topic_record($post_id);
++        $subject = (string)$record['subject'];
++        $status = sanitize_key((string)($record['status'] ?? 'needs_review_missing'));
+         $visual = $this->amazon_visual_article_banner_markup($post_id, $subject, $settings);
+-        if ($visual !== '') { return $rendered[$post_id] = $visual; }
++        if ($visual !== '') { return $rendered[$post_id] = str_replace(' data-ppar-amazon-topic=', ' data-ppar-amazon-topic-status="'.esc_attr($status).'" data-ppar-amazon-topic=', $visual); }
+         $url = $this->amazon_search_url($subject, $settings);
+-        return $rendered[$post_id] = '<aside class="ppar-affiliate-slot ppar-article-inline-banner ppar-amazon-inline-banner" data-ppar-slot="post_inline_banner" data-ppar-provider="amazon" data-ppar-amazon-topic="'.esc_attr($subject).'" aria-label="Amazon-Werbung">'
++        if ($url === '') { return $rendered[$post_id] = ''; }
++        return $rendered[$post_id] = '<aside class="ppar-affiliate-slot ppar-article-inline-banner ppar-amazon-inline-banner" data-ppar-slot="post_inline_banner" data-ppar-provider="amazon" data-ppar-amazon-topic-status="'.esc_attr($status).'" data-ppar-amazon-topic="'.esc_attr($subject).'" aria-label="Amazon-Werbung">'
+             .'<span class="ppar-amazon-search-label">Werbung · Amazon-Partnerlink</span>'
+             .'<a class="ppar-amazon-search-link" href="'.esc_url($url).'" target="_blank" rel="sponsored nofollow noopener noreferrer">'.esc_html($subject).' – bei Amazon ansehen</a>'
+             .'<small>Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.</small></aside>';
+@@ -2812,8 +2886,8 @@
+         if (sanitize_key((string)$term->slug)==='glossar' || $this->affiliate_is_breed_overview_category($term) || $this->affiliate_is_journal_category($term)
+             || apply_filters('pftk_leaf_category_design_owns_affiliate_slots',false,(int)$term->term_id)) { return; }
+         $context=$this->get_category_archive_context($term);
+-        $assigned=$this->assignment_selection_for_slot($context,'category_recommendation');
+-        if (!empty($assigned['handled']) && !empty($assigned['disabled'])) { return; }
++        $assignment=$this->assignment_for_context($context);
++        if (sanitize_key((string)($assignment['data']['banner_mode'] ?? '')) === 'none') { return; }
+         $markup = $this->amazon_search_markup($this->amazon_banner_subject($term->name,array($term->slug)));
+         if ($markup === '') { return; }
+         $this->amazon_search_category_rendered = true;
+@@ -2864,6 +2938,27 @@
+         echo '<label><input type="checkbox" name="amazon_posts" value="1" ' . checked($s['posts'], true, false) . '> Beiträge</label><br>';
+         echo '<label><input type="checkbox" name="amazon_categories" value="1" ' . checked($s['categories'], true, false) . '> Kategoriearchive</label>';
+         echo '<p class="description">Nur auf inhaltlich passenden Seiten nutzen. Amazon verlangt eigenen relevanten Inhalt zu Links auf Suchergebnisse.</p></td></tr></table>';
++        $registry = $this->amazon_prepared_banner_registry();
++        $records = (array)($registry['records'] ?? array());
++        $pending = array_filter($records, static function($record){ return strpos((string)($record['status'] ?? ''), 'needs_review') === 0; });
++        echo '<p><strong>Vorbereitete Beitragsthemen:</strong> '.count($records).'; davon '.count($pending).' mit offener Zuordnung (Dienstleistungsfragen).</p>';
++        echo '<p>Neue oder geänderte Beiträge werden einmal nach dem Speichern vorbereitet; nicht bestätigte Produktthemen tragen den Status „Zuordnung offen“. Die Darstellung trifft keine neue Themenentscheidung.</p>';
++        if ($pending) {
++            echo '<details><summary>Offene Zuordnungen aus dem vorbereiteten Bestand</summary><ul>';
++            foreach ($pending as $record) { echo '<li>'.esc_html($record['title']).' → '.esc_html($record['subject']).'</li>'; }
++            echo '</ul></details>';
++        }
++        $changed = get_posts(array('post_type'=>'post','post_status'=>array('publish','draft','pending','future','private'),'numberposts'=>-1,'fields'=>'ids','meta_key'=>'_ppar_amazon_banner_topic_v1','no_found_rows'=>true,'update_post_term_cache'=>false));
++        $open = array();
++        foreach ((array)$changed as $id) {
++            $record = get_post_meta($id, '_ppar_amazon_banner_topic_v1', true);
++            if (is_array($record) && strpos((string)($record['status'] ?? ''), 'needs_review') === 0) { $open[$id]=$record; }
++        }
++        if ($open) {
++            echo '<details><summary>Neue oder geänderte Beiträge mit offener Zuordnung: '.count($open).'</summary><ul>';
++            foreach ($open as $id=>$record) { echo '<li><a href="'.esc_url(get_edit_post_link($id)).'">'.esc_html($record['title']).'</a> → '.esc_html($record['subject']).'</li>'; }
++            echo '</ul></details>';
++        }
+         echo '<h2>Fotobanner – alle bestehenden und neuen Beiträge</h2>';
+         echo '<p>Ein Fotobanner pro Beitrag am vorhandenen ersten Anzeigenplatz im Text. Die Bildauswahl erfolgt aus dem bestehenden Bildpool anhand von Artikelthema und Kategorie. Der bisherige Endbanner und die Produktkarten bleiben unverändert. Keine zusätzlichen Werbeplätze.</p>';
+         echo '<p><label><input type="checkbox" name="amazon_visual_demo" value="1" ' . checked($s['visual_demo'], true, false) . '> Fotobanner automatisch für alle Beiträge verwenden</label></p>';
+@@ -4552,14 +4647,14 @@
+     }
+     private function render_affiliate_slot_for_context($content_id, $context, $slot_type, $intent, $forced_group_id = '') {
+         if ($this->is_enabled()) {
+-            $assigned = $this->assignment_selection_for_slot($context, $slot_type);
+-            if (!empty($assigned['handled']) && !empty($assigned['disabled'])) {
+-                return $this->debug_comment('affiliate_assignment_disabled', $content_id, $slot_type, '', '');
+-            }
+             if (in_array(($context['post_type'] ?? ''),array('category_archive','page'),true) && $forced_group_id === ''
+                 && in_array($slot_type, array('product_after_category_tiles','category_recommendation','hub_after_cards','glossary_overview_banner','breed_overview_banner','journal_banner'), true)) {
+                 $settings = $this->amazon_search_settings();
+                 if ($settings['enabled'] && $settings['categories'] && $this->provider_channel_pause_gate('amazon') === true) {
++                    $assignment = $this->assignment_for_context($context);
++                    if (sanitize_key((string)($assignment['data']['banner_mode'] ?? '')) === 'none') {
++                        return $this->debug_comment('affiliate_assignment_disabled', $content_id, $slot_type, '', '');
++                    }
+                     $subject = $this->amazon_banner_subject($context['primary_name'] ?? '', array($context['primary_slug'] ?? ''));
+                     // Existing photo group is presentation only, not a campaign suitability gate.
+                     list($motif) = $this->amazon_partner_banner_topic($context);
+@@ -4572,6 +4667,10 @@
+                     if ($html === '') { $html = '<div class="ppar-affiliate-slot ppar-overview-wide-banner-slot" data-ppar-slot="'.esc_attr($slot_type).'">'.$this->amazon_search_markup($subject).'</div>'; }
+                     if ($html !== '') { $this->amazon_search_category_rendered = true; return $html; }
+                 }
++            }
++            $assigned = $this->assignment_selection_for_slot($context, $slot_type);
++            if (!empty($assigned['handled']) && !empty($assigned['disabled'])) {
++                return $this->debug_comment('affiliate_assignment_disabled', $content_id, $slot_type, '', '');
+             }
+             $selection = !empty($assigned['handled']) ? ($assigned['selection'] ?? null) : $this->select_campaign_for_slot($context, $slot_type, $forced_group_id);
+             if ($selection && !empty($selection['campaign'])) {
+--- a/affiliate-portal-router/includes/trait-ppar-article-plans.php
++++ b/affiliate-portal-router/includes/trait-ppar-article-plans.php
+@@ -1334,8 +1334,8 @@
+         // position and the already approved affiliate banner moves to the end.
+         // eBay, idealo and an eligible Amazon card remain together in the
+         // ORIGINAL product grid, immediately before the end banner.
+-        $amazon_html = !$suppress_inline_banner ? $this->amazon_article_banner_markup($post_id, $plan) : '';
+-        $amazon_inline_inserted = false;
++        $amazon_inline_inserted = strpos((string)$content, 'data-ppar-amazon-topic=') !== false;
++        $amazon_html = !$amazon_inline_inserted && !$suppress_inline_banner ? $this->amazon_article_banner_markup($post_id, $plan) : '';
+         if ($amazon_html !== '') {
+             $anchor = (array) ($plan['banner']['anchor'] ?? array());
+             $offset = !empty($anchor) ? $this->article_plan_find_render_offset($content, $anchor) : 0;
