@@ -1,0 +1,166 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Was sind die Auslöser einer Kolik bei Pferden?",
+    "target_keyword": "Was sind die Auslöser einer Kolik bei Pferden?",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "d1a8075390ecdb5877f6e2de8fcec7ae8e10f487169c40bab06ef8a5bdc7d384"
+  },
+  "content_profile": {
+    "search_intent": "Auslösende Faktoren und Ursachen einer Kolik verstehen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses",
+          "source_title": "MSD Veterinary Manual – Colic in Horses"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/digestive-system/colic-in-horses/overview-of-colic-in-horses",
+          "source_title": "MSD Veterinary Manual – Overview of Colic"
+        }
+      ],
+      "claims": [
+        "Gas, Flüssigkeit oder teilweise verdautes Futter können die Darmwand übermäßig dehnen und Schmerzen verursachen.",
+        "Futteransammlungen und Sand können eine Darmverstopfung verursachen.",
+        "Eine starke Darmverdrehung kann die Blutversorgung beeinträchtigen und eine gefährliche Kolik verursachen.",
+        "Unzureichende Wasseraufnahme kann mit Dickdarmverstopfungen in Verbindung stehen.",
+        "Bei einer operationsbedürftigen Kolik ist frühzeitige tierärztliche Behandlung entscheidend."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Was sind die Auslöser einer Kolik bei Pferden?",
+      "topic": "Was sind die Auslöser einer Kolik bei Pferden?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Was sind die Auslöser einer Kolik bei Pferden?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Colic in Horses",
+        "evidence_text": "gas, fluid, or partially digested food",
+        "evidence_text_sha256": "f3441eff5779da613a3685d9e5323c1fe762a19397dbad00aaa93eb805bbcbf9",
+        "statement": "Gas, Flüssigkeit oder teilweise verdautes Futter können die Darmwand übermäßig dehnen und Schmerzen verursachen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Colic in Horses",
+        "evidence_text": "feed, sand",
+        "evidence_text_sha256": "7e144d0fb0ae1ddd15cd3229939f5e2248ac21758c02f5cc079279b5b5281b0a",
+        "statement": "Futteransammlungen und Sand können eine Darmverstopfung verursachen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Colic in Horses",
+        "evidence_text": "severe twisting of the intestine",
+        "evidence_text_sha256": "b9f42bc27ba199b711ede6c2168104bd8ed053547a521411c703a2832f548519",
+        "statement": "Eine starke Darmverdrehung kann die Blutversorgung beeinträchtigen und eine gefährliche Kolik verursachen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Colic in Horses",
+        "evidence_text": "insufficient water intake",
+        "evidence_text_sha256": "654d1fa58a41d2e3c6b0f05c4e2cda3dfd8286829c1260f07b337b72dc5295be",
+        "statement": "Unzureichende Wasseraufnahme kann mit Dickdarmverstopfungen in Verbindung stehen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/colic-in-horses/overview-of-colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Overview of Colic",
+        "evidence_text": "Performing surgery (if indicated) early is critical to success",
+        "evidence_text_sha256": "146fc879f8998abee3b9bae68f6628778109d64aaa0873d5921d6555098a0618",
+        "statement": "Bei einer operationsbedürftigen Kolik ist frühzeitige tierärztliche Behandlung entscheidend.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "Pferdegesundheit verstehen",
+        "block": "answer"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Kolik",
+      "Ursachen",
+      "Darm",
+      "Verstopfung",
+      "Gas"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort, erläuterten Einzelangaben und einer praktischen Zusammenfassung ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
