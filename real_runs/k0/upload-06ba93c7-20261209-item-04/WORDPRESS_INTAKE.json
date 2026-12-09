@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Sind Pferde im Offenstall glücklich?",
+      "target_keyword": "Sind Pferde im Offenstall glücklich?",
+      "category": "alltags-pferde-haltungsformen",
+      "article_type": "FAQ",
+      "plan_slot": "0ae1ef80520aa2d4a7c00e6fe8b15cf94147cecf3256b51998b5fcd743d3c0f3"
+    }
+  ],
+  "batch_sha256": "083c368c82c43ae5f68df5d3b9c22faddb8d1751636b661c741534a1e8eb6fb5"
+}
