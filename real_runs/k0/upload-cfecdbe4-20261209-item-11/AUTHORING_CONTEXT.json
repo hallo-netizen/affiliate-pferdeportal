@@ -127,16 +127,27 @@
         "href": "/category/pferdeernaehrung-verstehen/",
         "anchor": "Pferdeernährung verstehen",
         "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/oele-fuer-pferde/",
+        "anchor": "Öle für Pferde",
+        "block": "further_information"
       }
     ],
     "link_registry": [
       {
         "href": "/category/pferdeernaehrung-verstehen/",
         "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/oele-fuer-pferde/",
+        "active": true
       }
     ],
     "runtime_link_roles": [
-      "parent_category"
+      "parent_category",
+      "further_information"
     ],
     "wordpress_category": {
       "id": 0,
@@ -149,7 +160,8 @@
       "Zunehmen",
       "Heu",
       "Energie",
-      "Körpergewicht"
+      "Körpergewicht",
+      "Öle für Pferde"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
