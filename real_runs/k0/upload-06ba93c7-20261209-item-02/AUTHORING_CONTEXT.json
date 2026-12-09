@@ -1,0 +1,161 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie viel Leinöl darf ein Pferd täglich bekommen?",
+    "target_keyword": "Wie viel Leinöl darf ein Pferd pro Tag?",
+    "category": "oele-fuer-pferde-anwendung",
+    "article_type": "FAQ",
+    "plan_slot": "4a845d1db56da912d2e6e0ae5d754979284328afc813bf7cfb71d0cc72aab4b5"
+  },
+  "content_profile": {
+    "search_intent": "Bedarfsgerechte tägliche Menge Leinöl für Pferde einschätzen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.pavo-futter.de/beratung/oel-in-der-pferdefuetterung/",
+          "source_title": "Pavo – Öl in der Pferdefütterung"
+        }
+      ],
+      "claims": [
+        "Pavo nennt für Leinöl beispielhaft 40 ml täglich bei einem Pferd von 600 kg.",
+        "Pavo empfiehlt für die langfristige Ölfütterung, insgesamt 200 bis 250 ml täglich nicht zu überschreiten.",
+        "Öl sollte langsam in die Ration eingeführt werden.",
+        "Die tägliche Ölmenge kann über die Mahlzeiten verteilt werden."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wie viel Leinöl darf ein Pferd pro Tag?",
+      "topic": "Wie viel Leinöl darf ein Pferd täglich bekommen?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "oele-fuer-pferde-anwendung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wie viel Leinöl darf ein Pferd täglich bekommen?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.pavo-futter.de/beratung/oel-in-der-pferdefuetterung/",
+        "source_title": "Pavo – Öl in der Pferdefütterung",
+        "evidence_text": "40 ml pro Tag für ein 600 kg schweres Pferd",
+        "evidence_text_sha256": "64ec214337afb68e7b0bc6005b3fd3e1f2ede02c4c1956676f83d9a9776701fa",
+        "statement": "Pavo nennt für Leinöl beispielhaft 40 ml täglich bei einem Pferd von 600 kg.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.pavo-futter.de/beratung/oel-in-der-pferdefuetterung/",
+        "source_title": "Pavo – Öl in der Pferdefütterung",
+        "evidence_text": "200-250 ml Öl pro Tag",
+        "evidence_text_sha256": "ca7e0345362eec24c79b61ef701845c91ed891c34c4b3ff8ded9c38c17c7c6aa",
+        "statement": "Pavo empfiehlt für die langfristige Ölfütterung, insgesamt 200 bis 250 ml täglich nicht zu überschreiten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.pavo-futter.de/beratung/oel-in-der-pferdefuetterung/",
+        "source_title": "Pavo – Öl in der Pferdefütterung",
+        "evidence_text": "langsam an das Öl zu gewöhnen",
+        "evidence_text_sha256": "f6094ec2331812f7819ae7d84fe48a9d27f34cc11cb7bab7cd8fbccc56e8efdf",
+        "statement": "Öl sollte langsam in die Ration eingeführt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.pavo-futter.de/beratung/oel-in-der-pferdefuetterung/",
+        "source_title": "Pavo – Öl in der Pferdefütterung",
+        "evidence_text": "über alle Mahlzeiten am Tag zu verteilen",
+        "evidence_text_sha256": "38a6b182504030ff2828425f654004355ac3a1823e61962283af83c7815df501",
+        "statement": "Die tägliche Ölmenge kann über die Mahlzeiten verteilt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/oele-fuer-pferde-anwendung/",
+        "anchor": "Anwendung Öle für Pferde",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/oele-fuer-pferde/",
+        "anchor": "Öle für Pferde",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/oele-fuer-pferde-anwendung/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/oele-fuer-pferde/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "oele-fuer-pferde-anwendung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Leinöl",
+      "Öl",
+      "Tagesmenge",
+      "Futter",
+      "Ration",
+      "Menge",
+      "Fett"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort und erläuterten Einzelangaben ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}

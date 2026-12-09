@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie viel Leinöl darf ein Pferd täglich bekommen?",
+      "target_keyword": "Wie viel Leinöl darf ein Pferd pro Tag?",
+      "category": "oele-fuer-pferde-anwendung",
+      "article_type": "FAQ",
+      "plan_slot": "4a845d1db56da912d2e6e0ae5d754979284328afc813bf7cfb71d0cc72aab4b5"
+    }
+  ],
+  "batch_sha256": "f5f624f2ead718c7b6a6c138dc50b8422bd5570895f2c29e61edf9224b028719"
+}
