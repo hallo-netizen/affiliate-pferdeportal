@@ -1,0 +1,94 @@
+--- a/affiliate-portal-template-kit/pferde-template-kit.php
++++ b/affiliate-portal-template-kit/pferde-template-kit.php
+@@ -2,7 +2,7 @@
+ /**
+  * Plugin Name: Affiliate Portal Template Kit (Pferde-kompatibel)
+  * Description: Allgemeines Template-/Design-Plugin für Affiliateportale. Pferde-Shortcodes bleiben als Kompatibilitätsalias erhalten.
+- * Version: 1.50.643
++ * Version: 1.50.645
+  * Author: OpenAI
+  * License: GPL-2.0-or-later
+  */
+@@ -10,7 +10,7 @@
+ if (!defined('ABSPATH')) { exit; }
+ 
+ final class Pferde_Template_Kit {
+-    const VERSION = '1.50.643';
++    const VERSION = '1.50.645';
+     const OPTION_BRAND_MENU_CACHE_GENERATION_V150574 = 'pftk_brand_menu_core_generation_v150574';
+     const OPTION_BRAND_MENU_CACHE_PREFIX_V150574 = 'pftk_brand_menu_core_v150574_';
+     const OPTION_MENU_STRUCTURE_CACHE_V150576 = 'pftk_menu_structure_v150576';
+@@ -736,20 +736,27 @@
+   function qa(sel,root){return Array.prototype.slice.call((root||document).querySelectorAll(sel));}
+   function norm(s){return String(s||'').replace(/\s+/g,' ').trim();}
+   function viewportWidth(){var vals=[window.innerWidth||0,document.documentElement.clientWidth||0,window.outerWidth||0];if(window.visualViewport&&window.visualViewport.width)vals.push(window.visualViewport.width);vals=vals.filter(function(v){return v>0;});return vals.length?Math.min.apply(Math,vals):0;}
+-  function isAmazonLink(a){var h=String((a&&a.getAttribute('href'))||'').toLowerCase();return h.indexOf('amazon.')!==-1||h.indexOf('amzn.')!==-1;}
+   function hideSource(node){if(!node||node.classList.contains('pftk-single-sidebar-source-hidden-v150641'))return;node.classList.add('pftk-single-sidebar-source-hidden-v150641');state.hidden.push(node);}
+   function showSources(){state.hidden.forEach(function(node){if(node&&node.classList)node.classList.remove('pftk-single-sidebar-source-hidden-v150641');});state.hidden=[];}
+   function section(kicker,title,cls){var s=document.createElement('section');s.className='pftk-single-side-section-v150641 '+(cls||'');if(kicker){var k=document.createElement('span');k.className='pftk-single-side-kicker-v150641';k.textContent=kicker;s.appendChild(k);}if(title){var h=document.createElement('h2');h.className='pftk-single-side-heading-v150641';h.textContent=title;s.appendChild(h);}return s;}
+   function canActivate(){return viewportWidth()>=MIN_WIDTH&&!!q('#content.site-content>.ast-container');}
+-  function preferredAmazonLink(root){var links=qa('a[href]',root).filter(isAmazonLink);return links[0]||null;}
++  function preferredAmazonBanner(root){
++    var marked=qa('[data-ppar-amazon-topic]',root);
++    for(var i=0;i<marked.length;i++){var box=marked[i],topic=norm(box.getAttribute('data-ppar-amazon-topic'));if(!topic)continue;
++      var links=box.matches('a[href]')?[box]:qa('a[href]',box);
++      var src=links.find(function(a){try{var u=new URL(a.href);return u.protocol==='https:'&&(u.hostname==='www.amazon.de'||u.hostname==='amazon.de')&&u.pathname==='/s'&&!!u.searchParams.get('k');}catch(e){return false;}});
++      if(src)return {src:src,topic:topic,box:box};
++    }return null;
++  }
+   function buildAd(article){
+-    var src=preferredAmazonLink(article);if(!src)return null;
+-    var sourceBox=src.closest('.ppar-article-inline-banner,.ppar-affiliate-slot,[data-pftk-slot]');
++    var banner=preferredAmazonBanner(article);if(!banner)return null;
++    var src=banner.src;
++    var sourceBox=src.closest('.ppar-article-inline-banner,.ppar-affiliate-slot,[data-pftk-slot]')||banner.box;
+     var sourceImg=q('img',src)||(sourceBox?q('img',sourceBox):null);
+     var sec=section('WERBUNG','','pftk-single-side-ad-v150641');
+     var a=document.createElement('a');a.className='pftk-single-ad-link-v150641';a.href=src.href;a.target=src.target||'_blank';a.rel=src.rel||'sponsored nofollow noopener';
+     var brand=document.createElement('span');brand.className='pftk-single-ad-brand-v150641';brand.textContent='amazon';a.appendChild(brand);if(sourceImg&&sourceImg.src){var img=document.createElement('img');img.className='pftk-single-ad-image-v150641';img.src=sourceImg.currentSrc||sourceImg.src;img.alt=sourceImg.alt||'Amazon-Angebote';img.loading='lazy';a.appendChild(img);}
+-    var text=document.createElement('span');text.className='pftk-single-ad-text-v150641';text.textContent='Passende Angebote entdecken';a.appendChild(text);
++    var text=document.createElement('span');text.className='pftk-single-ad-text-v150641';text.textContent=banner.topic;a.appendChild(text);
+     var cta=document.createElement('span');cta.className='pftk-single-ad-cta-v150641';cta.textContent='Bei Amazon ansehen';a.appendChild(cta);
+     sec.appendChild(a);if(sourceBox)hideSource(sourceBox);return sec;
+   }
+@@ -4736,19 +4743,20 @@
+     if(!grid)return null;
+     var children=Array.prototype.slice.call(grid.children||[]);
+     for(var i=0;i<children.length;i++){
+-      var el=children[i], txt=norm(el.textContent).toLowerCase();
++      var el=children[i];
+       if(el.matches&&el.matches('article.post.pftk-journal-card-v150465'))continue;
+-      var links=Array.prototype.slice.call(el.querySelectorAll?el.querySelectorAll('a[href]'):[]);
+-      var amazon=links.some(function(a){var h=String(a.getAttribute('href')||'').toLowerCase();return h.indexOf('amazon.')!==-1||h.indexOf('amzn.')!==-1;});
+-      if(amazon||txt.indexOf('amazon-partnerlink')!==-1||txt.indexOf('passende angebote bei amazon suchen')!==-1)return el;
++      if(el.matches('[data-ppar-amazon-topic]')||el.querySelector('[data-ppar-amazon-topic]'))return el;
+     }
+     return null;
+   }
+   function rebuildAmazonCard(grid){
+     var ad=findAmazonGridChild(grid); if(!ad)return;
+-    var links=Array.prototype.slice.call(ad.querySelectorAll('a[href]'));
+-    var link=links.find(function(a){var h=String(a.getAttribute('href')||'').toLowerCase();return h.indexOf('amazon.')!==-1||h.indexOf('amzn.')!==-1;})||links[0];
++    var marked=ad.matches('[data-ppar-amazon-topic]')?ad:ad.querySelector('[data-ppar-amazon-topic]');
++    var topic=marked?norm(marked.getAttribute('data-ppar-amazon-topic')):'';if(!topic)return;
++    var links=marked.matches('a[href]')?[marked]:Array.prototype.slice.call(marked.querySelectorAll('a[href]'));
++    var link=links.find(function(a){try{var u=new URL(a.href);return u.protocol==='https:'&&(u.hostname==='www.amazon.de'||u.hostname==='amazon.de')&&u.pathname==='/s'&&!!u.searchParams.get('k');}catch(e){return false;}});
+     if(!link)return;
++    ad.setAttribute('data-ppar-amazon-topic',topic);
+     var href=link.getAttribute('href')||''; if(!href)return;
+     var target=link.getAttribute('target')||'_blank';
+     var rel=link.getAttribute('rel')||'nofollow sponsored noopener';
+@@ -4760,11 +4768,12 @@
+     var image=cfg.image?'<a class="pftk-journal-amazon-image-v150630" href="'+href+'" target="'+target+'" rel="'+rel+'"><img src="'+cfg.image+'" alt="'+(cfg.name||'Amazon Angebote')+'"></a>':'';
+     ad.innerHTML=image+'<div class="pftk-journal-amazon-copy-v150630">'
+       +'<span class="pftk-journal-amazon-meta-v150630">WERBUNG · AMAZON</span>'
+-      +'<h3><a href="'+href+'" target="'+target+'" rel="'+rel+'">'+(cfg.title||'Passende Angebote bei Amazon entdecken')+'</a></h3>'
++      +'<h3><a href="'+href+'" target="'+target+'" rel="'+rel+'"></a></h3>'
+       +'<p>'+(cfg.description||'Thematisch passende Angebote entdecken.')+'</p>'
+       +'<small class="pftk-journal-amazon-disclosure-v150630">'+disclosure+'</small>'
+       +'<a class="pftk-journal-amazon-button-v150630" href="'+href+'" target="'+target+'" rel="'+rel+'">Bei Amazon ansehen</a>'
+       +'</div>';
++    ad.querySelector('h3 a').textContent=topic;
+     grid.appendChild(ad);
+   }
+   function run(){
