@@ -22,13 +22,17 @@
         {
           "source_url": "https://www.msdvetmanual.com/toxicology/mycotoxicoses/fumonisin-toxicosis-in-animals?autoredirectid=16893",
           "source_title": "MSD Veterinary Manual – Fumonisin Toxicosis"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/ten-things-you-should-know-about-feeding-the-mature-horse",
+          "source_title": "University of Minnesota Extension – Feeding the mature horse"
         }
       ],
       "claims": [
         "Sorghum und Weizen sollten wegen ihrer Zusammensetzung und ihres Stärkegehalts vorsichtig eingesetzt werden; sie sind nicht pauschal in jeder Form verboten.",
         "Schimmeliges Getreide und verdorbenes Kraftfutter dürfen nicht verfüttert werden.",
         "Besonders mit Fumonisinen belasteter Mais kann schwere Vergiftungen verursachen.",
-        "Übliche Futtergetreide wie Mais, Hafer und Gerste benötigen einen Ausgleich in der Gesamtration.",
+        "Bei der Rationsgestaltung ist das Verhältnis von Calcium zu Phosphor zu berücksichtigen; die University of Minnesota nennt 1:1 bis 3:1.",
         "Getreidehaltiges Kraftfutter muss in begrenzten Einzelmahlzeiten gefüttert werden, auch wenn die Getreideart grundsätzlich geeignet ist."
       ],
       "fresh_research_reference_date": "2026-12-09"
@@ -53,7 +57,7 @@
     "research_claims": {
       "F1": {
         "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
-        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
+        "source_title": "MSD Veterinary Manual – Feeding Practices",
         "evidence_text": "Sorghum grain (milo) and wheat should be fed with care",
         "evidence_text_sha256": "01efa5586303bdbe45371fbc160fe6d101914bb4babf64b67437aff6fb4f7e88",
         "statement": "Sorghum und Weizen sollten wegen ihrer Zusammensetzung und ihres Stärkegehalts vorsichtig eingesetzt werden; sie sind nicht pauschal in jeder Form verboten.",
@@ -85,11 +89,11 @@
         ]
       },
       "F4": {
-        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
-        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
-        "evidence_text": "All grains (ie, corn, oats, barley) are deficient in calcium",
-        "evidence_text_sha256": "1fda0a764137ed0653db47f9527a1edf17cfa7246bd306e0dc8645bf52297036",
-        "statement": "Übliche Futtergetreide wie Mais, Hafer und Gerste benötigen einen Ausgleich in der Gesamtration.",
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/ten-things-you-should-know-about-feeding-the-mature-horse",
+        "source_title": "University of Minnesota Extension – Feeding the mature horse",
+        "evidence_text": "Make sure your horse’s diet meets a calcium to phosphorus ratio (Ca:P) between 1:1 to 3:1.",
+        "evidence_text_sha256": "4037d1a03d8d7726304605cb73c9e1aeef784ee1b62e2e5ea6c8ff585a771ae1",
+        "statement": "Bei der Rationsgestaltung ist das Verhältnis von Calcium zu Phosphor zu berücksichtigen; die University of Minnesota nennt 1:1 bis 3:1.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
