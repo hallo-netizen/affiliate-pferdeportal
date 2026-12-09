@@ -9,7 +9,9 @@
     "exception_code": "",
     "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort und erläuterten Einzelangaben ohne redundante Tabelle beantworten."
   },
-  "lt_authoritative_terms": [],
-  "revision_count": 1,
+  "lt_authoritative_terms": [
+    "Stallaltag"
+  ],
+  "revision_count": 2,
   "publish_allowed": false
 }
