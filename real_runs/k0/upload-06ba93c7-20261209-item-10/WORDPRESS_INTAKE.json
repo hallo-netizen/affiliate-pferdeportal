@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie hoch sollte die Trennwand einer Pferdebox sein?",
+      "target_keyword": "Welche Höhe sollte die Trennwand einer Pferdebox haben?",
+      "category": "boxengitter-faq",
+      "article_type": "FAQ",
+      "plan_slot": "f0c65d5fe74d785d86d608a6c1313fa2646cb6cb3fda8039991add64e837b7be"
+    }
+  ],
+  "batch_sha256": "8953c1f37e41e6651302039c0634c666a63cf837a4291e9ccdb7a6df8c4e67cc"
+}

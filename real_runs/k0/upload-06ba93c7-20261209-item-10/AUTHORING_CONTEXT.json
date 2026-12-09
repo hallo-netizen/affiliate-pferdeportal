@@ -1,0 +1,165 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie hoch sollte die Trennwand einer Pferdebox sein?",
+    "target_keyword": "Welche Höhe sollte die Trennwand einer Pferdebox haben?",
+    "category": "boxengitter-faq",
+    "article_type": "FAQ",
+    "plan_slot": "f0c65d5fe74d785d86d608a6c1313fa2646cb6cb3fda8039991add64e837b7be"
+  },
+  "content_profile": {
+    "search_intent": "Geeignete Höhe einer Trennwand in einer Pferdebox einschätzen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.landwirtschaftskammer.de/Landwirtschaft/beratung/gqs/vordrucke/09-pferdehaltung/mb-mindestmasse-pferdehaltung.pdf",
+          "source_title": "Landwirtschaftskammer NRW – Mindestmaße Pferdehaltung"
+        },
+        {
+          "source_url": "https://tierschutz.hessen.de/sites/tierschutz.hessen.de/files/2025-01/leitlinien2009.pdf",
+          "source_title": "BMELV – Leitlinien zur Beurteilung von Pferdehaltungen"
+        }
+      ],
+      "claims": [
+        "Die Landwirtschaftskammer NRW nennt für die Trennwand mit Aufsatzgitter mindestens das 1,3-Fache der Widerristhöhe.",
+        "Bei 1,30 m Widerristhöhe nennt die Übersicht 1,69 m Trennwandhöhe.",
+        "Hochgeschlossene Trennwände sollen nur in Ausnahmefällen eingesetzt werden.",
+        "Unverträgliche Pferde sollen nicht nebeneinander aufgestallt werden."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Welche Höhe sollte die Trennwand einer Pferdebox haben?",
+      "topic": "Wie hoch sollte die Trennwand einer Pferdebox sein?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "boxengitter-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wie hoch sollte die Trennwand einer Pferdebox sein?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.landwirtschaftskammer.de/Landwirtschaft/beratung/gqs/vordrucke/09-pferdehaltung/mb-mindestmasse-pferdehaltung.pdf",
+        "source_title": "Landwirtschaftskammer NRW – Mindestmaße Pferdehaltung",
+        "evidence_text": "mind. 1,3 x Wh (m)",
+        "evidence_text_sha256": "d7c059513940c982da0d1d8de19a37db6a0e6c77ff7e7203d55b2f301513e553",
+        "statement": "Die Landwirtschaftskammer NRW nennt für die Trennwand mit Aufsatzgitter mindestens das 1,3-Fache der Widerristhöhe.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.landwirtschaftskammer.de/Landwirtschaft/beratung/gqs/vordrucke/09-pferdehaltung/mb-mindestmasse-pferdehaltung.pdf",
+        "source_title": "Landwirtschaftskammer NRW – Mindestmaße Pferdehaltung",
+        "evidence_text": "1,69",
+        "evidence_text_sha256": "70fb77f9ec77331a339c61163deb4398bc8881a2ebd67fac0be6bd10fca29c0d",
+        "statement": "Bei 1,30 m Widerristhöhe nennt die Übersicht 1,69 m Trennwandhöhe.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://tierschutz.hessen.de/sites/tierschutz.hessen.de/files/2025-01/leitlinien2009.pdf",
+        "source_title": "BMELV – Leitlinien zur Beurteilung von Pferdehaltungen",
+        "evidence_text": "Hochgeschlossene Trennwände sollten nur in Ausnahmefällen",
+        "evidence_text_sha256": "b3c551c70a383842f0cda4a4b9bdb2598d7f7a5cbeb7ff93d48cc5b8090d8c60",
+        "statement": "Hochgeschlossene Trennwände sollen nur in Ausnahmefällen eingesetzt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://tierschutz.hessen.de/sites/tierschutz.hessen.de/files/2025-01/leitlinien2009.pdf",
+        "source_title": "BMELV – Leitlinien zur Beurteilung von Pferdehaltungen",
+        "evidence_text": "nicht nebeneinander aufgestallt werden",
+        "evidence_text_sha256": "221bfd960bd42411769ddd84a3df3e64ad2d03b2cfefbc7baab953abbcc16dd1",
+        "statement": "Unverträgliche Pferde sollen nicht nebeneinander aufgestallt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/boxengitter-faq/",
+        "anchor": "FAQ Boxengitter",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/stall/stall-boxen-und-tueren/boxengitter/",
+        "anchor": "Boxengitter",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/boxengitter-faq/",
+        "active": true
+      },
+      {
+        "href": "/stall/stall-boxen-und-tueren/boxengitter/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "boxengitter-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Trennwand",
+      "Trennwände",
+      "Box",
+      "Pferdebox",
+      "Boxengitter",
+      "Widerristhöhe",
+      "Höhe"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort und erläuterten Einzelangaben ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
