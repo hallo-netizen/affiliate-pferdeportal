@@ -24,20 +24,16 @@
           "source_title": "MSD Veterinary Manual – Overview of Colic"
         },
         {
-          "source_url": "https://www.gesetze-im-internet.de/tierschg/__17.html",
-          "source_title": "Tierschutzgesetz § 17"
-        },
-        {
-          "source_url": "https://www.gesetze-im-internet.de/tierschg/__4.html",
-          "source_title": "Tierschutzgesetz § 4"
+          "source_url": "https://www.msdvetmanual.com/digestive-system/peritonitis/peritonitis-in-animals",
+          "source_title": "MSD Veterinary Manual – Peritonitis"
         }
       ],
       "claims": [
         "Eine Kolikoperation wird bei erheblicher Lebensgefahr erwogen; eine Kolik bedeutet nicht automatisch, dass ein Pferd eingeschläfert werden muss.",
         "Ein Magenriss ist beim Pferd nach Angaben des Tierspitals Zürich nicht mit dem Leben vereinbar.",
         "Nicht beherrschbare Schmerzen sind ein Warnzeichen, das eine rasche tierärztliche Beurteilung und gegebenenfalls eine Operation erfordert.",
-        "§ 17 TierSchG verbietet das Töten eines Wirbeltiers ohne vernünftigen Grund.",
-        "Eine Euthanasie gehört nicht in die Hand von Laien; die Entscheidung und Durchführung ist mit der behandelnden Tierärztin oder dem Tierarzt zu klären."
+        "Steigende Laktatkonzentrationen im Blut können laut MSD mit einer ungünstigen Überlebensprognose verbunden sein.",
+        "Bei schwerer Bauchfellentzündung kann laut MSD eine Euthanasie in Betracht kommen; die tierärztliche Beurteilung des Einzelfalls ist entscheidend."
       ],
       "fresh_research_reference_date": "2026-12-09"
     },
@@ -93,22 +89,22 @@
         ]
       },
       "F4": {
-        "source_url": "https://www.gesetze-im-internet.de/tierschg/__17.html",
-        "source_title": "Tierschutzgesetz § 17",
-        "evidence_text": "ein Wirbeltier ohne vernünftigen Grund tötet",
-        "evidence_text_sha256": "28980f720658c67086b4a36ab0de508b724d1b18921ce630d859c45dc2859142",
-        "statement": "§ 17 TierSchG verbietet das Töten eines Wirbeltiers ohne vernünftigen Grund.",
+        "source_url": "https://www.msdvetmanual.com/digestive-system/colic-in-horses/overview-of-colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Overview of Colic",
+        "evidence_text": "increasing concentrations being associated with a poor prognosis",
+        "evidence_text_sha256": "37a069af9129ae1ec98d262174ee09fdbce09e3e3971d1b81f2a3a45dfc0dae2",
+        "statement": "Steigende Laktatkonzentrationen im Blut können laut MSD mit einer ungünstigen Überlebensprognose verbunden sein.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F5": {
-        "source_url": "https://www.gesetze-im-internet.de/tierschg/__4.html",
-        "source_title": "Tierschutzgesetz § 4",
-        "evidence_text": "Ein Wirbeltier töten darf nur, wer die dazu notwendigen Kenntnisse und Fähigkeiten hat.",
-        "evidence_text_sha256": "5cdc785cc431325d9f798909f9be469e6881baf7b8514e8b39c65fb2221f5879",
-        "statement": "Eine Euthanasie gehört nicht in die Hand von Laien; die Entscheidung und Durchführung ist mit der behandelnden Tierärztin oder dem Tierarzt zu klären.",
+        "source_url": "https://www.msdvetmanual.com/digestive-system/peritonitis/peritonitis-in-animals",
+        "source_title": "MSD Veterinary Manual – Peritonitis",
+        "evidence_text": "In severe cases, euthanasia is a consideration.",
+        "evidence_text_sha256": "8ba9fe6522616ba16b18ff95cb64cd8121092c99b86349ebed70ff0e3356ca35",
+        "statement": "Bei schwerer Bauchfellentzündung kann laut MSD eine Euthanasie in Betracht kommen; die tierärztliche Beurteilung des Einzelfalls ist entscheidend.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
