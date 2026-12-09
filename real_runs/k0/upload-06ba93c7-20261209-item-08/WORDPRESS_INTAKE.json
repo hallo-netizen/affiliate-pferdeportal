@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welche Nachteile hat die Offenstallhaltung für Pferde?",
+      "target_keyword": "Welche Nachteile hat die Offenstallhaltung für Pferde?",
+      "category": "alltags-pferde-haltungsformen",
+      "article_type": "FAQ",
+      "plan_slot": "6ea3247caaa7b51d13053ea39c7d0a37ea611ab426a59ec33734870f05a2c298"
+    }
+  ],
+  "batch_sha256": "5e5d26e21b2f2df67be3cdfb382a06005307f35bf93325444e833b3c9803ae44"
+}
