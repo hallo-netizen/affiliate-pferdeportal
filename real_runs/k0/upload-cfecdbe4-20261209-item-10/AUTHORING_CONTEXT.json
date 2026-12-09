@@ -135,16 +135,27 @@
         "href": "/category/oele-fuer-pferde-beratung/",
         "anchor": "Beratung Öle für Pferde",
         "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/oele-fuer-pferde/",
+        "anchor": "Öle für Pferde",
+        "block": "further_information"
       }
     ],
     "link_registry": [
       {
         "href": "/category/oele-fuer-pferde-beratung/",
         "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/oele-fuer-pferde/",
+        "active": true
       }
     ],
     "runtime_link_roles": [
-      "parent_category"
+      "parent_category",
+      "further_information"
     ],
     "wordpress_category": {
       "id": 0,
@@ -157,7 +168,8 @@
       "Gewichtszunahme",
       "Pflanzenöl",
       "Fett",
-      "Fütterung"
+      "Fütterung",
+      "Öle für Pferde"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
