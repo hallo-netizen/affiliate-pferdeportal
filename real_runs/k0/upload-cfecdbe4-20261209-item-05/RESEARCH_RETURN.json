@@ -1,0 +1,30 @@
+{
+  "contract": "K0_RESEARCH_RETURN_V1",
+  "status": "REPAIR_REQUIRED",
+  "owner": "SAME_RESEARCH_OWNER",
+  "identity": {
+    "title": "Ist eine Kolikoperation beim Pferd durch die OP Versicherung abgedeckt?",
+    "target_keyword": "Ist eine Pferde-OP nach einer Kolik versichert?",
+    "category": "pferde-op-versicherung-op-arten",
+    "article_type": "FAQ",
+    "plan_slot": "d90e8929e69062473c7720d9be7ffacee210d1b39fb310d4244c9f82cb3afb12"
+  },
+  "run_instance_id": "run:240d29b6a8a37be5b27a7311",
+  "return_to": "AUTHORING_CONTEXT.json",
+  "issues": [
+    {
+      "fact_id": "F2",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    },
+    {
+      "fact_id": "F3",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    },
+    {
+      "fact_id": "F4",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    }
+  ],
+  "next_action": "RESEARCH_AGAIN_OR_PROVE_ORIGINAL_SOURCE_AND_RESUBMIT_SAME_RUN",
+  "publish_allowed": false
+}
