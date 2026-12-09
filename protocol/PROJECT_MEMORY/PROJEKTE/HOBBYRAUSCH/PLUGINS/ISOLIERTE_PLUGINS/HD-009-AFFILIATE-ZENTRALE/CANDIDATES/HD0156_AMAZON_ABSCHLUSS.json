@@ -1,0 +1,35 @@
+{
+  "base": "0.1.55",
+  "version": "0.1.56",
+  "status": "TESTKANDIDAT",
+  "changes": [
+    {
+      "id": 905081,
+      "title": "Procreate Brush Sets für digitale Zeichnungen auswählen",
+      "before": "Procreate Brush Sets",
+      "after": "Procreate Handbücher zum digitalen Zeichnen"
+    },
+    {
+      "id": 905134,
+      "title": "Procreate-Pinsel für Tattoo-Entwürfe auswählen",
+      "before": "Procreate Tattoo Pinsel",
+      "after": "Procreate Handbücher für digitale Illustration"
+    },
+    {
+      "id": 905413,
+      "title": "Eine App für die Wertung beim 3D-Bogenschießen auswählen",
+      "before": "3D Bogenschießen Wertung",
+      "after": "Wertungsbücher für 3D-Bogenschießen"
+    }
+  ],
+  "unchanged_entries": 41,
+  "scope": "Nur Amazon-Banner-Themenregister; Hauptdatei nur Versionsnummer. Vorhandene Engpasskorrektur unverändert. Themen sind reale verwandte Produktgattungen, keine Behauptung, dass Procreate-Pinsel oder eine App bei Amazon erhältlich sind.",
+  "sources": [
+    "https://www.oreilly.com/library/view/digital-painting-mit/9783747506455/",
+    "https://www.bogensportdeutschland.de/sonstiges/fivics-ergebnisbuch.html"
+  ],
+  "live_wordpress_test": false,
+  "amazon_result_verified": false,
+  "php_lint": false,
+  "pa397_library": "/pferdeatelier/PLUGINS/AMAZON_BANNER_20261209/PFERDEATELIER_AFFILIATE_6.72.397_AMAZON_TEST.zip"
+}
