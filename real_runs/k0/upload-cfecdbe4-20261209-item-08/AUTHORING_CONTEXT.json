@@ -131,16 +131,27 @@
         "href": "/category/mueslis-fuer-pferde-anwendung/",
         "anchor": "Anwendung Müslis für Pferde",
         "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-kraftfutter/mueslis-fuer-pferde/",
+        "anchor": "Müslis für Pferde",
+        "block": "further_information"
       }
     ],
     "link_registry": [
       {
         "href": "/category/mueslis-fuer-pferde-anwendung/",
         "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-kraftfutter/mueslis-fuer-pferde/",
+        "active": true
       }
     ],
     "runtime_link_roles": [
-      "parent_category"
+      "parent_category",
+      "further_information"
     ],
     "wordpress_category": {
       "id": 0,
@@ -153,7 +164,8 @@
       "Tagesmenge",
       "Raufutter",
       "Körpergewicht",
-      "Mahlzeiten"
+      "Mahlzeiten",
+      "Müslis für Pferde"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
