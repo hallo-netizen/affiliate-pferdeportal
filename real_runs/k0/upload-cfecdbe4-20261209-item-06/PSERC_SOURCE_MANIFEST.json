@@ -1,0 +1,285 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 14,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Was kostet eine Ultraschalluntersuchung am Bein beim Pferd?",
+        "target_keyword": "Was kostet ein Ultraschall am Bein beim Pferd?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "014ce6bf06dcf1753078bf11d2745ac86de0349040b2861e36b0784cddeca8b0"
+      },
+      {
+        "title": "Was sind die Auslöser einer Kolik bei Pferden?",
+        "target_keyword": "Was sind die Auslöser einer Kolik bei Pferden?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "d1a8075390ecdb5877f6e2de8fcec7ae8e10f487169c40bab06ef8a5bdc7d384"
+      },
+      {
+        "title": "Wie lange dauert eine Kolikoperation beim Pferd?",
+        "target_keyword": "Wie lange dauert eine Kolik-Operation beim Pferd?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "16bdfcc6b5998b3e6ea4563c26fd73a597051b52172adf2f2b45702c5081030c"
+      },
+      {
+        "title": "Wie viele Pferde überleben eine Kolikoperation?",
+        "target_keyword": "Wie viele Pferde überleben eine Kolik-OP?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "31bf398b6cccb7b457a6ef14d0a070930e00811450f1a4f43462a484bfadf6a9"
+      },
+      {
+        "title": "Ist eine Kolikoperation beim Pferd durch die OP Versicherung abgedeckt?",
+        "target_keyword": "Ist eine Pferde-OP nach einer Kolik versichert?",
+        "category": "pferde-op-versicherung-op-arten",
+        "article_type": "FAQ",
+        "plan_slot": "d90e8929e69062473c7720d9be7ffacee210d1b39fb310d4244c9f82cb3afb12"
+      },
+      {
+        "title": "Muss ein Pferd mit Kolik eingeschläfert werden?",
+        "target_keyword": "Muss ich mein Pferd mit Kolik einschläfern?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "eb8217baa7ea33067511bc3183765f54974a8019f66d23fabcdb3012604f9450"
+      },
+      {
+        "title": "Was kostet eine Pferde OP Versicherung im Monat?",
+        "target_keyword": "Was kostet eine Pferde-OP-Versicherung im Monat?",
+        "category": "pferde-op-versicherung-tarife-und-kosten",
+        "article_type": "FAQ",
+        "plan_slot": "2ec17cf1ec2430696081998cd50f2997c0060c420f29b14adcbef8d42ab473b9"
+      },
+      {
+        "title": "Wie viel Müsli sollte ein Pferd am Tag bekommen?",
+        "target_keyword": "Wie viel Müsli sollte ein Pferd am Tag bekommen?",
+        "category": "mueslis-fuer-pferde-anwendung",
+        "article_type": "FAQ",
+        "plan_slot": "b11bd90cf5c5da0e7c77366a5824a192d36500f29b45d111f50a01bed499902d"
+      },
+      {
+        "title": "Sind Haferflocken für Pferde geeignet?",
+        "target_keyword": "Sind Haferflocken für Pferde geeignet?",
+        "category": "hafer-faq",
+        "article_type": "FAQ",
+        "plan_slot": "11d65056a06b5ef0afe513593e1dfa0e0c4e4ae610e5f64e92edfb8d9945ff89"
+      },
+      {
+        "title": "Welches Öl eignet sich für Pferde zum Zunehmen?",
+        "target_keyword": "Welches Öl für Pferde zum Zunehmen?",
+        "category": "oele-fuer-pferde-beratung",
+        "article_type": "FAQ",
+        "plan_slot": "5ca00c22412633bb108845e594f05cd66fed0874113b7b93a6d206a4602a7908"
+      },
+      {
+        "title": "Welches Futter hilft meinem Pferd beim Zunehmen?",
+        "target_keyword": "Was kann ich meinem Pferd füttern, damit es zunimmt?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "596c8aab1177f8f7b9a30d84abb8c5a8ba2d6460a5ff3bfbbf902df373b780ba"
+      },
+      {
+        "title": "Warum wird mein Pferd trotz Fütterung immer dünner?",
+        "target_keyword": "Warum wird mein Pferd trotz Futtern immer dünner?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "b12af870ff3c327a646424a45d5ed4b1a2b49d6b94d2bdede0fb6a2c2697146c"
+      },
+      {
+        "title": "Sollte man Haferflocken für Pferde einweichen?",
+        "target_keyword": "Sollen Haferflocken bei Pferden eingeweicht werden?",
+        "category": "hafer-anwendung",
+        "article_type": "FAQ",
+        "plan_slot": "f5e1da69610cac6ad927846e31d5e586bd0556eeb7cf4e773cfffdeb096fbb16"
+      },
+      {
+        "title": "Welches Getreide dürfen Pferde nicht fressen?",
+        "target_keyword": "Welches Getreide dürfen Pferde nicht fressen?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "38bfc8cd88714d7c4546c546d1a4fa67f6129eb24b2311c8f0ab9d566692299a"
+      }
+    ],
+    "batch_sha256": "cfecdbe422e3b8922997ed70afc49266e8a39f44f10845dbf3f75a221d764ed6"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Was kostet eine Ultraschalluntersuchung am Bein beim Pferd?",
+        "target_keyword": "Was kostet ein Ultraschall am Bein beim Pferd?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "014ce6bf06dcf1753078bf11d2745ac86de0349040b2861e36b0784cddeca8b0"
+      },
+      "order_id": "TXE-27d580a35002afd5f9998a1a7b3ec2a6",
+      "article_id": "article:c67fbe304eff9a88093dd01a",
+      "search_intent": "Kosten einer konkreten tierärztlichen Ultraschalluntersuchung am Bein einschätzen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Was sind die Auslöser einer Kolik bei Pferden?",
+        "target_keyword": "Was sind die Auslöser einer Kolik bei Pferden?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "d1a8075390ecdb5877f6e2de8fcec7ae8e10f487169c40bab06ef8a5bdc7d384"
+      },
+      "order_id": "TXE-996de4ba34e4d5269a62302285e48229",
+      "article_id": "article:240a28ae36be5599c557300a",
+      "search_intent": "Auslösende Faktoren und Ursachen einer Kolik verstehen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie lange dauert eine Kolikoperation beim Pferd?",
+        "target_keyword": "Wie lange dauert eine Kolik-Operation beim Pferd?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "16bdfcc6b5998b3e6ea4563c26fd73a597051b52172adf2f2b45702c5081030c"
+      },
+      "order_id": "TXE-8e15cd12eb70359e747195c9dc0529d5",
+      "article_id": "article:26a1fce5a765323b2ca6298c",
+      "search_intent": "Zeitliche Dauer einer Kolikoperation beim Pferd verstehen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie viele Pferde überleben eine Kolikoperation?",
+        "target_keyword": "Wie viele Pferde überleben eine Kolik-OP?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "31bf398b6cccb7b457a6ef14d0a070930e00811450f1a4f43462a484bfadf6a9"
+      },
+      "order_id": "TXE-c5a9150da214aa5165d9cef79fc9f27f",
+      "article_id": "article:02f842552c3d7d36d22fd0b6",
+      "search_intent": "Überlebensaussichten nach einer Kolikoperation beim Pferd verstehen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Ist eine Kolikoperation beim Pferd durch die OP Versicherung abgedeckt?",
+        "target_keyword": "Ist eine Pferde-OP nach einer Kolik versichert?",
+        "category": "pferde-op-versicherung-op-arten",
+        "article_type": "FAQ",
+        "plan_slot": "d90e8929e69062473c7720d9be7ffacee210d1b39fb310d4244c9f82cb3afb12"
+      },
+      "order_id": "TXE-51dd31c240340084c6c22743579deaab",
+      "article_id": "article:b7a4aedfca62aded0ae5423c",
+      "search_intent": "Erstattungsfähigkeit einer konkret durch Kolik erforderlichen Pferdeoperation verstehen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Muss ein Pferd mit Kolik eingeschläfert werden?",
+        "target_keyword": "Muss ich mein Pferd mit Kolik einschläfern?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "eb8217baa7ea33067511bc3183765f54974a8019f66d23fabcdb3012604f9450"
+      },
+      "order_id": "TXE-accfe7c7397e70507b9af3b33453f4ae",
+      "article_id": "article:4a9475a6d8670633a07ce67b",
+      "search_intent": "Verstehen, wann bei einer Kolik die tierärztliche Entscheidung zum Einschläfern in Betracht kommt"
+    },
+    {
+      "metadata_binding": {
+        "title": "Was kostet eine Pferde OP Versicherung im Monat?",
+        "target_keyword": "Was kostet eine Pferde-OP-Versicherung im Monat?",
+        "category": "pferde-op-versicherung-tarife-und-kosten",
+        "article_type": "FAQ",
+        "plan_slot": "2ec17cf1ec2430696081998cd50f2997c0060c420f29b14adcbef8d42ab473b9"
+      },
+      "order_id": "TXE-ff377104367323ca80f9ed1970f839d7",
+      "article_id": "article:0272b37a7d7747b0455bd0d4",
+      "search_intent": "Monatlich anfallende Versicherungsbeiträge einschätzen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie viel Müsli sollte ein Pferd am Tag bekommen?",
+        "target_keyword": "Wie viel Müsli sollte ein Pferd am Tag bekommen?",
+        "category": "mueslis-fuer-pferde-anwendung",
+        "article_type": "FAQ",
+        "plan_slot": "b11bd90cf5c5da0e7c77366a5824a192d36500f29b45d111f50a01bed499902d"
+      },
+      "order_id": "TXE-d5e108935f9e8be63284cb60fbdd46db",
+      "article_id": "article:f47de9b78bda6ea2d85af8b3",
+      "search_intent": "Tägliche Futtermenge von Müsli für Pferde einordnen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Sind Haferflocken für Pferde geeignet?",
+        "target_keyword": "Sind Haferflocken für Pferde geeignet?",
+        "category": "hafer-faq",
+        "article_type": "FAQ",
+        "plan_slot": "11d65056a06b5ef0afe513593e1dfa0e0c4e4ae610e5f64e92edfb8d9945ff89"
+      },
+      "order_id": "TXE-3a11180006220f0bc1bdb3723b0abbd3",
+      "article_id": "article:ab0fd8607d6247bc1d61ef8f",
+      "search_intent": "Eignung von Haferflocken als Pferdefutter verstehen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Welches Öl eignet sich für Pferde zum Zunehmen?",
+        "target_keyword": "Welches Öl für Pferde zum Zunehmen?",
+        "category": "oele-fuer-pferde-beratung",
+        "article_type": "FAQ",
+        "plan_slot": "5ca00c22412633bb108845e594f05cd66fed0874113b7b93a6d206a4602a7908"
+      },
+      "order_id": "TXE-e5887656b3d24a4d42400a4342c7a230",
+      "article_id": "article:8482bba6c64f13c0dc1b52a3",
+      "search_intent": "Ein geeignetes Öl für Pferde zur Unterstützung der Gewichtszunahme auswählen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Welches Futter hilft meinem Pferd beim Zunehmen?",
+        "target_keyword": "Was kann ich meinem Pferd füttern, damit es zunimmt?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "596c8aab1177f8f7b9a30d84abb8c5a8ba2d6460a5ff3bfbbf902df373b780ba"
+      },
+      "order_id": "TXE-e7c3110599605442db6ab2357004e05d",
+      "article_id": "article:a74740dd5ffa1899ff41bcdd",
+      "search_intent": "Futteroptionen für ein Pferd zur Gewichtszunahme allgemein verstehen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Warum wird mein Pferd trotz Fütterung immer dünner?",
+        "target_keyword": "Warum wird mein Pferd trotz Futtern immer dünner?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "b12af870ff3c327a646424a45d5ed4b1a2b49d6b94d2bdede0fb6a2c2697146c"
+      },
+      "order_id": "TXE-cff2d7332d29750ae713dcb03ad42b44",
+      "article_id": "article:9da6579a5c0a7041a0b14415",
+      "search_intent": "Ursachen von anhaltendem Gewichtsverlust trotz Futteraufnahme verstehen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Sollte man Haferflocken für Pferde einweichen?",
+        "target_keyword": "Sollen Haferflocken bei Pferden eingeweicht werden?",
+        "category": "hafer-anwendung",
+        "article_type": "FAQ",
+        "plan_slot": "f5e1da69610cac6ad927846e31d5e586bd0556eeb7cf4e773cfffdeb096fbb16"
+      },
+      "order_id": "TXE-6f1aab3026e423c3c81440404f1d0c24",
+      "article_id": "article:b28341ebd646ff4519509f43",
+      "search_intent": "Verstehen, ob und wann Haferflocken für Pferde eingeweicht werden sollen"
+    },
+    {
+      "metadata_binding": {
+        "title": "Welches Getreide dürfen Pferde nicht fressen?",
+        "target_keyword": "Welches Getreide dürfen Pferde nicht fressen?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "38bfc8cd88714d7c4546c546d1a4fa67f6129eb24b2311c8f0ab9d566692299a"
+      },
+      "order_id": "TXE-4850e96b59beb2f46a8683e6f4a3eefe",
+      "article_id": "article:401ccaefcca0ac94dc4206d3",
+      "search_intent": "Ungeeignete Getreidearten für Pferde und Grenzen ihrer Fütterung verstehen"
+    }
+  ],
+  "manifest_sha256": "cb580553b35f15fe875aafeefcedcb85ad90259421630f93d95ba4c708d8ca09"
+}

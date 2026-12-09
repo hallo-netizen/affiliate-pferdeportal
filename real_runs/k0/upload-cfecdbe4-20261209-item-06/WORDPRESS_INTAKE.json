@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Muss ein Pferd mit Kolik eingeschläfert werden?",
+      "target_keyword": "Muss ich mein Pferd mit Kolik einschläfern?",
+      "category": "pferdegesundheit-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "eb8217baa7ea33067511bc3183765f54974a8019f66d23fabcdb3012604f9450"
+    }
+  ],
+  "batch_sha256": "d779680c50e0fabdef4c0809a5e1e5d714ffeabed15c371ee59a8bd055030e4d"
+}

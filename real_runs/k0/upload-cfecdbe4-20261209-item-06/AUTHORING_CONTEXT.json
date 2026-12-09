@@ -1,0 +1,174 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Muss ein Pferd mit Kolik eingeschläfert werden?",
+    "target_keyword": "Muss ich mein Pferd mit Kolik einschläfern?",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "eb8217baa7ea33067511bc3183765f54974a8019f66d23fabcdb3012604f9450"
+  },
+  "content_profile": {
+    "search_intent": "Verstehen, wann bei einer Kolik die tierärztliche Entscheidung zum Einschläfern in Betracht kommt"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.tierspital.uzh.ch/pferdekliniken/fachgebiete-behandlungen/kolikoperationen-pferd/",
+          "source_title": "Universitäres Tierspital Zürich – Kolikoperationen"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/digestive-system/colic-in-horses/overview-of-colic-in-horses",
+          "source_title": "MSD Veterinary Manual – Overview of Colic"
+        },
+        {
+          "source_url": "https://www.gesetze-im-internet.de/tierschg/__17.html",
+          "source_title": "Tierschutzgesetz § 17"
+        },
+        {
+          "source_url": "https://www.gesetze-im-internet.de/tierschg/__4.html",
+          "source_title": "Tierschutzgesetz § 4"
+        }
+      ],
+      "claims": [
+        "Eine Kolikoperation wird bei erheblicher Lebensgefahr erwogen; eine Kolik bedeutet nicht automatisch, dass ein Pferd eingeschläfert werden muss.",
+        "Ein Magenriss ist beim Pferd nach Angaben des Tierspitals Zürich nicht mit dem Leben vereinbar.",
+        "Nicht beherrschbare Schmerzen sind ein Warnzeichen, das eine rasche tierärztliche Beurteilung und gegebenenfalls eine Operation erfordert.",
+        "§ 17 TierSchG verbietet das Töten eines Wirbeltiers ohne vernünftigen Grund.",
+        "Eine Euthanasie gehört nicht in die Hand von Laien; die Entscheidung und Durchführung ist mit der behandelnden Tierärztin oder dem Tierarzt zu klären."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Muss ich mein Pferd mit Kolik einschläfern?",
+      "topic": "Muss ein Pferd mit Kolik eingeschläfert werden?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Muss ein Pferd mit Kolik eingeschläfert werden?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.tierspital.uzh.ch/pferdekliniken/fachgebiete-behandlungen/kolikoperationen-pferd/",
+        "source_title": "Universitäres Tierspital Zürich – Kolikoperationen",
+        "evidence_text": "wenn für den Patienten erhebliche Lebensgefahr besteht",
+        "evidence_text_sha256": "84eb37e50a4bea3b8f9aff51b6aca921efe0a7f9c66a836c8b5582bc250d248e",
+        "statement": "Eine Kolikoperation wird bei erheblicher Lebensgefahr erwogen; eine Kolik bedeutet nicht automatisch, dass ein Pferd eingeschläfert werden muss.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.tierspital.uzh.ch/pferdekliniken/fachgebiete-behandlungen/kolikoperationen-pferd/",
+        "source_title": "Universitäres Tierspital Zürich – Kolikoperationen",
+        "evidence_text": "Ein geplatzter Magen ist mit dem Leben nicht vereinbar",
+        "evidence_text_sha256": "6d9eaef91b943eeea8f06804558f37b7b2e9c06fa1042acc6f6c65031cfd6d8f",
+        "statement": "Ein Magenriss ist beim Pferd nach Angaben des Tierspitals Zürich nicht mit dem Leben vereinbar.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/colic-in-horses/overview-of-colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Overview of Colic",
+        "evidence_text": "uncontrollable pain",
+        "evidence_text_sha256": "86e240e946180ac30eb4ed54b84342c203e2e585a15516215514abfdcc00cde7",
+        "statement": "Nicht beherrschbare Schmerzen sind ein Warnzeichen, das eine rasche tierärztliche Beurteilung und gegebenenfalls eine Operation erfordert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.gesetze-im-internet.de/tierschg/__17.html",
+        "source_title": "Tierschutzgesetz § 17",
+        "evidence_text": "ein Wirbeltier ohne vernünftigen Grund tötet",
+        "evidence_text_sha256": "28980f720658c67086b4a36ab0de508b724d1b18921ce630d859c45dc2859142",
+        "statement": "§ 17 TierSchG verbietet das Töten eines Wirbeltiers ohne vernünftigen Grund.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.gesetze-im-internet.de/tierschg/__4.html",
+        "source_title": "Tierschutzgesetz § 4",
+        "evidence_text": "Ein Wirbeltier töten darf nur, wer die dazu notwendigen Kenntnisse und Fähigkeiten hat.",
+        "evidence_text_sha256": "5cdc785cc431325d9f798909f9be469e6881baf7b8514e8b39c65fb2221f5879",
+        "statement": "Eine Euthanasie gehört nicht in die Hand von Laien; die Entscheidung und Durchführung ist mit der behandelnden Tierärztin oder dem Tierarzt zu klären.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "Pferdegesundheit verstehen",
+        "block": "answer"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Kolik",
+      "Einschläfern",
+      "Tierarzt",
+      "Prognose",
+      "Schmerzen"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort, erläuterten Einzelangaben und einer praktischen Zusammenfassung ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
