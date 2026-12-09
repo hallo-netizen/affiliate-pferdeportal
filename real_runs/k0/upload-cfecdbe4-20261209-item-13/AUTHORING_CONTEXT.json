@@ -1,0 +1,170 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Sollte man Haferflocken für Pferde einweichen?",
+    "target_keyword": "Sollen Haferflocken bei Pferden eingeweicht werden?",
+    "category": "hafer-anwendung",
+    "article_type": "FAQ",
+    "plan_slot": "f5e1da69610cac6ad927846e31d5e586bd0556eeb7cf4e773cfffdeb096fbb16"
+  },
+  "content_profile": {
+    "search_intent": "Verstehen, ob und wann Haferflocken für Pferde eingeweicht werden sollen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.pavo-futter.de/beratung/der-richtige-hafer-im-pferdefutter/",
+          "source_title": "Pavo – Der richtige Hafer im Pferdefutter"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Feeding Practices in Horses"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horses-teeth",
+          "source_title": "University of Minnesota Extension – Caring for your horse's teeth"
+        }
+      ],
+      "claims": [
+        "Haferflocken sind eine verarbeitete Form des Hafers; die Zubereitung ist vom konkreten Futtermittel abhängig.",
+        "Gewalzter oder gequetschter Hafer kann nach Herstellerhinweisen trocken aufbewahrt und frisch verfüttert werden; ein allgemeines Einweichgebot folgt daraus nicht.",
+        "Das Anfeuchten oder Einweichen besonders staubiger Futtermittel kann die Staubbelastung vermindern.",
+        "Bei warmem und feuchtem Klima sollte angefeuchtetes Futter nur in einer Menge angeboten werden, die innerhalb von ein bis zwei Stunden gefressen wird.",
+        "Bei auffälligem Kauen oder Futterverlust aus dem Maul sollte ein Zahnproblem abgeklärt werden; Einweichen ersetzt keine Untersuchung."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Sollen Haferflocken bei Pferden eingeweicht werden?",
+      "topic": "Sollte man Haferflocken für Pferde einweichen?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "hafer-anwendung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Sollte man Haferflocken für Pferde einweichen?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.pavo-futter.de/beratung/der-richtige-hafer-im-pferdefutter/",
+        "source_title": "Pavo – Der richtige Hafer im Pferdefutter",
+        "evidence_text": "Walzhafer (Haferflocken)",
+        "evidence_text_sha256": "87e74d61f7ac6cf87711e317370da0b4200bf3f9d803ba621244a1c678366555",
+        "statement": "Haferflocken sind eine verarbeitete Form des Hafers; die Zubereitung ist vom konkreten Futtermittel abhängig.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.pavo-futter.de/beratung/der-richtige-hafer-im-pferdefutter/",
+        "source_title": "Pavo – Der richtige Hafer im Pferdefutter",
+        "evidence_text": "entweder binnen 24 Stunden verfüttert oder sorgfältig und trocken",
+        "evidence_text_sha256": "bbdbf4bd27c0f72c2d98919fabc6026df7f61a79abc9e2188ac2e24824101988",
+        "statement": "Gewalzter oder gequetschter Hafer kann nach Herstellerhinweisen trocken aufbewahrt und frisch verfüttert werden; ein allgemeines Einweichgebot folgt daraus nicht.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
+        "evidence_text": "Dampening or soaking such feeds with water",
+        "evidence_text_sha256": "9d558172f5a2ce6a07a09d62879de74424b31f569c6e49b1c4c96a764a499a05",
+        "statement": "Das Anfeuchten oder Einweichen besonders staubiger Futtermittel kann die Staubbelastung vermindern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
+        "evidence_text": "in 1–2 hours",
+        "evidence_text_sha256": "c6d9c9eca6b69756ce6d4313b5ee1b63b8edc853bc2cf242a83c422b7fd33e38",
+        "statement": "Bei warmem und feuchtem Klima sollte angefeuchtetes Futter nur in einer Menge angeboten werden, die innerhalb von ein bis zwei Stunden gefressen wird.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horses-teeth",
+        "source_title": "University of Minnesota Extension – Caring for your horse's teeth",
+        "evidence_text": "horse spits or lets food fall out of its mouth",
+        "evidence_text_sha256": "e807928994f0a92f2e7ffc7408db6de7fac0f9444f303dba6d7eda12f4d8290e",
+        "statement": "Bei auffälligem Kauen oder Futterverlust aus dem Maul sollte ein Zahnproblem abgeklärt werden; Einweichen ersetzt keine Untersuchung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/hafer-anwendung/",
+        "anchor": "Anwendung Hafer",
+        "block": "answer"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/hafer-anwendung/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "hafer-anwendung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Haferflocken",
+      "Einweichen",
+      "Wasser",
+      "Futter",
+      "Hygiene"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort, erläuterten Einzelangaben und einer praktischen Zusammenfassung ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
