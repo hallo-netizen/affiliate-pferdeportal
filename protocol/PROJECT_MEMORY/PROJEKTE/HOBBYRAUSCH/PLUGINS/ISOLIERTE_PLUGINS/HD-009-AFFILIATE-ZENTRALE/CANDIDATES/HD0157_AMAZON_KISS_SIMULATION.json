@@ -1,0 +1,12 @@
+{
+  "scope": "HD009 0.1.57: lokal isolierte PHP-Simulation originaler Themenfunktion und originalem Banner-Renderer; 12/12 bestanden. PHP-Syntax der simulierten Methoden bestanden. Kein WordPress-Livetest, keine vollständige PHP-Syntaxprüfung des Gesamtarchivs.",
+  "base": "0.1.56",
+  "reference": "Hab RC73 Protokoll; tatsächlicher Banner-Quellcode aus Hab RC79",
+  "test_method_crc32": 927744186,
+  "original_renderer_crc32": 257122889,
+  "archive_entries": 43,
+  "unchanged_archive_entries": 42,
+  "zip_bytes": 2266024,
+  "changed_file": "affiliate-portal-router/hobby-depot-affiliate-router.php",
+  "live_release": false
+}
