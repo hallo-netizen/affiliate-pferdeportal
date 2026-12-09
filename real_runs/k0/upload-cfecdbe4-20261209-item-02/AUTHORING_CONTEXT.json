@@ -127,16 +127,27 @@
         "href": "/category/pferdegesundheit-verstehen/",
         "anchor": "Pferdegesundheit verstehen",
         "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
+        "anchor": "Notfallcheckliste",
+        "block": "further_information"
       }
     ],
     "link_registry": [
       {
         "href": "/category/pferdegesundheit-verstehen/",
         "active": true
+      },
+      {
+        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
+        "active": true
       }
     ],
     "runtime_link_roles": [
-      "parent_category"
+      "parent_category",
+      "further_information"
     ],
     "wordpress_category": {
       "id": 0,
@@ -149,7 +160,8 @@
       "Ursachen",
       "Darm",
       "Verstopfung",
-      "Gas"
+      "Gas",
+      "Notfallcheckliste"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
