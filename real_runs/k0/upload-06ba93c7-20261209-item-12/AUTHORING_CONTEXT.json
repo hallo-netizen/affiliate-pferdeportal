@@ -16,19 +16,19 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.hauptner-herberholz.de/Webshop/Tierzucht/Schermaschinen/PferdeschermaschineElectric2000PLUSweinrot.aspx",
-          "source_title": "Hauptner-Herberholz – Electric 2000 PLUS"
+          "source_url": "https://hauptner-herberholz.de/hauptner/CustomUpload/374O357O340O370O356O369O350O327O352O372O367O371O365O356O369O/Pferdeprospekt_deutsch.pdf",
+          "source_title": "Hauptner-Herberholz – Pferdeprospekt"
         },
         {
-          "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
-          "source_title": "EQUIVA – Pferdeschur"
+          "source_url": "https://eu.worldhorsewelfare.org/advice/clipping-horses",
+          "source_title": "World Horse Welfare – Clipping horses"
         }
       ],
       "claims": [
-        "Hauptner nennt für die Electric 2000 PLUS mit Standardscherkämmen eine Schnitthöhe von 3 mm.",
-        "Der Hersteller nennt einen Oberkamm mit 17 Zähnen.",
-        "Die Pferdeschermaschine wird mit montierten Scherkämmen, Ölflasche und Anleitung im Koffer geliefert.",
-        "Ein Trimmer eignet sich für Detailarbeiten an Kopf und Beinen."
+        "Der Hauptner-Pferdeprospekt nennt für die Electric 2000 PLUS mit Standardscherkämmen eine Schnitthöhe von 3 mm.",
+        "Im Pferdeprospekt gibt Hauptner das Gewicht der Electric 2000 PLUS mit etwa 1025 Gramm an.",
+        "Der Prospekt nennt Scherkämme, Ölflasche und Anleitung im Koffer als Lieferumfang.",
+        "Die Temperatur der Schermesser sollte während der Schur kontrolliert werden."
       ],
       "fresh_research_reference_date": "2026-12-09"
     },
@@ -56,44 +56,44 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.hauptner-herberholz.de/Webshop/Tierzucht/Schermaschinen/PferdeschermaschineElectric2000PLUSweinrot.aspx",
-        "source_title": "Hauptner-Herberholz – Electric 2000 PLUS",
-        "evidence_text": "3 mm Schnitthöhe",
-        "evidence_text_sha256": "c66a8275760661dc4a20550f5660c93ce5ae6cfb4f7f82ec7e72b8497e9db907",
-        "statement": "Hauptner nennt für die Electric 2000 PLUS mit Standardscherkämmen eine Schnitthöhe von 3 mm.",
+        "source_url": "https://hauptner-herberholz.de/hauptner/CustomUpload/374O357O340O370O356O369O350O327O352O372O367O371O365O356O369O/Pferdeprospekt_deutsch.pdf",
+        "source_title": "Hauptner-Herberholz – Pferdeprospekt",
+        "evidence_text": "Schnitthöhe 3 mm",
+        "evidence_text_sha256": "f830221fffbb164a5f91be8dd014350556f9721a52d0116599bd40ceed4647e7",
+        "statement": "Der Hauptner-Pferdeprospekt nennt für die Electric 2000 PLUS mit Standardscherkämmen eine Schnitthöhe von 3 mm.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://www.hauptner-herberholz.de/Webshop/Tierzucht/Schermaschinen/PferdeschermaschineElectric2000PLUSweinrot.aspx",
-        "source_title": "Hauptner-Herberholz – Electric 2000 PLUS",
-        "evidence_text": "Oberkamm mit",
-        "evidence_text_sha256": "752af0823343e894857a2b695ba436a5bcbd166b42c5d7ae0523782700b3db55",
-        "statement": "Der Hersteller nennt einen Oberkamm mit 17 Zähnen.",
+        "source_url": "https://hauptner-herberholz.de/hauptner/CustomUpload/374O357O340O370O356O369O350O327O352O372O367O371O365O356O369O/Pferdeprospekt_deutsch.pdf",
+        "source_title": "Hauptner-Herberholz – Pferdeprospekt",
+        "evidence_text": "geringes Gewicht, ca. 1025 g",
+        "evidence_text_sha256": "73f8dfb70cb8a63372a0bb03f7e299fccf0c6ce0881b9ccf26f6094784611dfc",
+        "statement": "Im Pferdeprospekt gibt Hauptner das Gewicht der Electric 2000 PLUS mit etwa 1025 Gramm an.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://www.hauptner-herberholz.de/Webshop/Tierzucht/Schermaschinen/PferdeschermaschineElectric2000PLUSweinrot.aspx",
-        "source_title": "Hauptner-Herberholz – Electric 2000 PLUS",
-        "evidence_text": "im robusten Kunststoffkoffer geliefert",
-        "evidence_text_sha256": "ad0b60891f94e75cf173ce1c548f430e670d13f5b9bf04a93a74c059bc56e9a9",
-        "statement": "Die Pferdeschermaschine wird mit montierten Scherkämmen, Ölflasche und Anleitung im Koffer geliefert.",
+        "source_url": "https://hauptner-herberholz.de/hauptner/CustomUpload/374O357O340O370O356O369O350O327O352O372O367O371O365O356O369O/Pferdeprospekt_deutsch.pdf",
+        "source_title": "Hauptner-Herberholz – Pferdeprospekt",
+        "evidence_text": "Ölflasche und Anleitung im Kunststoff-Koffer",
+        "evidence_text_sha256": "37780510f1a5ab260e3db711c27481316261b6756d560e1aa8a40ad6c8fc11ef",
+        "statement": "Der Prospekt nennt Scherkämme, Ölflasche und Anleitung im Koffer als Lieferumfang.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F4": {
-        "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
-        "source_title": "EQUIVA – Pferdeschur",
-        "evidence_text": "Trimmer eignet sich für Details an Kopf und Beinen",
-        "evidence_text_sha256": "134a11dd14ebf8bbf291160ede53f991c0aeca6fadb1298797621c107f3c6fd7",
-        "statement": "Ein Trimmer eignet sich für Detailarbeiten an Kopf und Beinen.",
+        "source_url": "https://eu.worldhorsewelfare.org/advice/clipping-horses",
+        "source_title": "World Horse Welfare – Clipping horses",
+        "evidence_text": "Check the temperature of the clipper blades",
+        "evidence_text_sha256": "2a0d0be447634c388d0cf18bdfef9a36375573a0b04fdd3650e6d31bf375d409",
+        "statement": "Die Temperatur der Schermesser sollte während der Schur kontrolliert werden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
