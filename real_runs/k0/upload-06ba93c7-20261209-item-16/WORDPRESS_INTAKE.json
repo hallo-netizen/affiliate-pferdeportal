@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Schermaschinen für Pferde bei Landi auswählen",
+      "target_keyword": "schermaschine pferd landi",
+      "category": "schermaschinen-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "1875226fdb5c43fff9d23be2b9b44b0179d5b28fe5df32676e53d2f179bbefaf"
+    }
+  ],
+  "batch_sha256": "2b4d67cc8f87b7bdffa267d63b5154cdac6d088b3c08d198a01eea44b5a492f0"
+}
