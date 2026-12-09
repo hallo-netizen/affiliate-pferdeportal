@@ -16,8 +16,8 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-          "source_title": "Allianz – Pferde OP-Versicherung"
+          "source_url": "https://www.ruv.de/tierversicherung/pferdeversicherung/pferde-op-versicherung",
+          "source_title": "R+V – Pferde-OP-Versicherung"
         },
         {
           "source_url": "https://uelzener.de/versicherungen-preise/",
@@ -25,11 +25,11 @@
         }
       ],
       "claims": [
-        "Die Allianz nennt einen Einstiegspreis ab 15,23 Euro monatlich für ihren Basis-OP-Schutz; es handelt sich nicht um einen allgemeinen Marktpreis.",
-        "Das Allianz-Preisbeispiel gilt für ein weibliches zwei Monate altes Reitpony ohne Vorerkrankungen und mit 20 Prozent Selbstbeteiligung.",
+        "R+V nennt für ihren Basis-OP-Schutz einen Einstiegspreis ab 21,71 Euro monatlich.",
+        "Der Uelzener Einstiegspreis ist für eine Stute der Pferdeart Pony in Tarifzone 1 und einem Alter bis 16 Jahre berechnet.",
         "Die Uelzener nennt für ihre Pferde-OP-Versicherung einen Einstiegspreis ab 46,09 Euro im Monat.",
-        "Rasse und Alter beeinflussen bei der Allianz den Beitrag.",
-        "Eine höhere vereinbarte Selbstbeteiligung kann die monatlichen Beiträge senken."
+        "Das Uelzener Preisbeispiel nennt eine Erstattungshöhe von 15.000 Euro pro Versicherungsjahr.",
+        "Das Uelzener Preisbeispiel enthält 1.000 Euro Selbstbeteiligung pro Versicherungsjahr."
       ],
       "fresh_research_reference_date": "2026-12-09"
     },
@@ -52,22 +52,22 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "source_title": "Allianz – Pferde OP-Versicherung",
-        "evidence_text": "ab 15,23 € pro Monat",
-        "evidence_text_sha256": "8a5995d1ddb953b3a615a9262a65b8b45ed0fd1eff9f93d91fccc249dc10cca0",
-        "statement": "Die Allianz nennt einen Einstiegspreis ab 15,23 Euro monatlich für ihren Basis-OP-Schutz; es handelt sich nicht um einen allgemeinen Marktpreis.",
+        "source_url": "https://www.ruv.de/tierversicherung/pferdeversicherung/pferde-op-versicherung",
+        "source_title": "R+V – Pferde-OP-Versicherung",
+        "evidence_text": "ab 21,71 EUR pro Monat",
+        "evidence_text_sha256": "eeb4a8dfeac9706c1f7755fe5d19a1953ef240ddcf95e9bd081e4708bca1ac4d",
+        "statement": "R+V nennt für ihren Basis-OP-Schutz einen Einstiegspreis ab 21,71 Euro monatlich.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F2": {
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "source_title": "Allianz – Pferde OP-Versicherung",
-        "evidence_text": "Alter: 2 Monate",
-        "evidence_text_sha256": "f2f056921140ac153d38e75ec2cfacc1957eafd5cdfbe7a67761c48e36b45885",
-        "statement": "Das Allianz-Preisbeispiel gilt für ein weibliches zwei Monate altes Reitpony ohne Vorerkrankungen und mit 20 Prozent Selbstbeteiligung.",
+        "source_url": "https://uelzener.de/versicherungen-preise/",
+        "source_title": "Uelzener – Preisinformationen",
+        "evidence_text": "Pony, Stute, Tarifzone 1, Pferdealter bis 16 Jahre",
+        "evidence_text_sha256": "2e661b873c59c0044af8816dcbf179d7961e9a77d64dd2219cd56f6ba764e854",
+        "statement": "Der Uelzener Einstiegspreis ist für eine Stute der Pferdeart Pony in Tarifzone 1 und einem Alter bis 16 Jahre berechnet.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -85,22 +85,22 @@
         ]
       },
       "F4": {
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "source_title": "Allianz – Pferde OP-Versicherung",
-        "evidence_text": "Rasse und Alter",
-        "evidence_text_sha256": "5c8bef38181038ef2dd95948cb67709b326df2e5cc3b8d545dbb5ae087032006",
-        "statement": "Rasse und Alter beeinflussen bei der Allianz den Beitrag.",
+        "source_url": "https://uelzener.de/versicherungen-preise/",
+        "source_title": "Uelzener – Preisinformationen",
+        "evidence_text": "Erstattungshöhe 15.000 € pro Versicherungsjahr",
+        "evidence_text_sha256": "26d0284f767c76710ba9b78b553054ff0b7c809a09f53ead9734bd38b3f2a5b2",
+        "statement": "Das Uelzener Preisbeispiel nennt eine Erstattungshöhe von 15.000 Euro pro Versicherungsjahr.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F5": {
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "source_title": "Allianz – Pferde OP-Versicherung",
-        "evidence_text": "Selbstbeteiligung",
-        "evidence_text_sha256": "24bbc313034856374da29fcff02d1819e2421f2ee6e8cf9ab39fea9ddd183547",
-        "statement": "Eine höhere vereinbarte Selbstbeteiligung kann die monatlichen Beiträge senken.",
+        "source_url": "https://uelzener.de/versicherungen-preise/",
+        "source_title": "Uelzener – Preisinformationen",
+        "evidence_text": "1.000 € Selbstbeteiligung pro Versicherungsjahr",
+        "evidence_text_sha256": "99844f6035b12ffb7a4def7fc3fff73a029054bd94bf780f3bc84d5ee05164d0",
+        "statement": "Das Uelzener Preisbeispiel enthält 1.000 Euro Selbstbeteiligung pro Versicherungsjahr.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -127,16 +127,27 @@
         "href": "/category/pferde-op-versicherung-tarife-und-kosten/",
         "anchor": "Tarife & Kosten Pferde-OP-Versicherung",
         "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-versicherungen-und-recht/pferde-op-versicherung/",
+        "anchor": "Pferde-OP-Versicherung",
+        "block": "further_information"
       }
     ],
     "link_registry": [
       {
         "href": "/category/pferde-op-versicherung-tarife-und-kosten/",
         "active": true
+      },
+      {
+        "href": "/wissen/wissen-versicherungen-und-recht/pferde-op-versicherung/",
+        "active": true
       }
     ],
     "runtime_link_roles": [
-      "parent_category"
+      "parent_category",
+      "further_information"
     ],
     "wordpress_category": {
       "id": 0,
@@ -149,7 +160,8 @@
       "OP",
       "Versicherung",
       "Monatsbeitrag",
-      "Selbstbeteiligung"
+      "Selbstbeteiligung",
+      "Pferde-OP-Versicherung"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
