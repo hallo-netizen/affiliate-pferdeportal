@@ -16,27 +16,23 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.equiva.com/heiniger-akku-schermaschine-xplorer-31-23-inkl.-2-akkus-443085",
-          "source_title": "EQUIVA – Heiniger Xplorer"
+          "source_url": "https://www.waldhausen.com/pflege-haltung/putzartikel/schermaschine-scheren/",
+          "source_title": "Waldhausen – Schermaschine & Scheren"
         },
         {
-          "source_url": "https://www.equiva.com/aesculap-schermaschinen-set-bonum-inkl.-1-akku-579457",
-          "source_title": "EQUIVA – Aesculap Bonum"
+          "source_url": "https://www.waldhausen.com/waldhausen-akku-schermaschine-klein/573200/",
+          "source_title": "Waldhausen – Akku-Schermaschine klein"
         },
         {
-          "source_url": "https://www.equiva.com/clipster-akkuschermaschine-delox-1249718-57544038",
-          "source_title": "EQUIVA – Clipster DeloX"
-        },
-        {
-          "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
-          "source_title": "EQUIVA – Pferdeschur"
+          "source_url": "https://eu.worldhorsewelfare.org/advice/clipping-horses",
+          "source_title": "World Horse Welfare – Clipping horses"
         }
       ],
       "claims": [
-        "EQUIVA nennt für den Heiniger Xplorer eine Akkulaufzeit bis zu zwei Stunden; dies ist eine Angebotsangabe, kein unabhängiger Testsieg.",
-        "Für das Aesculap Bonum Set nennt EQUIVA eine Laufzeit von 80 Minuten; diese Produktangabe ist kein unabhängiges Testergebnis.",
-        "Für Clipster DeloX wird eine fünfstufige Schurhöheneinstellung angegeben; daraus folgt kein Testsieg.",
-        "Ein Trimmer ist für Details an Kopf und Beinen gedacht, weshalb Vollschur- und Detailgeräte nicht ungeprüft gleichgesetzt werden sollten."
+        "Waldhausen führt Akku-Schermaschinen als eigene Produkte; eine Produktliste belegt keinen unabhängigen Testsieg.",
+        "Das kleine Waldhausen-Gerät dient empfindlichen Körperpartien und Kanten.",
+        "Die Temperatur der Schermesser sollte während der Schur kontrolliert werden.",
+        "Sauberes, trockenes Fell und scharfe Schermesser erleichtern die Schur."
       ],
       "fresh_research_reference_date": "2026-12-09"
     },
@@ -59,44 +55,44 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.equiva.com/heiniger-akku-schermaschine-xplorer-31-23-inkl.-2-akkus-443085",
-        "source_title": "EQUIVA – Heiniger Xplorer",
-        "evidence_text": "Akkulaufzeit bis zu 2 Stunden",
-        "evidence_text_sha256": "ff107b6608c2299147942c6a13058fadf5c4774505eff694b10778f656d6ea01",
-        "statement": "EQUIVA nennt für den Heiniger Xplorer eine Akkulaufzeit bis zu zwei Stunden; dies ist eine Angebotsangabe, kein unabhängiger Testsieg.",
+        "source_url": "https://www.waldhausen.com/pflege-haltung/putzartikel/schermaschine-scheren/",
+        "source_title": "Waldhausen – Schermaschine & Scheren",
+        "evidence_text": "Waldhausen Akku-Schermaschine",
+        "evidence_text_sha256": "af8c5805999a38bfcf6c8df1e695abb6d5da9e3788010b53721e9fafe8892949",
+        "statement": "Waldhausen führt Akku-Schermaschinen als eigene Produkte; eine Produktliste belegt keinen unabhängigen Testsieg.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F2": {
-        "source_url": "https://www.equiva.com/aesculap-schermaschinen-set-bonum-inkl.-1-akku-579457",
-        "source_title": "EQUIVA – Aesculap Bonum",
-        "evidence_text": "Lange Akkulaufzeit von 80 Minuten",
-        "evidence_text_sha256": "b15a486d9963748e971e764939029645a1fb246f8c3fb86fac03ba14e3e092b5",
-        "statement": "Für das Aesculap Bonum Set nennt EQUIVA eine Laufzeit von 80 Minuten; diese Produktangabe ist kein unabhängiges Testergebnis.",
+        "source_url": "https://www.waldhausen.com/waldhausen-akku-schermaschine-klein/573200/",
+        "source_title": "Waldhausen – Akku-Schermaschine klein",
+        "evidence_text": "empfindsamer Körperpartien oder Kanten",
+        "evidence_text_sha256": "818e56357f39aea79d10b7ba940ef7df0d28ffd06bc47f64246feb4bf98213a5",
+        "statement": "Das kleine Waldhausen-Gerät dient empfindlichen Körperpartien und Kanten.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F3": {
-        "source_url": "https://www.equiva.com/clipster-akkuschermaschine-delox-1249718-57544038",
-        "source_title": "EQUIVA – Clipster DeloX",
-        "evidence_text": "Fünfstufige Schurhöheneinstellung",
-        "evidence_text_sha256": "e08038c22e315c0caacf6031a998ffa167bdb20e66263ac4ac63b07823436844",
-        "statement": "Für Clipster DeloX wird eine fünfstufige Schurhöheneinstellung angegeben; daraus folgt kein Testsieg.",
+        "source_url": "https://eu.worldhorsewelfare.org/advice/clipping-horses",
+        "source_title": "World Horse Welfare – Clipping horses",
+        "evidence_text": "Check the temperature of the clipper blades",
+        "evidence_text_sha256": "2a0d0be447634c388d0cf18bdfef9a36375573a0b04fdd3650e6d31bf375d409",
+        "statement": "Die Temperatur der Schermesser sollte während der Schur kontrolliert werden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F4": {
-        "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
-        "source_title": "EQUIVA – Pferdeschur",
-        "evidence_text": "Trimmer eignet sich für Details an Kopf und Beinen",
-        "evidence_text_sha256": "134a11dd14ebf8bbf291160ede53f991c0aeca6fadb1298797621c107f3c6fd7",
-        "statement": "Ein Trimmer ist für Details an Kopf und Beinen gedacht, weshalb Vollschur- und Detailgeräte nicht ungeprüft gleichgesetzt werden sollten.",
+        "source_url": "https://eu.worldhorsewelfare.org/advice/clipping-horses",
+        "source_title": "World Horse Welfare – Clipping horses",
+        "evidence_text": "Clipping clean, dry coats with sharp clipper blades",
+        "evidence_text_sha256": "eff6b3d435398e45aaf8fe62636b0fd733b817319924a673a63589f4330f9904",
+        "statement": "Sauberes, trockenes Fell und scharfe Schermesser erleichtern die Schur.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
