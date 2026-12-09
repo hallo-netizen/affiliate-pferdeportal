@@ -1,0 +1,24 @@
+{
+  "status": "TESTKANDIDAT_NICHT_LIVE",
+  "source": "protocol/PROJECT_MEMORY/PROJEKTE/HOBBYRAUSCH/PLUGINS/ISOLIERTE_PLUGINS/HD-009-AFFILIATE-ZENTRALE/CANDIDATES/HOBBY_DEPOT_AFFILIATE_HD009_0.1.49_AMAZON_BANNER_NUR_TEST.zip",
+  "version": "0.1.50",
+  "article_inventory": "Hobby-Mini-Export-261209-110228.json",
+  "article_topics": 237,
+  "local_isolated_php_tests_passed": 246,
+  "local_isolated_php_tests_failed": 0,
+  "original_zip_entries_crc_checked": 42,
+  "new_zip_entries_crc_checked": 43,
+  "unchanged_original_entries": 41,
+  "changed_existing_entries": [
+    "affiliate-portal-router/hobby-depot-affiliate-router.php"
+  ],
+  "added_entries": [
+    "affiliate-portal-router/assets/hdar-amazon-article-topics-v1.json"
+  ],
+  "new_zip_bytes": 2243882,
+  "limitations": [
+    "PHP-Test isoliert mit Original-Resolver und zwei echten Registereinträgen, nicht vollständiger WordPress-Lauf",
+    "Neue/geänderte Titel ohne eindeutiges Produktwort nutzen vorhandenen Hobby-Fallback; keine vollständige inhaltliche Gewähr für zukünftige Titel",
+    "Kein Live-Test, keine Live-Freigabe, keine Änderung an CURRENT oder Design"
+  ]
+}
