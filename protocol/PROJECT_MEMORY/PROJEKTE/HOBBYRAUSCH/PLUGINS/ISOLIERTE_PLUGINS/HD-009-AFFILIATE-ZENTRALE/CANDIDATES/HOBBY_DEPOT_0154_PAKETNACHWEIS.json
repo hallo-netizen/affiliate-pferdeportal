@@ -1,0 +1,19 @@
+{
+  "base": "0.1.53",
+  "version": "0.1.54",
+  "status": "TEST_ONLY_NO_INSTALL",
+  "changes": [
+    "Preserve mandatory banner correction",
+    "Reuse exact prepared article register and exact title/category-bound post metadata",
+    "Move existing title-based proposal to normal post save; no title-derived article product on missing frontend record",
+    "Mark unresolved topics in banner markup",
+    "Preserve original category product families, visual rendering and tracking"
+  ],
+  "entries": 43,
+  "unchanged_other_compressed_entries": 42,
+  "modified_entry": "affiliate-portal-router/hobby-depot-affiliate-router.php",
+  "original_and_new_crc_verified": true,
+  "full_php_lint": false,
+  "full_wordpress_test": false,
+  "live_test": false
+}
