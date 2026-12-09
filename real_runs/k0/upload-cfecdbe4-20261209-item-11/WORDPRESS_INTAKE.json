@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welches Futter hilft meinem Pferd beim Zunehmen?",
+      "target_keyword": "Was kann ich meinem Pferd füttern, damit es zunimmt?",
+      "category": "pferdeernaehrung-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "596c8aab1177f8f7b9a30d84abb8c5a8ba2d6460a5ff3bfbbf902df373b780ba"
+    }
+  ],
+  "batch_sha256": "52075e44a6aeb163d23454dfafb964343921bd21a75e2452281def94c4caed2c"
+}

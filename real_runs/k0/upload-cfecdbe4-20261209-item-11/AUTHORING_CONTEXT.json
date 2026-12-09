@@ -1,0 +1,166 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welches Futter hilft meinem Pferd beim Zunehmen?",
+    "target_keyword": "Was kann ich meinem Pferd füttern, damit es zunimmt?",
+    "category": "pferdeernaehrung-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "596c8aab1177f8f7b9a30d84abb8c5a8ba2d6460a5ff3bfbbf902df373b780ba"
+  },
+  "content_profile": {
+    "search_intent": "Futteroptionen für ein Pferd zur Gewichtszunahme allgemein verstehen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Nutritional Requirements of Horses"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-underweight-horse",
+          "source_title": "University of Minnesota Extension – Caring for the underweight horse"
+        }
+      ],
+      "claims": [
+        "Qualitativ besseres Raufutter ist ein Ansatz, um die Energieversorgung bei einem zu dünnen Pferd zu verbessern.",
+        "Fettreiches Kraftfutter kann schrittweise ergänzt werden.",
+        "Bei stark abgemagerten Pferden muss die Futtersteigerung tierärztlich begleitet werden; eine abrupte hohe Futtergabe birgt Risiken.",
+        "Eine getrennte Fütterung kann bei Futterkonkurrenz sicherstellen, dass ein Pferd tatsächlich seine Ration aufnimmt.",
+        "Vor einer Futtersteigerung sollten unter anderem Zahnprobleme, Schmerzen und andere gesundheitliche Ursachen abgeklärt werden."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Was kann ich meinem Pferd füttern, damit es zunimmt?",
+      "topic": "Welches Futter hilft meinem Pferd beim Zunehmen?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdeernaehrung-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welches Futter hilft meinem Pferd beim Zunehmen?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Nutritional Requirements of Horses",
+        "evidence_text": "Providing better-quality forage",
+        "evidence_text_sha256": "55ad3bd06a632b1d3422eac6f8694d8d658f833646589a76ae8ce5e3048d1eeb",
+        "statement": "Qualitativ besseres Raufutter ist ein Ansatz, um die Energieversorgung bei einem zu dünnen Pferd zu verbessern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Nutritional Requirements of Horses",
+        "evidence_text": "slowly adding a high-fat concentrate",
+        "evidence_text_sha256": "f4a40f20daf891af6c183920d04a867f2f01d42cf1da2914154e3db265d192b3",
+        "statement": "Fettreiches Kraftfutter kann schrittweise ergänzt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Nutritional Requirements of Horses",
+        "evidence_text": "rapid introduction of food should be avoided",
+        "evidence_text_sha256": "159792d5d598155c99eac1f218a6a0ab6849095c04562f5f22be8fc19d6084e9",
+        "statement": "Bei stark abgemagerten Pferden muss die Futtersteigerung tierärztlich begleitet werden; eine abrupte hohe Futtergabe birgt Risiken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-the-underweight-horse",
+        "source_title": "University of Minnesota Extension – Caring for the underweight horse",
+        "evidence_text": "separate the horse from the herd for meals",
+        "evidence_text_sha256": "a2a29e5f26c2b704f578ff7efae6fac9d5da5ee83d4709fc13c518293ef4b470",
+        "statement": "Eine getrennte Fütterung kann bei Futterkonkurrenz sicherstellen, dass ein Pferd tatsächlich seine Ration aufnimmt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Nutritional Requirements of Horses",
+        "evidence_text": "dental or other health concerns, pain",
+        "evidence_text_sha256": "9bb5f80a97ccfef861b611f17e890844c812f0464d5576697cffeea0ef077849",
+        "statement": "Vor einer Futtersteigerung sollten unter anderem Zahnprobleme, Schmerzen und andere gesundheitliche Ursachen abgeklärt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "Pferdeernährung verstehen",
+        "block": "answer"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdeernaehrung-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Futter",
+      "Zunehmen",
+      "Heu",
+      "Energie",
+      "Körpergewicht"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort, erläuterten Einzelangaben und einer praktischen Zusammenfassung ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
