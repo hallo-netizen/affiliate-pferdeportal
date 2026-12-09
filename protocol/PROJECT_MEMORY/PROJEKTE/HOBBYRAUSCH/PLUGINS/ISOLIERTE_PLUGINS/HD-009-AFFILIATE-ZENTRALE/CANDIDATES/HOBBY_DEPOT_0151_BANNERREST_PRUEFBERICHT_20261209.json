@@ -1,0 +1,267 @@
+{
+    "scope": "Exact isolated empty-banner method from archived 0.1.50 with WordPress and central rendering simulated; no full WordPress, no live test",
+    "summary": {
+        "0.1.50": {
+            "pass": 14,
+            "fail": 4
+        },
+        "0.1.51": {
+            "pass": 18,
+            "fail": 0
+        }
+    },
+    "cases": [
+        {
+            "version": "0.1.50",
+            "case": "ordinary",
+            "pass": true,
+            "banner_count": 1,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "calculator",
+            "pass": false,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "manual_product",
+            "pass": false,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "manual_other",
+            "pass": false,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "existing_amazon",
+            "pass": true,
+            "banner_count": 1,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "other_inline_slot",
+            "pass": false,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "disabled",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "not_post",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "not_loop",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "not_main",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "admin",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "feed",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "preview",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "password",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "provider_off",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "explicit_opt_out",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "empty",
+            "pass": true,
+            "banner_count": 1,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.50",
+            "case": "no_post",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "ordinary",
+            "pass": true,
+            "banner_count": 1,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "calculator",
+            "pass": true,
+            "banner_count": 1,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "manual_product",
+            "pass": true,
+            "banner_count": 1,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "manual_other",
+            "pass": true,
+            "banner_count": 1,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "existing_amazon",
+            "pass": true,
+            "banner_count": 1,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "other_inline_slot",
+            "pass": true,
+            "banner_count": 1,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "disabled",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "not_post",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "not_loop",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "not_main",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "admin",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "feed",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "preview",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "password",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "provider_off",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "explicit_opt_out",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "empty",
+            "pass": true,
+            "banner_count": 1,
+            "existing_content_unchanged": true
+        },
+        {
+            "version": "0.1.51",
+            "case": "no_post",
+            "pass": true,
+            "banner_count": 0,
+            "existing_content_unchanged": true
+        }
+    ]
+}

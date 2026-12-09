@@ -1,0 +1,17 @@
+{
+  "status": "TEST_ONLY_NO_INSTALL",
+  "original_zip": "60e79ba6d9debe3a1cdc4e0e82edd7bbae4c40ec",
+  "new_zip_blob": "8d78530ad9184386b06be7aed69830f4a64dffca",
+  "entries": 43,
+  "unchanged_entries": 42,
+  "changed_entry": "affiliate-portal-router/hobby-depot-affiliate-router.php",
+  "old_method_exact_match": true,
+  "new_method_isolated_test": "18/18",
+  "old_method_isolated_test": "14/18",
+  "local_header_central_directory_updated": true,
+  "changed_entry_crc_verified": true,
+  "other_entry_compressed_bytes_identical": true,
+  "full_php_lint": false,
+  "full_wordpress_test": false,
+  "live_test": false
+}
