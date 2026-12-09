@@ -92,6 +92,7 @@ K0_OWN_PORTAL_SOURCE_HOSTS = frozenset({
 # One verified association document is published from its own dedicated
 # cloud bucket; never allow the whole shared hosting provider.
 K0_OFFICIAL_HOSTED_PATHS = {
+    'www.schermesser-schleifen.de': ('/Schermaschinen/HAUPTNER-Schermaschine-Electric-2000-PLUS-mit-Messer-Standard-Pferde-3-mm-PS86872-PS86833::1989.html',), # exact Franz Gattinger KG first-party retail offer, HRA 77241, verified 2026-12-09; not manufacturer or independent test
     'www.ipzv-versicherungen.de': ('/_files/ugd/71ecd4_2249764e4db04c52b7d9ead7bab91400.pdf', '/pferde-op-versicherung'), # Original Baloise ABPO 2022 BAS 8266 09.25; verified cover, registered tied representative Schuetz & Thies HRA 203913, D-GECU-HRX7K-07, 2026-12-03
     'pub-mediabox-storage.rxweb-prd.com': ('/exhibitor/document/exh-c4a8b5b9-209b-4b92-af21-812f8708abdb/94700e4b-51f3-4f15-a329-5d6db694a499.pdf',), # Sirius manufacturer catalogue hosted by trade fair, verified pages 16, 42, 48
     'www.weijer.nl': ('/cms/pdf/Brochure%20Sirius%20Paardentrailers%202024_v5-Weijer_logo_verkleind.pdf',), # exact Sirius manufacturer catalogue hosted by named distributor; cover and pp. 16, 40, 46 visually verified 2026-12-02
