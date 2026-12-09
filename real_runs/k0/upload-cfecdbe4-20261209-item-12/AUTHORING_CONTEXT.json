@@ -139,16 +139,27 @@
         "href": "/category/pferdegesundheit-verstehen/",
         "anchor": "Pferdegesundheit verstehen",
         "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/gesundheit-senioren-seniorenfutter/",
+        "anchor": "Seniorenfutter",
+        "block": "further_information"
       }
     ],
     "link_registry": [
       {
         "href": "/category/pferdegesundheit-verstehen/",
         "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/gesundheit-senioren-seniorenfutter/",
+        "active": true
       }
     ],
     "runtime_link_roles": [
-      "parent_category"
+      "parent_category",
+      "further_information"
     ],
     "wordpress_category": {
       "id": 0,
@@ -161,7 +172,8 @@
       "Fütterung",
       "Zähne",
       "Parasiten",
-      "Tierarzt"
+      "Tierarzt",
+      "Seniorenfutter"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
