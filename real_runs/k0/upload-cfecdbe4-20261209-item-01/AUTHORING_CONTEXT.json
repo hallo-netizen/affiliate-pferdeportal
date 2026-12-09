@@ -126,8 +126,8 @@
       },
       {
         "role": "further_information",
-        "href": "/wissen/wissen-versicherungen-und-recht/pferdekrankenversicherung/",
-        "anchor": "Pferdekrankenversicherung",
+        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
+        "anchor": "Notfallcheckliste",
         "block": "further_information"
       }
     ],
@@ -137,7 +137,7 @@
         "active": true
       },
       {
-        "href": "/wissen/wissen-versicherungen-und-recht/pferdekrankenversicherung/",
+        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
         "active": true
       }
     ],
@@ -157,7 +157,7 @@
       "Gebührensatz",
       "Untersuchung",
       "Bein",
-      "Pferdekrankenversicherung"
+      "Notfallcheckliste"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
