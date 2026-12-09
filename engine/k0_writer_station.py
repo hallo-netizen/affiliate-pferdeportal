@@ -18,6 +18,10 @@ AUTHORING_CONTEXT_CONTRACT='K0_AUTHORING_CONTEXT_V1'
 # Official institutions/providers are intentionally curated, never inferred
 # from arbitrary self-declared source labels, domains ending in .org, or blogs.
 K0_OFFICIAL_SOURCE_HOSTS = frozenset({
+    'heiniger-large-animals.com', # Heiniger AG official manufacturer, legal notice and product page verified 2026-12-09
+    'hauptner-herberholz.de', # Hauptner und Richard Herberholz GmbH & Co. official manufacturer, publisher identity verified 2026-12-09
+    'lister-global.com', # Lister Shearing Equipment Ltd official manufacturer, company/contact and product page verified 2026-12-09
+    'landi.ch', # LANDI Schweiz AG official retailer and Agraro own-brand source, legal notice and product page verified 2026-12-09
     'kentucky-horsewear.com',  # Official first-party manufacturer; site footer NV Global International Products, verified 2026-12-07
     'kavalkade.de',  # Official Kavalkade GmbH manufacturer, Warendorf
     'extension.missouri.edu',  # Official University of Missouri Extension, institutional publisher, verified 2026-12-07
