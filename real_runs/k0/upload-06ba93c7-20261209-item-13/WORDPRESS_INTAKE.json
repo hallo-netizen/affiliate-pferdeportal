@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Schermaschinen für Pferde bei Amazon auswählen",
+      "target_keyword": "schermaschine pferd amazon",
+      "category": "schermaschinen-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "7f07a9435dc6b7998aaedf226d60ca2bca698c1780348cd0c3e38969d9642f19"
+    }
+  ],
+  "batch_sha256": "61e493a73d9093c20e8b52901899fd3dc5a44b70011d15c0ef77c1675bda8bf0"
+}
