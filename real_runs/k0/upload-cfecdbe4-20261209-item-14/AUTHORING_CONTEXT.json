@@ -16,20 +16,12 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
-          "source_title": "MSD Veterinary Manual – Nutritional Requirements"
-        },
-        {
           "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
           "source_title": "MSD Veterinary Manual – Feeding Practices in Horses"
         },
         {
           "source_url": "https://www.msdvetmanual.com/toxicology/mycotoxicoses/fumonisin-toxicosis-in-animals?autoredirectid=16893",
           "source_title": "MSD Veterinary Manual – Fumonisin Toxicosis"
-        },
-        {
-          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
-          "source_title": "MSD Veterinary Manual – Nutritional Requirements of Horses"
         }
       ],
       "claims": [
@@ -60,8 +52,8 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
-        "source_title": "MSD Veterinary Manual – Nutritional Requirements",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
         "evidence_text": "Sorghum grain (milo) and wheat should be fed with care",
         "evidence_text_sha256": "01efa5586303bdbe45371fbc160fe6d101914bb4babf64b67437aff6fb4f7e88",
         "statement": "Sorghum und Weizen sollten wegen ihrer Zusammensetzung und ihres Stärkegehalts vorsichtig eingesetzt werden; sie sind nicht pauschal in jeder Form verboten.",
@@ -93,8 +85,8 @@
         ]
       },
       "F4": {
-        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
-        "source_title": "MSD Veterinary Manual – Nutritional Requirements of Horses",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
         "evidence_text": "All grains (ie, corn, oats, barley) are deficient in calcium",
         "evidence_text_sha256": "1fda0a764137ed0653db47f9527a1edf17cfa7246bd306e0dc8645bf52297036",
         "statement": "Übliche Futtergetreide wie Mais, Hafer und Gerste benötigen einen Ausgleich in der Gesamtration.",
@@ -135,16 +127,27 @@
         "href": "/category/pferdeernaehrung-verstehen/",
         "anchor": "Pferdeernährung verstehen",
         "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-kraftfutter/hafer/",
+        "anchor": "Hafer",
+        "block": "further_information"
       }
     ],
     "link_registry": [
       {
         "href": "/category/pferdeernaehrung-verstehen/",
         "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-kraftfutter/hafer/",
+        "active": true
       }
     ],
     "runtime_link_roles": [
-      "parent_category"
+      "parent_category",
+      "further_information"
     ],
     "wordpress_category": {
       "id": 0,
@@ -158,7 +161,8 @@
       "Weizen",
       "Mais",
       "Schimmel",
-      "Stärke"
+      "Stärke",
+      "Hafer"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
