@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Akkuschermaschinen von Lister für Pferde nach Einsatzbereich auswählen",
+      "target_keyword": "akku schermaschine pferd lister",
+      "category": "schermaschinen-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "534289f5875829a22a5542e4310dbb92feb4a6bd0d513be6f1c4f802e5270753"
+    }
+  ],
+  "batch_sha256": "a9c430379acb7533982372bb7c8ac9e604b4b2b7632d350ce5c8396ec92048a9"
+}

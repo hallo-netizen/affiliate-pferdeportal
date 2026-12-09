@@ -1,0 +1,176 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Akkuschermaschinen von Lister für Pferde nach Einsatzbereich auswählen",
+    "target_keyword": "akku schermaschine pferd lister",
+    "category": "schermaschinen-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "534289f5875829a22a5542e4310dbb92feb4a6bd0d513be6f1c4f802e5270753"
+  },
+  "content_profile": {
+    "search_intent": "Akku-Schermaschinen der Marke Lister für Pferde passend auswählen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.lister-global.com/products/clippers-trimmers-and-handpieces/lister-eclipse/",
+          "source_title": "Lister – Eclipse"
+        },
+        {
+          "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
+          "source_title": "EQUIVA – Pferdeschur"
+        }
+      ],
+      "claims": [
+        "Lister nennt für den Eclipse einen Lithium-Ionen-Akku im Lieferumfang.",
+        "Der Eclipse wird mit Reinigungsbürste und feinem Schermesser angeboten.",
+        "Lister beschreibt den Eclipse 2.0 mit verbesserter Geräusch- und Vibrationsreduzierung.",
+        "Für Detailarbeiten an Kopf und Beinen ist ein Trimmer eine eigene Geräteklasse."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "akku schermaschine pferd lister",
+      "topic": "Akkuschermaschinen von Lister für Pferde nach Einsatzbereich auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "schermaschinen-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Akku-Schermaschinen der Marke Lister für Pferde passend auswählen",
+      "decision_criteria": [
+        "Einsatzbereich und Schurergebnis",
+        "Stromversorgung und Handhabung",
+        "Lieferumfang und Zubehör"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.lister-global.com/products/clippers-trimmers-and-handpieces/lister-eclipse/",
+        "source_title": "Lister – Eclipse",
+        "evidence_text": "Eclipse Clipper, one lithium ion battery",
+        "evidence_text_sha256": "18886f16681582d899793634cfc8562dd6bb1885f548133b8f35145e184fda02",
+        "statement": "Lister nennt für den Eclipse einen Lithium-Ionen-Akku im Lieferumfang.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.lister-global.com/products/clippers-trimmers-and-handpieces/lister-eclipse/",
+        "source_title": "Lister – Eclipse",
+        "evidence_text": "cleaning brush, fine blade",
+        "evidence_text_sha256": "122591da9858359dfe9daef3607214e6b6878c14b9fd0987bc364865af40e2ab",
+        "statement": "Der Eclipse wird mit Reinigungsbürste und feinem Schermesser angeboten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.lister-global.com/products/clippers-trimmers-and-handpieces/lister-eclipse/",
+        "source_title": "Lister – Eclipse",
+        "evidence_text": "advanced noise reduction, lower vibration",
+        "evidence_text_sha256": "cee6bb0708d2cf5417caa87072f459eb06185187a01b2bc9137ce677e832a25f",
+        "statement": "Lister beschreibt den Eclipse 2.0 mit verbesserter Geräusch- und Vibrationsreduzierung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
+        "source_title": "EQUIVA – Pferdeschur",
+        "evidence_text": "Trimmer eignet sich für Details an Kopf und Beinen",
+        "evidence_text_sha256": "134a11dd14ebf8bbf291160ede53f991c0aeca6fadb1298797621c107f3c6fd7",
+        "statement": "Für Detailarbeiten an Kopf und Beinen ist ein Trimmer eine eigene Geräteklasse.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/schermaschinen-beratung/",
+        "anchor": "Beratung Schermaschinen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/ausruestung/ausruestung-pflegezubehoer/schermaschinen/",
+        "anchor": "Schermaschinen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/schermaschinen-beratung/",
+        "active": true
+      },
+      {
+        "href": "/ausruestung/ausruestung-pflegezubehoer/schermaschinen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "schermaschinen-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Schermaschine",
+      "Schermaschinen",
+      "Akkuschermaschine",
+      "Akku",
+      "Schur",
+      "Laufzeit",
+      "Schermesser",
+      "Einsatzbereich",
+      "Trimmer",
+      "Gerät",
+      "Geräte",
+      "Auswahl",
+      "Zubehör"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort und erläuterten Einzelangaben ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
