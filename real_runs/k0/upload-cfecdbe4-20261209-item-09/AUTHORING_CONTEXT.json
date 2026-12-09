@@ -1,0 +1,174 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Sind Haferflocken für Pferde geeignet?",
+    "target_keyword": "Sind Haferflocken für Pferde geeignet?",
+    "category": "hafer-faq",
+    "article_type": "FAQ",
+    "plan_slot": "11d65056a06b5ef0afe513593e1dfa0e0c4e4ae610e5f64e92edfb8d9945ff89"
+  },
+  "content_profile": {
+    "search_intent": "Eignung von Haferflocken als Pferdefutter verstehen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.pavo-futter.de/beratung/der-richtige-hafer-im-pferdefutter/",
+          "source_title": "Pavo – Der richtige Hafer im Pferdefutter"
+        },
+        {
+          "source_url": "https://www.st-hippolyt.de/produkte/creal-basics-schwarzhaferflocken/",
+          "source_title": "St. Hippolyt – C’Real Basics Schwarzhafer-Flocken"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/horse-owners/selecting-and-providing-a-home-for-a-horse/providing-a-home-for-a-horse",
+          "source_title": "MSD Veterinary Manual – Providing a Home for a Horse"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Nutritional Requirements of Horses"
+        }
+      ],
+      "claims": [
+        "Haferflocken sind gewalzte Haferkörner und eine im Pferdefutter verwendete Getreideform.",
+        "St. Hippolyt bietet verarbeitete Schwarzhaferflocken ausdrücklich als Pferdefutter an.",
+        "Verarbeiteter Hafer muss frisch und trocken gelagert werden, weil er leicht verdirbt.",
+        "Hafer ist für Pferde gut verdaulich, aber als Kraftfutter an den Energiebedarf anzupassen.",
+        "Hafer ersetzt kein ausgewogen mineralisiertes Futter; Getreide enthält relativ wenig Calcium."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Sind Haferflocken für Pferde geeignet?",
+      "topic": "Sind Haferflocken für Pferde geeignet?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "hafer-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Sind Haferflocken für Pferde geeignet?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.pavo-futter.de/beratung/der-richtige-hafer-im-pferdefutter/",
+        "source_title": "Pavo – Der richtige Hafer im Pferdefutter",
+        "evidence_text": "Walzhafer (Haferflocken)",
+        "evidence_text_sha256": "87e74d61f7ac6cf87711e317370da0b4200bf3f9d803ba621244a1c678366555",
+        "statement": "Haferflocken sind gewalzte Haferkörner und eine im Pferdefutter verwendete Getreideform.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.st-hippolyt.de/produkte/creal-basics-schwarzhaferflocken/",
+        "source_title": "St. Hippolyt – C’Real Basics Schwarzhafer-Flocken",
+        "evidence_text": "Der Schwarzhafer wird gepeelt, flockiert und zu schmackhaften Flocken veredelt.",
+        "evidence_text_sha256": "c0612e958878ccc97913107ee626779eeb1d76d25040b61c9d753da9d3d99b01",
+        "statement": "St. Hippolyt bietet verarbeitete Schwarzhaferflocken ausdrücklich als Pferdefutter an.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.pavo-futter.de/beratung/der-richtige-hafer-im-pferdefutter/",
+        "source_title": "Pavo – Der richtige Hafer im Pferdefutter",
+        "evidence_text": "Gequetschter Hafer neigt nämlich schnell zur Schimmelpilzbildung.",
+        "evidence_text_sha256": "87d7937f8b222939d26ed44cd2421d1d0eaccfd899e42f2f334f2a2e58c09089",
+        "statement": "Verarbeiteter Hafer muss frisch und trocken gelagert werden, weil er leicht verdirbt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/selecting-and-providing-a-home-for-a-horse/providing-a-home-for-a-horse",
+        "source_title": "MSD Veterinary Manual – Providing a Home for a Horse",
+        "evidence_text": "Oats are a good choice because they are easy to digest.",
+        "evidence_text_sha256": "7a58822226b4d29fa0ee2db0db1fd2cce1773041de0cf89af5f1ee56a7f798f3",
+        "statement": "Hafer ist für Pferde gut verdaulich, aber als Kraftfutter an den Energiebedarf anzupassen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/nutritional-requirements-of-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Nutritional Requirements of Horses",
+        "evidence_text": "All grains (ie, corn, oats, barley) are deficient in calcium",
+        "evidence_text_sha256": "1fda0a764137ed0653db47f9527a1edf17cfa7246bd306e0dc8645bf52297036",
+        "statement": "Hafer ersetzt kein ausgewogen mineralisiertes Futter; Getreide enthält relativ wenig Calcium.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/hafer-faq/",
+        "anchor": "FAQ Hafer",
+        "block": "answer"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/hafer-faq/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "hafer-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Haferflocken",
+      "Pferd",
+      "Stärke",
+      "Fütterung",
+      "Raufutter"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort, erläuterten Einzelangaben und einer praktischen Zusammenfassung ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}

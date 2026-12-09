@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Sind Haferflocken für Pferde geeignet?",
+      "target_keyword": "Sind Haferflocken für Pferde geeignet?",
+      "category": "hafer-faq",
+      "article_type": "FAQ",
+      "plan_slot": "11d65056a06b5ef0afe513593e1dfa0e0c4e4ae610e5f64e92edfb8d9945ff89"
+    }
+  ],
+  "batch_sha256": "8e063714fa2a3c6ef59fa99862d189dc9a2927fbda7b63616679b9a326c743ce"
+}
