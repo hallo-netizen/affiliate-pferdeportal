@@ -1,0 +1,27 @@
+{
+  "contract": "K0_RESEARCH_RETURN_V1",
+  "status": "REPAIR_REQUIRED",
+  "owner": "SAME_RESEARCH_OWNER",
+  "identity": {
+    "title": "Schermaschinen von Hauptner für Pferde und ihre Auswahlkriterien",
+    "target_keyword": "hauptner schermaschine pferd",
+    "category": "schermaschinen-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "6c233906dc21e1beab20d05f7ee1ff789cbbee6f40f455a686b390129cedee36"
+  },
+  "run_instance_id": "run:04897576da05ff1db60ab0bc",
+  "return_to": "AUTHORING_CONTEXT.json",
+  "issues": [
+    {
+      "fact_id": "F1",
+      "reason": "RESEARCH_SOURCE_NOT_APPROVED_OFFICIAL",
+      "source_url": "https://www.hauptner-herberholz.de/Webshop/Tierzucht/Schermaschinen/PferdeschermaschineElectric2000PLUSweinrot.aspx"
+    },
+    {
+      "fact_id": "F4",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    }
+  ],
+  "next_action": "RESEARCH_AGAIN_OR_PROVE_ORIGINAL_SOURCE_AND_RESUBMIT_SAME_RUN",
+  "publish_allowed": false
+}
