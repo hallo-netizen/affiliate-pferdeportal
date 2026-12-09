@@ -16,8 +16,8 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://hauptner-herberholz.de/hauptner/CustomUpload/374O357O340O370O356O369O350O327O352O372O367O371O365O356O369O/Pferdeprospekt_deutsch.pdf",
-          "source_title": "Hauptner-Herberholz – Pferdeprospekt"
+          "source_url": "https://www.schermesser-schleifen.de/Schermaschinen/HAUPTNER-Schermaschine-Electric-2000-PLUS-mit-Messer-Standard-Pferde-3-mm-PS86872-PS86833::1989.html",
+          "source_title": "Franz Gattinger – Hauptner Electric 2000 PLUS"
         },
         {
           "source_url": "https://eu.worldhorsewelfare.org/advice/clipping-horses",
@@ -25,9 +25,9 @@
         }
       ],
       "claims": [
-        "Der Hauptner-Pferdeprospekt nennt für die Electric 2000 PLUS mit Standardscherkämmen eine Schnitthöhe von 3 mm.",
-        "Im Pferdeprospekt gibt Hauptner das Gewicht der Electric 2000 PLUS mit etwa 1025 Gramm an.",
-        "Der Prospekt nennt Scherkämme, Ölflasche und Anleitung im Koffer als Lieferumfang.",
+        "Der Fachhändler Franz Gattinger nennt für die Hauptner Electric 2000 PLUS mit Pferde-Standardschermesser eine Schnitthöhe von 3 mm.",
+        "Der Fachhändler nennt für die Hauptner Electric 2000 PLUS ein Gewicht von etwa 1025 Gramm.",
+        "Der Fachhändler gibt für die Hauptner Electric 2000 PLUS eine Betriebsspannung von 230 Volt Wechselstrom an.",
         "Die Temperatur der Schermesser sollte während der Schur kontrolliert werden."
       ],
       "fresh_research_reference_date": "2026-12-09"
@@ -56,33 +56,33 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://hauptner-herberholz.de/hauptner/CustomUpload/374O357O340O370O356O369O350O327O352O372O367O371O365O356O369O/Pferdeprospekt_deutsch.pdf",
-        "source_title": "Hauptner-Herberholz – Pferdeprospekt",
-        "evidence_text": "Schnitthöhe 3 mm",
-        "evidence_text_sha256": "f830221fffbb164a5f91be8dd014350556f9721a52d0116599bd40ceed4647e7",
-        "statement": "Der Hauptner-Pferdeprospekt nennt für die Electric 2000 PLUS mit Standardscherkämmen eine Schnitthöhe von 3 mm.",
+        "source_url": "https://www.schermesser-schleifen.de/Schermaschinen/HAUPTNER-Schermaschine-Electric-2000-PLUS-mit-Messer-Standard-Pferde-3-mm-PS86872-PS86833::1989.html",
+        "source_title": "Franz Gattinger – Hauptner Electric 2000 PLUS",
+        "evidence_text": "Schnitthöhe: 3 mm (Pferde-Standardschermesser)",
+        "evidence_text_sha256": "7d98e555567faba8403d0e75d8a1384ef86cbfb30ac594a78877df4c255dfd08",
+        "statement": "Der Fachhändler Franz Gattinger nennt für die Hauptner Electric 2000 PLUS mit Pferde-Standardschermesser eine Schnitthöhe von 3 mm.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://hauptner-herberholz.de/hauptner/CustomUpload/374O357O340O370O356O369O350O327O352O372O367O371O365O356O369O/Pferdeprospekt_deutsch.pdf",
-        "source_title": "Hauptner-Herberholz – Pferdeprospekt",
-        "evidence_text": "geringes Gewicht, ca. 1025 g",
-        "evidence_text_sha256": "73f8dfb70cb8a63372a0bb03f7e299fccf0c6ce0881b9ccf26f6094784611dfc",
-        "statement": "Im Pferdeprospekt gibt Hauptner das Gewicht der Electric 2000 PLUS mit etwa 1025 Gramm an.",
+        "source_url": "https://www.schermesser-schleifen.de/Schermaschinen/HAUPTNER-Schermaschine-Electric-2000-PLUS-mit-Messer-Standard-Pferde-3-mm-PS86872-PS86833::1989.html",
+        "source_title": "Franz Gattinger – Hauptner Electric 2000 PLUS",
+        "evidence_text": "Gewicht: ca. 1.025 g",
+        "evidence_text_sha256": "659e42749d249a1ab32242062250ee64c6c8c7cf7ffa28ea9eb36df334a60159",
+        "statement": "Der Fachhändler nennt für die Hauptner Electric 2000 PLUS ein Gewicht von etwa 1025 Gramm.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://hauptner-herberholz.de/hauptner/CustomUpload/374O357O340O370O356O369O350O327O352O372O367O371O365O356O369O/Pferdeprospekt_deutsch.pdf",
-        "source_title": "Hauptner-Herberholz – Pferdeprospekt",
-        "evidence_text": "Ölflasche und Anleitung im Kunststoff-Koffer",
-        "evidence_text_sha256": "37780510f1a5ab260e3db711c27481316261b6756d560e1aa8a40ad6c8fc11ef",
-        "statement": "Der Prospekt nennt Scherkämme, Ölflasche und Anleitung im Koffer als Lieferumfang.",
+        "source_url": "https://www.schermesser-schleifen.de/Schermaschinen/HAUPTNER-Schermaschine-Electric-2000-PLUS-mit-Messer-Standard-Pferde-3-mm-PS86872-PS86833::1989.html",
+        "source_title": "Franz Gattinger – Hauptner Electric 2000 PLUS",
+        "evidence_text": "Betriebsspannung: 230 Volt Wechselstrom",
+        "evidence_text_sha256": "1fc0b1b812d9f2b44bc15cae97a69af536a510582aa732b9a95bdca0e7c2a383",
+        "statement": "Der Fachhändler gibt für die Hauptner Electric 2000 PLUS eine Betriebsspannung von 230 Volt Wechselstrom an.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
