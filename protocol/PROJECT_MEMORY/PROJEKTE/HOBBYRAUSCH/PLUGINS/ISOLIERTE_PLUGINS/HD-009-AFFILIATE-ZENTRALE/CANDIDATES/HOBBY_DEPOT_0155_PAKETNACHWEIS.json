@@ -1,0 +1,114 @@
+{
+  "base": "0.1.54",
+  "version": "0.1.55",
+  "status": "TEST_ONLY_NO_INSTALL",
+  "source": "Hobby-Mini-Export-261209-110228.json",
+  "article_title_and_category_identity_match": 237,
+  "topic_changes": [
+    [
+      904810,
+      "Nähen",
+      "Nähzubehör für Anfänger"
+    ],
+    [
+      904844,
+      "Mondbeobachtung",
+      "Mondkarten"
+    ],
+    [
+      904982,
+      "Airbrush",
+      "Airbrush-Schablonen und Motivvorlagen"
+    ],
+    [
+      905117,
+      "Airbrush Helm",
+      "Airbrushfarben für Helme"
+    ],
+    [
+      905133,
+      "Tattoo Zeichnen",
+      "Tattoo-Zeichenbücher"
+    ],
+    [
+      905186,
+      "Diorama Modellbau",
+      "Diorama Modellbau Zubehör"
+    ],
+    [
+      905460,
+      "Dirtpark",
+      "Dirtjump Mountainbikes"
+    ],
+    [
+      905635,
+      "Pflanzen",
+      "Trockenheitsverträgliche Zimmerpflanzen"
+    ],
+    [
+      905685,
+      "Schildkrötenhaltung",
+      "Ratgeber Schildkrötenhaltung"
+    ],
+    [
+      905691,
+      "Schlangenhaltung",
+      "Ratgeber Schlangenhaltung"
+    ],
+    [
+      905695,
+      "Ameisenhaltung",
+      "Ameisenfutter"
+    ],
+    [
+      905700,
+      "Messor barbarus Haltung",
+      "Formicarium für Messor barbarus"
+    ],
+    [
+      905702,
+      "Ameisenhaltung",
+      "Formicarium Startersets"
+    ],
+    [
+      905705,
+      "Leopardgecko Haltung",
+      "Ratgeber Leopardgecko Haltung"
+    ],
+    [
+      905710,
+      "Wandern",
+      "Wanderkarten"
+    ],
+    [
+      905720,
+      "Bonsai Pflege",
+      "Bonsai Pflege Ratgeber"
+    ],
+    [
+      905722,
+      "Bonsai Baumarten",
+      "Bonsai Arten Ratgeber"
+    ]
+  ],
+  "open_digital_article_ids": [
+    905081,
+    905134,
+    905413
+  ],
+  "local_extracted_php_tests": {
+    "passed": 6,
+    "total": 6,
+    "scope": "exact original and patched method fingerprints matched to local tested fixture, no real WordPress"
+  },
+  "unchanged_zip_entries": 41,
+  "modified_zip_entries": [
+    "affiliate-portal-router/hobby-depot-affiliate-router.php",
+    "affiliate-portal-router/assets/hdar-amazon-article-topics-v1.json"
+  ],
+  "changed_entry_crc_verified": true,
+  "full_php_lint": false,
+  "full_wordpress_test": false,
+  "live_test": false,
+  "notes": "Keep category product families, existing banner positions, Amazon tracking and all nonbanner code unchanged. No new worker, no new GitHub workflow. Existing 0.1.54 engagement fix retained."
+}
