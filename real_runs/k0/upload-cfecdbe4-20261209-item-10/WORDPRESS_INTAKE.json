@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welches Öl eignet sich für Pferde zum Zunehmen?",
+      "target_keyword": "Welches Öl für Pferde zum Zunehmen?",
+      "category": "oele-fuer-pferde-beratung",
+      "article_type": "FAQ",
+      "plan_slot": "5ca00c22412633bb108845e594f05cd66fed0874113b7b93a6d206a4602a7908"
+    }
+  ],
+  "batch_sha256": "2657b66fcce3f596616005117371e8277b2ff2fc9d060a1c05e82fb73f136bdd"
+}
