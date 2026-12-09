@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Schermaschinen von Hauptner für Pferde und ihre Auswahlkriterien",
+      "target_keyword": "hauptner schermaschine pferd",
+      "category": "schermaschinen-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "6c233906dc21e1beab20d05f7ee1ff789cbbee6f40f455a686b390129cedee36"
+    }
+  ],
+  "batch_sha256": "7805a22259cd799bf93a1f302a48359faa7ccd8bc1d2ae8d518c98b23e282778"
+}

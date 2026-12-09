@@ -1,0 +1,176 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Schermaschinen von Hauptner für Pferde und ihre Auswahlkriterien",
+    "target_keyword": "hauptner schermaschine pferd",
+    "category": "schermaschinen-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "6c233906dc21e1beab20d05f7ee1ff789cbbee6f40f455a686b390129cedee36"
+  },
+  "content_profile": {
+    "search_intent": "Schermaschinen der Marke Hauptner für Pferde passend auswählen"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.hauptner-herberholz.de/Webshop/Tierzucht/Schermaschinen/PferdeschermaschineElectric2000PLUSweinrot.aspx",
+          "source_title": "Hauptner-Herberholz – Electric 2000 PLUS"
+        },
+        {
+          "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
+          "source_title": "EQUIVA – Pferdeschur"
+        }
+      ],
+      "claims": [
+        "Hauptner nennt für die Electric 2000 PLUS mit Standardscherkämmen eine Schnitthöhe von 3 mm.",
+        "Der Hersteller nennt einen Oberkamm mit 17 Zähnen.",
+        "Die Pferdeschermaschine wird mit montierten Scherkämmen, Ölflasche und Anleitung im Koffer geliefert.",
+        "Ein Trimmer eignet sich für Detailarbeiten an Kopf und Beinen."
+      ],
+      "fresh_research_reference_date": "2026-12-09"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "hauptner schermaschine pferd",
+      "topic": "Schermaschinen von Hauptner für Pferde und ihre Auswahlkriterien",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "schermaschinen-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Schermaschinen der Marke Hauptner für Pferde passend auswählen",
+      "decision_criteria": [
+        "Einsatzbereich und Schurergebnis",
+        "Stromversorgung und Handhabung",
+        "Lieferumfang und Zubehör"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.hauptner-herberholz.de/Webshop/Tierzucht/Schermaschinen/PferdeschermaschineElectric2000PLUSweinrot.aspx",
+        "source_title": "Hauptner-Herberholz – Electric 2000 PLUS",
+        "evidence_text": "3 mm Schnitthöhe",
+        "evidence_text_sha256": "c66a8275760661dc4a20550f5660c93ce5ae6cfb4f7f82ec7e72b8497e9db907",
+        "statement": "Hauptner nennt für die Electric 2000 PLUS mit Standardscherkämmen eine Schnitthöhe von 3 mm.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.hauptner-herberholz.de/Webshop/Tierzucht/Schermaschinen/PferdeschermaschineElectric2000PLUSweinrot.aspx",
+        "source_title": "Hauptner-Herberholz – Electric 2000 PLUS",
+        "evidence_text": "Oberkamm mit",
+        "evidence_text_sha256": "752af0823343e894857a2b695ba436a5bcbd166b42c5d7ae0523782700b3db55",
+        "statement": "Der Hersteller nennt einen Oberkamm mit 17 Zähnen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.hauptner-herberholz.de/Webshop/Tierzucht/Schermaschinen/PferdeschermaschineElectric2000PLUSweinrot.aspx",
+        "source_title": "Hauptner-Herberholz – Electric 2000 PLUS",
+        "evidence_text": "im robusten Kunststoffkoffer geliefert",
+        "evidence_text_sha256": "ad0b60891f94e75cf173ce1c548f430e670d13f5b9bf04a93a74c059bc56e9a9",
+        "statement": "Die Pferdeschermaschine wird mit montierten Scherkämmen, Ölflasche und Anleitung im Koffer geliefert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.equiva.com/ratgeber/pferdepflege/pferdeschur",
+        "source_title": "EQUIVA – Pferdeschur",
+        "evidence_text": "Trimmer eignet sich für Details an Kopf und Beinen",
+        "evidence_text_sha256": "134a11dd14ebf8bbf291160ede53f991c0aeca6fadb1298797621c107f3c6fd7",
+        "statement": "Ein Trimmer eignet sich für Detailarbeiten an Kopf und Beinen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/schermaschinen-beratung/",
+        "anchor": "Beratung Schermaschinen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/ausruestung/ausruestung-pflegezubehoer/schermaschinen/",
+        "anchor": "Schermaschinen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/schermaschinen-beratung/",
+        "active": true
+      },
+      {
+        "href": "/ausruestung/ausruestung-pflegezubehoer/schermaschinen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "schermaschinen-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Schermaschine",
+      "Schermaschinen",
+      "Akkuschermaschine",
+      "Akku",
+      "Schur",
+      "Laufzeit",
+      "Schermesser",
+      "Einsatzbereich",
+      "Trimmer",
+      "Gerät",
+      "Geräte",
+      "Auswahl",
+      "Zubehör"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Leserfrage lässt sich mit einer direkten Antwort und erläuterten Einzelangaben ohne redundante Tabelle beantworten."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
