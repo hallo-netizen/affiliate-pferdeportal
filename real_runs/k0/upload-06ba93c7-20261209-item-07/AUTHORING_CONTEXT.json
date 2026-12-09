@@ -112,8 +112,8 @@
       },
       {
         "role": "further_information",
-        "href": "/weide/weide-weideausstattung/nachsaat-fuer-pferdeweiden/",
-        "anchor": "Nachsaat für Pferdeweiden",
+        "href": "/category/weidecheckliste-faq/",
+        "anchor": "FAQ Weidecheckliste",
         "block": "further_information"
       }
     ],
@@ -123,7 +123,7 @@
         "active": true
       },
       {
-        "href": "/weide/weide-weideausstattung/nachsaat-fuer-pferdeweiden/",
+        "href": "/category/weidecheckliste-faq/",
         "active": true
       }
     ],
