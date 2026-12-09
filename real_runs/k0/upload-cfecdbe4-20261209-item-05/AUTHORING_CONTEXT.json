@@ -20,8 +20,8 @@
           "source_title": "Uelzener – Pferdeversicherungen"
         },
         {
-          "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-          "source_title": "Allianz – Pferde OP-Versicherung"
+          "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+          "source_title": "Uelzener – Pferde-OP-Versicherung"
         },
         {
           "source_url": "https://uelzener.de/versicherungen-preise/",
@@ -30,9 +30,9 @@
       ],
       "claims": [
         "Die Uelzener nennt die aufgrund einer Kolik erforderliche Bauchhöhlenoperation als Beispiel für ihren Pferde-OP-Schutz.",
-        "Bei dem dargestellten Allianz-Angebot gilt für Kolik eine Wartezeit von fünf Tagen; andere Verträge können abweichen.",
-        "Reiner OP-Schutz umfasst bei der Allianz keine rein konservative Kolikbehandlung; der Krankenvollschutz unterscheidet sich.",
-        "Eine vereinbarte Selbstbeteiligung beeinflusst die tatsächlich erstattete Summe.",
+        "Die Uelzener nennt fünf Tage Wartezeit ab Versicherungsbeginn für Operationen aufgrund einer Kolik; der eigene Vertrag kann abweichen.",
+        "Bei reinem Uelzener OP-Schutz setzt die Erstattung eine erfolgte Operation voraus.",
+        "Erstattungen für versicherte Leistungen sind an die vereinbarte Erstattungshöhe gebunden.",
         "Die Uelzener nennt für ihr dargestelltes OP-Angebot drei Tage Vorbehandlung und siebzehn Tage Nachbehandlung."
       ],
       "fresh_research_reference_date": "2026-12-09"
@@ -67,33 +67,33 @@
         ]
       },
       "F2": {
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "source_title": "Allianz – Pferde OP-Versicherung",
-        "evidence_text": "Für Kolik gilt eine Wartezeit von 5 Tagen.",
-        "evidence_text_sha256": "10abf03ab6b6f0e228e2741bdb5ad4ce3b082a8b2112e9edc8b0a71382e892b4",
-        "statement": "Bei dem dargestellten Allianz-Angebot gilt für Kolik eine Wartezeit von fünf Tagen; andere Verträge können abweichen.",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "evidence_text": "Die Wartezeit für Operationen aufgrund von Koliken und Unfällen beträgt 5 Tage ab Versicherungsbeginn.",
+        "evidence_text_sha256": "e4f983dc2b97fd09de83a8d5e14a06e6c95f94f21e58673cc282f50adbb2ff15",
+        "statement": "Die Uelzener nennt fünf Tage Wartezeit ab Versicherungsbeginn für Operationen aufgrund einer Kolik; der eigene Vertrag kann abweichen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F3": {
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "source_title": "Allianz – Pferde OP-Versicherung",
-        "evidence_text": "keine Behandlungen ohne eine Operation",
-        "evidence_text_sha256": "1c54a0f01ebc09b7c4d2ebb73612fef273080a49d643300ba6f10fc56576e92f",
-        "statement": "Reiner OP-Schutz umfasst bei der Allianz keine rein konservative Kolikbehandlung; der Krankenvollschutz unterscheidet sich.",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "evidence_text": "In der OP-Versicherung werden nur Leistungen erstattet, wenn eine OP erfolgt ist.",
+        "evidence_text_sha256": "56845efd3387277886532e40669326cc77e5795816e61424eab2f70a2d870384",
+        "statement": "Bei reinem Uelzener OP-Schutz setzt die Erstattung eine erfolgte Operation voraus.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F4": {
-        "source_url": "https://www.allianz.de/gesundheit/op-versicherung-pferd/",
-        "source_title": "Allianz – Pferde OP-Versicherung",
-        "evidence_text": "Die Selbstbeteiligung ist flexibel",
-        "evidence_text_sha256": "d5a63eab7b890f41891caabd19aea5a5e0d8d8dd63396462d2335039e870c738",
-        "statement": "Eine vereinbarte Selbstbeteiligung beeinflusst die tatsächlich erstattete Summe.",
+        "source_url": "https://uelzener.de/pferd/pferde-op-versicherung/",
+        "source_title": "Uelzener – Pferde-OP-Versicherung",
+        "evidence_text": "bis zur gewählten Erstattungshöhe",
+        "evidence_text_sha256": "e290e2b302666cf6aac281aa978c6335fbf77b06bc8afd1d9c8ecd5728744c4c",
+        "statement": "Erstattungen für versicherte Leistungen sind an die vereinbarte Erstattungshöhe gebunden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -131,16 +131,27 @@
         "href": "/category/pferde-op-versicherung-op-arten/",
         "anchor": "OP-Arten & Kostenübernahme Pferde-OP-Versicherung",
         "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-versicherungen-und-recht/pferde-op-versicherung/",
+        "anchor": "Pferde-OP-Versicherung",
+        "block": "further_information"
       }
     ],
     "link_registry": [
       {
         "href": "/category/pferde-op-versicherung-op-arten/",
         "active": true
+      },
+      {
+        "href": "/wissen/wissen-versicherungen-und-recht/pferde-op-versicherung/",
+        "active": true
       }
     ],
     "runtime_link_roles": [
-      "parent_category"
+      "parent_category",
+      "further_information"
     ],
     "wordpress_category": {
       "id": 0,
@@ -153,7 +164,8 @@
       "Versicherung",
       "Wartezeit",
       "Vertrag",
-      "Erstattung"
+      "Erstattung",
+      "Pferde-OP-Versicherung"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
