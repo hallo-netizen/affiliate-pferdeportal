@@ -1,0 +1,139 @@
+{
+  "scope": "Actual extracted PHP output from 6.72.393 with mocked WordPress and product links, then actual 1.50.645 embedded JavaScript in Chromium. Real exported article/category identifiers. No full WordPress or real marketplace/live test.",
+  "results": [
+    {
+      "kind": "article",
+      "id": 974713,
+      "width": 1400,
+      "expected": "Horseware-Regendecken",
+      "visible_label": "Horseware-Regendecken",
+      "href": "https://www.amazon.de/s?k=Horseware-Regendecken&tag=pferdeatelier-21",
+      "product_links": 2,
+      "idealo_links": 2,
+      "pass_": true,
+      "errors": []
+    },
+    {
+      "kind": "article",
+      "id": 974713,
+      "width": 390,
+      "expected": "Horseware-Regendecken",
+      "visible_label": "WerbungamazonHorseware-RegendeckenBei Amazon ansehen",
+      "href": "https://www.amazon.de/s?k=Horseware-Regendecken&tag=pferdeatelier-21",
+      "product_links": 2,
+      "idealo_links": 2,
+      "pass_": true,
+      "errors": []
+    },
+    {
+      "kind": "article",
+      "id": 976322,
+      "width": 1400,
+      "expected": "Leinsamen und Flohsamen für Pferde",
+      "visible_label": "Leinsamen und Flohsamen für Pferde",
+      "href": "https://www.amazon.de/s?k=Leinsamen%20und%20Flohsamen%20f%C3%BCr%20Pferde&tag=pferdeatelier-21",
+      "product_links": 2,
+      "idealo_links": 2,
+      "pass_": true,
+      "errors": []
+    },
+    {
+      "kind": "article",
+      "id": 976322,
+      "width": 390,
+      "expected": "Leinsamen und Flohsamen für Pferde",
+      "visible_label": "WerbungamazonLeinsamen und Flohsamen für PferdeBei Amazon ansehen",
+      "href": "https://www.amazon.de/s?k=Leinsamen%20und%20Flohsamen%20f%C3%BCr%20Pferde&tag=pferdeatelier-21",
+      "product_links": 2,
+      "idealo_links": 2,
+      "pass_": true,
+      "errors": []
+    },
+    {
+      "kind": "article",
+      "id": 976325,
+      "width": 1400,
+      "expected": "Flohsamenschalen für Pferde",
+      "visible_label": "Flohsamenschalen für Pferde",
+      "href": "https://www.amazon.de/s?k=Flohsamenschalen%20f%C3%BCr%20Pferde&tag=pferdeatelier-21",
+      "product_links": 2,
+      "idealo_links": 2,
+      "pass_": true,
+      "errors": []
+    },
+    {
+      "kind": "article",
+      "id": 976325,
+      "width": 390,
+      "expected": "Flohsamenschalen für Pferde",
+      "visible_label": "WerbungamazonFlohsamenschalen für PferdeBei Amazon ansehen",
+      "href": "https://www.amazon.de/s?k=Flohsamenschalen%20f%C3%BCr%20Pferde&tag=pferdeatelier-21",
+      "product_links": 2,
+      "idealo_links": 2,
+      "pass_": true,
+      "errors": []
+    },
+    {
+      "kind": "article",
+      "id": 976326,
+      "width": 1400,
+      "expected": "Flohsamen und Flohsamenschalen für Pferde",
+      "visible_label": "Flohsamen und Flohsamenschalen für Pferde",
+      "href": "https://www.amazon.de/s?k=Flohsamen%20und%20Flohsamenschalen%20f%C3%BCr%20Pferde&tag=pferdeatelier-21",
+      "product_links": 2,
+      "idealo_links": 2,
+      "pass_": true,
+      "errors": []
+    },
+    {
+      "kind": "article",
+      "id": 976326,
+      "width": 390,
+      "expected": "Flohsamen und Flohsamenschalen für Pferde",
+      "visible_label": "WerbungamazonFlohsamen und Flohsamenschalen für PferdeBei Amazon ansehen",
+      "href": "https://www.amazon.de/s?k=Flohsamen%20und%20Flohsamenschalen%20f%C3%BCr%20Pferde&tag=pferdeatelier-21",
+      "product_links": 2,
+      "idealo_links": 2,
+      "pass_": true,
+      "errors": []
+    },
+    {
+      "kind": "category",
+      "id": 9,
+      "width": 1400,
+      "expected": "Regendecken",
+      "visible_label": "Regendecken",
+      "href": "https://www.amazon.de/s?k=Regendecken&tag=pferdeatelier-21",
+      "product_links": 0,
+      "idealo_links": 0,
+      "pass_": true,
+      "errors": []
+    },
+    {
+      "kind": "category",
+      "id": 1533,
+      "width": 1400,
+      "expected": "Pferdelexika",
+      "visible_label": "Pferdelexika",
+      "href": "https://www.amazon.de/s?k=Pferdelexika&tag=pferdeatelier-21",
+      "product_links": 0,
+      "idealo_links": 0,
+      "pass_": true,
+      "errors": []
+    },
+    {
+      "kind": "category",
+      "id": 1481,
+      "width": 1400,
+      "expected": "Bücher über Pferdeverhalten",
+      "visible_label": "Bücher über Pferdeverhalten",
+      "href": "https://www.amazon.de/s?k=B%C3%BCcher%20%C3%BCber%20Pferdeverhalten&tag=pferdeatelier-21",
+      "product_links": 0,
+      "idealo_links": 0,
+      "pass_": true,
+      "errors": []
+    }
+  ],
+  "pass": 11,
+  "fail": 0
+}
