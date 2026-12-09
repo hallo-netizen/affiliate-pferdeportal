@@ -1,0 +1,27 @@
+{
+  "contract": "K0_RESEARCH_RETURN_V1",
+  "status": "REPAIR_REQUIRED",
+  "owner": "SAME_RESEARCH_OWNER",
+  "identity": {
+    "title": "Schermaschinen für Pferde bei Landi auswählen",
+    "target_keyword": "schermaschine pferd landi",
+    "category": "schermaschinen-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "1875226fdb5c43fff9d23be2b9b44b0179d5b28fe5df32676e53d2f179bbefaf"
+  },
+  "run_instance_id": "run:349804486e3ee6f474742f92",
+  "return_to": "AUTHORING_CONTEXT.json",
+  "issues": [
+    {
+      "fact_id": "F1",
+      "reason": "RESEARCH_SOURCE_NOT_APPROVED_OFFICIAL",
+      "source_url": "https://www.landi.ch/shop/nutztierpflege-und-desinfektion_120201/schermaschine-akku-agraro_106071?eqrecqid=52cebae0-58de-11f1-839f-000094fb2c66"
+    },
+    {
+      "fact_id": "F4",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    }
+  ],
+  "next_action": "RESEARCH_AGAIN_OR_PROVE_ORIGINAL_SOURCE_AND_RESUBMIT_SAME_RUN",
+  "publish_allowed": false
+}
