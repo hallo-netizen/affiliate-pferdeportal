@@ -16,15 +16,23 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://horsereport.vetmed.ucdavis.edu/news/equine-vision-and-performance",
-          "source_title": "UC Davis – Equine Vision and Performance"
+          "source_url": "https://www.msdvetmanual.com/horse-owners/introduction-to-horses/description-and-physical-characteristics-of-horses",
+          "source_title": "MSD Veterinary Manual – Description and Physical Characteristics of Horses"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/horse-owners/eye-disorders-of-horses/eye-structure-and-function-in-horses",
+          "source_title": "MSD Veterinary Manual – Eye Structure and Function in Horses"
+        },
+        {
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/behaviour/enrichment/",
+          "source_title": "British Horse Society – Enrichment"
         }
       ],
       "claims": [
-        "Pferde können bei schwachem Licht und nachts gut sehen.",
-        "Pferde können Probleme bei einem schnellen Wechsel zwischen heller und dunkler Umgebung haben.",
-        "Die Universität empfiehlt einen allmählichen Übergang von hellem Tageslicht in die Halle.",
-        "Pferde unterscheiden Blau und Gelb von Grau besser als Rot und Grün von Grau."
+        "Pferde sehen bei schwacher Beleuchtung besser als Menschen.",
+        "Bei Dunkelheit erweitert sich die Pupille des Pferdes.",
+        "Pferde reagieren unterschiedlich auf Veränderungen ihrer Umgebung.",
+        "Pferde nehmen Farben anders wahr als Menschen."
       ],
       "fresh_research_reference_date": "2026-12-11"
     },
@@ -47,44 +55,44 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/equine-vision-and-performance",
-        "source_title": "UC Davis – Equine Vision and Performance",
-        "evidence_text": "Horses see well in dim light, and at night",
-        "evidence_text_sha256": "38077ad407797f9a88905d0d23b648cc4e43f8a7e5ab385dc543737d2b3e016e",
-        "statement": "Pferde können bei schwachem Licht und nachts gut sehen.",
+        "source_url": "https://www.msdvetmanual.com/horse-owners/introduction-to-horses/description-and-physical-characteristics-of-horses",
+        "source_title": "MSD Veterinary Manual – Description and Physical Characteristics of Horses",
+        "evidence_text": "Horses see better in low light than people do",
+        "evidence_text_sha256": "707b8ef768363725e8fe24515f78516923031d1d1c88043647034e987f165ea1",
+        "statement": "Pferde sehen bei schwacher Beleuchtung besser als Menschen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F2": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/equine-vision-and-performance",
-        "source_title": "UC Davis – Equine Vision and Performance",
-        "evidence_text": "horses may have difficulty transitioning quickly between brightly lit and dark locations",
-        "evidence_text_sha256": "9d5489e665eaa2a585deb593e05560f1b0aea1e324c2e310924ddcb7585e1aa9",
-        "statement": "Pferde können Probleme bei einem schnellen Wechsel zwischen heller und dunkler Umgebung haben.",
+        "source_url": "https://www.msdvetmanual.com/horse-owners/eye-disorders-of-horses/eye-structure-and-function-in-horses",
+        "source_title": "MSD Veterinary Manual – Eye Structure and Function in Horses",
+        "evidence_text": "When the environment is dark, the pupil enlarges",
+        "evidence_text_sha256": "b193506c5a72b301d409f64962ca59fc5ba9bd830ba30a36a7c5af05f8ee4ddc",
+        "statement": "Bei Dunkelheit erweitert sich die Pupille des Pferdes.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F3": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/equine-vision-and-performance",
-        "source_title": "UC Davis – Equine Vision and Performance",
-        "evidence_text": "Consider walking in the shade or standing at the in-gate for a while before entering to ease the transition.",
-        "evidence_text_sha256": "a54119f9d9ffa8455f8705670f6648a6b1dce2558c06f474861880c4b41a9222",
-        "statement": "Die Universität empfiehlt einen allmählichen Übergang von hellem Tageslicht in die Halle.",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/behaviour/enrichment/",
+        "source_title": "British Horse Society – Enrichment",
+        "evidence_text": "Some horses adapt comfortably, while others can become stressed",
+        "evidence_text_sha256": "a556db14aa4c04ce4f88c3d5316da9a9333cf21804a503127ba827eb53c8490a",
+        "statement": "Pferde reagieren unterschiedlich auf Veränderungen ihrer Umgebung.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F4": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/equine-vision-and-performance",
-        "source_title": "UC Davis – Equine Vision and Performance",
-        "evidence_text": "horses can distinguish blue and yellow from gray",
-        "evidence_text_sha256": "82ca42951b5d33527972ba4553cc41fb3b8cb01ea2bbe0b651024057d5c31384",
-        "statement": "Pferde unterscheiden Blau und Gelb von Grau besser als Rot und Grün von Grau.",
+        "source_url": "https://www.msdvetmanual.com/horse-owners/eye-disorders-of-horses/eye-structure-and-function-in-horses",
+        "source_title": "MSD Veterinary Manual – Eye Structure and Function in Horses",
+        "evidence_text": "horse vision is a little blurrier and a little less colorful than human vision",
+        "evidence_text_sha256": "3ed7bdf2b824155fe332e795d27d747012b242184f695578da4576910757d990",
+        "statement": "Pferde nehmen Farben anders wahr als Menschen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
