@@ -20,14 +20,14 @@
           "source_title": "MSD Veterinary Manual – Gastric Ulcers in Horses"
         },
         {
-          "source_url": "https://horsereport.vetmed.ucdavis.edu/news/understanding-equine-gastric-ulcers",
-          "source_title": "UC Davis – Understanding Equine Gastric Ulcers"
+          "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+          "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses"
         }
       ],
       "claims": [
         "Omeprazol gilt bei Magengeschwüren des Pferdes als bevorzugtes Medikament.",
         "Sucralfat bindet an die drüsenhaltige Magenschleimhaut und kommt in bestimmten tierärztlich bestimmten Behandlungskonzepten infrage.",
-        "Je nach Befund können Sucralfat und Misoprostol in Kombination mit Omeprazol eingesetzt werden.",
+        "Esomeprazol wurde als mögliche Option bei der Erkrankung des drüsenlosen Magenbereichs untersucht; seine Eignung für den drüsenhaltigen Bereich ist nicht geklärt.",
         "Für Mittel zur bloßen Neutralisierung der Magensäure fehlt ein belastbarer Wirksamkeitsnachweis hinsichtlich der Heilung oder Vorbeugung von Magengeschwüren.",
         "Ein Wechsel oder eine Ergänzung der Behandlung ist mit dem Tierarzt abzustimmen."
       ],
@@ -74,11 +74,11 @@
         ]
       },
       "F3": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/understanding-equine-gastric-ulcers",
-        "source_title": "UC Davis – Understanding Equine Gastric Ulcers",
-        "evidence_text": "in combination with sucralfate and misoprostol",
-        "evidence_text_sha256": "00106c25803ade4c06d61fab4a2a2f3295eda48d47f809480a11a1a5aaf05524",
-        "statement": "Je nach Befund können Sucralfat und Misoprostol in Kombination mit Omeprazol eingesetzt werden.",
+        "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Gastric Ulcers in Horses",
+        "evidence_text": "Another pharmacological agent that shows promise is the S-enantiomer of omeprazole, esomeprazole",
+        "evidence_text_sha256": "e2ff57b67654cad495defc06f20c294d7d61e21efbaa7cf916fe519caf8de9c6",
+        "statement": "Esomeprazol wurde als mögliche Option bei der Erkrankung des drüsenlosen Magenbereichs untersucht; seine Eignung für den drüsenhaltigen Bereich ist nicht geklärt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
@@ -96,10 +96,10 @@
         ]
       },
       "F5": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/understanding-equine-gastric-ulcers",
-        "source_title": "UC Davis – Understanding Equine Gastric Ulcers",
-        "evidence_text": "Work with your veterinarian",
-        "evidence_text_sha256": "a178e0ce75255bfb07a08e395239b881d3b8bc109a34cdefb04379c1887b413a",
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses",
+        "evidence_text": "the veterinarian will consider the animal’s overall health and condition",
+        "evidence_text_sha256": "b46ca375d9f0cd603e7ac2f15bdbdad412936a7c8edb03ab90d9ff5af15e028e",
         "statement": "Ein Wechsel oder eine Ergänzung der Behandlung ist mit dem Tierarzt abzustimmen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
@@ -162,7 +162,8 @@
       "Misoprostol",
       "Magengeschwüre",
       "Tierarzt",
-      "Behandlung"
+      "Behandlung",
+      "Esomeprazol"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
