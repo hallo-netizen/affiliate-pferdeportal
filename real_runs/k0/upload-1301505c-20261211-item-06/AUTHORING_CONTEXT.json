@@ -20,8 +20,8 @@
           "source_title": "MSD Veterinary Manual – Colic in Horses"
         },
         {
-          "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-gastric-ulcer-syndrome",
-          "source_title": "UC Davis – Equine Gastric Ulcer Syndrome"
+          "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+          "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses"
         }
       ],
       "claims": [
@@ -85,10 +85,10 @@
         ]
       },
       "F4": {
-        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-gastric-ulcer-syndrome",
-        "source_title": "UC Davis – Equine Gastric Ulcer Syndrome",
-        "evidence_text": "Poor body condition",
-        "evidence_text_sha256": "67f6c8c378d36dc567015161bac6ffe1dc999e2b0866b931cc251a2237752203",
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses",
+        "evidence_text": "poor body condition",
+        "evidence_text_sha256": "b949ba58f0fc2926c34013298c718a2de267abeb8833e0b1a92d2649722605ec",
         "statement": "Ein schlechter Körperzustand kann mit Magenproblemen wie Magengeschwüren zusammenhängen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
