@@ -1,0 +1,164 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Aesculap-Schermaschinen für Pferde nach Einsatzbereich auswählen",
+    "target_keyword": "aesculap schermaschine pferd",
+    "category": "schermaschinen-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "20dc875050e7ea53be48892814e79cc3304831cedecacc8ce807aef92041ab1d"
+  },
+  "content_profile": {
+    "search_intent": "Schermaschinen von Aesculap für Pferde nach Einsatzbereich und Gerätemerkmalen auswählen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.aesculap-schermaschinen.de/de/grosstier-schermaschinen/wissenswertes-pferdeschur/richtige-pferdeschur-maschine",
+          "source_title": "Aesculap – Die richtige Pferdeschur-Maschine"
+        }
+      ],
+      "claims": [
+        "Aesculap führt die kabelgebundene Econom II unter den Maschinen für die Komplettschur.",
+        "Die Econom CL ist eine Akkuschermaschine, die Aesculap für die Komplettschur aufführt.",
+        "Die Durati Horse führt Aesculap unter den Maschinen für die Teilschur an Beinen, Kopf und kleinen Körperflächen auf.",
+        "Aesculap empfiehlt die akkubetriebene Bonum Pro für die Komplettschur."
+      ],
+      "fresh_research_reference_date": "2026-12-11"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "aesculap schermaschine pferd",
+      "topic": "Aesculap-Schermaschinen für Pferde nach Einsatzbereich auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "schermaschinen-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Eine Aesculap-Schermaschine passend zum Schurbereich am Pferd auswählen",
+      "decision_criteria": [
+        "Komplett- oder Teilschur",
+        "Netz- oder Akkubetrieb",
+        "Einsatzbereich am Pferd"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.aesculap-schermaschinen.de/de/grosstier-schermaschinen/wissenswertes-pferdeschur/richtige-pferdeschur-maschine",
+        "source_title": "Aesculap – Die richtige Pferdeschur-Maschine",
+        "evidence_text": "Kabelmaschine Econom II",
+        "evidence_text_sha256": "93bf30cc16cabab606456a6c1333f072f909fd84706a5ec15cd89ae888575fc6",
+        "statement": "Aesculap führt die kabelgebundene Econom II unter den Maschinen für die Komplettschur.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.aesculap-schermaschinen.de/de/grosstier-schermaschinen/wissenswertes-pferdeschur/richtige-pferdeschur-maschine",
+        "source_title": "Aesculap – Die richtige Pferdeschur-Maschine",
+        "evidence_text": "Akkuschermaschine Econom CL GT804 und GT806",
+        "evidence_text_sha256": "5722fc57852fcf9cf2642f2c1834c9046a58444e792761d1fac39bcac20d1e5d",
+        "statement": "Die Econom CL ist eine Akkuschermaschine, die Aesculap für die Komplettschur aufführt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.aesculap-schermaschinen.de/de/grosstier-schermaschinen/wissenswertes-pferdeschur/richtige-pferdeschur-maschine",
+        "source_title": "Aesculap – Die richtige Pferdeschur-Maschine",
+        "evidence_text": "Akkuschermaschine Durati Horse GT444-NB",
+        "evidence_text_sha256": "7499de4ca8c875739ac5ac3a1ceb398bfe69feb8b1f6d5b62c939b682334db15",
+        "statement": "Die Durati Horse führt Aesculap unter den Maschinen für die Teilschur an Beinen, Kopf und kleinen Körperflächen auf.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.aesculap-schermaschinen.de/de/grosstier-schermaschinen/wissenswertes-pferdeschur/richtige-pferdeschur-maschine",
+        "source_title": "Aesculap – Die richtige Pferdeschur-Maschine",
+        "evidence_text": "Akkuschermaschine Bonum Pro GT654-NB oder GT654-WT1",
+        "evidence_text_sha256": "4fbe7b8d245a35565e2c0f22d3f58a40f8a04d28a6fc6c8e709b1a34de2e9908",
+        "statement": "Aesculap empfiehlt die akkubetriebene Bonum Pro für die Komplettschur.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/ausruestung/ausruestung-pflegezubehoer/schermaschinen/",
+        "anchor": "Schermaschinen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/gesundheit/gesundheit-fell-und-haut/gesundheit-fellpflege-und-saison-schermaschinen/",
+        "anchor": "Scheren & Fellgesundheit",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/ausruestung/ausruestung-pflegezubehoer/schermaschinen/",
+        "active": true
+      },
+      {
+        "href": "/gesundheit/gesundheit-fell-und-haut/gesundheit-fellpflege-und-saison-schermaschinen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "schermaschinen-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Aesculap",
+      "Schermaschinen",
+      "Komplettschur",
+      "Teilschur",
+      "Pferd"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Eignung lässt sich in zwei Einsatzgruppen und den konkreten Entscheidungskriterien darstellen; die vorhandenen Belege enthalten keine gleichwertigen technischen Messwerte für eine aussagekräftige Vergleichsmatrix."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
