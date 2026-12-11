@@ -1,0 +1,182 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welches Pferdefutter ist bei Gastritis geeignet?",
+    "target_keyword": "Welches Pferdefutter ist bei Gastritis geeignet?",
+    "category": "magenfutter-faq",
+    "article_type": "FAQ",
+    "plan_slot": "5b9f4aaebe2fe6fe487553226ab256737ac8b6d4e11968b53a4b09adff3ccd0a"
+  },
+  "content_profile": {
+    "search_intent": "Die Eignung von Pferdefutter speziell bei tierärztlich abgeklärter Gastritis beurteilen; Auswahlkriterien für magenverträgliches Futter in diesem Krankheitskontext."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+          "source_title": "MSD Veterinary Manual – Gastric Ulcers in Horses"
+        },
+        {
+          "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
+          "source_title": "UC Davis – Evidence-Based Nutritional Strategies"
+        },
+        {
+          "source_url": "https://horsereport.vetmed.ucdavis.edu/news/understanding-equine-gastric-ulcers",
+          "source_title": "UC Davis – Understanding Equine Gastric Ulcers"
+        }
+      ],
+      "claims": [
+        "Bei Magenschäden ist die Fütterungsanpassung Teil der unterstützenden Betreuung und kein Ersatz für die tierärztliche Behandlung.",
+        "Raufutter hat Vorrang bei der Auswahl der Ration.",
+        "Bei einem zu Magengeschwüren neigenden Pferd sollte ein Futter mit hohem Stärkeanteil vermieden werden.",
+        "Kraftfutter sollte in kleine Portionen aufgeteilt werden.",
+        "Die Ration muss bei einer tierärztlich abgeklärten Erkrankung mit dem Tierarzt abgestimmt werden."
+      ],
+      "fresh_research_reference_date": "2026-12-11"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Welches Pferdefutter ist bei Gastritis geeignet?",
+      "topic": "Welches Pferdefutter ist bei Gastritis geeignet?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "magenfutter-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welches Pferdefutter ist bei Gastritis geeignet?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Gastric Ulcers in Horses",
+        "evidence_text": "Supportive care and dietary management",
+        "evidence_text_sha256": "033512371594765e9140157fa96f089b66509c9745c499de8dc6fecfff294f37",
+        "statement": "Bei Magenschäden ist die Fütterungsanpassung Teil der unterstützenden Betreuung und kein Ersatz für die tierärztliche Behandlung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
+        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
+        "evidence_text": "importance of forage-first diets",
+        "evidence_text_sha256": "899414467f8836435936c8c98d9e5894c00a32dd7f0ba9c8f9498cc9396d3334",
+        "statement": "Raufutter hat Vorrang bei der Auswahl der Ration.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
+        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
+        "evidence_text": "avoid feeding higher starch feeds",
+        "evidence_text_sha256": "4ebe7cb2c22c0f3e8e38753b1e8fa6558efa20c35d5dbc8f99356824348218b0",
+        "statement": "Bei einem zu Magengeschwüren neigenden Pferd sollte ein Futter mit hohem Stärkeanteil vermieden werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
+        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
+        "evidence_text": "Feed grain/concentrate in small, frequent meals",
+        "evidence_text_sha256": "4419a9a98c6c181529001ad51d0f93504c67a9c43d1c8011a14b5e6f29f59d10",
+        "statement": "Kraftfutter sollte in kleine Portionen aufgeteilt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/understanding-equine-gastric-ulcers",
+        "source_title": "UC Davis – Understanding Equine Gastric Ulcers",
+        "evidence_text": "Work with your veterinarian",
+        "evidence_text_sha256": "a178e0ce75255bfb07a08e395239b881d3b8bc109a34cdefb04379c1887b413a",
+        "statement": "Die Ration muss bei einer tierärztlich abgeklärten Erkrankung mit dem Tierarzt abgestimmt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
+        "anchor": "Magenfutter",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "Pferdeernährung verstehen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
+        "active": true
+      },
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "magenfutter-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Futter",
+      "Gastritis",
+      "Raufutter",
+      "Stärke",
+      "Fütterung",
+      "Magen"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Frage erfordert eine individuell zu beurteilende Antwort und praktische Hinweise; eine Tabelle würde die Abhängigkeit von der konkreten Situation verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
