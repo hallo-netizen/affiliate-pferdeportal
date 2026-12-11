@@ -72,8 +72,8 @@
       "F3": {
         "source_url": "https://app.pferd-aktuell.de/breitensport/ausreiten-und-ausfahren/gesetzliche-bestimmungen/gesetzliche-bestimmungen-zum-ausreiten-und-ausfahren",
         "source_title": "FN – Gesetzliche Bestimmungen zum Ausreiten und Ausfahren",
-        "evidence_text": "unterliegt sinngemäß den für den gesamten Fahrverkehr einheitlich bestehenden Verkehrsregeln und Anordnungen",
-        "evidence_text_sha256": "71c499a5f640c176329d8d7898cf4fe7f0b27959748b44a43c85ad650ab4d3d7",
+        "evidence_text": "Für Gespannfahrer und Reiter gelten sinngemäß die gleichen Verkehrsregeln wie für Fahrzeuge",
+        "evidence_text_sha256": "037bb3386e9301fcacbf3b053ba45649d7696c9d2505d970ef0666be8d101b06",
         "statement": "Für Reiten und Führen gelten die allgemeinen Verkehrsregeln sinngemäß.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
@@ -83,8 +83,8 @@
       "F4": {
         "source_url": "https://app.pferd-aktuell.de/breitensport/ausreiten-und-ausfahren/gesetzliche-bestimmungen/gesetzliche-bestimmungen-zum-ausreiten-und-ausfahren",
         "source_title": "FN – Gesetzliche Bestimmungen zum Ausreiten und Ausfahren",
-        "evidence_text": "Während der Dämmerung, bei Dunkelheit oder wenn die Sichtverhältnisse es sonst erfordern",
-        "evidence_text_sha256": "0455bc39778e5a196057750abf5741312355d8e708accd6dd3a85c42f4516a5b",
+        "evidence_text": "Reiter müssen während der Dämmerung, bei Dunkelheit oder wenn die Sichtverhältnisse es sonst einfordern",
+        "evidence_text_sha256": "e54e3ae0c1f51e25e7a33c869489d668a1729d15a0f9c16a2f9ee9954a5031ee",
         "statement": "Die vorgeschriebene Beleuchtung ist bei Dunkelheit, Dämmerung und entsprechend schlechter Sicht zu benutzen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
