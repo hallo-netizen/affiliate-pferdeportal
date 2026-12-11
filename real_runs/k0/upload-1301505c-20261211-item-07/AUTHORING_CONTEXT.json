@@ -16,8 +16,12 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
-          "source_title": "UC Davis – Evidence-Based Nutritional Strategies"
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Feeding Practices in Horses"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-of-horses/nutrition-of-horses",
+          "source_title": "MSD Veterinary Manual – Nutrition of Horses"
         },
         {
           "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
@@ -25,10 +29,10 @@
         }
       ],
       "claims": [
-        "Eine raufutterbetonte Ration ist ein wichtiger Ausgangspunkt für die Fütterung bei Magenproblemen.",
-        "Luzerne kann zur Pufferung der Magensäure beitragen.",
-        "Lange Fresspausen sollten bei entsprechenden Magenproblemen möglichst vermieden werden.",
-        "Kraftfutter wird bei Bedarf besser in kleinen, häufigen Portionen angeboten.",
+        "Heu oder geeignetes Weidefutter bilden die Grundlage einer raufutterbetonten Ration.",
+        "Luzerneheu kann zur Pufferung der Magensäure beitragen.",
+        "Häufige kleine Heumahlzeiten können das Risiko für Magenläsionen senken.",
+        "Kraftfutter wird bei Bedarf besser in kleinen, über den Tag verteilten Portionen angeboten.",
         "Bei Magengeschwüren kann eine stärkearme Fütterung mit Luzerneheu unterstützend sinnvoll sein."
       ],
       "fresh_research_reference_date": "2026-12-11"
@@ -52,44 +56,44 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
-        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
-        "evidence_text": "importance of forage-first diets",
-        "evidence_text_sha256": "899414467f8836435936c8c98d9e5894c00a32dd7f0ba9c8f9498cc9396d3334",
-        "statement": "Eine raufutterbetonte Ration ist ein wichtiger Ausgangspunkt für die Fütterung bei Magenproblemen.",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
+        "evidence_text": "free access to hay and/or pasture forages",
+        "evidence_text_sha256": "c735e6ccc92fa94c34d2d1c0a3fbe3cba909bdf958395f67a7799f7cd7e5f231",
+        "statement": "Heu oder geeignetes Weidefutter bilden die Grundlage einer raufutterbetonten Ration.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F2": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
-        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
-        "evidence_text": "Alfalfa is a good buffer for stomach acid",
-        "evidence_text_sha256": "4308d14ba2566d8e50ff98a9903e96e339ad0a0401adfdcf7ebdeb9117198f4b",
-        "statement": "Luzerne kann zur Pufferung der Magensäure beitragen.",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-of-horses/nutrition-of-horses",
+        "source_title": "MSD Veterinary Manual – Nutrition of Horses",
+        "evidence_text": "Alfalfa (lucerne) hay",
+        "evidence_text_sha256": "9eb84652709bffd400d09a2feeec0c6ade083fa444e69b64bf46c1fe314a0278",
+        "statement": "Luzerneheu kann zur Pufferung der Magensäure beitragen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F3": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
-        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
-        "evidence_text": "avoid long fasting periods",
-        "evidence_text_sha256": "9f76774959db1e37da023ed9938ee29b58be62f119535442adbb8afd95096ca4",
-        "statement": "Lange Fresspausen sollten bei entsprechenden Magenproblemen möglichst vermieden werden.",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-of-horses/nutrition-of-horses",
+        "source_title": "MSD Veterinary Manual – Nutrition of Horses",
+        "evidence_text": "Small hay meals, fed frequently",
+        "evidence_text_sha256": "eb991f58aeadac8d40eb5182d83ef9a5bf98f1123646efef34522fb2f526e38f",
+        "statement": "Häufige kleine Heumahlzeiten können das Risiko für Magenläsionen senken.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F4": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
-        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
-        "evidence_text": "Feed grain/concentrate in small, frequent meals",
-        "evidence_text_sha256": "4419a9a98c6c181529001ad51d0f93504c67a9c43d1c8011a14b5e6f29f59d10",
-        "statement": "Kraftfutter wird bei Bedarf besser in kleinen, häufigen Portionen angeboten.",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
+        "evidence_text": "multiple smaller meals spread throughout the day",
+        "evidence_text_sha256": "263e3908f8eed67506ccd2e18f6eb485b2a1c5fc75920352e49c94a74a094726",
+        "statement": "Kraftfutter wird bei Bedarf besser in kleinen, über den Tag verteilten Portionen angeboten.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
