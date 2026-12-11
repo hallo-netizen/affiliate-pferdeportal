@@ -134,8 +134,8 @@
       },
       {
         "role": "further_information",
-        "href": "/weide/weide-reitplatz/reitplatzbeleuchtung/",
-        "anchor": "Reitplatzbeleuchtung",
+        "href": "/category/pferde-verstehen/",
+        "anchor": "Pferde verstehen",
         "block": "further_information"
       }
     ],
@@ -146,9 +146,9 @@
         "official_name": "Recht, Finanzen & Organisation"
       },
       {
-        "href": "/weide/weide-reitplatz/reitplatzbeleuchtung/",
+        "href": "/category/pferde-verstehen/",
         "active": true,
-        "official_name": "Reitplatzbeleuchtung"
+        "official_name": "Pferde verstehen"
       }
     ],
     "runtime_link_roles": [
