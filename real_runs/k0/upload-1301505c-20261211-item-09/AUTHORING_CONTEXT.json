@@ -1,0 +1,179 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Gibt es Alternativen zu Omeprazol für Pferde?",
+    "target_keyword": "Gibt es Alternativen zu Omeprazol für Pferde?",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "9fdce4294040be9103579fd481d305c92c7e025830009cc924d0d054afa39c77"
+  },
+  "content_profile": {
+    "search_intent": "Tierärztlich zu beurteilende Behandlungsalternativen zu Omeprazol bei Pferden verstehen, ohne eigenständigen Medikamentenwechsel zu empfehlen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+          "source_title": "MSD Veterinary Manual – Gastric Ulcers in Horses"
+        },
+        {
+          "source_url": "https://horsereport.vetmed.ucdavis.edu/news/understanding-equine-gastric-ulcers",
+          "source_title": "UC Davis – Understanding Equine Gastric Ulcers"
+        }
+      ],
+      "claims": [
+        "Omeprazol gilt bei Magengeschwüren des Pferdes als bevorzugtes Medikament.",
+        "Sucralfat bindet an die drüsenhaltige Magenschleimhaut und kommt in bestimmten tierärztlich bestimmten Behandlungskonzepten infrage.",
+        "Je nach Befund können Sucralfat und Misoprostol in Kombination mit Omeprazol eingesetzt werden.",
+        "Für Mittel zur bloßen Neutralisierung der Magensäure fehlt ein belastbarer Wirksamkeitsnachweis hinsichtlich der Heilung oder Vorbeugung von Magengeschwüren.",
+        "Ein Wechsel oder eine Ergänzung der Behandlung ist mit dem Tierarzt abzustimmen."
+      ],
+      "fresh_research_reference_date": "2026-12-11"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Gibt es Alternativen zu Omeprazol für Pferde?",
+      "topic": "Gibt es Alternativen zu Omeprazol für Pferde?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Gibt es Alternativen zu Omeprazol für Pferde?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Gastric Ulcers in Horses",
+        "evidence_text": "Omeprazole (treatment of choice, few reported adverse effects)",
+        "evidence_text_sha256": "07528111f2968558aaad886fab6d82823bec8b376c0d592e14564e4132558854",
+        "statement": "Omeprazol gilt bei Magengeschwüren des Pferdes als bevorzugtes Medikament.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Gastric Ulcers in Horses",
+        "evidence_text": "Sucralfate binds to the gastric glandular mucosa",
+        "evidence_text_sha256": "1905949322a98e460391d6ba08b4c0297d759655eab8b83b80727626854680df",
+        "statement": "Sucralfat bindet an die drüsenhaltige Magenschleimhaut und kommt in bestimmten tierärztlich bestimmten Behandlungskonzepten infrage.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/understanding-equine-gastric-ulcers",
+        "source_title": "UC Davis – Understanding Equine Gastric Ulcers",
+        "evidence_text": "in combination with sucralfate and misoprostol",
+        "evidence_text_sha256": "00106c25803ade4c06d61fab4a2a2f3295eda48d47f809480a11a1a5aaf05524",
+        "statement": "Je nach Befund können Sucralfat und Misoprostol in Kombination mit Omeprazol eingesetzt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Gastric Ulcers in Horses",
+        "evidence_text": "Antacids have yet to be proven effective",
+        "evidence_text_sha256": "dfa2e2107ba360ba6822951381467d000c00dce7f17ab089c0fa6a54ee30570f",
+        "statement": "Für Mittel zur bloßen Neutralisierung der Magensäure fehlt ein belastbarer Wirksamkeitsnachweis hinsichtlich der Heilung oder Vorbeugung von Magengeschwüren.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/understanding-equine-gastric-ulcers",
+        "source_title": "UC Davis – Understanding Equine Gastric Ulcers",
+        "evidence_text": "Work with your veterinarian",
+        "evidence_text_sha256": "a178e0ce75255bfb07a08e395239b881d3b8bc109a34cdefb04379c1887b413a",
+        "statement": "Ein Wechsel oder eine Ergänzung der Behandlung ist mit dem Tierarzt abzustimmen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "Pferdegesundheit verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
+        "anchor": "Magenfutter",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Omeprazol",
+      "Medikamente",
+      "Sucralfat",
+      "Misoprostol",
+      "Magengeschwüre",
+      "Tierarzt",
+      "Behandlung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Frage erfordert eine individuell zu beurteilende Antwort und praktische Hinweise; eine Tabelle würde die Abhängigkeit von der konkreten Situation verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
