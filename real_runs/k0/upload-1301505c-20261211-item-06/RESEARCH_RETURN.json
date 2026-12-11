@@ -1,0 +1,22 @@
+{
+  "contract": "K0_RESEARCH_RETURN_V1",
+  "status": "REPAIR_REQUIRED",
+  "owner": "SAME_RESEARCH_OWNER",
+  "identity": {
+    "title": "Welche Symptome zeigen Pferde mit Magenproblemen?",
+    "target_keyword": "Welche Symptome zeigen Pferde mit Magenproblemen?",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "6b955b93f78ce8892d6691e6265275884e2e8cee6d3b481e66ba31914b349950"
+  },
+  "run_instance_id": "run:206f5ff8a063b40589e935ef",
+  "return_to": "AUTHORING_CONTEXT.json",
+  "issues": [
+    {
+      "fact_id": "F4",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    }
+  ],
+  "next_action": "RESEARCH_AGAIN_OR_PROVE_ORIGINAL_SOURCE_AND_RESUBMIT_SAME_RUN",
+  "publish_allowed": false
+}
