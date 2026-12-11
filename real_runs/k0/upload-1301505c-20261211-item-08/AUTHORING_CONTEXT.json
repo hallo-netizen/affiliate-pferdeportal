@@ -20,20 +20,20 @@
           "source_title": "MSD Veterinary Manual – Gastric Ulcers in Horses"
         },
         {
-          "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
-          "source_title": "UC Davis – Evidence-Based Nutritional Strategies"
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Feeding Practices in Horses"
         },
         {
-          "source_url": "https://horsereport.vetmed.ucdavis.edu/news/understanding-equine-gastric-ulcers",
-          "source_title": "UC Davis – Understanding Equine Gastric Ulcers"
+          "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+          "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses"
         }
       ],
       "claims": [
         "Bei Magenschäden ist die Fütterungsanpassung Teil der unterstützenden Betreuung und kein Ersatz für die tierärztliche Behandlung.",
         "Raufutter hat Vorrang bei der Auswahl der Ration.",
-        "Bei einem zu Magengeschwüren neigenden Pferd sollte ein Futter mit hohem Stärkeanteil vermieden werden.",
+        "Kohlenhydratreiches Futter kann Beschwerden bei Magengeschwüren verschlimmern.",
         "Kraftfutter sollte in kleine Portionen aufgeteilt werden.",
-        "Die Ration muss bei einer tierärztlich abgeklärten Erkrankung mit dem Tierarzt abgestimmt werden."
+        "Die Behandlung hängt vom tierärztlich beurteilten Zustand und Schweregrad ab; die Fütterung wird passend dazu abgestimmt."
       ],
       "fresh_research_reference_date": "2026-12-11"
     },
@@ -67,10 +67,10 @@
         ]
       },
       "F2": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
-        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
-        "evidence_text": "importance of forage-first diets",
-        "evidence_text_sha256": "899414467f8836435936c8c98d9e5894c00a32dd7f0ba9c8f9498cc9396d3334",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
+        "evidence_text": "free access to hay and/or pasture forages",
+        "evidence_text_sha256": "c735e6ccc92fa94c34d2d1c0a3fbe3cba909bdf958395f67a7799f7cd7e5f231",
         "statement": "Raufutter hat Vorrang bei der Auswahl der Ration.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
@@ -78,21 +78,21 @@
         ]
       },
       "F3": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
-        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
-        "evidence_text": "avoid feeding higher starch feeds",
-        "evidence_text_sha256": "4ebe7cb2c22c0f3e8e38753b1e8fa6558efa20c35d5dbc8f99356824348218b0",
-        "statement": "Bei einem zu Magengeschwüren neigenden Pferd sollte ein Futter mit hohem Stärkeanteil vermieden werden.",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
+        "evidence_text": "High-carbohydrate feeds may also exacerbate clinical signs of EGUS",
+        "evidence_text_sha256": "f3909dc6ae38e15a4aa994f6fe55e2b740c0da553e65bbedf4d983d25a555164",
+        "statement": "Kohlenhydratreiches Futter kann Beschwerden bei Magengeschwüren verschlimmern.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F4": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
-        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
-        "evidence_text": "Feed grain/concentrate in small, frequent meals",
-        "evidence_text_sha256": "4419a9a98c6c181529001ad51d0f93504c67a9c43d1c8011a14b5e6f29f59d10",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
+        "evidence_text": "multiple smaller meals spread throughout the day",
+        "evidence_text_sha256": "263e3908f8eed67506ccd2e18f6eb485b2a1c5fc75920352e49c94a74a094726",
         "statement": "Kraftfutter sollte in kleine Portionen aufgeteilt werden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
@@ -100,11 +100,11 @@
         ]
       },
       "F5": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/understanding-equine-gastric-ulcers",
-        "source_title": "UC Davis – Understanding Equine Gastric Ulcers",
-        "evidence_text": "Work with your veterinarian",
-        "evidence_text_sha256": "a178e0ce75255bfb07a08e395239b881d3b8bc109a34cdefb04379c1887b413a",
-        "statement": "Die Ration muss bei einer tierärztlich abgeklärten Erkrankung mit dem Tierarzt abgestimmt werden.",
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses",
+        "evidence_text": "the severity of the ulcer(s)",
+        "evidence_text_sha256": "aeb1d4bad7102ccd3f1aa389be120e380b5a8b53f6472ee869613a57c1bdd679",
+        "statement": "Die Behandlung hängt vom tierärztlich beurteilten Zustand und Schweregrad ab; die Fütterung wird passend dazu abgestimmt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
