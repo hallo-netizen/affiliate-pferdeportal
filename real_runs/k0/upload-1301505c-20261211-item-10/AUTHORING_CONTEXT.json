@@ -20,15 +20,15 @@
           "source_title": "MSD Veterinary Manual – Gastric Ulcers in Horses"
         },
         {
-          "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-gastric-ulcer-syndrome",
-          "source_title": "UC Davis – Equine Gastric Ulcer Syndrome"
+          "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+          "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses"
         }
       ],
       "claims": [
         "Anzeichen bei Erkrankungen der Magenschleimhaut können unspezifisch sein.",
         "Schlechter Appetit ist ein mögliches Anzeichen einer Erkrankung der Magenschleimhaut.",
         "Gewichtsverlust kann bei einer Erkrankung der Magenschleimhaut auftreten.",
-        "Zähneknirschen kann mit Schmerzen bei schwereren Magenläsionen zusammenhängen.",
+        "Zähneknirschen ist besonders bei Fohlen mit Magengeschwüren ein mögliches Warnzeichen.",
         "Eine Magenspiegelung ermöglicht dem Tierarzt die gezielte Beurteilung von Läsionen der Magenschleimhaut."
       ],
       "fresh_research_reference_date": "2026-12-11"
@@ -63,10 +63,10 @@
         ]
       },
       "F2": {
-        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-gastric-ulcer-syndrome",
-        "source_title": "UC Davis – Equine Gastric Ulcer Syndrome",
-        "evidence_text": "Poor appetite",
-        "evidence_text_sha256": "3c4a21d6802c75af81b95f6518923f50a99e01675e589cc9e528588ed00fea1a",
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses",
+        "evidence_text": "poor appetite",
+        "evidence_text_sha256": "88efc7676fc057d44c6eeed07beb9bad66457102f3ce389519ade36544c7fc82",
         "statement": "Schlechter Appetit ist ein mögliches Anzeichen einer Erkrankung der Magenschleimhaut.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
@@ -74,10 +74,10 @@
         ]
       },
       "F3": {
-        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-gastric-ulcer-syndrome",
-        "source_title": "UC Davis – Equine Gastric Ulcer Syndrome",
-        "evidence_text": "Weight loss",
-        "evidence_text_sha256": "5ff09c8c397595f2c79780b94a659f0326b34d8cfa178c672b859d4f72f37a88",
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses",
+        "evidence_text": "mild weight loss",
+        "evidence_text_sha256": "0a502372275f79ae803f61a4bcf537655373ae1c980676ee831774bde6d9e291",
         "statement": "Gewichtsverlust kann bei einer Erkrankung der Magenschleimhaut auftreten.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
@@ -85,11 +85,11 @@
         ]
       },
       "F4": {
-        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-gastric-ulcer-syndrome",
-        "source_title": "UC Davis – Equine Gastric Ulcer Syndrome",
-        "evidence_text": "grinding of the teeth",
-        "evidence_text_sha256": "b35c484a325f5bad539132c6d91eade2fcaa5013217a20683ec306d8a06b9311",
-        "statement": "Zähneknirschen kann mit Schmerzen bei schwereren Magenläsionen zusammenhängen.",
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses",
+        "evidence_text": "grinding of teeth",
+        "evidence_text_sha256": "9a3f5f2c9a6932ef575dab4f061932d77538ec1f5b1d8ecce2f3950c021adb1e",
+        "statement": "Zähneknirschen ist besonders bei Fohlen mit Magengeschwüren ein mögliches Warnzeichen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
