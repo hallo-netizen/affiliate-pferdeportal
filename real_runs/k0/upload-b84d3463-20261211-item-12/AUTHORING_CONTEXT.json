@@ -16,16 +16,8 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.gesetze-im-internet.de/stvo_2013/__28.html",
-          "source_title": "StVO § 28"
-        },
-        {
-          "source_url": "https://www.gesetze-im-internet.de/stvo_2013/__17.html",
-          "source_title": "StVO § 17"
-        },
-        {
-          "source_url": "https://www.gesetze-im-internet.de/stvo_2013/__27.html",
-          "source_title": "StVO § 27"
+          "source_url": "https://app.pferd-aktuell.de/breitensport/ausreiten-und-ausfahren/gesetzliche-bestimmungen/gesetzliche-bestimmungen-zum-ausreiten-und-ausfahren",
+          "source_title": "FN – Gesetzliche Bestimmungen zum Ausreiten und Ausfahren"
         }
       ],
       "claims": [
@@ -56,8 +48,8 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.gesetze-im-internet.de/stvo_2013/__28.html",
-        "source_title": "StVO § 28",
+        "source_url": "https://app.pferd-aktuell.de/breitensport/ausreiten-und-ausfahren/gesetzliche-bestimmungen/gesetzliche-bestimmungen-zum-ausreiten-und-ausfahren",
+        "source_title": "FN – Gesetzliche Bestimmungen zum Ausreiten und Ausfahren",
         "evidence_text": "eine nicht blendende Leuchte mit weißem Licht",
         "evidence_text_sha256": "6dbecaab0e64860f1d46bd6873e114184bfa2280c4e7ae5c96b91faf17e579a2",
         "statement": "Beim Führen eines Großtieres ist nach § 28 StVO eine weiße, nicht blendende Leuchte vorgesehen.",
@@ -67,8 +59,8 @@
         ]
       },
       "F2": {
-        "source_url": "https://www.gesetze-im-internet.de/stvo_2013/__28.html",
-        "source_title": "StVO § 28",
+        "source_url": "https://app.pferd-aktuell.de/breitensport/ausreiten-und-ausfahren/gesetzliche-bestimmungen/gesetzliche-bestimmungen-zum-ausreiten-und-ausfahren",
+        "source_title": "FN – Gesetzliche Bestimmungen zum Ausreiten und Ausfahren",
         "evidence_text": "auf der linken Seite nach vorn und hinten gut sichtbar mitzuführen ist",
         "evidence_text_sha256": "dfdabcb801d74f8a3e19ed1a70005c244dfb1a96889923cc856484b8d963df99",
         "statement": "Beim Führen ist die Leuchte links nach vorn und hinten gut sichtbar mitzuführen.",
@@ -78,8 +70,8 @@
         ]
       },
       "F3": {
-        "source_url": "https://www.gesetze-im-internet.de/stvo_2013/__28.html",
-        "source_title": "StVO § 28",
+        "source_url": "https://app.pferd-aktuell.de/breitensport/ausreiten-und-ausfahren/gesetzliche-bestimmungen/gesetzliche-bestimmungen-zum-ausreiten-und-ausfahren",
+        "source_title": "FN – Gesetzliche Bestimmungen zum Ausreiten und Ausfahren",
         "evidence_text": "unterliegt sinngemäß den für den gesamten Fahrverkehr einheitlich bestehenden Verkehrsregeln und Anordnungen",
         "evidence_text_sha256": "71c499a5f640c176329d8d7898cf4fe7f0b27959748b44a43c85ad650ab4d3d7",
         "statement": "Für Reiten und Führen gelten die allgemeinen Verkehrsregeln sinngemäß.",
@@ -89,8 +81,8 @@
         ]
       },
       "F4": {
-        "source_url": "https://www.gesetze-im-internet.de/stvo_2013/__17.html",
-        "source_title": "StVO § 17",
+        "source_url": "https://app.pferd-aktuell.de/breitensport/ausreiten-und-ausfahren/gesetzliche-bestimmungen/gesetzliche-bestimmungen-zum-ausreiten-und-ausfahren",
+        "source_title": "FN – Gesetzliche Bestimmungen zum Ausreiten und Ausfahren",
         "evidence_text": "Während der Dämmerung, bei Dunkelheit oder wenn die Sichtverhältnisse es sonst erfordern",
         "evidence_text_sha256": "0455bc39778e5a196057750abf5741312355d8e708accd6dd3a85c42f4516a5b",
         "statement": "Die vorgeschriebene Beleuchtung ist bei Dunkelheit, Dämmerung und entsprechend schlechter Sicht zu benutzen.",
@@ -100,8 +92,8 @@
         ]
       },
       "F5": {
-        "source_url": "https://www.gesetze-im-internet.de/stvo_2013/__27.html",
-        "source_title": "StVO § 27",
+        "source_url": "https://app.pferd-aktuell.de/breitensport/ausreiten-und-ausfahren/gesetzliche-bestimmungen/gesetzliche-bestimmungen-zum-ausreiten-und-ausfahren",
+        "source_title": "FN – Gesetzliche Bestimmungen zum Ausreiten und Ausfahren",
         "evidence_text": "nach hinten durch Leuchten mit rotem Licht oder gelbem Blinklicht",
         "evidence_text_sha256": "61b26dd8d766fef8374c421ddd5fea863fda3487ec11f99c2ea80a95ffb43c9e",
         "statement": "Geschlossene Reitverbände sind bei Bedarf vorn weiß und hinten rot oder gelb blinkend zu kennzeichnen.",
