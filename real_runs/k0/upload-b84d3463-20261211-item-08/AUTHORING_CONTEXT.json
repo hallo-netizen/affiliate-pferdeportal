@@ -1,0 +1,180 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Kann man einen Reitplatz als Paddock nutzen?",
+    "target_keyword": "Ist es möglich, einen Reitplatz als Paddock zu nutzen?",
+    "category": "alltags-pferde-haltungsformen",
+    "article_type": "FAQ",
+    "plan_slot": "55fc07f122c0f9a9b55431daff72806f555ed155e158f39bdc0162ea79673dc8"
+  },
+  "content_profile": {
+    "search_intent": "Eignung eines Reitplatzes für die zusätzliche Nutzung als Paddock einschließlich Boden, Sicherheit und Haltungsanforderungen beurteilen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.dlg.org/mediacenter/dlg-merkblaetter/dlg-merkblatt-499-pferdeauslaeufe",
+          "source_title": "DLG – Merkblatt 499 Pferdeausläufe"
+        },
+        {
+          "source_url": "https://www.aelf-al.bayern.de/landwirtschaft/tierhaltung/354973/index.php",
+          "source_title": "AELF Ansbach – Anforderung an Reitplätze"
+        }
+      ],
+      "claims": [
+        "Die DLG empfiehlt für Pferdeausläufe einen ähnlichen Bodenaufbau wie beim Reitplatz, die Materialien können sich unterscheiden.",
+        "Die Tragschicht eines Auslaufs trägt die Last und nimmt Oberflächenwasser auf.",
+        "Bei Ausläufen verhindert die Trennschicht das Vermischen der Schichten.",
+        "Die Einzäunung braucht stabiles, abgerundetes, pflegeleichtes Material.",
+        "Regelmäßiges Abmisten und bedarfsgerechte Bewässerung erhöhen die Haltbarkeit des Reitbodens."
+      ],
+      "fresh_research_reference_date": "2026-12-11"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Ist es möglich, einen Reitplatz als Paddock zu nutzen?",
+      "topic": "Kann man einen Reitplatz als Paddock nutzen?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "alltags-pferde-haltungsformen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Kann man einen Reitplatz als Paddock nutzen?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.dlg.org/mediacenter/dlg-merkblaetter/dlg-merkblatt-499-pferdeauslaeufe",
+        "source_title": "DLG – Merkblatt 499 Pferdeausläufe",
+        "evidence_text": "Pferdeausläufe sollten den gleichen Bodenaufbau wie ein Reitplatz haben",
+        "evidence_text_sha256": "eb5bc1c3ac5fa6e943740fca2557eacd346e453c862642381ec1d48541a87ec4",
+        "statement": "Die DLG empfiehlt für Pferdeausläufe einen ähnlichen Bodenaufbau wie beim Reitplatz, die Materialien können sich unterscheiden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.dlg.org/mediacenter/dlg-merkblaetter/dlg-merkblatt-499-pferdeauslaeufe",
+        "source_title": "DLG – Merkblatt 499 Pferdeausläufe",
+        "evidence_text": "nimmt die Tragschicht auch das Oberflächenwasser auf",
+        "evidence_text_sha256": "e7b833f811b68606c4dcceb26afadaf45554e2fa85e939aaeec33b1ef769160b",
+        "statement": "Die Tragschicht eines Auslaufs trägt die Last und nimmt Oberflächenwasser auf.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.dlg.org/mediacenter/dlg-merkblaetter/dlg-merkblatt-499-pferdeauslaeufe",
+        "source_title": "DLG – Merkblatt 499 Pferdeausläufe",
+        "evidence_text": "Die Trennschicht soll die Vermischung von Trag- und Tretschicht dauerhaft verhindern.",
+        "evidence_text_sha256": "d0937a3b0b9c9555ec5b83d67669c09f7aff85cc61d4de350e0ff1fac100b797",
+        "statement": "Bei Ausläufen verhindert die Trennschicht das Vermischen der Schichten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.aelf-al.bayern.de/landwirtschaft/tierhaltung/354973/index.php",
+        "source_title": "AELF Ansbach – Anforderung an Reitplätze",
+        "evidence_text": "Das verwendete Material muss stabil, gut abgerundet, pflegeleicht und dauerhaft sein.",
+        "evidence_text_sha256": "d831ac533e74358831aa62ac396711b407668a31841935cf6d722260542080e9",
+        "statement": "Die Einzäunung braucht stabiles, abgerundetes, pflegeleichtes Material.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.aelf-al.bayern.de/landwirtschaft/tierhaltung/354973/index.php",
+        "source_title": "AELF Ansbach – Anforderung an Reitplätze",
+        "evidence_text": "regelmäßig abgemistet, bei Bedarf bewässert",
+        "evidence_text_sha256": "216a8e1058201fe257e5f0114cdd8fbe875143f8340c5da441e71f6ba479ae81",
+        "statement": "Regelmäßiges Abmisten und bedarfsgerechte Bewässerung erhöhen die Haltbarkeit des Reitbodens.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/alltags-pferde-haltungsformen/",
+        "anchor": "Pferdehaltung & Stallalltag",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/weide/weide-paddock/paddockbau/",
+        "anchor": "Paddockbau",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/alltags-pferde-haltungsformen/",
+        "active": true,
+        "official_name": "Pferdehaltung & Stallalltag"
+      },
+      {
+        "href": "/weide/weide-paddock/paddockbau/",
+        "active": true,
+        "official_name": "Paddockbau"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "alltags-pferde-haltungsformen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Reitplatz",
+      "Paddock",
+      "Auslauf",
+      "Boden",
+      "Zaun",
+      "Nutzung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage wird durch eine erläuterte Einzelfallantwort und praktische Hinweise beantwortet. Eine Vergleichstabelle ist dafür nicht erforderlich."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
