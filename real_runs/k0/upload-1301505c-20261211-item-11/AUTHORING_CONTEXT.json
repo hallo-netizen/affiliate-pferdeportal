@@ -16,18 +16,22 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
-          "source_title": "UC Davis – Evidence-Based Nutritional Strategies"
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-of-horses/nutrition-of-horses",
+          "source_title": "MSD Veterinary Manual – Nutrition of Horses"
         },
         {
-          "source_url": "https://horsereport.vetmed.ucdavis.edu/news/understanding-equine-gastric-ulcers",
-          "source_title": "UC Davis – Understanding Equine Gastric Ulcers"
+          "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+          "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+          "source_title": "MSD Veterinary Manual – Feeding Practices in Horses"
         }
       ],
       "claims": [
-        "Lange Fresspausen können bei einem empfindlichen Pferdemagen ungünstig sein.",
-        "Luzerne kann die Magensäure puffern.",
-        "Die Verringerung von Stress gehört zur Anpassung der Haltungsbedingungen.",
+        "Häufige kleine Heumahlzeiten können das Risiko für Magenläsionen senken.",
+        "Luzerneheu kann die Magensäure puffern.",
+        "Fütterungszeiten, Stallhaltung, Transporte und Training gehören zu den beeinflussbaren Risikofaktoren.",
         "Kraftfutter in kleinen, häufigen Mahlzeiten kann Teil einer angepassten Fütterung sein.",
         "Unterstützende Maßnahmen und die erforderliche medizinische Behandlung sollten mit dem Tierarzt abgestimmt werden."
       ],
@@ -52,43 +56,43 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
-        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
-        "evidence_text": "avoid long fasting periods",
-        "evidence_text_sha256": "9f76774959db1e37da023ed9938ee29b58be62f119535442adbb8afd95096ca4",
-        "statement": "Lange Fresspausen können bei einem empfindlichen Pferdemagen ungünstig sein.",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-of-horses/nutrition-of-horses",
+        "source_title": "MSD Veterinary Manual – Nutrition of Horses",
+        "evidence_text": "Small hay meals, fed frequently",
+        "evidence_text_sha256": "eb991f58aeadac8d40eb5182d83ef9a5bf98f1123646efef34522fb2f526e38f",
+        "statement": "Häufige kleine Heumahlzeiten können das Risiko für Magenläsionen senken.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F2": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
-        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
-        "evidence_text": "Alfalfa is a good buffer for stomach acid",
-        "evidence_text_sha256": "4308d14ba2566d8e50ff98a9903e96e339ad0a0401adfdcf7ebdeb9117198f4b",
-        "statement": "Luzerne kann die Magensäure puffern.",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-of-horses/nutrition-of-horses",
+        "source_title": "MSD Veterinary Manual – Nutrition of Horses",
+        "evidence_text": "acts as a buffering antacid",
+        "evidence_text_sha256": "32b037488d4e533fb7b89eed584c082f17d47fb38d81fe94748b0306b2310b8d",
+        "statement": "Luzerneheu kann die Magensäure puffern.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F3": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/understanding-equine-gastric-ulcers",
-        "source_title": "UC Davis – Understanding Equine Gastric Ulcers",
-        "evidence_text": "Look for ways to reduce stress",
-        "evidence_text_sha256": "52b274d130e6ca0ff9e68fed404c16ff53447022b27e3cbb14798ea2bb0ac2ed",
-        "statement": "Die Verringerung von Stress gehört zur Anpassung der Haltungsbedingungen.",
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses",
+        "evidence_text": "feeding schedule, stall confinement, travel, and training",
+        "evidence_text_sha256": "6342b0421fa9e0f79e94e0a74bec901f149cd3582a6bff8dc461ce92c5a4c0ff",
+        "statement": "Fütterungszeiten, Stallhaltung, Transporte und Training gehören zu den beeinflussbaren Risikofaktoren.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F4": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
-        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
-        "evidence_text": "Feed grain/concentrate in small, frequent meals",
-        "evidence_text_sha256": "4419a9a98c6c181529001ad51d0f93504c67a9c43d1c8011a14b5e6f29f59d10",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-horses/feeding-practices-in-horses-and-other-equids",
+        "source_title": "MSD Veterinary Manual – Feeding Practices in Horses",
+        "evidence_text": "multiple smaller meals spread throughout the day",
+        "evidence_text_sha256": "263e3908f8eed67506ccd2e18f6eb485b2a1c5fc75920352e49c94a74a094726",
         "statement": "Kraftfutter in kleinen, häufigen Mahlzeiten kann Teil einer angepassten Fütterung sein.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
@@ -96,10 +100,10 @@
         ]
       },
       "F5": {
-        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/understanding-equine-gastric-ulcers",
-        "source_title": "UC Davis – Understanding Equine Gastric Ulcers",
-        "evidence_text": "Work with your veterinarian",
-        "evidence_text_sha256": "a178e0ce75255bfb07a08e395239b881d3b8bc109a34cdefb04379c1887b413a",
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/stomach-gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Stomach Ulcers in Horses",
+        "evidence_text": "the veterinarian will consider the animal’s overall health and condition",
+        "evidence_text_sha256": "b46ca375d9f0cd603e7ac2f15bdbdad412936a7c8edb03ab90d9ff5af15e028e",
         "statement": "Unterstützende Maßnahmen und die erforderliche medizinische Behandlung sollten mit dem Tierarzt abgestimmt werden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
