@@ -1,0 +1,260 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Schermaschinen für Pferde anhand von Testergebnissen vergleichen",
+    "target_keyword": "test schermaschine pferd",
+    "category": "schermaschinen-vergleich",
+    "article_type": "Vergleich",
+    "plan_slot": "9299a133dffbe5cd98f46a51cc5e8748c6ba2fe72fa6089031e822213343dd60"
+  },
+  "content_profile": {
+    "search_intent": "Testergebnisse und Vergleichskriterien für Pferdeschermaschinen unterschiedlicher Bauarten einordnen; nicht auf Akkugeräte begrenzen und keinen eigenen Test behaupten."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://pruefberichte.dlg.org/filestorage/6215F.pdf",
+          "source_title": "DLG – Prüfbericht 6215F, 2014"
+        },
+        {
+          "source_url": "https://heiniger-large-animals.com/en/products/clippers/show/xperience-2-speed",
+          "source_title": "Heiniger – Xperience 2-Speed"
+        },
+        {
+          "source_url": "https://www.aesculap-schermaschinen.de/de/grosstier-schermaschinen/wissenswertes-pferdeschur/richtige-pferdeschur-maschine",
+          "source_title": "Aesculap – Die richtige Pferdeschur-Maschine"
+        }
+      ],
+      "claims": [
+        "Der DLG-FokusTest 2014 beurteilte die Schurqualität der Aesculap Econom CL equipe als gut; das Schurbild war sauber und gleichmäßig.",
+        "Die DLG ermittelte bei diesem Akkugerät 92 Minuten pro Ladung.",
+        "Im DLG-Test betrug die Temperatur am Scherkopf 32 Grad Celsius.",
+        "Der DLG-Bericht nennt bei senkrechter Haltung 65,3 dB(A).",
+        "Für die netzbetriebene Xperience 2-Speed gibt Heiniger 250 Watt Motorleistung an.",
+        "Heiniger nennt für die Xperience 2-Speed eine Lärmemission von 68 dB(A); die Herstellerangabe ist kein direkt vergleichbarer DLG-Testwert.",
+        "Aesculap ordnet kleine Detailmaschinen der Teilschur an Beinen und Kopf zu."
+      ],
+      "fresh_research_reference_date": "2026-12-11"
+    },
+    "production_plan_item": {
+      "article_type": "Vergleich",
+      "target_keyword": "test schermaschine pferd",
+      "topic": "Schermaschinen für Pferde anhand von Testergebnissen vergleichen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "schermaschinen-vergleich",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "comparison_targets": [
+        "Aesculap Econom CL equipe",
+        "Heiniger Xperience 2-Speed",
+        "Detailmaschinen"
+      ],
+      "comparison_criteria": [
+        "Schurqualität",
+        "Geräusch",
+        "Temperatur",
+        "Stromversorgung"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://pruefberichte.dlg.org/filestorage/6215F.pdf",
+        "source_title": "DLG – Prüfbericht 6215F, 2014",
+        "evidence_text": "Schurbild sauber und gleichmäßig",
+        "evidence_text_sha256": "ece70cf1d0476900ebe5aa15397d447783a0494611ad1be50ba62685b284d322",
+        "statement": "Der DLG-FokusTest 2014 beurteilte die Schurqualität der Aesculap Econom CL equipe als gut; das Schurbild war sauber und gleichmäßig.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F2": {
+        "source_url": "https://pruefberichte.dlg.org/filestorage/6215F.pdf",
+        "source_title": "DLG – Prüfbericht 6215F, 2014",
+        "evidence_text": "pro Akkuladung 92 min",
+        "evidence_text_sha256": "0b98296e95875eaae830cf1de792abba48643c332af62b66fa572b2bb169db35",
+        "statement": "Die DLG ermittelte bei diesem Akkugerät 92 Minuten pro Ladung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F3": {
+        "source_url": "https://pruefberichte.dlg.org/filestorage/6215F.pdf",
+        "source_title": "DLG – Prüfbericht 6215F, 2014",
+        "evidence_text": "am Scherkopf 32 °C",
+        "evidence_text_sha256": "7fea926b5ba87bcccbcff566ae03867ba303ab92e9c70b03f9766ebb8448f9ee",
+        "statement": "Im DLG-Test betrug die Temperatur am Scherkopf 32 Grad Celsius.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F4": {
+        "source_url": "https://pruefberichte.dlg.org/filestorage/6215F.pdf",
+        "source_title": "DLG – Prüfbericht 6215F, 2014",
+        "evidence_text": "bei senkrechter Lage 65,3 dB(A)",
+        "evidence_text_sha256": "d20b32cd6d1339a9eac328f06122a991cf307d888f1112fbdb11ef171e9af29e",
+        "statement": "Der DLG-Bericht nennt bei senkrechter Haltung 65,3 dB(A).",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F5": {
+        "source_url": "https://heiniger-large-animals.com/en/products/clippers/show/xperience-2-speed",
+        "source_title": "Heiniger – Xperience 2-Speed",
+        "evidence_text": "Motorleistung: 250 Watt",
+        "evidence_text_sha256": "e65cd7135658d42b10780f7a1f02bd8b79b397b0fe0f254afbd9e1b4f76bc456",
+        "statement": "Für die netzbetriebene Xperience 2-Speed gibt Heiniger 250 Watt Motorleistung an.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F6": {
+        "source_url": "https://heiniger-large-animals.com/en/products/clippers/show/xperience-2-speed",
+        "source_title": "Heiniger – Xperience 2-Speed",
+        "evidence_text": "Lärmemission (LpAm): 68 dB (A)",
+        "evidence_text_sha256": "901a4e5d1f856a028a9c96668d82610c5d91f9a7a6a6d1dfd909a0a05918c490",
+        "statement": "Heiniger nennt für die Xperience 2-Speed eine Lärmemission von 68 dB(A); die Herstellerangabe ist kein direkt vergleichbarer DLG-Testwert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F7": {
+        "source_url": "https://www.aesculap-schermaschinen.de/de/grosstier-schermaschinen/wissenswertes-pferdeschur/richtige-pferdeschur-maschine",
+        "source_title": "Aesculap – Die richtige Pferdeschur-Maschine",
+        "evidence_text": "Teilschur Beine / Kopfbereich/ kleine Flächen am Körper",
+        "evidence_text_sha256": "272fcaf1e0f555274ccb43dce919d23afc6de2f710009b19314769b341f04a15",
+        "statement": "Aesculap ordnet kleine Detailmaschinen der Teilschur an Beinen und Kopf zu.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/ausruestung/ausruestung-pflegezubehoer/schermaschinen/",
+        "anchor": "Schermaschinen",
+        "block": "options"
+      },
+      {
+        "role": "further_information",
+        "href": "/gesundheit/gesundheit-fell-und-haut/gesundheit-fellpflege-und-saison-schermaschinen/",
+        "anchor": "Scheren & Fellgesundheit",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/ausruestung/ausruestung-pflegezubehoer/schermaschinen/",
+        "active": true
+      },
+      {
+        "href": "/gesundheit/gesundheit-fell-und-haut/gesundheit-fellpflege-und-saison-schermaschinen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "schermaschinen-vergleich",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Schermaschinen",
+      "Test",
+      "Schurqualität",
+      "Temperatur",
+      "Geräusch",
+      "Akku",
+      "Pferd"
+    ],
+    "comparison_source_bindings": [
+      {
+        "source_label": "Aesculap Econom CL equipe",
+        "nearest_option_heading": "Aesculap Econom CL equipe",
+        "source_url": "https://pruefberichte.dlg.org/filestorage/6215F.pdf",
+        "source_fact_id": "F1"
+      },
+      {
+        "source_label": "Heiniger Xperience 2-Speed",
+        "nearest_option_heading": "Heiniger Xperience 2-Speed",
+        "source_url": "https://heiniger-large-animals.com/en/products/clippers/show/xperience-2-speed",
+        "source_fact_id": "F5"
+      },
+      {
+        "source_label": "Detailmaschinen",
+        "nearest_option_heading": "Detailmaschinen",
+        "source_url": "https://www.aesculap-schermaschinen.de/de/grosstier-schermaschinen/wissenswertes-pferdeschur/richtige-pferdeschur-maschine",
+        "source_fact_id": "F7"
+      }
+    ],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "INCLUDE_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Historische unabhängige Messwerte und Herstellerangaben werden nach Kriterien und Prüfgrundlage getrennt gegenübergestellt.",
+      "reader_question": "test schermaschine pferd",
+      "reader_benefit": "Die Leserin kann geprüfte Angaben von Herstellerangaben unterscheiden und die Eignung verschiedener Bauarten beurteilen.",
+      "why_not_prose": "Die Gegenüberstellung zeigt in komprimierter Form, für welche Maschine welche Art von Nachweis tatsächlich vorliegt.",
+      "comparison_axes": [
+        "Schurqualität",
+        "Geräusch",
+        "Temperatur",
+        "Stromversorgung"
+      ],
+      "source_fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7"
+      ]
+    },
+    "semantic_rule_results": {
+      "table.value_required_if_present": "PASS"
+    },
+    "table_multiword_exceptions": [],
+    "expected_list_name": "advantages"
+  },
+  "publish_allowed": false
+}
