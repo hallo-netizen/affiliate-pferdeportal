@@ -18,6 +18,7 @@ AUTHORING_CONTEXT_CONTRACT='K0_AUTHORING_CONTEXT_V1'
 # Official institutions/providers are intentionally curated, never inferred
 # from arbitrary self-declared source labels, domains ending in .org, or blogs.
 K0_OFFICIAL_SOURCE_HOSTS = frozenset({
+    'kerbl.com', # Albert Kerbl GmbH, official manufacturer, verified legal notice https://www.kerbl.com/de/impressum on 2026-12-11
     'aesculap-schermaschinen.de', # Aesculap Schermaschinen GmbH, official manufacturer, Jena HRB 517199, imprint verified 2026-12-11
     'heiniger-large-animals.com', # Heiniger AG official manufacturer, legal notice and product page verified 2026-12-09
     'hauptner-herberholz.de', # Hauptner und Richard Herberholz GmbH & Co. official manufacturer, publisher identity verified 2026-12-09
