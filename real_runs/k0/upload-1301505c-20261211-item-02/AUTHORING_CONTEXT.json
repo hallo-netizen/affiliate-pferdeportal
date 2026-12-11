@@ -54,8 +54,8 @@
       "F1": {
         "source_url": "https://www.aesculap-schermaschinen.de/de/grosstier-schermaschinen/wissenswertes-pferdeschur/richtige-pferdeschur-maschine",
         "source_title": "Aesculap – Die richtige Pferdeschur-Maschine",
-        "evidence_text": "Kabelmaschine Econom II",
-        "evidence_text_sha256": "93bf30cc16cabab606456a6c1333f072f909fd84706a5ec15cd89ae888575fc6",
+        "evidence_text": "Komplettschur Kabelmaschine Econom II",
+        "evidence_text_sha256": "d7630149911c917f66e3267d05dd17a1c2fd37ab456b7ec9f3dccc53df56b889",
         "statement": "Aesculap führt die kabelgebundene Econom II unter den Maschinen für die Komplettschur.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
