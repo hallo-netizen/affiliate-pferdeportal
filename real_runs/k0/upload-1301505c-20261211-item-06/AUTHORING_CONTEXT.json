@@ -130,8 +130,8 @@
       },
       {
         "role": "further_information",
-        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
-        "anchor": "Notfallcheckliste",
+        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
+        "anchor": "Magenfutter",
         "block": "further_information"
       }
     ],
@@ -141,7 +141,7 @@
         "active": true
       },
       {
-        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
+        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
         "active": true
       }
     ],
