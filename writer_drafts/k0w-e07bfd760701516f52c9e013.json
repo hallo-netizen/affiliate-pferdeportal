@@ -9,7 +9,10 @@
     "exception_code": "",
     "rationale": "Die konkrete Frage wird durch eine erläuterte Einzelfallantwort und praktische Hinweise beantwortet. Eine Vergleichstabelle ist dafür nicht erforderlich."
   },
-  "lt_authoritative_terms": [],
-  "revision_count": 2,
+  "lt_authoritative_terms": [
+    "Stallaltag",
+    "Paddockbau"
+  ],
+  "revision_count": 3,
   "publish_allowed": false
 }
