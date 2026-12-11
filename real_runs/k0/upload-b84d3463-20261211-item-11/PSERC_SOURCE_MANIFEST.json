@@ -1,0 +1,247 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 12,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Wie lässt sich ein Reitplatz günstig bauen?",
+        "target_keyword": "Wie kann ich einen Reitplatz billig bauen?",
+        "category": "reitplatzbau-kosten",
+        "article_type": "FAQ",
+        "plan_slot": "d793b0d9427d948d0ed06fc15c532efa9547a03bbc5a9dee8a84353aefc82c1d"
+      },
+      {
+        "title": "Kann man einen Reitplatz selbst anlegen?",
+        "target_keyword": "Kann ich einen Reitplatz selbst anlegen?",
+        "category": "reitplatzbau-installation",
+        "article_type": "FAQ",
+        "plan_slot": "2c0c511c779693df5ddc2c59365bea6f26c00e102cb6f9c92e79a06caa4fe4c3"
+      },
+      {
+        "title": "Wie groß sollte ein kleiner Reitplatz sein?",
+        "target_keyword": "Wie groß sollte ein kleiner Reitplatz sein?",
+        "category": "reitplatzbau-faq",
+        "article_type": "FAQ",
+        "plan_slot": "e6e9904228e42518ac3efac2095d86bcc0e9853b4be1e5618cde9d019fa048f5"
+      },
+      {
+        "title": "Braucht ein Reitplatz ohne Unterbau eine Baugenehmigung?",
+        "target_keyword": "Brauche ich eine Baugenehmigung für einen Reitplatz ohne Unterbau?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "f2bcc61f7d769d2d91812f967e0996d8251e5968f46f3d4be937a9401729bf9b"
+      },
+      {
+        "title": "Braucht man in Nordrhein-Westfalen eine Genehmigung für einen Reitplatz?",
+        "target_keyword": "Brauche ich eine Genehmigung für einen Reitplatz in der NRW?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "4ebddfcb5f453cf8c622e0764b7303d0b5bccbe739ed70ce30cca08c4d412606"
+      },
+      {
+        "title": "Wie viele Tonnen Sand benötigt ein Reitplatz?",
+        "target_keyword": "Wie viel Tonnen Sand braucht man für einen Reitplatz?",
+        "category": "reitplatzboden-faq",
+        "article_type": "FAQ",
+        "plan_slot": "44017dbf0935d14750ce3f261894efe74c61753a0ab5261360b8902ab5c80abb"
+      },
+      {
+        "title": "Wann ist ein Reitplatz genehmigungsfrei?",
+        "target_keyword": "Ist ein Reitplatz genehmigungsfrei?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "1bd33f14f493812632522fce88b12114e276966175310800d3a16e435a52daf4"
+      },
+      {
+        "title": "Kann man einen Reitplatz als Paddock nutzen?",
+        "target_keyword": "Ist es möglich, einen Reitplatz als Paddock zu nutzen?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "55fc07f122c0f9a9b55431daff72806f555ed155e158f39bdc0162ea79673dc8"
+      },
+      {
+        "title": "Welche Größe ist für einen Reitplatz ideal?",
+        "target_keyword": "Welche Größe hat ein Reitplatz idealerweise?",
+        "category": "reitplatzbau-faq",
+        "article_type": "FAQ",
+        "plan_slot": "e2f7ffa9637cd627abaeba1c4f6f86e9d1ad8080d6b8fe7e4867aa694c50df06"
+      },
+      {
+        "title": "Ist ein Pferdepaddock genehmigungspflichtig?",
+        "target_keyword": "Ist ein Pferdepaddock genehmigungspflichtig?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "d9a2f3a632adad1ea2a4672ec97394c8258e533998a163b2e6f7acc7437665a0"
+      },
+      {
+        "title": "Welches Licht kann Pferde beruhigen?",
+        "target_keyword": "Welches Licht beruhigt Pferde?",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "61b56883e8150a8d267e3334c7aa6720cfbdb23087265e8a8a4c7f0a81b5e05b"
+      },
+      {
+        "title": "Welche Beleuchtung schreibt die StVO beim Reiten und Führen von Pferden vor?",
+        "target_keyword": "pferd beleuchtung stvo",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "3acdeff3dd69dfe6f44aeefbf9db8a556e1db271b1dfacba411537ca870de28b"
+      }
+    ],
+    "batch_sha256": "b84d3463b6dc7430aa9ddcb7a6edb8ac7ebed0fcd1de93a826e7876dcedfd296"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Wie lässt sich ein Reitplatz günstig bauen?",
+        "target_keyword": "Wie kann ich einen Reitplatz billig bauen?",
+        "category": "reitplatzbau-kosten",
+        "article_type": "FAQ",
+        "plan_slot": "d793b0d9427d948d0ed06fc15c532efa9547a03bbc5a9dee8a84353aefc82c1d"
+      },
+      "order_id": "TXE-4640117ee9654b91f6a02f8212fdf491",
+      "article_id": "article:3c97dbd212797c5c5ef8b24c",
+      "search_intent": "Einen Reitplatz möglichst kostengünstig bauen und sinnvolle Einsparmöglichkeiten von unverzichtbaren Bauleistungen unterscheiden; nicht nur Gesamtkosten einer festen Platzgröße oder Finanzierung."
+    },
+    {
+      "metadata_binding": {
+        "title": "Kann man einen Reitplatz selbst anlegen?",
+        "target_keyword": "Kann ich einen Reitplatz selbst anlegen?",
+        "category": "reitplatzbau-installation",
+        "article_type": "FAQ",
+        "plan_slot": "2c0c511c779693df5ddc2c59365bea6f26c00e102cb6f9c92e79a06caa4fe4c3"
+      },
+      "order_id": "TXE-da6dbe8e44ef8765e7e8cbc36b15fd63",
+      "article_id": "article:f6a6e9e604d98198e85dc870",
+      "search_intent": "Machbarkeit des Reitplatzbaus in Eigenleistung einschließlich notwendiger Arbeitsschritte und Grenzen der Eigenleistung beurteilen; nicht primär Baukosten optimieren."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie groß sollte ein kleiner Reitplatz sein?",
+        "target_keyword": "Wie groß sollte ein kleiner Reitplatz sein?",
+        "category": "reitplatzbau-faq",
+        "article_type": "FAQ",
+        "plan_slot": "e6e9904228e42518ac3efac2095d86bcc0e9853b4be1e5618cde9d019fa048f5"
+      },
+      "order_id": "TXE-9662786b28399a54648086e715fdc197",
+      "article_id": "article:89df6d1a024da05b9538885d",
+      "search_intent": "Eine für begrenzte Flächen geeignete kleine Reitplatzgröße nach Nutzungszweck und Platzbedarf bestimmen; Fokus auf kompakte Abmessungen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Braucht ein Reitplatz ohne Unterbau eine Baugenehmigung?",
+        "target_keyword": "Brauche ich eine Baugenehmigung für einen Reitplatz ohne Unterbau?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "f2bcc61f7d769d2d91812f967e0996d8251e5968f46f3d4be937a9401729bf9b"
+      },
+      "order_id": "TXE-3235159c9827ecd7c24bbe63b1e41a39",
+      "article_id": "article:b82dac7dc97b403263c0bf02",
+      "search_intent": "Klären, ob der Verzicht auf einen Unterbau die baurechtliche Genehmigungspflicht eines Reitplatzes beeinflusst; den konkreten Standort und die Bauart berücksichtigen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Braucht man in Nordrhein-Westfalen eine Genehmigung für einen Reitplatz?",
+        "target_keyword": "Brauche ich eine Genehmigung für einen Reitplatz in der NRW?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "4ebddfcb5f453cf8c622e0764b7303d0b5bccbe739ed70ce30cca08c4d412606"
+      },
+      "order_id": "TXE-3102ed9ba8081cbd71cf6479af6d86f6",
+      "article_id": "article:73233715e2405262a76e8116",
+      "search_intent": "Genehmigungspflicht eines Reitplatzes speziell in Nordrhein-Westfalen und die dort zuständigen Stellen einordnen; nicht allgemeine bundesweite Rechtsauskunft."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie viele Tonnen Sand benötigt ein Reitplatz?",
+        "target_keyword": "Wie viel Tonnen Sand braucht man für einen Reitplatz?",
+        "category": "reitplatzboden-faq",
+        "article_type": "FAQ",
+        "plan_slot": "44017dbf0935d14750ce3f261894efe74c61753a0ab5261360b8902ab5c80abb"
+      },
+      "order_id": "TXE-c49997ae862fec93aeaf1aeb948e6cdf",
+      "article_id": "article:56558ee0cf64d965fc542eb6",
+      "search_intent": "Die benötigte Sandmenge für einen Reitplatz in Tonnen anhand Fläche, Schichtstärke und Schüttdichte berechnen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wann ist ein Reitplatz genehmigungsfrei?",
+        "target_keyword": "Ist ein Reitplatz genehmigungsfrei?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "1bd33f14f493812632522fce88b12114e276966175310800d3a16e435a52daf4"
+      },
+      "order_id": "TXE-80485f27cf585dc8a32f7a643c595df4",
+      "article_id": "article:772f604c5322085542c96539",
+      "search_intent": "Allgemein erklären, unter welchen Voraussetzungen ein Reitplatz genehmigungsfrei sein kann und wie die Genehmigungspflicht vor dem Bau geklärt wird; nicht die Sanktionen einer ungenehmigten Nutzung."
+    },
+    {
+      "metadata_binding": {
+        "title": "Kann man einen Reitplatz als Paddock nutzen?",
+        "target_keyword": "Ist es möglich, einen Reitplatz als Paddock zu nutzen?",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "FAQ",
+        "plan_slot": "55fc07f122c0f9a9b55431daff72806f555ed155e158f39bdc0162ea79673dc8"
+      },
+      "order_id": "TXE-11ee88677586201d4bb6f90b749c1bb4",
+      "article_id": "article:a2122d6bab48569993c155df",
+      "search_intent": "Eignung eines Reitplatzes für die zusätzliche Nutzung als Paddock einschließlich Boden, Sicherheit und Haltungsanforderungen beurteilen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Welche Größe ist für einen Reitplatz ideal?",
+        "target_keyword": "Welche Größe hat ein Reitplatz idealerweise?",
+        "category": "reitplatzbau-faq",
+        "article_type": "FAQ",
+        "plan_slot": "e2f7ffa9637cd627abaeba1c4f6f86e9d1ad8080d6b8fe7e4867aa694c50df06"
+      },
+      "order_id": "TXE-030fa46a2b052464376b797cefa89437",
+      "article_id": "article:7fc27801887c1457c46ee097",
+      "search_intent": "Eine zweckmäßige Reitplatzgröße für reguläre Nutzung anhand Disziplin und Bewegungsbedarf auswählen; nicht auf kleine Flächen beschränkt."
+    },
+    {
+      "metadata_binding": {
+        "title": "Ist ein Pferdepaddock genehmigungspflichtig?",
+        "target_keyword": "Ist ein Pferdepaddock genehmigungspflichtig?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "d9a2f3a632adad1ea2a4672ec97394c8258e533998a163b2e6f7acc7437665a0"
+      },
+      "order_id": "TXE-35cc528703463e595556beaea9d1b5b7",
+      "article_id": "article:305b08eb24c6ab78fa47271e",
+      "search_intent": "Genehmigungspflicht eines Pferdepaddocks als eigene Haltungsfläche und die Bedeutung von Standort und baulicher Ausführung klären; nicht Genehmigung einer Pferdekoppel oder der privaten Pferdehaltung allgemein."
+    },
+    {
+      "metadata_binding": {
+        "title": "Welches Licht kann Pferde beruhigen?",
+        "target_keyword": "Welches Licht beruhigt Pferde?",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "61b56883e8150a8d267e3334c7aa6720cfbdb23087265e8a8a4c7f0a81b5e05b"
+      },
+      "order_id": "TXE-01c1150b67fcb2e6e1970a2421890436",
+      "article_id": "article:a515d9b7cb5c5f43776b0c4f",
+      "search_intent": "Einordnen, welche Lichtbedingungen auf Pferde beruhigend wirken können und welche Grenzen Aussagen über einzelne Lichtfarben haben; Fokus auf Verhalten statt bloße Farbwahrnehmung."
+    },
+    {
+      "metadata_binding": {
+        "title": "Welche Beleuchtung schreibt die StVO beim Reiten und Führen von Pferden vor?",
+        "target_keyword": "pferd beleuchtung stvo",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "3acdeff3dd69dfe6f44aeefbf9db8a556e1db271b1dfacba411537ca870de28b"
+      },
+      "order_id": "TXE-24fb2851133870b1e9270d4c91b8ff7e",
+      "article_id": "article:c61567e1221445027c44d6f6",
+      "search_intent": "Vorschriften zur Beleuchtung von Pferden beim Reiten oder Führen im Straßenverkehr nach StVO einordnen; Abgrenzung nach konkreter Verkehrssituation."
+    }
+  ],
+  "manifest_sha256": "a220731debb8e13362fab9ba9bb426e6208ae2cfeff67f14922bb79a5ea27347"
+}

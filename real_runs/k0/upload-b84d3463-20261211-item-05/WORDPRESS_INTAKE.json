@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Braucht man in Nordrhein-Westfalen eine Genehmigung für einen Reitplatz?",
+      "target_keyword": "Brauche ich eine Genehmigung für einen Reitplatz in der NRW?",
+      "category": "recht-finanzen-organisation",
+      "article_type": "FAQ",
+      "plan_slot": "4ebddfcb5f453cf8c622e0764b7303d0b5bccbe739ed70ce30cca08c4d412606"
+    }
+  ],
+  "batch_sha256": "2a0a21f3687e606bbfccafc7bc754970cc646800abd6d299ef3e96d443c18707"
+}

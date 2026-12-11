@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie viele Tonnen Sand benötigt ein Reitplatz?",
+      "target_keyword": "Wie viel Tonnen Sand braucht man für einen Reitplatz?",
+      "category": "reitplatzboden-faq",
+      "article_type": "FAQ",
+      "plan_slot": "44017dbf0935d14750ce3f261894efe74c61753a0ab5261360b8902ab5c80abb"
+    }
+  ],
+  "batch_sha256": "9a5fd27e6ac52ad063b7c092915e33fcbdee624a4faa4eb9204f526c5dadb8dc"
+}

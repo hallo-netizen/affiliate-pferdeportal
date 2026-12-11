@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welche Größe ist für einen Reitplatz ideal?",
+      "target_keyword": "Welche Größe hat ein Reitplatz idealerweise?",
+      "category": "reitplatzbau-faq",
+      "article_type": "FAQ",
+      "plan_slot": "e2f7ffa9637cd627abaeba1c4f6f86e9d1ad8080d6b8fe7e4867aa694c50df06"
+    }
+  ],
+  "batch_sha256": "529a1bd20c3178d3d8b084df9162373d490a103c98b706a22273995c47346dc3"
+}

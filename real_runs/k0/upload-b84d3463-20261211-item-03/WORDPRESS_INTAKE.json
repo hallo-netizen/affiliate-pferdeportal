@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie groß sollte ein kleiner Reitplatz sein?",
+      "target_keyword": "Wie groß sollte ein kleiner Reitplatz sein?",
+      "category": "reitplatzbau-faq",
+      "article_type": "FAQ",
+      "plan_slot": "e6e9904228e42518ac3efac2095d86bcc0e9853b4be1e5618cde9d019fa048f5"
+    }
+  ],
+  "batch_sha256": "9a6498df17aae598aea5385ae72dba42b917d1a64cd6520f7201da2d9be0e076"
+}

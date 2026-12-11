@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Ist ein Pferdepaddock genehmigungspflichtig?",
+      "target_keyword": "Ist ein Pferdepaddock genehmigungspflichtig?",
+      "category": "recht-finanzen-organisation",
+      "article_type": "FAQ",
+      "plan_slot": "d9a2f3a632adad1ea2a4672ec97394c8258e533998a163b2e6f7acc7437665a0"
+    }
+  ],
+  "batch_sha256": "b7ecba1b5dbc70e42978af486555a7d0865710787481566ee226a2a133324a4e"
+}

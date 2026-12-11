@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie lässt sich ein Reitplatz günstig bauen?",
+      "target_keyword": "Wie kann ich einen Reitplatz billig bauen?",
+      "category": "reitplatzbau-kosten",
+      "article_type": "FAQ",
+      "plan_slot": "d793b0d9427d948d0ed06fc15c532efa9547a03bbc5a9dee8a84353aefc82c1d"
+    }
+  ],
+  "batch_sha256": "d5cb43f4262de6d234bd5a219b93839b64089ae44dff8f76d8a0f9d8ac8fd8c7"
+}

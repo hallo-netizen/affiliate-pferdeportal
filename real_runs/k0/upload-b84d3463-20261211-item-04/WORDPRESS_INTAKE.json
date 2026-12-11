@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Braucht ein Reitplatz ohne Unterbau eine Baugenehmigung?",
+      "target_keyword": "Brauche ich eine Baugenehmigung für einen Reitplatz ohne Unterbau?",
+      "category": "recht-finanzen-organisation",
+      "article_type": "FAQ",
+      "plan_slot": "f2bcc61f7d769d2d91812f967e0996d8251e5968f46f3d4be937a9401729bf9b"
+    }
+  ],
+  "batch_sha256": "7ca062828bb2533f9ca068a701119eedd00b6901a4b4fdaa998f33226a63542f"
+}

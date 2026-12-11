@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Kann man einen Reitplatz als Paddock nutzen?",
+      "target_keyword": "Ist es möglich, einen Reitplatz als Paddock zu nutzen?",
+      "category": "alltags-pferde-haltungsformen",
+      "article_type": "FAQ",
+      "plan_slot": "55fc07f122c0f9a9b55431daff72806f555ed155e158f39bdc0162ea79673dc8"
+    }
+  ],
+  "batch_sha256": "6f90a58330a4eeb2e837a0d3f23c7507fb5647cb5d7d773b29534eba3bb9c25b"
+}

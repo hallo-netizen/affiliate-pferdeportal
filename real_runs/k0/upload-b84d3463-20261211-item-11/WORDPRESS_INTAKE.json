@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welches Licht kann Pferde beruhigen?",
+      "target_keyword": "Welches Licht beruhigt Pferde?",
+      "category": "pferde-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "61b56883e8150a8d267e3334c7aa6720cfbdb23087265e8a8a4c7f0a81b5e05b"
+    }
+  ],
+  "batch_sha256": "fc5cd54bf8681aa812cbb52485a640b524036d255b690aa6f32d5729e8cd9b93"
+}
