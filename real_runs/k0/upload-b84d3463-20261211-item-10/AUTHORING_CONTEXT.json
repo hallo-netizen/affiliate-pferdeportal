@@ -20,20 +20,20 @@
           "source_title": "BauO NRW 2018 – Fassung 1. September 2026"
         },
         {
-          "source_url": "https://www.gesetze-im-internet.de/bbaug/__29.html",
-          "source_title": "BauGB § 29"
+          "source_url": "https://bauportal.nrw/genehmigungspflichtige-nutzungsaenderung-nordrhein-westfalen",
+          "source_title": "Bauportal NRW – Genehmigungspflichtige Nutzungsänderung"
         },
         {
-          "source_url": "https://www.gesetze-im-internet.de/bbaug/__35.html",
-          "source_title": "BauGB § 35"
+          "source_url": "https://bauportal.nrw/antraege/vereinfachtes-baugenehmigungsverfahren-nach-ss-64-bauo-nrw-2018",
+          "source_title": "Bauportal NRW – Vereinfachtes Baugenehmigungsverfahren"
         }
       ],
       "claims": [
         "§ 62 Absatz 1 Nummer 15 Buchstabe e BauO NRW nennt bestimmte Auslaufflächen für Nutztiere als verfahrensfrei.",
         "In Nordrhein-Westfalen besteht nach § 60 BauO NRW grundsätzlich eine Genehmigungspflicht, sofern keine Ausnahme greift.",
         "Eine Befreiung vom Genehmigungsverfahren entbindet in Nordrhein-Westfalen nicht von öffentlich-rechtlichen Anforderungen.",
-        "Das BauGB erfasst Errichtung, Änderung und Nutzungsänderung baulicher Anlagen sowie größere Aufschüttungen und Abgrabungen.",
-        "Im Außenbereich gelten besondere Anforderungen an öffentliche Belange und Erschließung nach § 35 BauGB.",
+        "Bei einer Änderung der genehmigten Nutzung einer Fläche kann eine neue Genehmigung notwendig sein.",
+        "Ein Vorhaben im Außenbereich ist nur unter engen Voraussetzungen zulässig.",
         "Die untere Bauaufsichtsbehörde ist in NRW grundsätzlich für den Vollzug der Bauordnung zuständig."
       ],
       "fresh_research_reference_date": "2026-12-11"
@@ -90,22 +90,22 @@
         ]
       },
       "F4": {
-        "source_url": "https://www.gesetze-im-internet.de/bbaug/__29.html",
-        "source_title": "BauGB § 29",
-        "evidence_text": "Errichtung, Änderung oder Nutzungsänderung von baulichen Anlagen",
-        "evidence_text_sha256": "5df1d83d1ee771ec27b15a48c2f4b7d6393d920b777f1ec68048387a7aa27217",
-        "statement": "Das BauGB erfasst Errichtung, Änderung und Nutzungsänderung baulicher Anlagen sowie größere Aufschüttungen und Abgrabungen.",
+        "source_url": "https://bauportal.nrw/genehmigungspflichtige-nutzungsaenderung-nordrhein-westfalen",
+        "source_title": "Bauportal NRW – Genehmigungspflichtige Nutzungsänderung",
+        "evidence_text": "Existiert für eine Fläche eine Baugenehmigung und soll diese Fläche künftig anders genutzt werden",
+        "evidence_text_sha256": "26b239c1648a90522f22f05d7e2885f61393c9370323981fb9c489889f748c83",
+        "statement": "Bei einer Änderung der genehmigten Nutzung einer Fläche kann eine neue Genehmigung notwendig sein.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F5": {
-        "source_url": "https://www.gesetze-im-internet.de/bbaug/__35.html",
-        "source_title": "BauGB § 35",
-        "evidence_text": "wenn öffentliche Belange nicht entgegenstehen, die ausreichende Erschließung gesichert ist",
-        "evidence_text_sha256": "de22b5bb01572887a9b0b48ee97cacf837db39974a7ab786620a20c7423c55f2",
-        "statement": "Im Außenbereich gelten besondere Anforderungen an öffentliche Belange und Erschließung nach § 35 BauGB.",
+        "source_url": "https://bauportal.nrw/antraege/vereinfachtes-baugenehmigungsverfahren-nach-ss-64-bauo-nrw-2018",
+        "source_title": "Bauportal NRW – Vereinfachtes Baugenehmigungsverfahren",
+        "evidence_text": "Wenn Vorhaben im Außenbereich liegt, ist es nur im Einzelfall unter engen Voraussetzungen zulässig.",
+        "evidence_text_sha256": "1e83256528d03e102ffba4e8d263dfbcc3ef1df45bb6b6c8bd71ed6edd9bc7f8",
+        "statement": "Ein Vorhaben im Außenbereich ist nur unter engen Voraussetzungen zulässig.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
