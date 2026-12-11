@@ -1,0 +1,179 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welche Symptome zeigen Pferde mit einer Magenschleimhautentzündung?",
+    "target_keyword": "Welche Symptome zeigen Pferde mit einer Magenschleimhautentzündung?",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "031974bb148948934bf4c3b04f3d6dc268c334e65582e46b9a6cfabfb4015352"
+  },
+  "content_profile": {
+    "search_intent": "Mögliche Symptome einer Magenschleimhautentzündung beim Pferd einordnen und verstehen, warum die spezifische Erkrankung nicht anhand von Symptomen allein diagnostiziert werden kann."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+          "source_title": "MSD Veterinary Manual – Gastric Ulcers in Horses"
+        },
+        {
+          "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-gastric-ulcer-syndrome",
+          "source_title": "UC Davis – Equine Gastric Ulcer Syndrome"
+        }
+      ],
+      "claims": [
+        "Anzeichen bei Erkrankungen der Magenschleimhaut können unspezifisch sein.",
+        "Schlechter Appetit ist ein mögliches Anzeichen einer Erkrankung der Magenschleimhaut.",
+        "Gewichtsverlust kann bei einer Erkrankung der Magenschleimhaut auftreten.",
+        "Zähneknirschen kann mit Schmerzen bei schwereren Magenläsionen zusammenhängen.",
+        "Eine Magenspiegelung ermöglicht dem Tierarzt die gezielte Beurteilung von Läsionen der Magenschleimhaut."
+      ],
+      "fresh_research_reference_date": "2026-12-11"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Welche Symptome zeigen Pferde mit einer Magenschleimhautentzündung?",
+      "topic": "Welche Symptome zeigen Pferde mit einer Magenschleimhautentzündung?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welche Symptome zeigen Pferde mit einer Magenschleimhautentzündung?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Gastric Ulcers in Horses",
+        "evidence_text": "Clinical signs are often vague and nonspecific",
+        "evidence_text_sha256": "73a21c12011d5af729d7302d6f8f72884775b1dc1779a9c02148831c83a2069b",
+        "statement": "Anzeichen bei Erkrankungen der Magenschleimhaut können unspezifisch sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-gastric-ulcer-syndrome",
+        "source_title": "UC Davis – Equine Gastric Ulcer Syndrome",
+        "evidence_text": "Poor appetite",
+        "evidence_text_sha256": "3c4a21d6802c75af81b95f6518923f50a99e01675e589cc9e528588ed00fea1a",
+        "statement": "Schlechter Appetit ist ein mögliches Anzeichen einer Erkrankung der Magenschleimhaut.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-gastric-ulcer-syndrome",
+        "source_title": "UC Davis – Equine Gastric Ulcer Syndrome",
+        "evidence_text": "Weight loss",
+        "evidence_text_sha256": "5ff09c8c397595f2c79780b94a659f0326b34d8cfa178c672b859d4f72f37a88",
+        "statement": "Gewichtsverlust kann bei einer Erkrankung der Magenschleimhaut auftreten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-gastric-ulcer-syndrome",
+        "source_title": "UC Davis – Equine Gastric Ulcer Syndrome",
+        "evidence_text": "grinding of the teeth",
+        "evidence_text_sha256": "b35c484a325f5bad539132c6d91eade2fcaa5013217a20683ec306d8a06b9311",
+        "statement": "Zähneknirschen kann mit Schmerzen bei schwereren Magenläsionen zusammenhängen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Gastric Ulcers in Horses",
+        "evidence_text": "definitive diagnosis requires endoscopic examination",
+        "evidence_text_sha256": "da8cea1308d8c4520813f68705ad8e940d24d0e853ded2155f4fea3bf6bb9802",
+        "statement": "Eine Magenspiegelung ermöglicht dem Tierarzt die gezielte Beurteilung von Läsionen der Magenschleimhaut.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "Pferdegesundheit verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
+        "anchor": "Notfallcheckliste",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Magenschleimhaut",
+      "Symptome",
+      "Appetit",
+      "Gewicht",
+      "Schmerzen",
+      "Magenspiegelung",
+      "Pferd"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Frage erfordert eine individuell zu beurteilende Antwort und praktische Hinweise; eine Tabelle würde die Abhängigkeit von der konkreten Situation verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
