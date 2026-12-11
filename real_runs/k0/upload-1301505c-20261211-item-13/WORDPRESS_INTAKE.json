@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "item_count": 1,
+  "items": [
+    {
+      "title": "Welches Gebiss ist für Pferde besonders sanft?",
+      "target_keyword": "Was ist das sanfteste Gebiss für Pferde?",
+      "category": "gebisse-faq",
+      "article_type": "FAQ",
+      "plan_slot": "b82f4e40bc89adcaf1a0ba800e82416efb221346718b269a3095437bd4dad1a7"
+    }
+  ],
+  "batch_sha256": "6d0497fc8830507c5a6f6cebe578562f334a522784081b98799e8c255579d9ee"
+}

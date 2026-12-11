@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "item_count": 1,
+  "items": [
+    {
+      "title": "Detail-Schermaschinen für empfindliche Körperpartien beim Pferd auswählen",
+      "target_keyword": "detail schermaschine pferd",
+      "category": "schermaschinen-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "b215cbdf2c78d484ce1a41af8f9eb92b49b1da83c5430487cd443c080ced6d08"
+    }
+  ],
+  "batch_sha256": "cc7e9d7809c34e49c178a9a073e025f303e59a390f1d916ed2c542756ec23025"
+}

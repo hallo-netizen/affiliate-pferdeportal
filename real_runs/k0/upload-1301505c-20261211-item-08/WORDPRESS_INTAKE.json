@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "item_count": 1,
+  "items": [
+    {
+      "title": "Welches Pferdefutter ist bei Gastritis geeignet?",
+      "target_keyword": "Welches Pferdefutter ist bei Gastritis geeignet?",
+      "category": "magenfutter-faq",
+      "article_type": "FAQ",
+      "plan_slot": "5b9f4aaebe2fe6fe487553226ab256737ac8b6d4e11968b53a4b09adff3ccd0a"
+    }
+  ],
+  "batch_sha256": "417827ac42468c4205685b9fae3598c56eb2a9b2dbe06122bc2ba32e16adf7da"
+}

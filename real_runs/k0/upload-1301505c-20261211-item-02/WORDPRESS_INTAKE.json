@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "item_count": 1,
+  "items": [
+    {
+      "title": "Aesculap-Schermaschinen für Pferde nach Einsatzbereich auswählen",
+      "target_keyword": "aesculap schermaschine pferd",
+      "category": "schermaschinen-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "20dc875050e7ea53be48892814e79cc3304831cedecacc8ce807aef92041ab1d"
+    }
+  ],
+  "batch_sha256": "e2b3beee02f107bde8a672487f9a7a6ba4c5380eff73eb54b87ff7e1a72455ab"
+}

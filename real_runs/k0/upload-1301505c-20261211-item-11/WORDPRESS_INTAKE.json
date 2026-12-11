@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "item_count": 1,
+  "items": [
+    {
+      "title": "Was beruhigt den Magen beim Pferd?",
+      "target_keyword": "Was beruhigt den Magen beim Pferd?",
+      "category": "pferdegesundheit-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "d6ef2be0a59d502c6e7521a4c60bd6641070e6665b0d943b0af6cc2dd1d03601"
+    }
+  ],
+  "batch_sha256": "56372e15c13d12424f6967970c88e561527384ec71be1dad37f50218a3bc84a7"
+}

@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "item_count": 1,
+  "items": [
+    {
+      "title": "Kann Reiten für Pferde schmerzhaft sein?",
+      "target_keyword": "Tut es Pferden weh, wenn man auf ihnen reitet?",
+      "category": "pferde-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "424df58c167295357dd68d41f30e9298e718ffdb1b7a7b505e7cabf8a4a53285"
+    }
+  ],
+  "batch_sha256": "2c6e0de6d25df471206b3345b16d9fc4702d73619c7a637897bae66e09af85ae"
+}

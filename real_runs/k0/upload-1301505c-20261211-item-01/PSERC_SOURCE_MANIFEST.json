@@ -1,0 +1,266 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "item_count": 13,
+    "items": [
+      {
+        "title": "Schermaschinen für Pferde anhand von Testergebnissen vergleichen",
+        "target_keyword": "test schermaschine pferd",
+        "category": "schermaschinen-vergleich",
+        "article_type": "Vergleich",
+        "plan_slot": "9299a133dffbe5cd98f46a51cc5e8748c6ba2fe72fa6089031e822213343dd60"
+      },
+      {
+        "title": "Aesculap-Schermaschinen für Pferde nach Einsatzbereich auswählen",
+        "target_keyword": "aesculap schermaschine pferd",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "20dc875050e7ea53be48892814e79cc3304831cedecacc8ce807aef92041ab1d"
+      },
+      {
+        "title": "Detail-Schermaschinen für empfindliche Körperpartien beim Pferd auswählen",
+        "target_keyword": "detail schermaschine pferd",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "b215cbdf2c78d484ce1a41af8f9eb92b49b1da83c5430487cd443c080ced6d08"
+      },
+      {
+        "title": "Akku-Schermaschinen von Kerbl für Pferde auswählen",
+        "target_keyword": "schermaschine pferd akku kerbl",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "cb6726f4fba607514a76258663238425d3809e617d2199fae47ffa6209dea2b5"
+      },
+      {
+        "title": "Wie schert man ein Pferd richtig?",
+        "target_keyword": "Wie schert man ein Pferd richtig?",
+        "category": "gesundheit-fellpflege-und-saison-schermaschinen-faq",
+        "article_type": "FAQ",
+        "plan_slot": "2ad1be7f1a58bdb800823f2d1ba2881e1531f4b3124d9ab1b47d48c3b9544232"
+      },
+      {
+        "title": "Welche Symptome zeigen Pferde mit Magenproblemen?",
+        "target_keyword": "Welche Symptome zeigen Pferde mit Magenproblemen?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "6b955b93f78ce8892d6691e6265275884e2e8cee6d3b481e66ba31914b349950"
+      },
+      {
+        "title": "Was füttert man Pferden mit Magenproblemen?",
+        "target_keyword": "Was füttert man Pferden mit Magenproblemen?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "f0f778d809d14f117ede6a25a4bfdbf919e141e2dfadbcf163e0a939ba4bbef2"
+      },
+      {
+        "title": "Welches Pferdefutter ist bei Gastritis geeignet?",
+        "target_keyword": "Welches Pferdefutter ist bei Gastritis geeignet?",
+        "category": "magenfutter-faq",
+        "article_type": "FAQ",
+        "plan_slot": "5b9f4aaebe2fe6fe487553226ab256737ac8b6d4e11968b53a4b09adff3ccd0a"
+      },
+      {
+        "title": "Gibt es Alternativen zu Omeprazol für Pferde?",
+        "target_keyword": "Gibt es Alternativen zu Omeprazol für Pferde?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "9fdce4294040be9103579fd481d305c92c7e025830009cc924d0d054afa39c77"
+      },
+      {
+        "title": "Welche Symptome zeigen Pferde mit einer Magenschleimhautentzündung?",
+        "target_keyword": "Welche Symptome zeigen Pferde mit einer Magenschleimhautentzündung?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "031974bb148948934bf4c3b04f3d6dc268c334e65582e46b9a6cfabfb4015352"
+      },
+      {
+        "title": "Was beruhigt den Magen beim Pferd?",
+        "target_keyword": "Was beruhigt den Magen beim Pferd?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "d6ef2be0a59d502c6e7521a4c60bd6641070e6665b0d943b0af6cc2dd1d03601"
+      },
+      {
+        "title": "Kann Reiten für Pferde schmerzhaft sein?",
+        "target_keyword": "Tut es Pferden weh, wenn man auf ihnen reitet?",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "424df58c167295357dd68d41f30e9298e718ffdb1b7a7b505e7cabf8a4a53285"
+      },
+      {
+        "title": "Welches Gebiss ist für Pferde besonders sanft?",
+        "target_keyword": "Was ist das sanfteste Gebiss für Pferde?",
+        "category": "gebisse-faq",
+        "article_type": "FAQ",
+        "plan_slot": "b82f4e40bc89adcaf1a0ba800e82416efb221346718b269a3095437bd4dad1a7"
+      }
+    ],
+    "batch_sha256": "1301505c59767999733fbf9e06d324640fdb5d8789e454c1175875af7871f699"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Schermaschinen für Pferde anhand von Testergebnissen vergleichen",
+        "target_keyword": "test schermaschine pferd",
+        "category": "schermaschinen-vergleich",
+        "article_type": "Vergleich",
+        "plan_slot": "9299a133dffbe5cd98f46a51cc5e8748c6ba2fe72fa6089031e822213343dd60"
+      },
+      "order_id": "TXE-526114f5cc8de73af0db4f04e38c8b8b",
+      "article_id": "article:01885615bd2b1e11a42ff08c",
+      "search_intent": "Testergebnisse und Vergleichskriterien für Pferdeschermaschinen unterschiedlicher Bauarten einordnen; nicht auf Akkugeräte begrenzen und keinen eigenen Test behaupten."
+    },
+    {
+      "metadata_binding": {
+        "title": "Aesculap-Schermaschinen für Pferde nach Einsatzbereich auswählen",
+        "target_keyword": "aesculap schermaschine pferd",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "20dc875050e7ea53be48892814e79cc3304831cedecacc8ce807aef92041ab1d"
+      },
+      "order_id": "TXE-a917798cbf631ed35c8a9c30b81d86f4",
+      "article_id": "article:1ca217eb24439ce05a8a1f1f",
+      "search_intent": "Schermaschinen von Aesculap für Pferde nach Einsatzbereich und Gerätemerkmalen auswählen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Detail-Schermaschinen für empfindliche Körperpartien beim Pferd auswählen",
+        "target_keyword": "detail schermaschine pferd",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "b215cbdf2c78d484ce1a41af8f9eb92b49b1da83c5430487cd443c080ced6d08"
+      },
+      "order_id": "TXE-0f4a7f23693028588717bcd524a77117",
+      "article_id": "article:3533198f6c8dcbfde3f018cf",
+      "search_intent": "Eine Detail-Schermaschine gezielt für kleine, schwer erreichbare und empfindliche Körperpartien am Pferd auswählen; Detailarbeit statt allgemeiner Beratung zu kompakten Geräten."
+    },
+    {
+      "metadata_binding": {
+        "title": "Akku-Schermaschinen von Kerbl für Pferde auswählen",
+        "target_keyword": "schermaschine pferd akku kerbl",
+        "category": "schermaschinen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "cb6726f4fba607514a76258663238425d3809e617d2199fae47ffa6209dea2b5"
+      },
+      "order_id": "TXE-6bd04c0d91641bf705bf1163ce3bfc12",
+      "article_id": "article:cae8fa58b38a0542253dbfed",
+      "search_intent": "Akkubetriebene Pferdeschermaschinen von Kerbl nach Einsatzbereich und Gerätemerkmalen auswählen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie schert man ein Pferd richtig?",
+        "target_keyword": "Wie schert man ein Pferd richtig?",
+        "category": "gesundheit-fellpflege-und-saison-schermaschinen-faq",
+        "article_type": "FAQ",
+        "plan_slot": "2ad1be7f1a58bdb800823f2d1ba2881e1531f4b3124d9ab1b47d48c3b9544232"
+      },
+      "order_id": "TXE-ac4b4fb873da274db94ff13f0681d078",
+      "article_id": "article:1ffe124f3bf69b1df806e7f9",
+      "search_intent": "Den praktischen Ablauf einer sachgerechten Pferdeschur einschließlich Vorbereitung, Schurrichtung und vorsichtiger Durchführung verstehen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Welche Symptome zeigen Pferde mit Magenproblemen?",
+        "target_keyword": "Welche Symptome zeigen Pferde mit Magenproblemen?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "6b955b93f78ce8892d6691e6265275884e2e8cee6d3b481e66ba31914b349950"
+      },
+      "order_id": "TXE-0a24457e3f8a2372c53b775782f71de7",
+      "article_id": "article:5ad773c96d350bb1edb13aef",
+      "search_intent": "Allgemeine mögliche Anzeichen von Magenproblemen beim Pferd erkennen und ihre tierärztliche Abklärung einordnen, ohne sie auf eine bestimmte Erkrankung zu verengen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was füttert man Pferden mit Magenproblemen?",
+        "target_keyword": "Was füttert man Pferden mit Magenproblemen?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "f0f778d809d14f117ede6a25a4bfdbf919e141e2dfadbcf163e0a939ba4bbef2"
+      },
+      "order_id": "TXE-923403a0d9d08ab26fdd0d6813287bf4",
+      "article_id": "article:1fc40178ab7f89c7d7d8e89f",
+      "search_intent": "Eine geeignete Fütterung bei Magenproblemen des Pferdes zusammenstellen, mit Schwerpunkt auf geeigneten Futtermitteln und Fütterungsrhythmus statt einer Liste ungeeigneter Futtermittel."
+    },
+    {
+      "metadata_binding": {
+        "title": "Welches Pferdefutter ist bei Gastritis geeignet?",
+        "target_keyword": "Welches Pferdefutter ist bei Gastritis geeignet?",
+        "category": "magenfutter-faq",
+        "article_type": "FAQ",
+        "plan_slot": "5b9f4aaebe2fe6fe487553226ab256737ac8b6d4e11968b53a4b09adff3ccd0a"
+      },
+      "order_id": "TXE-fe32c06f584974260c35e70fa7f7d925",
+      "article_id": "article:6c309c6b38c9be42c1ff98a9",
+      "search_intent": "Die Eignung von Pferdefutter speziell bei tierärztlich abgeklärter Gastritis beurteilen; Auswahlkriterien für magenverträgliches Futter in diesem Krankheitskontext."
+    },
+    {
+      "metadata_binding": {
+        "title": "Gibt es Alternativen zu Omeprazol für Pferde?",
+        "target_keyword": "Gibt es Alternativen zu Omeprazol für Pferde?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "9fdce4294040be9103579fd481d305c92c7e025830009cc924d0d054afa39c77"
+      },
+      "order_id": "TXE-87e864763c40a386f91c99753ca7436a",
+      "article_id": "article:5e4594f849e52050a597812b",
+      "search_intent": "Tierärztlich zu beurteilende Behandlungsalternativen zu Omeprazol bei Pferden verstehen, ohne eigenständigen Medikamentenwechsel zu empfehlen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Welche Symptome zeigen Pferde mit einer Magenschleimhautentzündung?",
+        "target_keyword": "Welche Symptome zeigen Pferde mit einer Magenschleimhautentzündung?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "031974bb148948934bf4c3b04f3d6dc268c334e65582e46b9a6cfabfb4015352"
+      },
+      "order_id": "TXE-72cbb56ae898c2d543937c99e5916a82",
+      "article_id": "article:0cea744309701f670ecbf53b",
+      "search_intent": "Mögliche Symptome einer Magenschleimhautentzündung beim Pferd einordnen und verstehen, warum die spezifische Erkrankung nicht anhand von Symptomen allein diagnostiziert werden kann."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was beruhigt den Magen beim Pferd?",
+        "target_keyword": "Was beruhigt den Magen beim Pferd?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "d6ef2be0a59d502c6e7521a4c60bd6641070e6665b0d943b0af6cc2dd1d03601"
+      },
+      "order_id": "TXE-fe0780d00e87ae7a751e14b9cd2954d0",
+      "article_id": "article:2c7b5e4d4de17feebb913445",
+      "search_intent": "Verstehen, welche Maßnahmen bei einem gereizten Pferdemagen unterstützend wirken können, einschließlich Haltungs- und Fütterungsmanagement; nicht nur Magensäure neutralisieren."
+    },
+    {
+      "metadata_binding": {
+        "title": "Kann Reiten für Pferde schmerzhaft sein?",
+        "target_keyword": "Tut es Pferden weh, wenn man auf ihnen reitet?",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "424df58c167295357dd68d41f30e9298e718ffdb1b7a7b505e7cabf8a4a53285"
+      },
+      "order_id": "TXE-776aef3fc192f19a4dc619710f94b6bf",
+      "article_id": "article:a6df842762cd56569c43110b",
+      "search_intent": "Verstehen, unter welchen Umständen Reiten einem Pferd Schmerzen verursachen kann und welche Anzeichen auf Belastung oder Schmerzen hinweisen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Welches Gebiss ist für Pferde besonders sanft?",
+        "target_keyword": "Was ist das sanfteste Gebiss für Pferde?",
+        "category": "gebisse-faq",
+        "article_type": "FAQ",
+        "plan_slot": "b82f4e40bc89adcaf1a0ba800e82416efb221346718b269a3095437bd4dad1a7"
+      },
+      "order_id": "TXE-90622887658e2f7a0ea3270530faa924",
+      "article_id": "article:9faea3bebd19d74d029e9a1a",
+      "search_intent": "Die Sanftheit verschiedener Gebisse anhand ihrer Einwirkung und Druckverteilung am individuellen Pferd beurteilen; nicht mit ruhiger Lage im Maul gleichsetzen."
+    }
+  ],
+  "manifest_sha256": "3284f23f40a548c2808da5d42784661e931c7f487bfe6ef743ce22663cd3b1f6"
+}

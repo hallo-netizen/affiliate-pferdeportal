@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "item_count": 1,
+  "items": [
+    {
+      "title": "Akku-Schermaschinen von Kerbl für Pferde auswählen",
+      "target_keyword": "schermaschine pferd akku kerbl",
+      "category": "schermaschinen-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "cb6726f4fba607514a76258663238425d3809e617d2199fae47ffa6209dea2b5"
+    }
+  ],
+  "batch_sha256": "be3e730b1455d4c990eb7ab38e7f0e4d8d2a4367400c0196e78b2b51abfb213e"
+}

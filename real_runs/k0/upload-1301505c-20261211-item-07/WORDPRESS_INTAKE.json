@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "item_count": 1,
+  "items": [
+    {
+      "title": "Was füttert man Pferden mit Magenproblemen?",
+      "target_keyword": "Was füttert man Pferden mit Magenproblemen?",
+      "category": "pferdeernaehrung-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "f0f778d809d14f117ede6a25a4bfdbf919e141e2dfadbcf163e0a939ba4bbef2"
+    }
+  ],
+  "batch_sha256": "201e7b88847d5954b988f4cec1f8200a64dbcb9aae32411f646c1c45837b6a3f"
+}

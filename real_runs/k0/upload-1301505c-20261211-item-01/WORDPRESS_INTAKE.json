@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "item_count": 1,
+  "items": [
+    {
+      "title": "Schermaschinen für Pferde anhand von Testergebnissen vergleichen",
+      "target_keyword": "test schermaschine pferd",
+      "category": "schermaschinen-vergleich",
+      "article_type": "Vergleich",
+      "plan_slot": "9299a133dffbe5cd98f46a51cc5e8748c6ba2fe72fa6089031e822213343dd60"
+    }
+  ],
+  "batch_sha256": "05d4271c05bed0bcff32a1173f58b52a2b7e1faf0aa4e01485724e151a301404"
+}
