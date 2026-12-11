@@ -1,0 +1,178 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welche Symptome zeigen Pferde mit Magenproblemen?",
+    "target_keyword": "Welche Symptome zeigen Pferde mit Magenproblemen?",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "6b955b93f78ce8892d6691e6265275884e2e8cee6d3b481e66ba31914b349950"
+  },
+  "content_profile": {
+    "search_intent": "Allgemeine mögliche Anzeichen von Magenproblemen beim Pferd erkennen und ihre tierärztliche Abklärung einordnen, ohne sie auf eine bestimmte Erkrankung zu verengen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses",
+          "source_title": "MSD Veterinary Manual – Colic in Horses"
+        },
+        {
+          "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-gastric-ulcer-syndrome",
+          "source_title": "UC Davis – Equine Gastric Ulcer Syndrome"
+        }
+      ],
+      "claims": [
+        "Appetitverlust und ein auffallend matter Zustand können bei Bauchschmerzen auftreten.",
+        "Der Blick zur Flanke kann auf Bauchschmerzen hinweisen.",
+        "Die beobachtbaren Kolikzeichen erlauben keine sichere Zuordnung zum Magen oder einem anderen Abschnitt des Verdauungstrakts.",
+        "Ein schlechter Körperzustand kann mit Magenproblemen wie Magengeschwüren zusammenhängen.",
+        "Bei akuten Kolikzeichen ist eine schnelle tierärztliche Abklärung wichtig."
+      ],
+      "fresh_research_reference_date": "2026-12-11"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Welche Symptome zeigen Pferde mit Magenproblemen?",
+      "topic": "Welche Symptome zeigen Pferde mit Magenproblemen?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welche Symptome zeigen Pferde mit Magenproblemen?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Colic in Horses",
+        "evidence_text": "loss of appetite, depression",
+        "evidence_text_sha256": "95f5fc2ff216de11662c0dbf525484542bf7c28d67c7a4548c0b852706191660",
+        "statement": "Appetitverlust und ein auffallend matter Zustand können bei Bauchschmerzen auftreten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Colic in Horses",
+        "evidence_text": "looking back at the flank region",
+        "evidence_text_sha256": "2f1bfedfbd7f3fe204a183c00bebb73fd5b0cd7bd7ee99ebd59b2524be798197",
+        "statement": "Der Blick zur Flanke kann auf Bauchschmerzen hinweisen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Colic in Horses",
+        "evidence_text": "they do not indicate which portion of the digestive system is affected",
+        "evidence_text_sha256": "7a3a9f80668a9c29471000aad93cffee25d801b36fe83883d0db34f9482fa29c",
+        "statement": "Die beobachtbaren Kolikzeichen erlauben keine sichere Zuordnung zum Magen oder einem anderen Abschnitt des Verdauungstrakts.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://ceh.vetmed.ucdavis.edu/health-topics/equine-gastric-ulcer-syndrome",
+        "source_title": "UC Davis – Equine Gastric Ulcer Syndrome",
+        "evidence_text": "Poor body condition",
+        "evidence_text_sha256": "67f6c8c378d36dc567015161bac6ffe1dc999e2b0866b931cc251a2237752203",
+        "statement": "Ein schlechter Körperzustand kann mit Magenproblemen wie Magengeschwüren zusammenhängen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Colic in Horses",
+        "evidence_text": "rapid diagnosis and treatment are critical",
+        "evidence_text_sha256": "6d56c45084901ae4057affec0a245e20516c8555ab685d0c772873638ff66ca8",
+        "statement": "Bei akuten Kolikzeichen ist eine schnelle tierärztliche Abklärung wichtig.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "Pferdegesundheit verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
+        "anchor": "Notfallcheckliste",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/wissen/wissen-vorlagen-und-planung/notfallcheckliste/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Magen",
+      "Bauchschmerzen",
+      "Appetit",
+      "Kolik",
+      "Pferd",
+      "Tierarzt"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Frage erfordert eine individuell zu beurteilende Antwort und praktische Hinweise; eine Tabelle würde die Abhängigkeit von der konkreten Situation verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
