@@ -1,0 +1,198 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Ist ein Pferdepaddock genehmigungspflichtig?",
+    "target_keyword": "Ist ein Pferdepaddock genehmigungspflichtig?",
+    "category": "recht-finanzen-organisation",
+    "article_type": "FAQ",
+    "plan_slot": "d9a2f3a632adad1ea2a4672ec97394c8258e533998a163b2e6f7acc7437665a0"
+  },
+  "content_profile": {
+    "search_intent": "Genehmigungspflicht eines Pferdepaddocks als eigene Haltungsfläche und die Bedeutung von Standort und baulicher Ausführung klären; nicht Genehmigung einer Pferdekoppel oder der privaten Pferdehaltung allgemein."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://recht.nrw.de/lrgv/gesetz/01092026-landesbauordnung-2018-bauo-nrw-2018/",
+          "source_title": "BauO NRW 2018 – Fassung 1. September 2026"
+        },
+        {
+          "source_url": "https://www.gesetze-im-internet.de/bbaug/__29.html",
+          "source_title": "BauGB § 29"
+        },
+        {
+          "source_url": "https://www.gesetze-im-internet.de/bbaug/__35.html",
+          "source_title": "BauGB § 35"
+        }
+      ],
+      "claims": [
+        "§ 62 Absatz 1 Nummer 15 Buchstabe e BauO NRW nennt bestimmte Auslaufflächen für Nutztiere als verfahrensfrei.",
+        "In Nordrhein-Westfalen besteht nach § 60 BauO NRW grundsätzlich eine Genehmigungspflicht, sofern keine Ausnahme greift.",
+        "Eine Befreiung vom Genehmigungsverfahren entbindet in Nordrhein-Westfalen nicht von öffentlich-rechtlichen Anforderungen.",
+        "Das BauGB erfasst Errichtung, Änderung und Nutzungsänderung baulicher Anlagen sowie größere Aufschüttungen und Abgrabungen.",
+        "Im Außenbereich gelten besondere Anforderungen an öffentliche Belange und Erschließung nach § 35 BauGB.",
+        "Die untere Bauaufsichtsbehörde ist in NRW grundsätzlich für den Vollzug der Bauordnung zuständig."
+      ],
+      "fresh_research_reference_date": "2026-12-11"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Ist ein Pferdepaddock genehmigungspflichtig?",
+      "topic": "Ist ein Pferdepaddock genehmigungspflichtig?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "recht-finanzen-organisation",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Ist ein Pferdepaddock genehmigungspflichtig?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://recht.nrw.de/lrgv/gesetz/01092026-landesbauordnung-2018-bauo-nrw-2018/",
+        "source_title": "BauO NRW 2018 – Fassung 1. September 2026",
+        "evidence_text": "eingefriedete, befestigte oder unbefestigte und ganz oder teilweise mit einem Dach versehene Auslaufflächen für Nutztiere",
+        "evidence_text_sha256": "abe066fd92a2e895c16f7fee66baf0d29e386b9f94cf8c0dce73376ed7035350",
+        "statement": "§ 62 Absatz 1 Nummer 15 Buchstabe e BauO NRW nennt bestimmte Auslaufflächen für Nutztiere als verfahrensfrei.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://recht.nrw.de/lrgv/gesetz/01092026-landesbauordnung-2018-bauo-nrw-2018/",
+        "source_title": "BauO NRW 2018 – Fassung 1. September 2026",
+        "evidence_text": "Die Errichtung, Änderung, Nutzungsänderung und Beseitigung von Anlagen bedürfen der Baugenehmigung",
+        "evidence_text_sha256": "d1a9b02bbb149f59c3642ffbe853e5cb2651496da9fda5ee749c807bbcc478fd",
+        "statement": "In Nordrhein-Westfalen besteht nach § 60 BauO NRW grundsätzlich eine Genehmigungspflicht, sofern keine Ausnahme greift.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://recht.nrw.de/lrgv/gesetz/01092026-landesbauordnung-2018-bauo-nrw-2018/",
+        "source_title": "BauO NRW 2018 – Fassung 1. September 2026",
+        "evidence_text": "entbinden nicht von der Verpflichtung zur Einhaltung der Anforderungen",
+        "evidence_text_sha256": "6ed1a74f92dddae960009808989896bf192be1e8649bb50d79fb16ba55f75d15",
+        "statement": "Eine Befreiung vom Genehmigungsverfahren entbindet in Nordrhein-Westfalen nicht von öffentlich-rechtlichen Anforderungen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.gesetze-im-internet.de/bbaug/__29.html",
+        "source_title": "BauGB § 29",
+        "evidence_text": "Errichtung, Änderung oder Nutzungsänderung von baulichen Anlagen",
+        "evidence_text_sha256": "5df1d83d1ee771ec27b15a48c2f4b7d6393d920b777f1ec68048387a7aa27217",
+        "statement": "Das BauGB erfasst Errichtung, Änderung und Nutzungsänderung baulicher Anlagen sowie größere Aufschüttungen und Abgrabungen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.gesetze-im-internet.de/bbaug/__35.html",
+        "source_title": "BauGB § 35",
+        "evidence_text": "wenn öffentliche Belange nicht entgegenstehen, die ausreichende Erschließung gesichert ist",
+        "evidence_text_sha256": "de22b5bb01572887a9b0b48ee97cacf837db39974a7ab786620a20c7423c55f2",
+        "statement": "Im Außenbereich gelten besondere Anforderungen an öffentliche Belange und Erschließung nach § 35 BauGB.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F6": {
+        "source_url": "https://recht.nrw.de/lrgv/gesetz/01092026-landesbauordnung-2018-bauo-nrw-2018/",
+        "source_title": "BauO NRW 2018 – Fassung 1. September 2026",
+        "evidence_text": "ist die untere Bauaufsichtsbehörde zuständig",
+        "evidence_text_sha256": "5786aa13d4b3dd5d52713e01afb003c9051dbd2e4d1c8804df03f856743c1b3d",
+        "statement": "Die untere Bauaufsichtsbehörde ist in NRW grundsätzlich für den Vollzug der Bauordnung zuständig.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/recht-finanzen-organisation/",
+        "anchor": "Recht, Finanzen & Organisation",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/weide/weide-paddock/paddockbau/",
+        "anchor": "Paddockbau",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/recht-finanzen-organisation/",
+        "active": true,
+        "official_name": "Recht, Finanzen & Organisation"
+      },
+      {
+        "href": "/weide/weide-paddock/paddockbau/",
+        "active": true,
+        "official_name": "Paddockbau"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "recht-finanzen-organisation",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Paddock",
+      "Genehmigung",
+      "Auslauf",
+      "Standort",
+      "Nutzung",
+      "Bauaufsicht"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage wird durch eine erläuterte Einzelfallantwort und praktische Hinweise beantwortet. Eine Vergleichstabelle ist dafür nicht erforderlich."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
