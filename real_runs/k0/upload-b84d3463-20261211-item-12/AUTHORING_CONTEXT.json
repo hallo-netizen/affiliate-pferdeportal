@@ -25,7 +25,8 @@
         "Beim Führen ist die Leuchte links nach vorn und hinten gut sichtbar mitzuführen.",
         "Für Reiten und Führen gelten die allgemeinen Verkehrsregeln sinngemäß.",
         "Die vorgeschriebene Beleuchtung ist bei Dunkelheit, Dämmerung und entsprechend schlechter Sicht zu benutzen.",
-        "Geschlossene Reitverbände sind bei Bedarf vorn weiß und hinten rot oder gelb blinkend zu kennzeichnen."
+        "Geschlossene Reitverbände sind bei Bedarf vorn weiß und hinten rot oder gelb blinkend zu kennzeichnen.",
+        "Die FN empfiehlt zusätzliche Leuchtgamaschen und reflektierende Kleidung zur Ergänzung der vorgeschriebenen Beleuchtung."
       ],
       "fresh_research_reference_date": "2026-12-11"
     },
@@ -101,6 +102,17 @@
         "article_types": [
           "FAQ"
         ]
+      },
+      "F6": {
+        "source_url": "https://app.pferd-aktuell.de/breitensport/ausreiten-und-ausfahren/gesetzliche-bestimmungen/gesetzliche-bestimmungen-zum-ausreiten-und-ausfahren",
+        "source_title": "FN – Gesetzliche Bestimmungen zum Ausreiten und Ausfahren",
+        "evidence_text": "Zusätzliche Leuchtgamaschen am Pferd und reflektierende Kleidung beim Reiter sind sehr zu empfehlen",
+        "evidence_text_sha256": "17fb811484dbd4972cdf14c1a40b33177258c9859c1da5ea07ceee384bcf1743",
+        "statement": "Die FN empfiehlt zusätzliche Leuchtgamaschen und reflektierende Kleidung zur Ergänzung der vorgeschriebenen Beleuchtung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
       }
     },
     "required_fact_ids": [
@@ -108,14 +120,16 @@
       "F2",
       "F3",
       "F4",
-      "F5"
+      "F5",
+      "F6"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
       "F3",
       "F4",
-      "F5"
+      "F5",
+      "F6"
     ],
     "bound_links": [
       {
@@ -126,8 +140,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/pferde-verstehen/",
-        "anchor": "Pferde verstehen",
+        "href": "/ausruestung/ausruestung-reiterbedarf/",
+        "anchor": "Reiterbedarf",
         "block": "further_information"
       }
     ],
@@ -138,9 +152,9 @@
         "official_name": "Recht, Finanzen & Organisation"
       },
       {
-        "href": "/category/pferde-verstehen/",
+        "href": "/ausruestung/ausruestung-reiterbedarf/",
         "active": true,
-        "official_name": "Pferde verstehen"
+        "official_name": "Reiterbedarf"
       }
     ],
     "runtime_link_roles": [
@@ -160,7 +174,10 @@
       "Führen",
       "Licht",
       "Verband",
-      "Sicht"
+      "Sicht",
+      "Reiterbedarf",
+      "Ausrüstung",
+      "Kleidung"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
