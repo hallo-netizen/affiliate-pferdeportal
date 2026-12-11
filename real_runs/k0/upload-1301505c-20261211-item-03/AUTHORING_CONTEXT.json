@@ -1,0 +1,187 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Detail-Schermaschinen für empfindliche Körperpartien beim Pferd auswählen",
+    "target_keyword": "detail schermaschine pferd",
+    "category": "schermaschinen-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "b215cbdf2c78d484ce1a41af8f9eb92b49b1da83c5430487cd443c080ced6d08"
+  },
+  "content_profile": {
+    "search_intent": "Eine Detail-Schermaschine gezielt für kleine, schwer erreichbare und empfindliche Körperpartien am Pferd auswählen; Detailarbeit statt allgemeiner Beratung zu kompakten Geräten."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.aesculap-schermaschinen.de/de/grosstier-schermaschinen/wissenswertes-pferdeschur/richtige-pferdeschur-maschine",
+          "source_title": "Aesculap – Die richtige Pferdeschur-Maschine"
+        },
+        {
+          "source_url": "https://heiniger-large-animals.com/en/products/clippers/show/opal-horse",
+          "source_title": "Heiniger – Opal Horse"
+        },
+        {
+          "source_url": "https://www.aesculap-schermaschinen.de/de/grosstier-schermaschinen/wissenswertes-pferdeschur",
+          "source_title": "Aesculap – Wissenswertes zur Pferdeschur"
+        }
+      ],
+      "claims": [
+        "Eine Teilschur betrifft zum Beispiel Beine, Kopf und kleine Flächen am Pferd.",
+        "Aesculap nennt die Durati Horse als Maschine für diese Teilschur.",
+        "Die Favorita CLi wird ebenfalls in der Gruppe für Teilschuren aufgeführt.",
+        "Heiniger beschreibt die Opal Horse auch als geeignet für präzise Detailarbeiten.",
+        "Das Pferd soll vor der Schur an die Berührung durch die Schermaschine gewöhnt werden."
+      ],
+      "fresh_research_reference_date": "2026-12-11"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "detail schermaschine pferd",
+      "topic": "Detail-Schermaschinen für empfindliche Körperpartien beim Pferd auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "schermaschinen-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Eine Detail-Schermaschine gezielt für kleine, schwer erreichbare und empfindliche Körperpartien am Pferd auswählen; Detailarbeit statt allgemeiner Beratung zu kompakten Geräten.",
+      "decision_criteria": [
+        "Körperpartie",
+        "Scherkopf",
+        "Gewöhnung"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.aesculap-schermaschinen.de/de/grosstier-schermaschinen/wissenswertes-pferdeschur/richtige-pferdeschur-maschine",
+        "source_title": "Aesculap – Die richtige Pferdeschur-Maschine",
+        "evidence_text": "Teilschur Beine / Kopfbereich/ kleine Flächen am Körper",
+        "evidence_text_sha256": "272fcaf1e0f555274ccb43dce919d23afc6de2f710009b19314769b341f04a15",
+        "statement": "Eine Teilschur betrifft zum Beispiel Beine, Kopf und kleine Flächen am Pferd.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.aesculap-schermaschinen.de/de/grosstier-schermaschinen/wissenswertes-pferdeschur/richtige-pferdeschur-maschine",
+        "source_title": "Aesculap – Die richtige Pferdeschur-Maschine",
+        "evidence_text": "Akkuschermaschine Durati Horse GT444-NB",
+        "evidence_text_sha256": "7499de4ca8c875739ac5ac3a1ceb398bfe69feb8b1f6d5b62c939b682334db15",
+        "statement": "Aesculap nennt die Durati Horse als Maschine für diese Teilschur.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.aesculap-schermaschinen.de/de/grosstier-schermaschinen/wissenswertes-pferdeschur/richtige-pferdeschur-maschine",
+        "source_title": "Aesculap – Die richtige Pferdeschur-Maschine",
+        "evidence_text": "Favorita CLi GT234-SR/ GT234-NB/ GT236-SR/ GT236-NB",
+        "evidence_text_sha256": "be0bcd7e4b44f886956114b2c00f6a40e946ebe5ce183130f9612f3a8dd9f24b",
+        "statement": "Die Favorita CLi wird ebenfalls in der Gruppe für Teilschuren aufgeführt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://heiniger-large-animals.com/en/products/clippers/show/opal-horse",
+        "source_title": "Heiniger – Opal Horse",
+        "evidence_text": "precise detailed work",
+        "evidence_text_sha256": "67c09b4d83ff9ac516d536441b5d4423833f7ec9cb379d3f7db3b4fd2040b4fb",
+        "statement": "Heiniger beschreibt die Opal Horse auch als geeignet für präzise Detailarbeiten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.aesculap-schermaschinen.de/de/grosstier-schermaschinen/wissenswertes-pferdeschur",
+        "source_title": "Aesculap – Wissenswertes zur Pferdeschur",
+        "evidence_text": "an die Berührung mit der Schermaschine gewöhnt werden",
+        "evidence_text_sha256": "914a0636e982eb988c53c9e9a0be376ab4a8c46818f49e03cda4e79a489f4db6",
+        "statement": "Das Pferd soll vor der Schur an die Berührung durch die Schermaschine gewöhnt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/ausruestung/ausruestung-pflegezubehoer/schermaschinen/",
+        "anchor": "Schermaschinen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/gesundheit/gesundheit-fell-und-haut/gesundheit-fellpflege-und-saison-schermaschinen/",
+        "anchor": "Scheren & Fellgesundheit",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/ausruestung/ausruestung-pflegezubehoer/schermaschinen/",
+        "active": true
+      },
+      {
+        "href": "/gesundheit/gesundheit-fell-und-haut/gesundheit-fellpflege-und-saison-schermaschinen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "schermaschinen-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Schermaschinen",
+      "Detailarbeit",
+      "Teilschur",
+      "Pferd",
+      "Kopf",
+      "Beine"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Anwendung und Auswahl kleiner Körperpartien benötigen eine differenzierte Erklärung; ein Raster ohne einheitliche Messwerte würde unbelegte Vergleichbarkeit suggerieren."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
