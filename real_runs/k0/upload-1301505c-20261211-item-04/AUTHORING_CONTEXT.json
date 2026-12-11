@@ -1,0 +1,183 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Akku-Schermaschinen von Kerbl für Pferde auswählen",
+    "target_keyword": "schermaschine pferd akku kerbl",
+    "category": "schermaschinen-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "cb6726f4fba607514a76258663238425d3809e617d2199fae47ffa6209dea2b5"
+  },
+  "content_profile": {
+    "search_intent": "Akkubetriebene Pferdeschermaschinen von Kerbl nach Einsatzbereich und Gerätemerkmalen auswählen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.kerbl.com/de/produkt/akkuschermaschine-farmclipper-akku2-94525",
+          "source_title": "Kerbl – FarmClipper Akku2"
+        },
+        {
+          "source_url": "https://www.kerbl.com/de/produkt/aesculap-pferdeschermaschine-farmclipper-pro-1092935",
+          "source_title": "Kerbl – FarmClipper Pro"
+        }
+      ],
+      "claims": [
+        "Die FarmClipper Akku2 von Kerbl wird mit zwei Akkus mit jeweils 14,4 Volt geliefert.",
+        "Kerbl positioniert die FarmClipper Akku2 für dichtes Fell und längere Einsätze an Rindern und Pferden.",
+        "Für die FarmClipper Pro Pferd nennt Kerbl eine Laufzeit von bis zu 90 Minuten.",
+        "Die Pferdeausführung der FarmClipper Pro wird mit einem Schermessersatz mit 31 Zähnen unten und 15 Zähnen oben angeboten.",
+        "Die FarmClipper Pro wird mit zwei Akkus und einem Schermessersatz geliefert."
+      ],
+      "fresh_research_reference_date": "2026-12-11"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "schermaschine pferd akku kerbl",
+      "topic": "Akku-Schermaschinen von Kerbl für Pferde auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "schermaschinen-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Akkubetriebene Pferdeschermaschinen von Kerbl nach Einsatzbereich und Gerätemerkmalen auswählen.",
+      "decision_criteria": [
+        "Einsatzbereich",
+        "Akku",
+        "Schermesser"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.kerbl.com/de/produkt/akkuschermaschine-farmclipper-akku2-94525",
+        "source_title": "Kerbl – FarmClipper Akku2",
+        "evidence_text": "2 x Akkus 14,4 Volt",
+        "evidence_text_sha256": "94891b51c4ef2d96add0d5d3aa7433082a7d421602b90764327a72d24daddc34",
+        "statement": "Die FarmClipper Akku2 von Kerbl wird mit zwei Akkus mit jeweils 14,4 Volt geliefert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.kerbl.com/de/produkt/akkuschermaschine-farmclipper-akku2-94525",
+        "source_title": "Kerbl – FarmClipper Akku2",
+        "evidence_text": "speziell für dichtes Fell und ausgedehnte Einsätze optimiert",
+        "evidence_text_sha256": "01c900a6dffb87a831df9b433ec5f9e44d7c9a30b23fa0f4af3a5a413048a404",
+        "statement": "Kerbl positioniert die FarmClipper Akku2 für dichtes Fell und längere Einsätze an Rindern und Pferden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.kerbl.com/de/produkt/aesculap-pferdeschermaschine-farmclipper-pro-1092935",
+        "source_title": "Kerbl – FarmClipper Pro",
+        "evidence_text": "bis zu 90 min Scherzeit",
+        "evidence_text_sha256": "994d21581a6399fe36ce3e4305b3590a912914b12071c536f6b3879cf186d446",
+        "statement": "Für die FarmClipper Pro Pferd nennt Kerbl eine Laufzeit von bis zu 90 Minuten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.kerbl.com/de/produkt/aesculap-pferdeschermaschine-farmclipper-pro-1092935",
+        "source_title": "Kerbl – FarmClipper Pro",
+        "evidence_text": "31 Zähnen am Untermesser und 15 Zähnen am Obermesser",
+        "evidence_text_sha256": "8897a575dfda5f7141662d6e003a90ae15896c03e9a49af1871c7747a2ce3343",
+        "statement": "Die Pferdeausführung der FarmClipper Pro wird mit einem Schermessersatz mit 31 Zähnen unten und 15 Zähnen oben angeboten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.kerbl.com/de/produkt/aesculap-pferdeschermaschine-farmclipper-pro-1092935",
+        "source_title": "Kerbl – FarmClipper Pro",
+        "evidence_text": "inklusive 2 Akkus und Schermesser-Set",
+        "evidence_text_sha256": "ae0fa7a8736ee5470f377689ee3a54c8fa72a8897797435951f72ae42a19f6aa",
+        "statement": "Die FarmClipper Pro wird mit zwei Akkus und einem Schermessersatz geliefert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/ausruestung/ausruestung-pflegezubehoer/schermaschinen/",
+        "anchor": "Schermaschinen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/gesundheit/gesundheit-fell-und-haut/gesundheit-fellpflege-und-saison-schermaschinen/",
+        "anchor": "Scheren & Fellgesundheit",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/ausruestung/ausruestung-pflegezubehoer/schermaschinen/",
+        "active": true
+      },
+      {
+        "href": "/gesundheit/gesundheit-fell-und-haut/gesundheit-fellpflege-und-saison-schermaschinen/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "schermaschinen-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Kerbl",
+      "Schermaschinen",
+      "Akku",
+      "Schur",
+      "Schermesser",
+      "Pferd"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Einsatzbereich und Akkuausstattung werden im Text und einer Einkaufsliste erklärt; ein vollständiger Vergleich einheitlicher Messwerte ist nicht möglich."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
