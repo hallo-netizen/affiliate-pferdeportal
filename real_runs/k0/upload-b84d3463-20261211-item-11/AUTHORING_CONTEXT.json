@@ -1,0 +1,162 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welches Licht kann Pferde beruhigen?",
+    "target_keyword": "Welches Licht beruhigt Pferde?",
+    "category": "pferde-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "61b56883e8150a8d267e3334c7aa6720cfbdb23087265e8a8a4c7f0a81b5e05b"
+  },
+  "content_profile": {
+    "search_intent": "Einordnen, welche Lichtbedingungen auf Pferde beruhigend wirken können und welche Grenzen Aussagen über einzelne Lichtfarben haben; Fokus auf Verhalten statt bloße Farbwahrnehmung."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://horsereport.vetmed.ucdavis.edu/news/equine-vision-and-performance",
+          "source_title": "UC Davis – Equine Vision and Performance"
+        }
+      ],
+      "claims": [
+        "Pferde können bei schwachem Licht und nachts gut sehen.",
+        "Pferde können Probleme bei einem schnellen Wechsel zwischen heller und dunkler Umgebung haben.",
+        "Die Universität empfiehlt einen allmählichen Übergang von hellem Tageslicht in die Halle.",
+        "Pferde unterscheiden Blau und Gelb von Grau besser als Rot und Grün von Grau."
+      ],
+      "fresh_research_reference_date": "2026-12-11"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Welches Licht beruhigt Pferde?",
+      "topic": "Welches Licht kann Pferde beruhigen?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welches Licht kann Pferde beruhigen?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/equine-vision-and-performance",
+        "source_title": "UC Davis – Equine Vision and Performance",
+        "evidence_text": "Horses see well in dim light, and at night",
+        "evidence_text_sha256": "38077ad407797f9a88905d0d23b648cc4e43f8a7e5ab385dc543737d2b3e016e",
+        "statement": "Pferde können bei schwachem Licht und nachts gut sehen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/equine-vision-and-performance",
+        "source_title": "UC Davis – Equine Vision and Performance",
+        "evidence_text": "horses may have difficulty transitioning quickly between brightly lit and dark locations",
+        "evidence_text_sha256": "9d5489e665eaa2a585deb593e05560f1b0aea1e324c2e310924ddcb7585e1aa9",
+        "statement": "Pferde können Probleme bei einem schnellen Wechsel zwischen heller und dunkler Umgebung haben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/equine-vision-and-performance",
+        "source_title": "UC Davis – Equine Vision and Performance",
+        "evidence_text": "Consider walking in the shade or standing at the in-gate for a while before entering to ease the transition.",
+        "evidence_text_sha256": "a54119f9d9ffa8455f8705670f6648a6b1dce2558c06f474861880c4b41a9222",
+        "statement": "Die Universität empfiehlt einen allmählichen Übergang von hellem Tageslicht in die Halle.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/equine-vision-and-performance",
+        "source_title": "UC Davis – Equine Vision and Performance",
+        "evidence_text": "horses can distinguish blue and yellow from gray",
+        "evidence_text_sha256": "82ca42951b5d33527972ba4553cc41fb3b8cb01ea2bbe0b651024057d5c31384",
+        "statement": "Pferde unterscheiden Blau und Gelb von Grau besser als Rot und Grün von Grau.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-verstehen/",
+        "anchor": "Pferde verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/weide/weide-reitplatz/reitplatzbeleuchtung/",
+        "anchor": "Reitplatzbeleuchtung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-verstehen/",
+        "active": true,
+        "official_name": "Pferde verstehen"
+      },
+      {
+        "href": "/weide/weide-reitplatz/reitplatzbeleuchtung/",
+        "active": true,
+        "official_name": "Reitplatzbeleuchtung"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Licht",
+      "Pferde",
+      "Helligkeit",
+      "Farbe",
+      "Dunkelheit",
+      "Verhalten"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage wird durch eine erläuterte Einzelfallantwort und praktische Hinweise beantwortet. Eine Vergleichstabelle ist dafür nicht erforderlich."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
