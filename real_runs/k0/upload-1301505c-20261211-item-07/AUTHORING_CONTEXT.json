@@ -1,0 +1,178 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Was füttert man Pferden mit Magenproblemen?",
+    "target_keyword": "Was füttert man Pferden mit Magenproblemen?",
+    "category": "pferdeernaehrung-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "f0f778d809d14f117ede6a25a4bfdbf919e141e2dfadbcf163e0a939ba4bbef2"
+  },
+  "content_profile": {
+    "search_intent": "Eine geeignete Fütterung bei Magenproblemen des Pferdes zusammenstellen, mit Schwerpunkt auf geeigneten Futtermitteln und Fütterungsrhythmus statt einer Liste ungeeigneter Futtermittel."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
+          "source_title": "UC Davis – Evidence-Based Nutritional Strategies"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+          "source_title": "MSD Veterinary Manual – Gastric Ulcers in Horses"
+        }
+      ],
+      "claims": [
+        "Eine raufutterbetonte Ration ist ein wichtiger Ausgangspunkt für die Fütterung bei Magenproblemen.",
+        "Luzerne kann zur Pufferung der Magensäure beitragen.",
+        "Lange Fresspausen sollten bei entsprechenden Magenproblemen möglichst vermieden werden.",
+        "Kraftfutter wird bei Bedarf besser in kleinen, häufigen Portionen angeboten.",
+        "Bei Magengeschwüren kann eine stärkearme Fütterung mit Luzerneheu unterstützend sinnvoll sein."
+      ],
+      "fresh_research_reference_date": "2026-12-11"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Was füttert man Pferden mit Magenproblemen?",
+      "topic": "Was füttert man Pferden mit Magenproblemen?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdeernaehrung-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Was füttert man Pferden mit Magenproblemen?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
+        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
+        "evidence_text": "importance of forage-first diets",
+        "evidence_text_sha256": "899414467f8836435936c8c98d9e5894c00a32dd7f0ba9c8f9498cc9396d3334",
+        "statement": "Eine raufutterbetonte Ration ist ein wichtiger Ausgangspunkt für die Fütterung bei Magenproblemen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
+        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
+        "evidence_text": "Alfalfa is a good buffer for stomach acid",
+        "evidence_text_sha256": "4308d14ba2566d8e50ff98a9903e96e339ad0a0401adfdcf7ebdeb9117198f4b",
+        "statement": "Luzerne kann zur Pufferung der Magensäure beitragen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
+        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
+        "evidence_text": "avoid long fasting periods",
+        "evidence_text_sha256": "9f76774959db1e37da023ed9938ee29b58be62f119535442adbb8afd95096ca4",
+        "statement": "Lange Fresspausen sollten bei entsprechenden Magenproblemen möglichst vermieden werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://horsereport.vetmed.ucdavis.edu/news/beyond-magic-bullet",
+        "source_title": "UC Davis – Evidence-Based Nutritional Strategies",
+        "evidence_text": "Feed grain/concentrate in small, frequent meals",
+        "evidence_text_sha256": "4419a9a98c6c181529001ad51d0f93504c67a9c43d1c8011a14b5e6f29f59d10",
+        "statement": "Kraftfutter wird bei Bedarf besser in kleinen, häufigen Portionen angeboten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/gastrointestinal-ulcers-in-large-animals/gastric-ulcers-in-horses",
+        "source_title": "MSD Veterinary Manual – Gastric Ulcers in Horses",
+        "evidence_text": "feeding low-starch grains and alfalfa hay",
+        "evidence_text_sha256": "7c56b8d966e3aa8af04620e17496142388c9169faec9790905ec275c2ab4a0a4",
+        "statement": "Bei Magengeschwüren kann eine stärkearme Fütterung mit Luzerneheu unterstützend sinnvoll sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "Pferdeernährung verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
+        "anchor": "Magenfutter",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdeernaehrung-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Fütterung",
+      "Raufutter",
+      "Luzerne",
+      "Fresspausen",
+      "Kraftfutter",
+      "Magen"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Frage erfordert eine individuell zu beurteilende Antwort und praktische Hinweise; eine Tabelle würde die Abhängigkeit von der konkreten Situation verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
