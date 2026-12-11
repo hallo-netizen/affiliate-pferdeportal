@@ -128,24 +128,24 @@
     "bound_links": [
       {
         "role": "parent_category",
-        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
-        "anchor": "Magenfutter",
+        "href": "/category/magenfutter-faq/",
+        "anchor": "Magenfutter FAQ",
         "block": "answer"
       },
       {
         "role": "further_information",
-        "href": "/category/pferdeernaehrung-verstehen/",
-        "anchor": "Pferdeernährung verstehen",
+        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
+        "anchor": "Magenfutter",
         "block": "further_information"
       }
     ],
     "link_registry": [
       {
-        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
+        "href": "/category/magenfutter-faq/",
         "active": true
       },
       {
-        "href": "/category/pferdeernaehrung-verstehen/",
+        "href": "/fuetterung/fuetterung-spezialfutter/magenfutter/",
         "active": true
       }
     ],
