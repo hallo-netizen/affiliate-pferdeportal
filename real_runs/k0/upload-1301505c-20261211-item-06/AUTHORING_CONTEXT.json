@@ -52,8 +52,8 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses",
-        "source_title": "MSD Veterinary Manual – Colic in Horses",
+        "source_url": "https://www.msdvetmanual.com/digestive-system/colic-in-horses/overview-of-colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Overview of Colic in Horses",
         "evidence_text": "loss of appetite, depression",
         "evidence_text_sha256": "95f5fc2ff216de11662c0dbf525484542bf7c28d67c7a4548c0b852706191660",
         "statement": "Appetitverlust und ein auffallend matter Zustand können bei Bauchschmerzen auftreten.",
@@ -63,8 +63,8 @@
         ]
       },
       "F2": {
-        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses",
-        "source_title": "MSD Veterinary Manual – Colic in Horses",
+        "source_url": "https://www.msdvetmanual.com/digestive-system/colic-in-horses/overview-of-colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Overview of Colic in Horses",
         "evidence_text": "looking back at the flank region",
         "evidence_text_sha256": "2f1bfedfbd7f3fe204a183c00bebb73fd5b0cd7bd7ee99ebd59b2524be798197",
         "statement": "Der Blick zur Flanke kann auf Bauchschmerzen hinweisen.",
@@ -74,10 +74,10 @@
         ]
       },
       "F3": {
-        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses",
-        "source_title": "MSD Veterinary Manual – Colic in Horses",
-        "evidence_text": "they do not indicate which portion of the digestive system is affected",
-        "evidence_text_sha256": "7a3a9f80668a9c29471000aad93cffee25d801b36fe83883d0db34f9482fa29c",
+        "source_url": "https://www.msdvetmanual.com/digestive-system/colic-in-horses/overview-of-colic-in-horses",
+        "source_title": "MSD Veterinary Manual – Overview of Colic in Horses",
+        "evidence_text": "clinical signs do not indicate which portion of the GI tract is involved",
+        "evidence_text_sha256": "7aba1a465e1c8d85361de0398abddb9fd84c1113a7c30068bb7385e175f48298",
         "statement": "Die beobachtbaren Kolikzeichen erlauben keine sichere Zuordnung zum Magen oder einem anderen Abschnitt des Verdauungstrakts.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
@@ -96,10 +96,10 @@
         ]
       },
       "F5": {
-        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/colic-in-horses",
-        "source_title": "MSD Veterinary Manual – Colic in Horses",
-        "evidence_text": "rapid diagnosis and treatment are critical",
-        "evidence_text_sha256": "6d56c45084901ae4057affec0a245e20516c8555ab685d0c772873638ff66ca8",
+        "source_url": "https://www.msdvetmanual.com/horse-owners/digestive-disorders-of-horses/introduction-to-digestive-disorders-of-horses",
+        "source_title": "MSD Veterinary Manual – Introduction to Digestive Disorders of Horses",
+        "evidence_text": "prompt veterinary attention is necessary",
+        "evidence_text_sha256": "bd264fbfa2ca86b385655a5a4031a3f00364446de1d00f25a4f02eaf665fc3c2",
         "statement": "Bei akuten Kolikzeichen ist eine schnelle tierärztliche Abklärung wichtig.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
