@@ -1,0 +1,162 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welche Größe ist für einen Reitplatz ideal?",
+    "target_keyword": "Welche Größe hat ein Reitplatz idealerweise?",
+    "category": "reitplatzbau-faq",
+    "article_type": "FAQ",
+    "plan_slot": "e2f7ffa9637cd627abaeba1c4f6f86e9d1ad8080d6b8fe7e4867aa694c50df06"
+  },
+  "content_profile": {
+    "search_intent": "Eine zweckmäßige Reitplatzgröße für reguläre Nutzung anhand Disziplin und Bewegungsbedarf auswählen; nicht auf kleine Flächen beschränkt."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.aelf-al.bayern.de/landwirtschaft/tierhaltung/354973/index.php",
+          "source_title": "AELF Ansbach – Anforderung an Reitplätze"
+        }
+      ],
+      "claims": [
+        "Das AELF empfiehlt für Allwetterplätze je nach Betriebsgröße und Schwerpunkt eine bereitbare Fläche von mindestens 20 mal 40 Metern.",
+        "Der Bodenaufbau wird auf den vorgesehenen Einsatz wie Springreiten oder Schulunterricht abgestimmt.",
+        "Der Baugrund muss nach Entfernung nicht tragfähiger Schichten ausreichend tragfähig sein.",
+        "Die Einzäunung braucht stabiles, abgerundetes, pflegeleichtes Material."
+      ],
+      "fresh_research_reference_date": "2026-12-11"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Welche Größe hat ein Reitplatz idealerweise?",
+      "topic": "Welche Größe ist für einen Reitplatz ideal?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "reitplatzbau-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Welche Größe ist für einen Reitplatz ideal?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.aelf-al.bayern.de/landwirtschaft/tierhaltung/354973/index.php",
+        "source_title": "AELF Ansbach – Anforderung an Reitplätze",
+        "evidence_text": "mindestens 20 auf 40 Metern besitzen",
+        "evidence_text_sha256": "3a95e168a2dd065b412025f4346a99bdd5125d2e077dd5743afbfc5b341e28be",
+        "statement": "Das AELF empfiehlt für Allwetterplätze je nach Betriebsgröße und Schwerpunkt eine bereitbare Fläche von mindestens 20 mal 40 Metern.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.aelf-al.bayern.de/landwirtschaft/tierhaltung/354973/index.php",
+        "source_title": "AELF Ansbach – Anforderung an Reitplätze",
+        "evidence_text": "auf den Verwendungszweck des Platzes",
+        "evidence_text_sha256": "c20dc934a33c79c25a0e3fec308f0c71aadb3ca5973a72e7378bd73cfe7e0061",
+        "statement": "Der Bodenaufbau wird auf den vorgesehenen Einsatz wie Springreiten oder Schulunterricht abgestimmt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.aelf-al.bayern.de/landwirtschaft/tierhaltung/354973/index.php",
+        "source_title": "AELF Ansbach – Anforderung an Reitplätze",
+        "evidence_text": "die notwendige Tragfähigkeit und eine hohe Standfähigkeit aufweisen",
+        "evidence_text_sha256": "0486aa833260a4f13157c7addc04872ec27a2b7e33d14f568439f71b631cd7da",
+        "statement": "Der Baugrund muss nach Entfernung nicht tragfähiger Schichten ausreichend tragfähig sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.aelf-al.bayern.de/landwirtschaft/tierhaltung/354973/index.php",
+        "source_title": "AELF Ansbach – Anforderung an Reitplätze",
+        "evidence_text": "Das verwendete Material muss stabil, gut abgerundet, pflegeleicht und dauerhaft sein.",
+        "evidence_text_sha256": "d831ac533e74358831aa62ac396711b407668a31841935cf6d722260542080e9",
+        "statement": "Die Einzäunung braucht stabiles, abgerundetes, pflegeleichtes Material.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/weide/weide-reitplatz/reitplatzbau/",
+        "anchor": "Reitplatzbau",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/weide/weide-reitplatz/reitplatzboden/",
+        "anchor": "Reitplatzboden",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/weide/weide-reitplatz/reitplatzbau/",
+        "active": true,
+        "official_name": "Reitplatzbau"
+      },
+      {
+        "href": "/weide/weide-reitplatz/reitplatzboden/",
+        "active": true,
+        "official_name": "Reitplatzboden"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "reitplatzbau-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Reitplatz",
+      "Größe",
+      "Fläche",
+      "Training",
+      "Meter",
+      "Disziplin"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die konkrete Frage wird durch eine erläuterte Einzelfallantwort und praktische Hinweise beantwortet. Eine Vergleichstabelle ist dafür nicht erforderlich."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
