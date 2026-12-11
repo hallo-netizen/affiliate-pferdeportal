@@ -1,0 +1,178 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Kann Reiten für Pferde schmerzhaft sein?",
+    "target_keyword": "Tut es Pferden weh, wenn man auf ihnen reitet?",
+    "category": "pferde-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "424df58c167295357dd68d41f30e9298e718ffdb1b7a7b505e7cabf8a4a53285"
+  },
+  "content_profile": {
+    "search_intent": "Verstehen, unter welchen Umständen Reiten einem Pferd Schmerzen verursachen kann und welche Anzeichen auf Belastung oder Schmerzen hinweisen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.bhs.org.uk/go-riding-and-learn/stable-mates/tack-fit/",
+          "source_title": "British Horse Society – Tack Fit"
+        },
+        {
+          "source_url": "https://eu.worldhorsewelfare.org/advice/tacking-up-and-ridden-behaviours",
+          "source_title": "World Horse Welfare – Tacking up and ridden behaviours"
+        }
+      ],
+      "claims": [
+        "Ein schlecht passender Sattel kann Druckstellen, Schmerzen oder Lahmheit beim Pferd verursachen.",
+        "Größe, Position und Gleichgewicht des Reiters können bei Auffälligkeiten unter dem Sattel eine Rolle spielen.",
+        "Erschrecken, Schweifschlagen und Kopfneigung können unter anderem mit Schmerzen beim Reiten zusammenhängen.",
+        "Zeigt ein Pferd Schmerzen oder Unbehagen, sollte der Tierarzt kontaktiert werden.",
+        "Eine weiche, elastische Zügelverbindung ist wichtig, weil die Einwirkung über das Gebiss beim Pferd ankommt."
+      ],
+      "fresh_research_reference_date": "2026-12-11"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Tut es Pferden weh, wenn man auf ihnen reitet?",
+      "topic": "Kann Reiten für Pferde schmerzhaft sein?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Kann Reiten für Pferde schmerzhaft sein?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.bhs.org.uk/go-riding-and-learn/stable-mates/tack-fit/",
+        "source_title": "British Horse Society – Tack Fit",
+        "evidence_text": "cause pain, pressure points or lameness",
+        "evidence_text_sha256": "261842e77be23cd5d750ad2d479bb435e1426c16173421237c99fc4a9a40a5d7",
+        "statement": "Ein schlecht passender Sattel kann Druckstellen, Schmerzen oder Lahmheit beim Pferd verursachen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://eu.worldhorsewelfare.org/advice/tacking-up-and-ridden-behaviours",
+        "source_title": "World Horse Welfare – Tacking up and ridden behaviours",
+        "evidence_text": "inappropriate rider size, position, and balance",
+        "evidence_text_sha256": "0393d09970c81ed0e2351bb5b79c51ce2e362b42e12c7c70976e43af33d45e02",
+        "statement": "Größe, Position und Gleichgewicht des Reiters können bei Auffälligkeiten unter dem Sattel eine Rolle spielen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://eu.worldhorsewelfare.org/advice/tacking-up-and-ridden-behaviours",
+        "source_title": "World Horse Welfare – Tacking up and ridden behaviours",
+        "evidence_text": "spooking, swishing the tail, and tilting the head",
+        "evidence_text_sha256": "6fdbd3d3c71b6669b950a7f9626b8e9eca0763a7b06241ed9700ad3375c2414a",
+        "statement": "Erschrecken, Schweifschlagen und Kopfneigung können unter anderem mit Schmerzen beim Reiten zusammenhängen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://eu.worldhorsewelfare.org/advice/tacking-up-and-ridden-behaviours",
+        "source_title": "World Horse Welfare – Tacking up and ridden behaviours",
+        "evidence_text": "please contact your vet",
+        "evidence_text_sha256": "496eaac5d912c4116bb3582f4b7cb0ba63b67a01d768bfeacad904ef3b54260d",
+        "statement": "Zeigt ein Pferd Schmerzen oder Unbehagen, sollte der Tierarzt kontaktiert werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.bhs.org.uk/go-riding-and-learn/stable-mates/tack-fit/",
+        "source_title": "British Horse Society – Tack Fit",
+        "evidence_text": "a soft elastic contact",
+        "evidence_text_sha256": "dedce775d945bf0b981ff5fa493af93f5ebe7d3b0c082566adf73c5f6db73b95",
+        "statement": "Eine weiche, elastische Zügelverbindung ist wichtig, weil die Einwirkung über das Gebiss beim Pferd ankommt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-verstehen/",
+        "anchor": "Pferde verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/ausruestung/ausruestung-trensen-und-gebisse/",
+        "anchor": "Trensen & Gebisse",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-verstehen/",
+        "active": true
+      },
+      {
+        "href": "/ausruestung/ausruestung-trensen-und-gebisse/",
+        "active": true
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Reiten",
+      "Pferd",
+      "Schmerzen",
+      "Sattel",
+      "Reiter",
+      "Verhalten"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "",
+      "rationale": "Die Frage erfordert eine individuell zu beurteilende Antwort und praktische Hinweise; eine Tabelle würde die Abhängigkeit von der konkreten Situation verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
