@@ -120,8 +120,8 @@
       },
       {
         "role": "further_information",
-        "href": "/weide/weide-reitplatz/reitplatzbeleuchtung/",
-        "anchor": "Reitplatzbeleuchtung",
+        "href": "/stall/stall-stallklima/stallbeleuchtung/",
+        "anchor": "Stallbeleuchtung",
         "block": "further_information"
       }
     ],
@@ -132,9 +132,9 @@
         "official_name": "Pferde verstehen"
       },
       {
-        "href": "/weide/weide-reitplatz/reitplatzbeleuchtung/",
+        "href": "/stall/stall-stallklima/stallbeleuchtung/",
         "active": true,
-        "official_name": "Reitplatzbeleuchtung"
+        "official_name": "Stallbeleuchtung"
       }
     ],
     "runtime_link_roles": [
