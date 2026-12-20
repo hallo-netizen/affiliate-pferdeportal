@@ -16,8 +16,8 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.bhs.org.uk/media/ublnuu4h/connemara-champs-activity-sheets.pdf",
-          "source_title": "British Horse Society – Pony Stars, geeignete Leckerli"
+          "source_url": "https://extension.psu.edu/trick-or-treat-things-to-think-about-when-giving-your-horse-a-treat",
+          "source_title": "Penn State Extension – Leckerli für Pferde"
         },
         {
           "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/hay-in-horse-diets",
@@ -29,7 +29,7 @@
         }
       ],
       "claims": [
-        "Die British Horse Society zählt Birnen in ihren Lernmaterialien zu den geeigneten Leckerlis für Ponys.",
+        "Birnen werden von Penn State Extension unter den geeigneten Obstsorten für Pferde genannt.",
         "Raufutter ist die Hauptkomponente der Pferdeernährung.",
         "Zuckerreiche Rationen sind für insulinresistente Pferde ungeeignet."
       ],
@@ -54,11 +54,11 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.bhs.org.uk/media/ublnuu4h/connemara-champs-activity-sheets.pdf",
-        "source_title": "British Horse Society – Pony Stars, geeignete Leckerli",
-        "evidence_text": "PEARS",
-        "evidence_text_sha256": "beb8ebd09eac8df3e2e4cda4349f666a6ab8e988ab1676b52c48be59c6dba5ed",
-        "statement": "Die British Horse Society zählt Birnen in ihren Lernmaterialien zu den geeigneten Leckerlis für Ponys.",
+        "source_url": "https://extension.psu.edu/trick-or-treat-things-to-think-about-when-giving-your-horse-a-treat",
+        "source_title": "Penn State Extension – Leckerli für Pferde",
+        "evidence_text": "pineapple, pears, strawberries",
+        "evidence_text_sha256": "376b44ac72019a25f7a972eaf83158ed26a016c8e0e178201d454c0a9fd34a5b",
+        "statement": "Birnen werden von Penn State Extension unter den geeigneten Obstsorten für Pferde genannt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
