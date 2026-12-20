@@ -98,8 +98,8 @@
       },
       {
         "role": "further_information",
-        "href": "/wissen/wissen-buecher-und-ratgeber/ausruestung-grundlagen/",
-        "anchor": "Ausrüstung Grundlagen",
+        "href": "/ist-es-moeglich-ohne-steigbuegel-zu-reiten/",
+        "anchor": "Ist es möglich ohne Steigbügel zu Reiten?",
         "block": "further_information"
       }
     ],
@@ -110,9 +110,9 @@
         "official_name": "Reiterleben & Miteinander"
       },
       {
-        "href": "/wissen/wissen-buecher-und-ratgeber/ausruestung-grundlagen/",
+        "href": "/ist-es-moeglich-ohne-steigbuegel-zu-reiten/",
         "active": true,
-        "official_name": "Ausrüstung Grundlagen"
+        "official_name": "Ist es möglich ohne Steigbügel zu Reiten?"
       }
     ],
     "runtime_link_roles": [
