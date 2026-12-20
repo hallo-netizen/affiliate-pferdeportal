@@ -18,16 +18,12 @@
         {
           "source_url": "https://int.worldhorsewelfare.org/advice/training-how-do-horses-learn",
           "source_title": "World Horse Welfare – Wie Pferde lernen"
-        },
-        {
-          "source_url": "https://www.bhs.org.uk/media/3rkbqegh/silver-about-the-horse-checklist-guidance.pdf",
-          "source_title": "British Horse Society – Umgang und Führtraining"
         }
       ],
       "claims": [
         "Pferde können ein Signal mit einem nachfolgenden Ergebnis verknüpfen.",
         "Geduld und Belohnung können das Training und die Vertrauensbildung unterstützen.",
-        "Bei der Annäherung an ein Pferd empfiehlt die British Horse Society, sich an der Schulter zu orientieren."
+        "Pferde können lernen, zwei Ereignisse miteinander zu verknüpfen; ein Signal kann ein späteres Ereignis ankündigen."
       ],
       "fresh_research_reference_date": "2026-12-20"
     },
@@ -72,11 +68,11 @@
         ]
       },
       "F3": {
-        "source_url": "https://www.bhs.org.uk/media/3rkbqegh/silver-about-the-horse-checklist-guidance.pdf",
-        "source_title": "British Horse Society – Umgang und Führtraining",
-        "evidence_text": "Approach horse towards shoulder",
-        "evidence_text_sha256": "01b400facd0abe8a148ae154a1b0ab1013041e833554f4084e6ec4f8f457ef68",
-        "statement": "Bei der Annäherung an ein Pferd empfiehlt die British Horse Society, sich an der Schulter zu orientieren.",
+        "source_url": "https://int.worldhorsewelfare.org/advice/training-how-do-horses-learn",
+        "source_title": "World Horse Welfare – Wie Pferde lernen",
+        "evidence_text": "an association between two events",
+        "evidence_text_sha256": "3f7dab830ff3534f4cd08335cdb8fc6680250fc1b02fbd06c5e6b155f663d562",
+        "statement": "Pferde können lernen, zwei Ereignisse miteinander zu verknüpfen; ein Signal kann ein späteres Ereignis ankündigen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
