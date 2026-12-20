@@ -1,0 +1,164 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie viele Minusgrade vertragen Pferde?",
+    "target_keyword": "Wie viel Grad Minus halten Pferde aus?",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "8c86b39b3fa44f6333d82a34eef92a5cdb8f617f800e8ce1b39322ea66950597"
+  },
+  "content_profile": {
+    "search_intent": "Kälteverträglichkeit individuell einschätzen und zwischen Temperaturgrenze, Energiebedarf und Witterung unterscheiden."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension – Pferde im Winter"
+        }
+      ],
+      "claims": [
+        "Die untere kritische Temperatur wird auf rund 5 °C mit Sommerfell und −8 °C mit Winterfell geschätzt; sie ist keine Überlebensgrenze.",
+        "Felllänge und Körpergröße beeinflussen die individuelle kritische Temperatur.",
+        "Pferde benötigen bei winterlicher Witterung Schutz vor Wind, Schneeregen und Sturm.",
+        "Raufutter ist eine wichtige zusätzliche Energiequelle bei Kälte."
+      ],
+      "fresh_research_reference_date": "2026-12-20"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wie viel Grad Minus halten Pferde aus?",
+      "topic": "Wie viele Minusgrade vertragen Pferde?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wie viele Minusgrade vertragen Pferde?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Pferde im Winter",
+        "evidence_text": "41° F with a summer coat and 18° F with a winter coat",
+        "evidence_text_sha256": "33b83ed0ab7d09912f322fbfb78e2bc8028f05708b488a2f22b9c337583cffa3",
+        "statement": "Die untere kritische Temperatur wird auf rund 5 °C mit Sommerfell und −8 °C mit Winterfell geschätzt; sie ist keine Überlebensgrenze.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Pferde im Winter",
+        "evidence_text": "hair length and body size",
+        "evidence_text_sha256": "5320ab48d83eb335f17d45af177bf863ebd71d467ad4efb9ddfbaf6cde7c553e",
+        "statement": "Felllänge und Körpergröße beeinflussen die individuelle kritische Temperatur.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Pferde im Winter",
+        "evidence_text": "shelter from wind, sleet and storms",
+        "evidence_text_sha256": "c693745ce7bd2e179c1b2f020f0aa91076750ea06f83bcc2539160c740bc2cbe",
+        "statement": "Pferde benötigen bei winterlicher Witterung Schutz vor Wind, Schneeregen und Sturm.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Pferde im Winter",
+        "evidence_text": "additional dietary energy during the cold winter months is forage",
+        "evidence_text_sha256": "d4f4b4008cfeebec8ac97c980e70f463289cdac1b6b34aed4c283bb299c707a1",
+        "statement": "Raufutter ist eine wichtige zusätzliche Energiequelle bei Kälte.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "Pferdegesundheit verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/ausruestung/ausruestung-decken/pferdedecken-winterdecken/",
+        "anchor": "Winterdecken",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true,
+        "official_name": "Pferdegesundheit verstehen"
+      },
+      {
+        "href": "/ausruestung/ausruestung-decken/pferdedecken-winterdecken/",
+        "active": true,
+        "official_name": "Winterdecken"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferde",
+      "Kälte",
+      "Minusgrade",
+      "Winterfell",
+      "Schutz",
+      "Futter",
+      "Witterung",
+      "Temperatur"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
+      "rationale": "Eine Checkliste für individuellen Kälteschutz ist sinnvoller als feste Grenzwerte pro Pferdetyp."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
