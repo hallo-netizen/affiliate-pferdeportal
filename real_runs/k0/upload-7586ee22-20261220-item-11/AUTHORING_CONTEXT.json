@@ -20,8 +20,8 @@
           "source_title": "Hessen – Landestierschutz"
         },
         {
-          "source_url": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99110010022000/herausgeber/TH-743752/region/160000000000",
-          "source_title": "Bundesportal – behördlicher Sachkundenachweis"
+          "source_url": "https://www.lgl.bayern.de/tiergesundheit/tierschutz/schlachten/ue_2017_18_kontrollprogramm_schlachthoefe.htm",
+          "source_title": "Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit – Kontrollprogramm Schlachthöfe"
         },
         {
           "source_url": "https://www.lgl.bayern.de/tiergesundheit/tierarzneimittel/faq_tierarzneimittelrecht.htm",
@@ -34,7 +34,7 @@
       ],
       "claims": [
         "Grundsätzlich verlangt § 4a Tierschutzgesetz die Betäubung warmblütiger Tiere vor dem Blutentzug bei der Schlachtung.",
-        "Wer beruflich regelmäßig Wirbeltiere betäubt oder tötet, muss nach § 4 Tierschutzgesetz der Behörde Sachkunde nachweisen.",
+        "Im Schlachtbetrieb muss der Unternehmer für die Umsetzung tierschutzrelevanter Arbeitsabläufe durch sachkundiges Betriebspersonal sorgen.",
         "Die EU-Regelung behandelt Equiden grundsätzlich als mögliche Lebensmitteltiere, sofern sie nicht unwiderruflich ausgeschlossen sind.",
         "Im Fall einer Schlachtung wird der Equidenpass gewöhnlich dem Schlachthof übergeben."
       ],
@@ -70,11 +70,11 @@
         ]
       },
       "F2": {
-        "source_url": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99110010022000/herausgeber/TH-743752/region/160000000000",
-        "source_title": "Bundesportal – behördlicher Sachkundenachweis",
-        "evidence_text": "im Besitz eines behördlichen Sachkundenachweises sein",
-        "evidence_text_sha256": "33776706236cd3a241f90cab4ddb6a64264bb55e302590df9aed19ae36321461",
-        "statement": "Wer beruflich regelmäßig Wirbeltiere betäubt oder tötet, muss nach § 4 Tierschutzgesetz der Behörde Sachkunde nachweisen.",
+        "source_url": "https://www.lgl.bayern.de/tiergesundheit/tierschutz/schlachten/ue_2017_18_kontrollprogramm_schlachthoefe.htm",
+        "source_title": "Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit – Kontrollprogramm Schlachthöfe",
+        "evidence_text": "durch sachkundiges Betriebspersonal zu sorgen",
+        "evidence_text_sha256": "56b6ac3e1f944d5e4748db8b82b8293d6a448138d55223b1a8e2cac4363c89d1",
+        "statement": "Im Schlachtbetrieb muss der Unternehmer für die Umsetzung tierschutzrelevanter Arbeitsabläufe durch sachkundiges Betriebspersonal sorgen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
