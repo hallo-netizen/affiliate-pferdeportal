@@ -116,8 +116,8 @@
       },
       {
         "role": "further_information",
-        "href": "/wissen/wissen-beratung-und-partner/fuetterungsberatung/",
-        "anchor": "Fütterungsberatung",
+        "href": "/fuetterung/fuetterung-raufutter/heuspender/",
+        "anchor": "Heuspender",
         "block": "further_information"
       }
     ],
@@ -128,9 +128,9 @@
         "official_name": "Pferdeernährung"
       },
       {
-        "href": "/wissen/wissen-beratung-und-partner/fuetterungsberatung/",
+        "href": "/fuetterung/fuetterung-raufutter/heuspender/",
         "active": true,
-        "official_name": "Fütterungsberatung"
+        "official_name": "Heuspender"
       }
     ],
     "runtime_link_roles": [
@@ -150,7 +150,9 @@
       "Verdauung",
       "Dickdarm",
       "Futter",
-      "Raufutter"
+      "Raufutter",
+      "Heu",
+      "Heuspender"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
