@@ -118,8 +118,8 @@
       },
       {
         "role": "further_information",
-        "href": "/gesundheit/gesundheit-insekten-und-schutz/fliegensprays/",
-        "anchor": "Fliegensprays",
+        "href": "/gesundheit/gesundheit-fell-und-haut/",
+        "anchor": "Fell & Haut",
         "block": "further_information"
       }
     ],
@@ -130,9 +130,9 @@
         "official_name": "Pferdegesundheit verstehen"
       },
       {
-        "href": "/gesundheit/gesundheit-insekten-und-schutz/fliegensprays/",
+        "href": "/gesundheit/gesundheit-fell-und-haut/",
         "active": true,
-        "official_name": "Fliegensprays"
+        "official_name": "Fell & Haut"
       }
     ],
     "runtime_link_roles": [
@@ -153,7 +153,9 @@
       "Fell",
       "Pferd",
       "Hersteller",
-      "Rezeptur"
+      "Rezeptur",
+      "Haut",
+      "Fell"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
