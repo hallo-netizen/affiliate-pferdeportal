@@ -9,7 +9,9 @@
     "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
     "rationale": "Rechtsvoraussetzungen werden anhand einer Checkliste erläutert statt in einer vereinfachenden Tabelle."
   },
-  "lt_authoritative_terms": [],
-  "revision_count": 0,
+  "lt_authoritative_terms": [
+    "Equidenpass"
+  ],
+  "revision_count": 1,
   "publish_allowed": false
 }
