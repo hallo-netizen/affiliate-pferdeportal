@@ -1,0 +1,175 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Darf man in Deutschland Pferde schlachten?",
+    "target_keyword": "Darf man in deutschland pferde schlachten?",
+    "category": "recht-finanzen-organisation",
+    "article_type": "FAQ",
+    "plan_slot": "9398f5bfc51b12d7b4215d6d1c1b23f18a364ff2d718f2ba7e16903a9f6d518b"
+  },
+  "content_profile": {
+    "search_intent": "Zulässigkeit einer Pferdeschlachtung in Deutschland und Bedeutung des Schlachtstatus im Equidenpass verstehen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.gesetze-im-internet.de/tierschg/__4a.html",
+          "source_title": "Tierschutzgesetz – § 4a"
+        },
+        {
+          "source_url": "https://www.gesetze-im-internet.de/tierschg/__4.html",
+          "source_title": "Tierschutzgesetz – § 4"
+        },
+        {
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32021R0963",
+          "source_title": "EU-Durchführungsverordnung 2021/963"
+        },
+        {
+          "source_url": "https://app.pferd-aktuell.de/turniersport/turnierpferd/equidenpass/equidenpass",
+          "source_title": "FN – Equidenpass"
+        }
+      ],
+      "claims": [
+        "Grundsätzlich verlangt § 4a Tierschutzgesetz die Betäubung warmblütiger Tiere vor dem Blutentzug bei der Schlachtung.",
+        "Wer beruflich regelmäßig Wirbeltiere betäubt oder tötet, muss nach § 4 Tierschutzgesetz der Behörde Sachkunde nachweisen.",
+        "Die EU-Regelung behandelt Equiden grundsätzlich als mögliche Lebensmitteltiere, sofern sie nicht unwiderruflich ausgeschlossen sind.",
+        "Im Fall einer Schlachtung wird der Equidenpass gewöhnlich dem Schlachthof übergeben."
+      ],
+      "fresh_research_reference_date": "2026-12-20"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Darf man in deutschland pferde schlachten?",
+      "topic": "Darf man in Deutschland Pferde schlachten?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "recht-finanzen-organisation",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Darf man in Deutschland Pferde schlachten?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.gesetze-im-internet.de/tierschg/__4a.html",
+        "source_title": "Tierschutzgesetz – § 4a",
+        "evidence_text": "vor Beginn des Blutentzugs zum Zweck des Schlachtens betäubt",
+        "evidence_text_sha256": "d4804811b46104392b7ffe4cea7c31f2bf4725558534764f2a9b7c19542b28a4",
+        "statement": "Grundsätzlich verlangt § 4a Tierschutzgesetz die Betäubung warmblütiger Tiere vor dem Blutentzug bei der Schlachtung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.gesetze-im-internet.de/tierschg/__4.html",
+        "source_title": "Tierschutzgesetz – § 4",
+        "evidence_text": "einen Sachkundenachweis zu erbringen",
+        "evidence_text_sha256": "43c75bea155da07c8a380f2b6421fbeee0184d15bb1bb6a0828dc78e89666c53",
+        "statement": "Wer beruflich regelmäßig Wirbeltiere betäubt oder tötet, muss nach § 4 Tierschutzgesetz der Behörde Sachkunde nachweisen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32021R0963",
+        "source_title": "EU-Durchführungsverordnung 2021/963",
+        "evidence_text": "Equiden gelten als zur Schlachtung für den menschlichen Verzehr bestimmt",
+        "evidence_text_sha256": "cefeabbe462c64a52d61aceb9cb0e78f22483790520bcd619a17d03204650564",
+        "statement": "Die EU-Regelung behandelt Equiden grundsätzlich als mögliche Lebensmitteltiere, sofern sie nicht unwiderruflich ausgeschlossen sind.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://app.pferd-aktuell.de/turniersport/turnierpferd/equidenpass/equidenpass",
+        "source_title": "FN – Equidenpass",
+        "evidence_text": "Equidenpass üblicher Weise an den Schlachthof übergeben",
+        "evidence_text_sha256": "cbd5585fb34710ab0f92e3cd16c1e5898ea67e745373ad76721877c1df758c72",
+        "statement": "Im Fall einer Schlachtung wird der Equidenpass gewöhnlich dem Schlachthof übergeben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/recht-finanzen-organisation/",
+        "anchor": "Recht, Finanzen & Organisation",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-versicherungen-und-recht/",
+        "anchor": "Versicherungen & Recht",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/recht-finanzen-organisation/",
+        "active": true,
+        "official_name": "Recht, Finanzen & Organisation"
+      },
+      {
+        "href": "/wissen/wissen-versicherungen-und-recht/",
+        "active": true,
+        "official_name": "Versicherungen & Recht"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "recht-finanzen-organisation",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferde",
+      "Schlachtung",
+      "Equidenpass",
+      "Schlachtstatus",
+      "Tierschutz",
+      "Lebensmittel",
+      "Recht"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
+      "rationale": "Rechtsvoraussetzungen werden anhand einer Checkliste erläutert statt in einer vereinfachenden Tabelle."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
