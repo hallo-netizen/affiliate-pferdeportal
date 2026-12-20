@@ -1,0 +1,22 @@
+{
+  "contract": "K0_RESEARCH_RETURN_V1",
+  "status": "REPAIR_REQUIRED",
+  "owner": "SAME_RESEARCH_OWNER",
+  "identity": {
+    "title": "Wie sagt man einem Pferd in seiner Sprache Hallo?",
+    "target_keyword": "Wie sagt man „Hallo“ in der Pferdesprache?",
+    "category": "pferde-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "2f7d07c5571430fe0c2ad84b582b6aaa32b203fca497d0b012a0daa440dbb3f1"
+  },
+  "run_instance_id": "run:53a8d948e932a78a2abbe395",
+  "return_to": "AUTHORING_CONTEXT.json",
+  "issues": [
+    {
+      "fact_id": "F1",
+      "reason": "ORIGINAL_SOURCE_EXCERPT_NOT_PROVEN"
+    }
+  ],
+  "next_action": "RESEARCH_AGAIN_OR_PROVE_ORIGINAL_SOURCE_AND_RESUBMIT_SAME_RUN",
+  "publish_allowed": false
+}
