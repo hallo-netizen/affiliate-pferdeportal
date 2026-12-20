@@ -1,0 +1,168 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Werden Pferde gerne geritten?",
+    "target_keyword": "Mögen Pferde es, geritten zu werden?",
+    "category": "pferde-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "5d6db32bbcce05c881e3b00746390686221d7b1009595879493a0d363140f694"
+  },
+  "content_profile": {
+    "search_intent": "Verhalten und individuelle Bereitschaft eines Pferdes zum Reiten beurteilen, Schmerzsignale von vermeintlichem Ungehorsam unterscheiden."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.worldhorsewelfare.org/advice/tacking-up-and-ridden-behaviours",
+          "source_title": "World Horse Welfare – Verhalten beim Satteln und Reiten"
+        },
+        {
+          "source_url": "https://int.worldhorsewelfare.org/advice/training-how-do-horses-learn",
+          "source_title": "World Horse Welfare – Wie Pferde lernen"
+        }
+      ],
+      "claims": [
+        "Verhaltensweisen spiegeln das körperliche und emotionale Befinden eines Pferdes wider.",
+        "Lahmheit und schlechte Sattelpassform können mit auffälligen Verhaltensweisen beim Reiten zusammenhängen.",
+        "Schweifschlagen und schiefes Halten des Kopfes können auf Schmerzen hinweisen.",
+        "Geduld und Belohnung können das Training und die Vertrauensbildung unterstützen."
+      ],
+      "fresh_research_reference_date": "2026-12-20"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Mögen Pferde es, geritten zu werden?",
+      "topic": "Werden Pferde gerne geritten?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Werden Pferde gerne geritten?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.worldhorsewelfare.org/advice/tacking-up-and-ridden-behaviours",
+        "source_title": "World Horse Welfare – Verhalten beim Satteln und Reiten",
+        "evidence_text": "a reflection of how they feel, physically and emotionally",
+        "evidence_text_sha256": "0d1ad35d99697309cf61ceb71bd224ada7ef32ff8e7c6106e945dd8650183035",
+        "statement": "Verhaltensweisen spiegeln das körperliche und emotionale Befinden eines Pferdes wider.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.worldhorsewelfare.org/advice/tacking-up-and-ridden-behaviours",
+        "source_title": "World Horse Welfare – Verhalten beim Satteln und Reiten",
+        "evidence_text": "lameness, poor saddle fit",
+        "evidence_text_sha256": "40a48b44f89225aa45a7d2fcdadf9ee7a5f3b2ce4f90d07119f709646d74839f",
+        "statement": "Lahmheit und schlechte Sattelpassform können mit auffälligen Verhaltensweisen beim Reiten zusammenhängen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.worldhorsewelfare.org/advice/tacking-up-and-ridden-behaviours",
+        "source_title": "World Horse Welfare – Verhalten beim Satteln und Reiten",
+        "evidence_text": "swishing the tail, and tilting the head",
+        "evidence_text_sha256": "5878d5f15ea34179aa20d8efc478f8b3a02436ab48c4d958fc53ed4727ae2688",
+        "statement": "Schweifschlagen und schiefes Halten des Kopfes können auf Schmerzen hinweisen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://int.worldhorsewelfare.org/advice/training-how-do-horses-learn",
+        "source_title": "World Horse Welfare – Wie Pferde lernen",
+        "evidence_text": "respond to patience and reward",
+        "evidence_text_sha256": "13fa6354602ae4f74bb829d4df901353b6ca11505887ac766144a64396c318fb",
+        "statement": "Geduld und Belohnung können das Training und die Vertrauensbildung unterstützen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-verstehen/",
+        "anchor": "Pferde verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-beratung-und-partner/sattelanpassung-beratung/",
+        "anchor": "Sattelanpassung Beratung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-verstehen/",
+        "active": true,
+        "official_name": "Pferde verstehen"
+      },
+      {
+        "href": "/wissen/wissen-beratung-und-partner/sattelanpassung-beratung/",
+        "active": true,
+        "official_name": "Sattelanpassung Beratung"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferde",
+      "Reiten",
+      "Verhalten",
+      "Schmerz",
+      "Sattel",
+      "Training",
+      "Signale",
+      "Bereitschaft"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
+      "rationale": "Ein Vergleich von beobachtbaren Verhaltensweisen mit erläuternder Checkliste ist hilfreicher als eine starre Zuordnung von Signalen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
