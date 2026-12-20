@@ -1,0 +1,157 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Dürfen Pferde Birnen essen?",
+    "target_keyword": "Dürfen pferde birnen essen?",
+    "category": "pferdeernaehrung-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "45734484a931b1ad1b34398f2b8ae7e65ffe7345a18bdcd5dec6f0cffb8af2b6"
+  },
+  "content_profile": {
+    "search_intent": "Birnen als gelegentliche Leckerli einordnen und besondere Risiken bei zuckerempfindlichen Pferden berücksichtigen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.bhs.org.uk/media/ublnuu4h/connemara-champs-activity-sheets.pdf",
+          "source_title": "British Horse Society – Pony Stars, geeignete Leckerli"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/hay-in-horse-diets",
+          "source_title": "University of Minnesota Extension – Heu in der Pferdefütterung"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-forage-carbohydrate-content",
+          "source_title": "University of Minnesota Extension – Kohlenhydrate im Raufutter"
+        }
+      ],
+      "claims": [
+        "Die British Horse Society zählt Birnen in ihren Lernmaterialien zu den geeigneten Leckerlis für Ponys.",
+        "Raufutter ist die Hauptkomponente der Pferdeernährung.",
+        "Zuckerreiche Rationen sind für insulinresistente Pferde ungeeignet."
+      ],
+      "fresh_research_reference_date": "2026-12-20"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Dürfen pferde birnen essen?",
+      "topic": "Dürfen Pferde Birnen essen?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdeernaehrung-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Dürfen Pferde Birnen essen?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.bhs.org.uk/media/ublnuu4h/connemara-champs-activity-sheets.pdf",
+        "source_title": "British Horse Society – Pony Stars, geeignete Leckerli",
+        "evidence_text": "PEARS",
+        "evidence_text_sha256": "beb8ebd09eac8df3e2e4cda4349f666a6ab8e988ab1676b52c48be59c6dba5ed",
+        "statement": "Die British Horse Society zählt Birnen in ihren Lernmaterialien zu den geeigneten Leckerlis für Ponys.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/hay-in-horse-diets",
+        "source_title": "University of Minnesota Extension – Heu in der Pferdefütterung",
+        "evidence_text": "forage as the main diet component",
+        "evidence_text_sha256": "2a4e34ee06b056099981d1cd9e67353a0b9375c5703ab24ada0dc9a0e235b414",
+        "statement": "Raufutter ist die Hauptkomponente der Pferdeernährung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/managing-forage-carbohydrate-content",
+        "source_title": "University of Minnesota Extension – Kohlenhydrate im Raufutter",
+        "evidence_text": "diets high in simple sugars",
+        "evidence_text_sha256": "b73124ff7b6a3398b500317ddd5d1c86221cca2c164c5b16399161dccb174262",
+        "statement": "Zuckerreiche Rationen sind für insulinresistente Pferde ungeeignet.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "Pferdeernährung",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-beratung-und-partner/fuetterungsberatung/",
+        "anchor": "Fütterungsberatung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true,
+        "official_name": "Pferdeernährung"
+      },
+      {
+        "href": "/wissen/wissen-beratung-und-partner/fuetterungsberatung/",
+        "active": true,
+        "official_name": "Fütterungsberatung"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdeernaehrung-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferde",
+      "Birnen",
+      "Futter",
+      "Leckerli",
+      "Zucker",
+      "Fütterung",
+      "Raufutter"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
+      "rationale": "Einzelfallbezogene Fütterungshinweise sind hilfreicher als pauschale Mengenangaben ohne verlässliche Grundlage."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
