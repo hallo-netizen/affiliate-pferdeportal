@@ -1,0 +1,156 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Welches Zubehör man für Pferde braucht",
+    "target_keyword": "pferde zubehör",
+    "category": "reiterleben-community",
+    "article_type": "Beratung",
+    "plan_slot": "3547bfa8928fa965fa1786899af252b1a435b7bcf66e06efd696bd356dde7144"
+  },
+  "content_profile": {
+    "search_intent": "Nötiges Pferdezubehör nach Einsatz, Passform und Sicherheit auswählen, überflüssige Anschaffungen vermeiden."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://app.pferd-aktuell.de/ausbildung/ausruestung-von-pferd-und-reiter",
+          "source_title": "FN – Ausrüstung für Pferd und Reiter"
+        }
+      ],
+      "claims": [
+        "Passendes Halfter und geeignete Stricke gehören zur Grundausrüstung für den Pferdeumgang.",
+        "Die Passform des Sattels soll regelmäßig durch einen qualifizierten Sattler überprüft werden.",
+        "Reithelm, enganliegende Hose und geeignetes Schuhwerk bilden die Grundausstattung des Reitanfängers."
+      ],
+      "fresh_research_reference_date": "2026-12-20"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferde zubehör",
+      "topic": "Welches Zubehör man für Pferde braucht",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "reiterleben-community",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Nötiges Pferdezubehör nach Einsatz, Passform und Sicherheit auswählen, überflüssige Anschaffungen vermeiden.",
+      "decision_criteria": [
+        "Einsatz",
+        "Passform",
+        "Sicherheit",
+        "Pflege"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://app.pferd-aktuell.de/ausbildung/ausruestung-von-pferd-und-reiter",
+        "source_title": "FN – Ausrüstung für Pferd und Reiter",
+        "evidence_text": "gutsitzendes Stallhalfter, ein Anbindestrick mit Panikhaken",
+        "evidence_text_sha256": "8943c6445799252ec9077dbfc507895d1630156453d6dae987a5c54731863039",
+        "statement": "Passendes Halfter und geeignete Stricke gehören zur Grundausrüstung für den Pferdeumgang.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://app.pferd-aktuell.de/ausbildung/ausruestung-von-pferd-und-reiter",
+        "source_title": "FN – Ausrüstung für Pferd und Reiter",
+        "evidence_text": "Passform des Sattels ist regelmäßig",
+        "evidence_text_sha256": "cfadcf794d0b17cb12ce89264ecae2dd96e8f144cf175e3ad7fbcb3f50d69656",
+        "statement": "Die Passform des Sattels soll regelmäßig durch einen qualifizierten Sattler überprüft werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://app.pferd-aktuell.de/ausbildung/ausruestung-von-pferd-und-reiter",
+        "source_title": "FN – Ausrüstung für Pferd und Reiter",
+        "evidence_text": "Reithelm, eine enganliegende Hose und geeignetes Schuhwerk",
+        "evidence_text_sha256": "fb3711ae381bf536b683e96f1a76840e3650892c497ecf5121c5ab494144e826",
+        "statement": "Reithelm, enganliegende Hose und geeignetes Schuhwerk bilden die Grundausstattung des Reitanfängers.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/reiterleben-community/",
+        "anchor": "Reiterleben & Miteinander",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-buecher-und-ratgeber/ausruestung-grundlagen/",
+        "anchor": "Ausrüstung Grundlagen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/reiterleben-community/",
+        "active": true,
+        "official_name": "Reiterleben & Miteinander"
+      },
+      {
+        "href": "/wissen/wissen-buecher-und-ratgeber/ausruestung-grundlagen/",
+        "active": true,
+        "official_name": "Ausrüstung Grundlagen"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "reiterleben-community",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferd",
+      "Zubehör",
+      "Ausrüstung",
+      "Halfter",
+      "Sattel",
+      "Reiten",
+      "Sicherheit",
+      "Passform"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
+      "rationale": "Eine bedarfsbezogene Checkliste unterstützt die Auswahl besser als ein pauschaler Produktvergleich."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
