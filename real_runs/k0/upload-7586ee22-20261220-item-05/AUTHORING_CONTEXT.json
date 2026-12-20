@@ -16,8 +16,8 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.bhs.org.uk/media/3rkbqegh/silver-about-the-horse-checklist-guidance.pdf",
-          "source_title": "British Horse Society – Umgang und Führtraining"
+          "source_url": "https://int.worldhorsewelfare.org/advice/behaviour-checklist-is-your-horse-trying-to-tell-you-something",
+          "source_title": "World Horse Welfare – Verhaltenscheckliste"
         },
         {
           "source_url": "https://www.worldhorsewelfare.org/advice/tacking-up-and-ridden-behaviours",
@@ -29,7 +29,7 @@
         }
       ],
       "claims": [
-        "Bei der Annäherung an ein Pferd empfiehlt die British Horse Society, sich an der Schulter zu orientieren.",
+        "Körpersprache und Verhaltensweisen zu verstehen ist wesentlich für den Umgang mit Pferden.",
         "Pferde drücken ihr körperliches und emotionales Befinden durch Verhaltensweisen aus.",
         "Geduld und Belohnung können den Aufbau von Vertrauen beim Umgang und Training unterstützen."
       ],
@@ -54,11 +54,11 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.bhs.org.uk/media/3rkbqegh/silver-about-the-horse-checklist-guidance.pdf",
-        "source_title": "British Horse Society – Umgang und Führtraining",
-        "evidence_text": "Approach horse towards shoulder",
-        "evidence_text_sha256": "01b400facd0abe8a148ae154a1b0ab1013041e833554f4084e6ec4f8f457ef68",
-        "statement": "Bei der Annäherung an ein Pferd empfiehlt die British Horse Society, sich an der Schulter zu orientieren.",
+        "source_url": "https://int.worldhorsewelfare.org/advice/behaviour-checklist-is-your-horse-trying-to-tell-you-something",
+        "source_title": "World Horse Welfare – Verhaltenscheckliste",
+        "evidence_text": "A good understanding of horse behaviour and body language is vital",
+        "evidence_text_sha256": "ff4df9a8e70362f63e5255ccecbb7a26234d4458429424985d931d4baacfef28",
+        "statement": "Körpersprache und Verhaltensweisen zu verstehen ist wesentlich für den Umgang mit Pferden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
