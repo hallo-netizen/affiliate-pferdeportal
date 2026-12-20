@@ -9,7 +9,9 @@
     "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
     "rationale": "Eine praktische Checkliste statt einer statischen Tabelle ist für den Aufbau eines Rufsignals sinnvoll."
   },
-  "lt_authoritative_terms": [],
-  "revision_count": 0,
+  "lt_authoritative_terms": [
+    "Führtraining-Zubehör"
+  ],
+  "revision_count": 1,
   "publish_allowed": false
 }
