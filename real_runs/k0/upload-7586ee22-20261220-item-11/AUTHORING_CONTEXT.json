@@ -24,8 +24,8 @@
           "source_title": "Tierschutzgesetz – § 4"
         },
         {
-          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32021R0963",
-          "source_title": "EU-Durchführungsverordnung 2021/963"
+          "source_url": "https://www.lgl.bayern.de/tiergesundheit/tierarzneimittel/faq_tierarzneimittelrecht.htm",
+          "source_title": "Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit – Equiden"
         },
         {
           "source_url": "https://app.pferd-aktuell.de/turniersport/turnierpferd/equidenpass/equidenpass",
@@ -81,10 +81,10 @@
         ]
       },
       "F3": {
-        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A32021R0963",
-        "source_title": "EU-Durchführungsverordnung 2021/963",
-        "evidence_text": "Equiden gelten als zur Schlachtung für den menschlichen Verzehr bestimmt",
-        "evidence_text_sha256": "cefeabbe462c64a52d61aceb9cb0e78f22483790520bcd619a17d03204650564",
+        "source_url": "https://www.lgl.bayern.de/tiergesundheit/tierarzneimittel/faq_tierarzneimittelrecht.htm",
+        "source_title": "Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit – Equiden",
+        "evidence_text": "im Equidenpass unwiderruflich anders festgelegt",
+        "evidence_text_sha256": "c41ac0544d1df26357716f5f10e83950aad19d4f3ae33adbd39750f77e6b87fe",
         "statement": "Die EU-Regelung behandelt Equiden grundsätzlich als mögliche Lebensmitteltiere, sofern sie nicht unwiderruflich ausgeschlossen sind.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
