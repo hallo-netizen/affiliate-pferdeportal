@@ -69,6 +69,7 @@ K0_OFFICIAL_SOURCE_HOSTS = frozenset({
     'llh.hessen.de',           # Verified official Landesbetrieb Landwirtschaft Hessen (impressum 2026-11-24)
     'app.pferd-aktuell.de',   # Verified official Deutsche Reiterliche Vereinigung FN (official footer 2026-11-24)
     'lk-nienburg.de',          # Verified official Landkreis Nienburg government website (impressum 2026-11-21)
+    'lgl.bayern.de',            # Official Bavarian state authority LGL legal notice verified 2026-12-20
     'aelf-al.bayern.de',       # Official Bavarian agriculture and forestry authority AELF (verified 2026-11-21)
     'tierschutz.hessen.de',    # Official state Hesse animal-welfare portal
     'recht.nrw.de',           # Official North Rhine-Westphalia law portal
