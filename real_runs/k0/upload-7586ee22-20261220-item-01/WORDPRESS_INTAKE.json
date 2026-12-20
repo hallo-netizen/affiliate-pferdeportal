@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Was kosten zwei Pferde im Monat?",
+      "target_keyword": "Was Kosten 2 Pferde im Monat?",
+      "category": "recht-finanzen-organisation",
+      "article_type": "FAQ",
+      "plan_slot": "52cd54591829e6c23229100af2f71d2ce74597ca657209411d05f0b230c21850"
+    }
+  ],
+  "batch_sha256": "9b59d1333efded3ff711a5663dafd8d93fe8226beca10d45c26fb4f68ccfc5c1"
+}

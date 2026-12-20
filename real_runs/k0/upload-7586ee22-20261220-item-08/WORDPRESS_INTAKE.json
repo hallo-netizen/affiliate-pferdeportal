@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Trinkwasser für Pferde frostfrei halten",
+      "target_keyword": "Wie kann ich das Wasser für mein Pferd frostfrei halten?",
+      "category": "traenken-und-wasser-frostsichere-pferdetraenken-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "5387c80a951c395d6335c881c21c51bb6df914a4dca918d6c4c2cc9894399c6a"
+    }
+  ],
+  "batch_sha256": "127177258b17e749b7a57d7ef1b5894aa836a82cba2712610cf4efc92b12bd84"
+}

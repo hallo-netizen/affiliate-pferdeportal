@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Welches Zubehör man für Pferde braucht",
+      "target_keyword": "pferde zubehör",
+      "category": "reiterleben-community",
+      "article_type": "Beratung",
+      "plan_slot": "3547bfa8928fa965fa1786899af252b1a435b7bcf66e06efd696bd356dde7144"
+    }
+  ],
+  "batch_sha256": "04d63f19b50a4c95b338654c5358962922a3a39a6b79a38d2b3aacd0d6187505"
+}

@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie ruft man Pferde zu sich?",
+      "target_keyword": "Wie ruft man Pferde zu sich?",
+      "category": "pferde-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "47603f41bda36800c2c2feae6b14e8ae5ded9bfe435bbf10638bc525db2bb624"
+    }
+  ],
+  "batch_sha256": "8f2d81393150e5f13a89866076e4af15313de3a1a7d9d942cc61f6266e3cf122"
+}

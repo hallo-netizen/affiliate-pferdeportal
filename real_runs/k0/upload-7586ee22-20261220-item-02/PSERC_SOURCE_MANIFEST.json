@@ -1,0 +1,266 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 13,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Was kosten zwei Pferde im Monat?",
+        "target_keyword": "Was Kosten 2 Pferde im Monat?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "52cd54591829e6c23229100af2f71d2ce74597ca657209411d05f0b230c21850"
+      },
+      {
+        "title": "Werden Pferde gerne geritten?",
+        "target_keyword": "Mögen Pferde es, geritten zu werden?",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "5d6db32bbcce05c881e3b00746390686221d7b1009595879493a0d363140f694"
+      },
+      {
+        "title": "Wann ist man zu alt zum Reiten?",
+        "target_keyword": "Wann ist man zu alt zum Reiten?",
+        "category": "reiterleben-community",
+        "article_type": "FAQ",
+        "plan_slot": "d128bb78109b73842485cbef3fa1fa302d6c33c79dc1905a8847413c2d588e5e"
+      },
+      {
+        "title": "Wie viele Minusgrade vertragen Pferde?",
+        "target_keyword": "Wie viel Grad Minus halten Pferde aus?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "8c86b39b3fa44f6333d82a34eef92a5cdb8f617f800e8ce1b39322ea66950597"
+      },
+      {
+        "title": "Wie sagt man einem Pferd in seiner Sprache Hallo?",
+        "target_keyword": "Wie sagt man „Hallo“ in der Pferdesprache?",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "2f7d07c5571430fe0c2ad84b582b6aaa32b203fca497d0b012a0daa440dbb3f1"
+      },
+      {
+        "title": "Tiroler Steinöl Pferdefluid",
+        "target_keyword": "tiroler steinöl pferde fluid",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "Beratung",
+        "plan_slot": "01d236a5249e717c9e85d379138623814d503aacb4a7c16215a07586a36a6caa"
+      },
+      {
+        "title": "Sind Pferde Wiederkäuer?",
+        "target_keyword": "Sind pferde wiederkäuer?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "58cd5ce48dd41d26cf6a7c2bdf20f51540e8798f57e5c68a01d8ddc15fd904bd"
+      },
+      {
+        "title": "Trinkwasser für Pferde frostfrei halten",
+        "target_keyword": "Wie kann ich das Wasser für mein Pferd frostfrei halten?",
+        "category": "traenken-und-wasser-frostsichere-pferdetraenken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "5387c80a951c395d6335c881c21c51bb6df914a4dca918d6c4c2cc9894399c6a"
+      },
+      {
+        "title": "Einen Wasserbottich für Pferde gegen Frost isolieren",
+        "target_keyword": "Wie kann ich den Wasserbottich meines Pferdes isolieren?",
+        "category": "traenken-und-wasser-frostsichere-pferdetraenken-anwendung",
+        "article_type": "Beratung",
+        "plan_slot": "93c9205239f270481b622399fda7fac756c0e9b53f7eeec07afde68efc5ac4d1"
+      },
+      {
+        "title": "Wie ruft man Pferde zu sich?",
+        "target_keyword": "Wie ruft man Pferde zu sich?",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "47603f41bda36800c2c2feae6b14e8ae5ded9bfe435bbf10638bc525db2bb624"
+      },
+      {
+        "title": "Darf man in Deutschland Pferde schlachten?",
+        "target_keyword": "Darf man in deutschland pferde schlachten?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "9398f5bfc51b12d7b4215d6d1c1b23f18a364ff2d718f2ba7e16903a9f6d518b"
+      },
+      {
+        "title": "Dürfen Pferde Birnen essen?",
+        "target_keyword": "Dürfen pferde birnen essen?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "45734484a931b1ad1b34398f2b8ae7e65ffe7345a18bdcd5dec6f0cffb8af2b6"
+      },
+      {
+        "title": "Welches Zubehör man für Pferde braucht",
+        "target_keyword": "pferde zubehör",
+        "category": "reiterleben-community",
+        "article_type": "Beratung",
+        "plan_slot": "3547bfa8928fa965fa1786899af252b1a435b7bcf66e06efd696bd356dde7144"
+      }
+    ],
+    "batch_sha256": "7586ee2212d557b2b9a02fc9a14130019ee14aaa8e95da2f9c718c8eef7c5362"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Was kosten zwei Pferde im Monat?",
+        "target_keyword": "Was Kosten 2 Pferde im Monat?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "52cd54591829e6c23229100af2f71d2ce74597ca657209411d05f0b230c21850"
+      },
+      "order_id": "TXE-648dcaa54aa1c34f7abf96c54b47cf38",
+      "article_id": "article:7a4ec994190432cd5143c8bc",
+      "search_intent": "Monatliche Unterhaltskosten für zwei Pferde einschließlich gemeinsamer und pferdebezogener Ausgaben abschätzen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Werden Pferde gerne geritten?",
+        "target_keyword": "Mögen Pferde es, geritten zu werden?",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "5d6db32bbcce05c881e3b00746390686221d7b1009595879493a0d363140f694"
+      },
+      "order_id": "TXE-6dea1ec40b72654e94533e9fa87ef20d",
+      "article_id": "article:f9dd9e354555607012416c96",
+      "search_intent": "Erkennen, unter welchen Bedingungen Pferde das Gerittenwerden mögen und welche Verhaltenssignale Hinweise darauf geben."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wann ist man zu alt zum Reiten?",
+        "target_keyword": "Wann ist man zu alt zum Reiten?",
+        "category": "reiterleben-community",
+        "article_type": "FAQ",
+        "plan_slot": "d128bb78109b73842485cbef3fa1fa302d6c33c79dc1905a8847413c2d588e5e"
+      },
+      "order_id": "TXE-0375005a3f0cb68ebd5e1db18beed4ea",
+      "article_id": "article:ba20622e79b84769f750e0dd",
+      "search_intent": "Erfahren, in welchem Lebensalter Menschen noch reiten können und welche individuellen Voraussetzungen statt einer pauschalen Altersgrenze zählen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie viele Minusgrade vertragen Pferde?",
+        "target_keyword": "Wie viel Grad Minus halten Pferde aus?",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "8c86b39b3fa44f6333d82a34eef92a5cdb8f617f800e8ce1b39322ea66950597"
+      },
+      "order_id": "TXE-af63cdbf7ed4bd042581cc2cd24ace37",
+      "article_id": "article:3dda79bb6e0b8b116e194d3c",
+      "search_intent": "Kältetoleranz bei Minusgraden und Grenzen der natürlichen Anpassung von Pferden verstehen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie sagt man einem Pferd in seiner Sprache Hallo?",
+        "target_keyword": "Wie sagt man „Hallo“ in der Pferdesprache?",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "2f7d07c5571430fe0c2ad84b582b6aaa32b203fca497d0b012a0daa440dbb3f1"
+      },
+      "order_id": "TXE-bb8bc31fd3980a9e4146a9ecca2ef106",
+      "article_id": "article:cd77457b1cec958c9cdd1419",
+      "search_intent": "Die Begrüßung aus Sicht der Pferdekommunikation verstehen und Signale kennenlernen, die einem Pferd eine freundliche Kontaktaufnahme vermitteln."
+    },
+    {
+      "metadata_binding": {
+        "title": "Tiroler Steinöl Pferdefluid",
+        "target_keyword": "tiroler steinöl pferde fluid",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "Beratung",
+        "plan_slot": "01d236a5249e717c9e85d379138623814d503aacb4a7c16215a07586a36a6caa"
+      },
+      "order_id": "TXE-97b1529ff13e17567f46c6da97c2b227",
+      "article_id": "article:5ae567f30730d68978e7c9dd",
+      "search_intent": "Das konkret benannte Tiroler Steinöl Pferdefluid hinsichtlich vorgesehener Verwendung und produktspezifischer Auswahlfragen einordnen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Sind Pferde Wiederkäuer?",
+        "target_keyword": "Sind pferde wiederkäuer?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "58cd5ce48dd41d26cf6a7c2bdf20f51540e8798f57e5c68a01d8ddc15fd904bd"
+      },
+      "order_id": "TXE-667bccf1b4c12e7b57f8681f3e1ca9c5",
+      "article_id": "article:9e59c004a706bdec39029c13",
+      "search_intent": "Pferde als Verdauungstyp erklären und von Wiederkäuern abgrenzen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Trinkwasser für Pferde frostfrei halten",
+        "target_keyword": "Wie kann ich das Wasser für mein Pferd frostfrei halten?",
+        "category": "traenken-und-wasser-frostsichere-pferdetraenken-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "5387c80a951c395d6335c881c21c51bb6df914a4dca918d6c4c2cc9894399c6a"
+      },
+      "order_id": "TXE-afa988896c92dde9ce690a5a037741bc",
+      "article_id": "article:b5da486aa40af89dc3190e2b",
+      "search_intent": "Möglichkeiten zum Frostschutz des vorhandenen Pferdetrinkwassers nach den Bedingungen vor Ort beurteilen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Einen Wasserbottich für Pferde gegen Frost isolieren",
+        "target_keyword": "Wie kann ich den Wasserbottich meines Pferdes isolieren?",
+        "category": "traenken-und-wasser-frostsichere-pferdetraenken-anwendung",
+        "article_type": "Beratung",
+        "plan_slot": "93c9205239f270481b622399fda7fac756c0e9b53f7eeec07afde68efc5ac4d1"
+      },
+      "order_id": "TXE-031420aea1c9796d8e28df86c75581e8",
+      "article_id": "article:51e742492dce4cf8e0273235",
+      "search_intent": "Einen vorhandenen Wasserbottich für Pferde gegen das Gefrieren isolieren."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie ruft man Pferde zu sich?",
+        "target_keyword": "Wie ruft man Pferde zu sich?",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "47603f41bda36800c2c2feae6b14e8ae5ded9bfe435bbf10638bc525db2bb624"
+      },
+      "order_id": "TXE-5bf60c59c1ccc0a0b28ffb5ca59834ae",
+      "article_id": "article:b5dacbb07f3ebde1998d7dd8",
+      "search_intent": "Herausfinden, wie man Pferde mit erlernten und verständlichen Rufsignalen zu sich holt."
+    },
+    {
+      "metadata_binding": {
+        "title": "Darf man in Deutschland Pferde schlachten?",
+        "target_keyword": "Darf man in deutschland pferde schlachten?",
+        "category": "recht-finanzen-organisation",
+        "article_type": "FAQ",
+        "plan_slot": "9398f5bfc51b12d7b4215d6d1c1b23f18a364ff2d718f2ba7e16903a9f6d518b"
+      },
+      "order_id": "TXE-8078062bd21a626071033098998278f6",
+      "article_id": "article:e15dd0ad4abdc2bcff973ea4",
+      "search_intent": "Die grundsätzliche rechtliche Zulässigkeit der Schlachtung von Pferden in Deutschland und die dafür maßgeblichen Voraussetzungen erfahren."
+    },
+    {
+      "metadata_binding": {
+        "title": "Dürfen Pferde Birnen essen?",
+        "target_keyword": "Dürfen pferde birnen essen?",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "45734484a931b1ad1b34398f2b8ae7e65ffe7345a18bdcd5dec6f0cffb8af2b6"
+      },
+      "order_id": "TXE-9993e518e801f61c988637db2c63329d",
+      "article_id": "article:2c772265324e097dc37e01d1",
+      "search_intent": "Klären, ob und unter welchen Bedingungen Birnen als Futter für Pferde geeignet sind."
+    },
+    {
+      "metadata_binding": {
+        "title": "Welches Zubehör man für Pferde braucht",
+        "target_keyword": "pferde zubehör",
+        "category": "reiterleben-community",
+        "article_type": "Beratung",
+        "plan_slot": "3547bfa8928fa965fa1786899af252b1a435b7bcf66e06efd696bd356dde7144"
+      },
+      "order_id": "TXE-915a491945c2fed2b198f6d761e931db",
+      "article_id": "article:1de44dd11a78e22bd6387d91",
+      "search_intent": "Eine grundlegende Orientierung zu Zubehör für Pferde nach Ausrüstung, Pflege und Alltag erhalten."
+    }
+  ],
+  "manifest_sha256": "b373f71abe68256218c3213687d2b879c51ca636ad0b4de0ce60e02e2319f61b"
+}

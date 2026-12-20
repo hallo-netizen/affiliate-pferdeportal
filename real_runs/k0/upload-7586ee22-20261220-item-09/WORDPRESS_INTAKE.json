@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Einen Wasserbottich für Pferde gegen Frost isolieren",
+      "target_keyword": "Wie kann ich den Wasserbottich meines Pferdes isolieren?",
+      "category": "traenken-und-wasser-frostsichere-pferdetraenken-anwendung",
+      "article_type": "Beratung",
+      "plan_slot": "93c9205239f270481b622399fda7fac756c0e9b53f7eeec07afde68efc5ac4d1"
+    }
+  ],
+  "batch_sha256": "dc063c3b0779df78696480509ad0a16addf1625119688ce71c6f1d2659877f9e"
+}

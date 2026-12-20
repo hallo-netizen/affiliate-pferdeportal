@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Dürfen Pferde Birnen essen?",
+      "target_keyword": "Dürfen pferde birnen essen?",
+      "category": "pferdeernaehrung-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "45734484a931b1ad1b34398f2b8ae7e65ffe7345a18bdcd5dec6f0cffb8af2b6"
+    }
+  ],
+  "batch_sha256": "aae46711b97e29b5c6d9403fc6ef22840b3783e12901f7da67f9073274622bdd"
+}

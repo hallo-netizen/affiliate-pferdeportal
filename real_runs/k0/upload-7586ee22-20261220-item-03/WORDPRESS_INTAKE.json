@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wann ist man zu alt zum Reiten?",
+      "target_keyword": "Wann ist man zu alt zum Reiten?",
+      "category": "reiterleben-community",
+      "article_type": "FAQ",
+      "plan_slot": "d128bb78109b73842485cbef3fa1fa302d6c33c79dc1905a8847413c2d588e5e"
+    }
+  ],
+  "batch_sha256": "1f3802385ccc2b2dba1e1bf6fb9d7e7f42695ad3bc78aa6fb6d1ef6140db65e5"
+}

@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Sind Pferde Wiederkäuer?",
+      "target_keyword": "Sind pferde wiederkäuer?",
+      "category": "pferdeernaehrung-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "58cd5ce48dd41d26cf6a7c2bdf20f51540e8798f57e5c68a01d8ddc15fd904bd"
+    }
+  ],
+  "batch_sha256": "f2dcfcc6cca2f8b8ea7821fd31700f7c10e41508182cf5677678da42725f3a38"
+}

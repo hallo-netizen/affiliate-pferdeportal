@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Werden Pferde gerne geritten?",
+      "target_keyword": "Mögen Pferde es, geritten zu werden?",
+      "category": "pferde-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "5d6db32bbcce05c881e3b00746390686221d7b1009595879493a0d363140f694"
+    }
+  ],
+  "batch_sha256": "02f4c781c5b095dc77ee0b4932b35dcf0d9e24cb9c7e18192107a8ca85c90838"
+}

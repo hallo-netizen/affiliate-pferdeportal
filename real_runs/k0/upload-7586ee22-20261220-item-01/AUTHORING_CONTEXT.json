@@ -1,0 +1,173 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Was kosten zwei Pferde im Monat?",
+    "target_keyword": "Was Kosten 2 Pferde im Monat?",
+    "category": "recht-finanzen-organisation",
+    "article_type": "FAQ",
+    "plan_slot": "52cd54591829e6c23229100af2f71d2ce74597ca657209411d05f0b230c21850"
+  },
+  "content_profile": {
+    "search_intent": "Monatliche Unterhaltskosten für zwei Pferde einschließlich gemeinsamer und pferdebezogener Ausgaben abschätzen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://uelzener.de/magazin/pferd/haeufige-fragen/was-kostet-ein-pferd-anschaffung-und-monatliche-ausgaben/",
+          "source_title": "Uelzener – Was kostet ein Pferd?"
+        },
+        {
+          "source_url": "https://www.tierschutzbund.de/tiere-themen/haustiere/pferde/",
+          "source_title": "Deutscher Tierschutzbund – Pferde richtig halten"
+        },
+        {
+          "source_url": "https://app.pferd-aktuell.de/breitensport/vereine-und-betriebe/vereins--und-betriebsfuehrung/vereins--und-betriebsfuehrung",
+          "source_title": "FN – Vereins- und Betriebsführung"
+        }
+      ],
+      "claims": [
+        "Die Uelzener nennt als Schätzung 200 bis 1.000 Euro monatlich oder mehr pro Stallplatz; zwei Plätze ergeben rechnerisch 400 bis 2.000 Euro oder mehr.",
+        "Je nach Einstellvertrag ist das Futter bereits im Mietpreis berücksichtigt.",
+        "Der Deutsche Tierschutzbund warnt vor möglichen monatlichen Ausgaben im vierstelligen Bereich für ein Pferd.",
+        "Pferde benötigen regelmäßige Pflege und medizinische Betreuung; diese Leistungen müssen für jedes Tier eingeplant werden."
+      ],
+      "fresh_research_reference_date": "2026-12-20"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Was Kosten 2 Pferde im Monat?",
+      "topic": "Was kosten zwei Pferde im Monat?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "recht-finanzen-organisation",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Was kosten zwei Pferde im Monat?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://uelzener.de/magazin/pferd/haeufige-fragen/was-kostet-ein-pferd-anschaffung-und-monatliche-ausgaben/",
+        "source_title": "Uelzener – Was kostet ein Pferd?",
+        "evidence_text": "ab einem monatlichen Preis von ca. 200 Euro bis hin zu 1.000 Euro oder mehr",
+        "evidence_text_sha256": "982d153dab8903ccbb26d8adbdc92a41997358df1860c33a7a4a1ffe3bb97dce",
+        "statement": "Die Uelzener nennt als Schätzung 200 bis 1.000 Euro monatlich oder mehr pro Stallplatz; zwei Plätze ergeben rechnerisch 400 bis 2.000 Euro oder mehr.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://uelzener.de/magazin/pferd/haeufige-fragen/was-kostet-ein-pferd-anschaffung-und-monatliche-ausgaben/",
+        "source_title": "Uelzener – Was kostet ein Pferd?",
+        "evidence_text": "Oft sind Rau- und Kraftfutter bereits in der Stallmiete enthalten.",
+        "evidence_text_sha256": "619ec195fb07b43aaba5420e0ceb8cdd75a631629aa6c28d5a16b4ecf8e2bdac",
+        "statement": "Je nach Einstellvertrag ist das Futter bereits im Mietpreis berücksichtigt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.tierschutzbund.de/tiere-themen/haustiere/pferde/",
+        "source_title": "Deutscher Tierschutzbund – Pferde richtig halten",
+        "evidence_text": "eine vierstellige Summe pro Monat betragen",
+        "evidence_text_sha256": "402b4be7e7cb1b9bb4abc6dd0cc5b121d7f935a068ba6095b2aa6d868faa9be2",
+        "statement": "Der Deutsche Tierschutzbund warnt vor möglichen monatlichen Ausgaben im vierstelligen Bereich für ein Pferd.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://app.pferd-aktuell.de/breitensport/vereine-und-betriebe/vereins--und-betriebsfuehrung/vereins--und-betriebsfuehrung",
+        "source_title": "FN – Vereins- und Betriebsführung",
+        "evidence_text": "artgerechte Pflege, medizinische Versorgung",
+        "evidence_text_sha256": "b6c5aa71a10696bd1d5b7dcaa4aeac7f2e1faa90a3690d72f2b8196afbfd1cb7",
+        "statement": "Pferde benötigen regelmäßige Pflege und medizinische Betreuung; diese Leistungen müssen für jedes Tier eingeplant werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/recht-finanzen-organisation/",
+        "anchor": "Recht, Finanzen & Organisation",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-versicherungen-und-recht/",
+        "anchor": "Versicherungen & Recht",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/recht-finanzen-organisation/",
+        "active": true,
+        "official_name": "Recht, Finanzen & Organisation"
+      },
+      {
+        "href": "/wissen/wissen-versicherungen-und-recht/",
+        "active": true,
+        "official_name": "Versicherungen & Recht"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "recht-finanzen-organisation",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Kosten",
+      "Pferde",
+      "Monat",
+      "Stallmiete",
+      "Futter",
+      "Unterhalt",
+      "Budget",
+      "Ausgaben",
+      "Versicherung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
+      "rationale": "Eine Aufstellung der individuell zu prüfenden Kosten und ein Rechenbeispiel reichen aus, da nicht für alle Kosten belastbare monatliche Werte vorliegen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
