@@ -1,0 +1,154 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie ruft man Pferde zu sich?",
+    "target_keyword": "Wie ruft man Pferde zu sich?",
+    "category": "pferde-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "47603f41bda36800c2c2feae6b14e8ae5ded9bfe435bbf10638bc525db2bb624"
+  },
+  "content_profile": {
+    "search_intent": "Ein verlässliches Rufsignal mit geduldigem Training aufbauen und die sichere Situation auf der Weide beachten."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://int.worldhorsewelfare.org/advice/training-how-do-horses-learn",
+          "source_title": "World Horse Welfare – Wie Pferde lernen"
+        },
+        {
+          "source_url": "https://www.bhs.org.uk/media/3rkbqegh/silver-about-the-horse-checklist-guidance.pdf",
+          "source_title": "British Horse Society – Umgang und Führtraining"
+        }
+      ],
+      "claims": [
+        "Pferde können ein Signal mit einem nachfolgenden Ergebnis verknüpfen.",
+        "Geduld und Belohnung können das Training und die Vertrauensbildung unterstützen.",
+        "Bei der Annäherung an ein Pferd empfiehlt die British Horse Society, sich an der Schulter zu orientieren."
+      ],
+      "fresh_research_reference_date": "2026-12-20"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wie ruft man Pferde zu sich?",
+      "topic": "Wie ruft man Pferde zu sich?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wie ruft man Pferde zu sich?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://int.worldhorsewelfare.org/advice/training-how-do-horses-learn",
+        "source_title": "World Horse Welfare – Wie Pferde lernen",
+        "evidence_text": "association between a cue and an outcome",
+        "evidence_text_sha256": "fecec398a2490d2cc4b533af55cbd42c2dd4f3b3ac362d847e48f41550e9a3f3",
+        "statement": "Pferde können ein Signal mit einem nachfolgenden Ergebnis verknüpfen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://int.worldhorsewelfare.org/advice/training-how-do-horses-learn",
+        "source_title": "World Horse Welfare – Wie Pferde lernen",
+        "evidence_text": "respond to patience and reward",
+        "evidence_text_sha256": "13fa6354602ae4f74bb829d4df901353b6ca11505887ac766144a64396c318fb",
+        "statement": "Geduld und Belohnung können das Training und die Vertrauensbildung unterstützen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.bhs.org.uk/media/3rkbqegh/silver-about-the-horse-checklist-guidance.pdf",
+        "source_title": "British Horse Society – Umgang und Führtraining",
+        "evidence_text": "Approach horse towards shoulder",
+        "evidence_text_sha256": "01b400facd0abe8a148ae154a1b0ab1013041e833554f4084e6ec4f8f457ef68",
+        "statement": "Bei der Annäherung an ein Pferd empfiehlt die British Horse Society, sich an der Schulter zu orientieren.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-verstehen/",
+        "anchor": "Pferde verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/training/training-hilfsmittel/fuehrtraining-zubehoer/",
+        "anchor": "Führtraining-Zubehör",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-verstehen/",
+        "active": true,
+        "official_name": "Pferde verstehen"
+      },
+      {
+        "href": "/training/training-hilfsmittel/fuehrtraining-zubehoer/",
+        "active": true,
+        "official_name": "Führtraining-Zubehör"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferde",
+      "Rufsignal",
+      "Rufen",
+      "Training",
+      "Weide",
+      "Belohnung",
+      "Signal",
+      "Verhalten"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
+      "rationale": "Eine praktische Checkliste statt einer statischen Tabelle ist für den Aufbau eines Rufsignals sinnvoll."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
