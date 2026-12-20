@@ -16,12 +16,12 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.gesetze-im-internet.de/tierschg/__4a.html",
-          "source_title": "Tierschutzgesetz – § 4a"
+          "source_url": "https://tierschutz.hessen.de/nutztiere/schaechten",
+          "source_title": "Hessen – Landestierschutz"
         },
         {
-          "source_url": "https://www.gesetze-im-internet.de/tierschg/__4.html",
-          "source_title": "Tierschutzgesetz – § 4"
+          "source_url": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99110010022000/herausgeber/TH-743752/region/160000000000",
+          "source_title": "Bundesportal – behördlicher Sachkundenachweis"
         },
         {
           "source_url": "https://www.lgl.bayern.de/tiergesundheit/tierarzneimittel/faq_tierarzneimittelrecht.htm",
@@ -59,10 +59,10 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.gesetze-im-internet.de/tierschg/__4a.html",
-        "source_title": "Tierschutzgesetz – § 4a",
-        "evidence_text": "vor Beginn des Blutentzugs zum Zweck des Schlachtens betäubt",
-        "evidence_text_sha256": "d4804811b46104392b7ffe4cea7c31f2bf4725558534764f2a9b7c19542b28a4",
+        "source_url": "https://tierschutz.hessen.de/nutztiere/schaechten",
+        "source_title": "Hessen – Landestierschutz",
+        "evidence_text": "warmblütige Tiere vor dem Schlachten zu betäuben",
+        "evidence_text_sha256": "d97e17aa6acb4cf5c8ce9f11682bda20876844f0264fb9df92d432086e67d9bd",
         "statement": "Grundsätzlich verlangt § 4a Tierschutzgesetz die Betäubung warmblütiger Tiere vor dem Blutentzug bei der Schlachtung.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
@@ -70,10 +70,10 @@
         ]
       },
       "F2": {
-        "source_url": "https://www.gesetze-im-internet.de/tierschg/__4.html",
-        "source_title": "Tierschutzgesetz – § 4",
-        "evidence_text": "einen Sachkundenachweis zu erbringen",
-        "evidence_text_sha256": "43c75bea155da07c8a380f2b6421fbeee0184d15bb1bb6a0828dc78e89666c53",
+        "source_url": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99110010022000/herausgeber/TH-743752/region/160000000000",
+        "source_title": "Bundesportal – behördlicher Sachkundenachweis",
+        "evidence_text": "im Besitz eines behördlichen Sachkundenachweises sein",
+        "evidence_text_sha256": "33776706236cd3a241f90cab4ddb6a64264bb55e302590df9aed19ae36321461",
         "statement": "Wer beruflich regelmäßig Wirbeltiere betäubt oder tötet, muss nach § 4 Tierschutzgesetz der Behörde Sachkunde nachweisen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
