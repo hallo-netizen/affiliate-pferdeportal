@@ -1,0 +1,167 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Sind Pferde Wiederkäuer?",
+    "target_keyword": "Sind pferde wiederkäuer?",
+    "category": "pferdeernaehrung-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "58cd5ce48dd41d26cf6a7c2bdf20f51540e8798f57e5c68a01d8ddc15fd904bd"
+  },
+  "content_profile": {
+    "search_intent": "Unterschied zwischen Wiederkäuern und der Verdauung des Pferdes verstehen sowie praktische Konsequenzen für die Fütterung erkennen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/hay-in-horse-diets",
+          "source_title": "University of Minnesota Extension – Heu in der Pferdefütterung"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension – Pferde im Winter"
+        }
+      ],
+      "claims": [
+        "Pferde haben einen einfachen Magen; die Faserverdauung erfolgt wesentlich im Enddarm.",
+        "Raufutter ist die Hauptkomponente der Pferdeernährung.",
+        "Pferde nehmen von Natur aus häufig kleine Futtermengen über den Tag auf.",
+        "Mikroorganismen fermentieren Raufutter, wobei auch Wärme entsteht."
+      ],
+      "fresh_research_reference_date": "2026-12-20"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Sind pferde wiederkäuer?",
+      "topic": "Sind Pferde Wiederkäuer?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdeernaehrung-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Sind Pferde Wiederkäuer?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/hay-in-horse-diets",
+        "source_title": "University of Minnesota Extension – Heu in der Pferdefütterung",
+        "evidence_text": "simple stomachs and hindguts that aid in fiber digestion",
+        "evidence_text_sha256": "e5fee048c258e8c924f2a1450556c86259bbc7b80ec9f4676d72811838e1c791",
+        "statement": "Pferde haben einen einfachen Magen; die Faserverdauung erfolgt wesentlich im Enddarm.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/hay-in-horse-diets",
+        "source_title": "University of Minnesota Extension – Heu in der Pferdefütterung",
+        "evidence_text": "forage as the main diet component",
+        "evidence_text_sha256": "2a4e34ee06b056099981d1cd9e67353a0b9375c5703ab24ada0dc9a0e235b414",
+        "statement": "Raufutter ist die Hauptkomponente der Pferdeernährung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/hay-in-horse-diets",
+        "source_title": "University of Minnesota Extension – Heu in der Pferdefütterung",
+        "evidence_text": "small frequent meals throughout the day",
+        "evidence_text_sha256": "770f284391b08dfdcc488bfcd342066563814ff081006a98c68bef87fed43305",
+        "statement": "Pferde nehmen von Natur aus häufig kleine Futtermengen über den Tag auf.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Pferde im Winter",
+        "evidence_text": "microbial fermentation of forage",
+        "evidence_text_sha256": "e008e326d3fddf6cb38b4c3722a7a1439ab38762ea4965cec755f24040711755",
+        "statement": "Mikroorganismen fermentieren Raufutter, wobei auch Wärme entsteht.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "Pferdeernährung",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-beratung-und-partner/fuetterungsberatung/",
+        "anchor": "Fütterungsberatung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true,
+        "official_name": "Pferdeernährung"
+      },
+      {
+        "href": "/wissen/wissen-beratung-und-partner/fuetterungsberatung/",
+        "active": true,
+        "official_name": "Fütterungsberatung"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdeernaehrung-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferde",
+      "Wiederkäuer",
+      "Magen",
+      "Verdauung",
+      "Dickdarm",
+      "Futter",
+      "Raufutter"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
+      "rationale": "Die Abläufe der Verdauung werden im Fließtext erläutert; eine Checkliste stellt die Fütterungspraxis dar."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
