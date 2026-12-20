@@ -1,0 +1,150 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wann ist man zu alt zum Reiten?",
+    "target_keyword": "Wann ist man zu alt zum Reiten?",
+    "category": "reiterleben-community",
+    "article_type": "FAQ",
+    "plan_slot": "d128bb78109b73842485cbef3fa1fa302d6c33c79dc1905a8847413c2d588e5e"
+  },
+  "content_profile": {
+    "search_intent": "Einstieg oder Rückkehr in den Reitsport anhand individueller Fitness, Gesundheit und Vorerfahrung einschätzen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://app.pferd-aktuell.de/breitensport/reiten-lernen/reiten-fuer-erwachsene/reiten-fuer-erwachsene",
+          "source_title": "FN – Reiten für Erwachsene"
+        }
+      ],
+      "claims": [
+        "Reiten ist grundsätzlich ein Sport für verschiedene Lebensphasen.",
+        "Neben dem Alter sind individuelle Fitness, Lebensweise und Gesundheit zu berücksichtigen.",
+        "Erwachsenenunterricht vermittelt vor allem Grundlagen des Pferdeumgangs, Sitzes und der Hilfen."
+      ],
+      "fresh_research_reference_date": "2026-12-20"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wann ist man zu alt zum Reiten?",
+      "topic": "Wann ist man zu alt zum Reiten?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "reiterleben-community",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wann ist man zu alt zum Reiten?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://app.pferd-aktuell.de/breitensport/reiten-lernen/reiten-fuer-erwachsene/reiten-fuer-erwachsene",
+        "source_title": "FN – Reiten für Erwachsene",
+        "evidence_text": "Reiten ist eine Lifetime Sportart",
+        "evidence_text_sha256": "8c92966d0fe124722db92aa992d931c92f93782465f7c01994ece2a19c3869f3",
+        "statement": "Reiten ist grundsätzlich ein Sport für verschiedene Lebensphasen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://app.pferd-aktuell.de/breitensport/reiten-lernen/reiten-fuer-erwachsene/reiten-fuer-erwachsene",
+        "source_title": "FN – Reiten für Erwachsene",
+        "evidence_text": "Fitness, Lebensführung und Gesundheit",
+        "evidence_text_sha256": "262727e3c7a962e36582a6c2d3ccccf377c47b47c3a7ab1cf189e5db737f4b7e",
+        "statement": "Neben dem Alter sind individuelle Fitness, Lebensweise und Gesundheit zu berücksichtigen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://app.pferd-aktuell.de/breitensport/reiten-lernen/reiten-fuer-erwachsene/reiten-fuer-erwachsene",
+        "source_title": "FN – Reiten für Erwachsene",
+        "evidence_text": "Grundlagen von Horsemanship, Sitz und Einwirkung",
+        "evidence_text_sha256": "fef1ceba5394f138bf27f1ee246520b08eeab9b10b80ab6ee0a617a460823921",
+        "statement": "Erwachsenenunterricht vermittelt vor allem Grundlagen des Pferdeumgangs, Sitzes und der Hilfen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/reiterleben-community/",
+        "anchor": "Reiterleben & Community",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-buecher-und-ratgeber/ausruestung-grundlagen/",
+        "anchor": "Ausrüstung Grundlagen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/reiterleben-community/",
+        "active": true,
+        "official_name": "Reiterleben & Community"
+      },
+      {
+        "href": "/wissen/wissen-buecher-und-ratgeber/ausruestung-grundlagen/",
+        "active": true,
+        "official_name": "Ausrüstung Grundlagen"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "reiterleben-community",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Reiten",
+      "Alter",
+      "Fitness",
+      "Gesundheit",
+      "Unterricht",
+      "Einstieg",
+      "Pferd",
+      "Wiedereinstieg"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
+      "rationale": "Die individuelle Beurteilung anhand einer Checkliste vermeidet irreführende Altersgrenzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
