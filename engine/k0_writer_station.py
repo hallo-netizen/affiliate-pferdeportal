@@ -56,6 +56,7 @@ K0_OFFICIAL_SOURCE_HOSTS = frozenset({
     'simprax.com',              # verified official manufacturer of blanket impregnation
     'tierschutzbund.de',         # official animal-welfare association
     'dlg.org',                   # official agricultural association
+    'steinoel.at',               # Official Tiroler Steinölwerke manufacturer, legal notice verified 2026-12-20
     'worldhorsewelfare.org',     # official animal-welfare organisation
     'umweltbundesamt.de',        # German federal authority
     'tiho-hannover.de',          # veterinary university
