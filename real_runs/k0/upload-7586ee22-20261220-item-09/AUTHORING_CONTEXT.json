@@ -1,0 +1,173 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Einen Wasserbottich für Pferde gegen Frost isolieren",
+    "target_keyword": "Wie kann ich den Wasserbottich meines Pferdes isolieren?",
+    "category": "traenken-und-wasser-frostsichere-pferdetraenken-anwendung",
+    "article_type": "Beratung",
+    "plan_slot": "93c9205239f270481b622399fda7fac756c0e9b53f7eeec07afde68efc5ac4d1"
+  },
+  "content_profile": {
+    "search_intent": "Wasserbottich sicher gegen Wärmeverlust isolieren und Grenzen passiver Dämmung bei Frost berücksichtigen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+          "source_title": "University of Minnesota Extension – Pferde im Winter"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/cleaning-animal-water-tanks",
+          "source_title": "University of Minnesota Extension – Tränken reinigen"
+        }
+      ],
+      "claims": [
+        "Eis kann den Zugang zum Wasser begrenzen.",
+        "Frostschutz und regelmäßige Kontrolle gehören zur Trinkwasserversorgung.",
+        "Wasserbottiche müssen auch im Winter regelmäßig gereinigt werden.",
+        "Bei elektrischen Tankheizungen müssen Geräte und Leitungen auf Beschädigung kontrolliert werden."
+      ],
+      "fresh_research_reference_date": "2026-12-20"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "Wie kann ich den Wasserbottich meines Pferdes isolieren?",
+      "topic": "Einen Wasserbottich für Pferde gegen Frost isolieren",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "traenken-und-wasser-frostsichere-pferdetraenken-anwendung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Wasserbottich sicher gegen Wärmeverlust isolieren und Grenzen passiver Dämmung bei Frost berücksichtigen.",
+      "decision_criteria": [
+        "Wärmeverlust",
+        "Sicherheit",
+        "Reinigung",
+        "Kontrolle"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Pferde im Winter",
+        "evidence_text": "Freezing can limit your horse’s access to water",
+        "evidence_text_sha256": "968528897f795d98ab3319f58a1f66d03c6a349061bac0ccdec3696a9a8c1da5",
+        "statement": "Eis kann den Zugang zum Wasser begrenzen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Pferde im Winter",
+        "evidence_text": "keep your horse’s water from freezing and routinely check it",
+        "evidence_text_sha256": "c484ee9f0833f75786f5b88e9e0335f02a7950b76a1aa796160fb2bcae1e0410",
+        "statement": "Frostschutz und regelmäßige Kontrolle gehören zur Trinkwasserversorgung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/cleaning-animal-water-tanks",
+        "source_title": "University of Minnesota Extension – Tränken reinigen",
+        "evidence_text": "clean your water tank often, even in the winter",
+        "evidence_text_sha256": "b5cfd202f3cfba10ba728fa056fd43c2ace79bb205035cd655a0958b88fcfa83",
+        "statement": "Wasserbottiche müssen auch im Winter regelmäßig gereinigt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-horse-in-the-winter",
+        "source_title": "University of Minnesota Extension – Pferde im Winter",
+        "evidence_text": "check for worn wires or damage",
+        "evidence_text_sha256": "27df9e63349b7af2faefd1670d819033a40153aa6e549af53f6da378bdb9567b",
+        "statement": "Bei elektrischen Tankheizungen müssen Geräte und Leitungen auf Beschädigung kontrolliert werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/traenken-und-wasser-frostsichere-pferdetraenken-anwendung/",
+        "anchor": "Anwendung frostsichere Pferdetränken",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-frostschutz/traenken-und-wasser-frostsichere-pferdetraenken/",
+        "anchor": "frostsichere Pferdetränken",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/traenken-und-wasser-frostsichere-pferdetraenken-anwendung/",
+        "active": true,
+        "official_name": "Anwendung frostsichere Pferdetränken"
+      },
+      {
+        "href": "/fuetterung/fuetterung-frostschutz/traenken-und-wasser-frostsichere-pferdetraenken/",
+        "active": true,
+        "official_name": "frostsichere Pferdetränken"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "traenken-und-wasser-frostsichere-pferdetraenken-anwendung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Wasserbottich",
+      "Frost",
+      "Isolierung",
+      "Dämmung",
+      "Wasser",
+      "Pferde",
+      "Kontrolle"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
+      "rationale": "Eine praktische Kriterienliste passt besser als ungesicherte Temperatur- oder Zeitwerte für DIY-Isolierungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
