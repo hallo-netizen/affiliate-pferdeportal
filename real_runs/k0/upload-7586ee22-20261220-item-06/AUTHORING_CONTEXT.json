@@ -1,0 +1,170 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Tiroler Steinöl Pferdefluid",
+    "target_keyword": "tiroler steinöl pferde fluid",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "Beratung",
+    "plan_slot": "01d236a5249e717c9e85d379138623814d503aacb4a7c16215a07586a36a6caa"
+  },
+  "content_profile": {
+    "search_intent": "Eignung und Anwendung des konkreten Pferde-Fluids anhand der Herstellerangaben einschätzen, ohne unbewiesene Heil- oder Schutzversprechen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.steinoel.at/shop/pferde-fluid-mit-tiroler-steinoel/",
+          "source_title": "Tiroler Steinölwerke – Pferde-Fluid"
+        }
+      ],
+      "claims": [
+        "Der Hersteller beschreibt das Pferde-Fluid als Pflegeprodukt mit ätherischen Ölen.",
+        "Nach Herstellerangabe ist das Pferde-Fluid unverdünnt aufzutragen.",
+        "Der Hersteller beschreibt das Fluid als nahezu transparent und auch für helles Fell geeignet.",
+        "Die Zutatenliste nennt unter anderem Geraniol, Pflanzenöle und Tiroler Steinöl."
+      ],
+      "fresh_research_reference_date": "2026-12-20"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "tiroler steinöl pferde fluid",
+      "topic": "Tiroler Steinöl Pferdefluid",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Eignung und Anwendung des konkreten Pferde-Fluids anhand der Herstellerangaben einschätzen, ohne unbewiesene Heil- oder Schutzversprechen.",
+      "decision_criteria": [
+        "Einsatzzweck",
+        "Rezeptur",
+        "Anwendung",
+        "Verträglichkeit"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.steinoel.at/shop/pferde-fluid-mit-tiroler-steinoel/",
+        "source_title": "Tiroler Steinölwerke – Pferde-Fluid",
+        "evidence_text": "mit hochwertigen ätherischen Ölen",
+        "evidence_text_sha256": "baaadc59dadd879066d4e1a13c83272d8d028fd9c817d6a01d38a61d3298df5d",
+        "statement": "Der Hersteller beschreibt das Pferde-Fluid als Pflegeprodukt mit ätherischen Ölen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.steinoel.at/shop/pferde-fluid-mit-tiroler-steinoel/",
+        "source_title": "Tiroler Steinölwerke – Pferde-Fluid",
+        "evidence_text": "direkt und ohne Verdünnung aufzutragen",
+        "evidence_text_sha256": "b2c2eac1a30715dd4bb4875f370ef58c30ab43e1773d3b3c8f8103fdc399207b",
+        "statement": "Nach Herstellerangabe ist das Pferde-Fluid unverdünnt aufzutragen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.steinoel.at/shop/pferde-fluid-mit-tiroler-steinoel/",
+        "source_title": "Tiroler Steinölwerke – Pferde-Fluid",
+        "evidence_text": "nahezu transparent, daher auch für helles Fell",
+        "evidence_text_sha256": "c5d33cfe7a1b631517af4abaaa36da6d4515ee5f78040526dfa36496136c990a",
+        "statement": "Der Hersteller beschreibt das Fluid als nahezu transparent und auch für helles Fell geeignet.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.steinoel.at/shop/pferde-fluid-mit-tiroler-steinoel/",
+        "source_title": "Tiroler Steinölwerke – Pferde-Fluid",
+        "evidence_text": "Geraniol (Geraniol)",
+        "evidence_text_sha256": "44be1a00a2b629067c952fef01a9acc83e2cb5a1d0d1fbd39e1bcd758a48972b",
+        "statement": "Die Zutatenliste nennt unter anderem Geraniol, Pflanzenöle und Tiroler Steinöl.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "Pferdegesundheit verstehen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/gesundheit/gesundheit-insekten-und-schutz/fliegensprays/",
+        "anchor": "Fliegensprays",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true,
+        "official_name": "Pferdegesundheit verstehen"
+      },
+      {
+        "href": "/gesundheit/gesundheit-insekten-und-schutz/fliegensprays/",
+        "active": true,
+        "official_name": "Fliegensprays"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferdefluid",
+      "Steinöl",
+      "Pflege",
+      "Anwendung",
+      "Fell",
+      "Pferd",
+      "Hersteller",
+      "Rezeptur"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
+      "rationale": "Ein Produkthinweis und eine Kriterienliste genügen; belastbare vergleichende Wirksamkeitswerte liegen nicht vor."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
