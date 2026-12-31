@@ -207,14 +207,18 @@
           "F3",
           "F4",
           "F5"
-        ]
+        ],
+        "source_url": "https://app.pferd-aktuell.de/turniersport/regelwerke-und-merkblaetter/leistungs-pruefungs-ordnung/fragen-und-antworten-zur-lpo/fragen-und-antworten-zur-lpo",
+        "source_title": "FN – Fragen und Antworten zur LPO"
       },
       {
         "target": "Rückenprotektor",
         "source_fact_ids": [
           "F2",
           "F6"
-        ]
+        ],
+        "source_url": "https://www.waldhausen.com/swing-rueckenprotektor-p07-flexible-erwachsene/21486-erw/",
+        "source_title": "Waldhausen – SWING Rückenprotektor P07"
       }
     ],
     "table_decision": {
