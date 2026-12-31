@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Was spricht für und gegen eine Airbagweste beim Reiten?",
+      "target_keyword": "Welche Vor- und Nachteile hat eine Airbag-Weste beim Reiten?",
+      "category": "sicherheitswesten-faq",
+      "article_type": "FAQ",
+      "plan_slot": "c7cff2577cc055d43834900d6d10589f81401fa2a692d835b3a6d2031ee14b6c"
+    }
+  ],
+  "batch_sha256": "9d7f8124327d7096794d9d8f7cadec1bca13885a1aabc6ba164123eb08396a49"
+}

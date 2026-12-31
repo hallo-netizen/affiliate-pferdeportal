@@ -1,0 +1,173 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Was spricht für und gegen eine Airbagweste beim Reiten?",
+    "target_keyword": "Welche Vor- und Nachteile hat eine Airbag-Weste beim Reiten?",
+    "category": "sicherheitswesten-faq",
+    "article_type": "FAQ",
+    "plan_slot": "c7cff2577cc055d43834900d6d10589f81401fa2a692d835b3a6d2031ee14b6c"
+  },
+  "content_profile": {
+    "search_intent": "Was eine Airbagweste beim Reiten leisten kann, welche Grenzen sie hat und welche praktischen Vor- und Nachteile zu beachten sind."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://app.pferd-aktuell.de/spitzensport/disziplinen/vielseitigkeit/sicherheit-in-der-vielseitigkeit",
+          "source_title": "FN – Sicherheit in der Vielseitigkeit"
+        },
+        {
+          "source_url": "https://app.pferd-aktuell.de/turniersport/regelwerke-und-merkblaetter/leistungs-pruefungs-ordnung/fragen-und-antworten-zur-lpo/fragen-und-antworten-zur-lpo",
+          "source_title": "FN – Fragen und Antworten zur LPO"
+        },
+        {
+          "source_url": "https://www.bhs.org.uk/go-riding-and-learn/riding-out-hacking/what-to-wear/body-protectors/",
+          "source_title": "British Horse Society – Body protectors"
+        }
+      ],
+      "claims": [
+        "Bei der Auswahl einer Airbagweste ist zu unterscheiden, ob der gesamte Oberkörper oder nur der Rücken geschützt wird.",
+        "Eine Airbagweste kann ergänzend zur vorgeschriebenen Weste getragen werden.",
+        "Die FN nennt eine Schutzweste mit Level 3 als Pflicht im Gelände der Vielseitigkeit.",
+        "Auch eine Schutzweste verhindert nicht in jeder Situation schwere Verletzungen."
+      ],
+      "fresh_research_reference_date": "2026-12-31"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Welche Vor- und Nachteile hat eine Airbag-Weste beim Reiten?",
+      "topic": "Was spricht für und gegen eine Airbagweste beim Reiten?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "sicherheitswesten-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Was spricht für und gegen eine Airbagweste beim Reiten?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://app.pferd-aktuell.de/spitzensport/disziplinen/vielseitigkeit/sicherheit-in-der-vielseitigkeit",
+        "source_title": "FN – Sicherheit in der Vielseitigkeit",
+        "evidence_text": "ob sie im Falle eines Falles einen Rundumschutz des gesamten Oberkörpers bietet oder nur den Rücken schützt",
+        "evidence_text_sha256": "e0edb05719e139f650afad93ab33ac5bf08e3cd2286817872f70656c8ef17b45",
+        "statement": "Bei der Auswahl einer Airbagweste ist zu unterscheiden, ob der gesamte Oberkörper oder nur der Rücken geschützt wird.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://app.pferd-aktuell.de/turniersport/regelwerke-und-merkblaetter/leistungs-pruefungs-ordnung/fragen-und-antworten-zur-lpo/fragen-und-antworten-zur-lpo",
+        "source_title": "FN – Fragen und Antworten zur LPO",
+        "evidence_text": "Eine Airbagweste kann zusätzlich getragen werden.",
+        "evidence_text_sha256": "80834f15f7bad1e1c418a49ab182328d2542a58ef0ec95f3646783c0d99a3b30",
+        "statement": "Eine Airbagweste kann ergänzend zur vorgeschriebenen Weste getragen werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://app.pferd-aktuell.de/spitzensport/disziplinen/vielseitigkeit/sicherheit-in-der-vielseitigkeit",
+        "source_title": "FN – Sicherheit in der Vielseitigkeit",
+        "evidence_text": "Ebenfalls vorgeschrieben ist das Tragen einer Schutzweste (Level 3) im Gelände.",
+        "evidence_text_sha256": "d58e2bac859751a494b115fdc0605463f554f371546320d03f4eb8c33c567466",
+        "statement": "Die FN nennt eine Schutzweste mit Level 3 als Pflicht im Gelände der Vielseitigkeit.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.bhs.org.uk/go-riding-and-learn/riding-out-hacking/what-to-wear/body-protectors/",
+        "source_title": "British Horse Society – Body protectors",
+        "evidence_text": "No body protector can prevent serious injury in every situation",
+        "evidence_text_sha256": "934a33178e1f4da608449be316d8c08288f0c44b97a11cae6f5446b84fb0fa0e",
+        "statement": "Auch eine Schutzweste verhindert nicht in jeder Situation schwere Verletzungen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/sicherheitswesten-faq/",
+        "anchor": "FAQ Sicherheitswesten",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/ausruestung/ausruestung-reiterbedarf/sicherheitswesten/",
+        "anchor": "Sicherheitswesten",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/sicherheitswesten-faq/",
+        "active": true,
+        "official_name": "FAQ Sicherheitswesten"
+      },
+      {
+        "href": "/ausruestung/ausruestung-reiterbedarf/sicherheitswesten/",
+        "active": true,
+        "official_name": "Sicherheitswesten"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "sicherheitswesten-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Sicherheitsweste",
+      "Schutzweste",
+      "Rückenprotektor",
+      "Airbagweste",
+      "Level",
+      "Schutzbereich",
+      "Passform",
+      "Reiten",
+      "Gelände"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
+      "rationale": "Eine kurze Checkliste zu Schutzbereich, Passform und Einsatzbedingungen bietet denselben Nutzen ohne vereinfachende Produktmatrix."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
