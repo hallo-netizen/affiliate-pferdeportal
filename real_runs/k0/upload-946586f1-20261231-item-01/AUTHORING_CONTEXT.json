@@ -27,7 +27,8 @@
       "claims": [
         "Der Natursprung ist eine gebräuchliche Form der Pferdezucht.",
         "Außerhalb der Rosse können Stuten Annäherungsversuche durch Quietschen, Treten und Beißen abwehren.",
-        "Der Eisprung findet bei Stuten bis zu 48 Stunden vor dem Ende der Rosse statt."
+        "Der Eisprung findet bei Stuten bis zu 48 Stunden vor dem Ende der Rosse statt.",
+        "Vor der Zucht wird die Stute bei erkannter Rosse tierärztlich untersucht und vorbereitet."
       ],
       "fresh_research_reference_date": "2026-12-31"
     },
@@ -50,7 +51,8 @@
       "decision_criteria": [
         "Verhalten der Stute",
         "Zyklus und Rosse",
-        "Sicherheit und fachkundige Betreuung"
+        "Sicherheit und fachkundige Betreuung",
+        "Tierärztliche Gesundheitsvorsorge vor der Zucht"
       ]
     },
     "research_claims": {
@@ -86,17 +88,30 @@
         "article_types": [
           "Beratung"
         ]
+      },
+      "F4": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/the-reproductive-cycle-of-horses",
+        "source_title": "MSD Veterinary Manual – The Reproductive Cycle of Horses",
+        "evidence_text": "Detection of estrus in a mare prompts the breeding farm manager to have the veterinarian examine and prepare the mare for breeding.",
+        "evidence_text_sha256": "25a7a57ee44e6b825a907aa013ccf2666c589eb49d4573e7a80403558532a759",
+        "statement": "Vor der Zucht wird die Stute bei erkannter Rosse tierärztlich untersucht und vorbereitet.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
       }
     },
     "required_fact_ids": [
       "F1",
       "F2",
-      "F3"
+      "F3",
+      "F4"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
-      "F3"
+      "F3",
+      "F4"
     ],
     "bound_links": [
       {
@@ -107,8 +122,8 @@
       },
       {
         "role": "further_information",
-        "href": "/category/pferde-verstehen/",
-        "anchor": "Pferde verstehen",
+        "href": "/wissen/wissen-buecher-und-ratgeber/gesundheitsvorsorge-grundlagen/",
+        "anchor": "Gesundheitsvorsorge Grundlagen",
         "block": "further_information"
       }
     ],
@@ -119,9 +134,9 @@
         "official_name": "Pferdewissen & Grundlagen"
       },
       {
-        "href": "/category/pferde-verstehen/",
+        "href": "/wissen/wissen-buecher-und-ratgeber/gesundheitsvorsorge-grundlagen/",
         "active": true,
-        "official_name": "Pferde verstehen"
+        "official_name": "Gesundheitsvorsorge Grundlagen"
       }
     ],
     "runtime_link_roles": [
@@ -146,7 +161,10 @@
       "Körpersprache",
       "Kommunikation",
       "Abwehrverhalten",
-      "Herde"
+      "Herde",
+      "Gesundheitsvorsorge",
+      "Tierarzt",
+      "Untersuchung"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
