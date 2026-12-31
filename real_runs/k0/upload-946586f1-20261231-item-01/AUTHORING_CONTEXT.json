@@ -107,8 +107,8 @@
       },
       {
         "role": "further_information",
-        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
-        "anchor": "Pferdehaltung Grundlagen",
+        "href": "/category/pferde-verstehen/",
+        "anchor": "Pferde verstehen",
         "block": "further_information"
       }
     ],
@@ -119,9 +119,9 @@
         "official_name": "Pferdewissen & Grundlagen"
       },
       {
-        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
+        "href": "/category/pferde-verstehen/",
         "active": true,
-        "official_name": "Pferdehaltung Grundlagen"
+        "official_name": "Pferde verstehen"
       }
     ],
     "runtime_link_roles": [
@@ -141,7 +141,12 @@
       "Rosse",
       "Verhalten",
       "Zucht",
-      "Betreuung"
+      "Betreuung",
+      "Sozialverhalten",
+      "Körpersprache",
+      "Kommunikation",
+      "Abwehrverhalten",
+      "Herde"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
