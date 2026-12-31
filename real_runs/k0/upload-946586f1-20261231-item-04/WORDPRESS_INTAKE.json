@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Was bedeutet Level 3 bei Reitwesten?",
+      "target_keyword": "Was bedeutet Level 3 bei Reitwesten?",
+      "category": "sicherheitswesten-faq",
+      "article_type": "FAQ",
+      "plan_slot": "31090acf71393ea7244d8ee9ab0b768815005e1bf8de751f8e54b77bdf5968c6"
+    }
+  ],
+  "batch_sha256": "0d44cf20a6010c1b72ad7cfc2aaeae02f8aab58859476aa9bb6b855bd4f71c6d"
+}
