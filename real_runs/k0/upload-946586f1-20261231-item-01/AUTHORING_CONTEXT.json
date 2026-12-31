@@ -1,0 +1,158 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Die natürliche Paarung von Pferden",
+    "target_keyword": "pferde paarung",
+    "category": "pferdewissen-grundlagen",
+    "article_type": "Beratung",
+    "plan_slot": "24a86da19aabcc5720b5fe0ea9d6da276fe64720d3af5a281ad103ebbaeb0eb8"
+  },
+  "content_profile": {
+    "search_intent": "Wie die Paarung von Hengst und Stute natürlicherweise abläuft und welche Voraussetzungen für eine verantwortungsvolle Betreuung gelten; keine Anleitung zur eigenständigen Zucht."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/breeding-in-horse-reproduction",
+          "source_title": "MSD Veterinary Manual – Breeding in Horse Reproduction"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/the-reproductive-cycle-of-horses",
+          "source_title": "MSD Veterinary Manual – The Reproductive Cycle of Horses"
+        }
+      ],
+      "claims": [
+        "Der Natursprung ist eine gebräuchliche Form der Pferdezucht.",
+        "Außerhalb der Rosse können Stuten Annäherungsversuche durch Quietschen, Treten und Beißen abwehren.",
+        "Der Eisprung findet bei Stuten bis zu 48 Stunden vor dem Ende der Rosse statt."
+      ],
+      "fresh_research_reference_date": "2026-12-31"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferde paarung",
+      "topic": "Die natürliche Paarung von Pferden",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdewissen-grundlagen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Natürliches Paarungsverhalten verstehen und verantwortungsvolle Betreuung erkennen",
+      "decision_criteria": [
+        "Verhalten der Stute",
+        "Zyklus und Rosse",
+        "Sicherheit und fachkundige Betreuung"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/breeding-in-horse-reproduction",
+        "source_title": "MSD Veterinary Manual – Breeding in Horse Reproduction",
+        "evidence_text": "Mares are commonly bred by natural service.",
+        "evidence_text_sha256": "cc42cf220fbdf1a9b19d17880a2f7c2d15fd42cedcba666093edfb7fdc6a1a6f",
+        "statement": "Der Natursprung ist eine gebräuchliche Form der Pferdezucht.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/the-reproductive-cycle-of-horses",
+        "source_title": "MSD Veterinary Manual – The Reproductive Cycle of Horses",
+        "evidence_text": "Mares in diestrus usually squeal, kick, bite",
+        "evidence_text_sha256": "ed89cbc4c9d44ab4a563b617d6359b6be33164aaeede3570dc0b088a73d02a43",
+        "statement": "Außerhalb der Rosse können Stuten Annäherungsversuche durch Quietschen, Treten und Beißen abwehren.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/breeding-in-horse-reproduction",
+        "source_title": "MSD Veterinary Manual – Breeding in Horse Reproduction",
+        "evidence_text": "Mares ovulate 0–48 hours before the end of estrus.",
+        "evidence_text_sha256": "0837850806d28df47c585a37a27cbe243fdedd85b780d97e8217cc59dc51094a",
+        "statement": "Der Eisprung findet bei Stuten bis zu 48 Stunden vor dem Ende der Rosse statt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdewissen-grundlagen/",
+        "anchor": "Pferdewissen & Grundlagen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
+        "anchor": "Pferdehaltung Grundlagen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdewissen-grundlagen/",
+        "active": true,
+        "official_name": "Pferdewissen & Grundlagen"
+      },
+      {
+        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
+        "active": true,
+        "official_name": "Pferdehaltung Grundlagen"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdewissen-grundlagen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Paarung",
+      "Stute",
+      "Hengst",
+      "Rosse",
+      "Verhalten",
+      "Zucht",
+      "Betreuung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Das individuelle Verhalten und die Betreuung lassen sich nicht ohne irreführende Vereinfachungen in eine Vergleichsmatrix pressen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
