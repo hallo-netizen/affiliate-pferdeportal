@@ -52,7 +52,8 @@
         "Verhalten der Stute",
         "Zyklus und Rosse",
         "Sicherheit und fachkundige Betreuung",
-        "Tierärztliche Gesundheitsvorsorge vor der Zucht"
+        "Tierärztliche Gesundheitsvorsorge vor der Zucht",
+        "Sozialkontakt, Gruppenzusammensetzung und Sicherheit bei der Haltung von Hengst und Stute"
       ]
     },
     "research_claims": {
@@ -122,8 +123,8 @@
       },
       {
         "role": "further_information",
-        "href": "/wissen/wissen-buecher-und-ratgeber/gesundheitsvorsorge-grundlagen/",
-        "anchor": "Gesundheitsvorsorge Grundlagen",
+        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
+        "anchor": "Pferdehaltung Grundlagen",
         "block": "further_information"
       }
     ],
@@ -134,9 +135,9 @@
         "official_name": "Pferdewissen & Grundlagen"
       },
       {
-        "href": "/wissen/wissen-buecher-und-ratgeber/gesundheitsvorsorge-grundlagen/",
+        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
         "active": true,
-        "official_name": "Gesundheitsvorsorge Grundlagen"
+        "official_name": "Pferdehaltung Grundlagen"
       }
     ],
     "runtime_link_roles": [
@@ -164,7 +165,11 @@
       "Herde",
       "Gesundheitsvorsorge",
       "Tierarzt",
-      "Untersuchung"
+      "Untersuchung",
+      "Sozialkontakt",
+      "Gruppenzusammensetzung",
+      "Platzangebot",
+      "sichere Umgebung"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
