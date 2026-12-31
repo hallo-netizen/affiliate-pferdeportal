@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Sicherheitsweste und Rückenprotektor beim Reiten im Vergleich",
+      "target_keyword": "Ist es besser, eine Sicherheitsweste oder einen Rückenprotektor beim Reiten zu tragen?",
+      "category": "sicherheitswesten-vergleich",
+      "article_type": "Vergleich",
+      "plan_slot": "aa776301d42c7c2bcf79dff1c4acbeec0f86310b83c444b409c8f776c5c6b80c"
+    }
+  ],
+  "batch_sha256": "a483a11ffb93f7d6a83e6b34e79fb9e1c84357e26dabe8cc9adc12e1d8cd823e"
+}

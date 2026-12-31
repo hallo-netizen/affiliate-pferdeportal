@@ -1,0 +1,249 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Sicherheitsweste und Rückenprotektor beim Reiten im Vergleich",
+    "target_keyword": "Ist es besser, eine Sicherheitsweste oder einen Rückenprotektor beim Reiten zu tragen?",
+    "category": "sicherheitswesten-vergleich",
+    "article_type": "Vergleich",
+    "plan_slot": "aa776301d42c7c2bcf79dff1c4acbeec0f86310b83c444b409c8f776c5c6b80c"
+  },
+  "content_profile": {
+    "search_intent": "Unterschiede zwischen Sicherheitsweste und Rückenprotektor beim Reiten, Schutzbereiche und Grenzen je Einsatz."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://app.pferd-aktuell.de/turniersport/regelwerke-und-merkblaetter/leistungs-pruefungs-ordnung/fragen-und-antworten-zur-lpo/fragen-und-antworten-zur-lpo",
+          "source_title": "FN – Fragen und Antworten zur LPO"
+        },
+        {
+          "source_url": "https://www.waldhausen.com/swing-rueckenprotektor-p07-flexible-erwachsene/21486-erw/",
+          "source_title": "Waldhausen – SWING Rückenprotektor P07"
+        },
+        {
+          "source_url": "https://www.bhs.org.uk/go-riding-and-learn/riding-out-hacking/what-to-wear/body-protectors/",
+          "source_title": "British Horse Society – Body protectors"
+        },
+        {
+          "source_url": "https://app.pferd-aktuell.de/spitzensport/disziplinen/vielseitigkeit/sicherheit-in-der-vielseitigkeit",
+          "source_title": "FN – Sicherheit in der Vielseitigkeit"
+        }
+      ],
+      "claims": [
+        "Bei Geländeprüfungen schreibt die LPO Schutzwesten mit schützenden Elementen an Rücken und Brust vor.",
+        "Der Rückenprotektor P07 hat einen geprüften Wirbelsäulenschutz nach EN 1621-2:2014.",
+        "Eine Schutzweste muss korrekt passen.",
+        "Auch eine Schutzweste verhindert nicht in jeder Situation schwere Verletzungen.",
+        "Die FN nennt eine Schutzweste mit Level 3 als Pflicht im Gelände der Vielseitigkeit.",
+        "Waldhausen beschreibt den P07 als leicht und flexibel."
+      ],
+      "fresh_research_reference_date": "2026-12-31"
+    },
+    "production_plan_item": {
+      "article_type": "Vergleich",
+      "target_keyword": "Ist es besser, eine Sicherheitsweste oder einen Rückenprotektor beim Reiten zu tragen?",
+      "topic": "Sicherheitsweste und Rückenprotektor beim Reiten im Vergleich",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "sicherheitswesten-vergleich",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "comparison_targets": [
+        "Sicherheitsweste",
+        "Rückenprotektor"
+      ],
+      "comparison_criteria": [
+        "Schutzbereich",
+        "Prüfnorm",
+        "Passform",
+        "Einsatzgrenzen"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://app.pferd-aktuell.de/turniersport/regelwerke-und-merkblaetter/leistungs-pruefungs-ordnung/fragen-und-antworten-zur-lpo/fragen-und-antworten-zur-lpo",
+        "source_title": "FN – Fragen und Antworten zur LPO",
+        "evidence_text": "schützenden Elementen im Rücken- und Brustbereich vorgeschrieben",
+        "evidence_text_sha256": "d21e8b70d872bc7a5fe9bc89d075effc94c9c9df1a2149fd1da4d622fbd16adb",
+        "statement": "Bei Geländeprüfungen schreibt die LPO Schutzwesten mit schützenden Elementen an Rücken und Brust vor.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.waldhausen.com/swing-rueckenprotektor-p07-flexible-erwachsene/21486-erw/",
+        "source_title": "Waldhausen – SWING Rückenprotektor P07",
+        "evidence_text": "CE-geprüfter Wirbelsäulenschutz (gemäß Motorradnorm EN 1621-2:2014)",
+        "evidence_text_sha256": "5bf5f8eddb0e2ffbad711454ddba02cdd822fb17d046f83dbe897e2529e84775",
+        "statement": "Der Rückenprotektor P07 hat einen geprüften Wirbelsäulenschutz nach EN 1621-2:2014.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.bhs.org.uk/go-riding-and-learn/riding-out-hacking/what-to-wear/body-protectors/",
+        "source_title": "British Horse Society – Body protectors",
+        "evidence_text": "It is essential that your body protector fits correctly",
+        "evidence_text_sha256": "649d4872f10d386b25b1510266fae4da3e3c79884a071add1c8073ecef9dc4fb",
+        "statement": "Eine Schutzweste muss korrekt passen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.bhs.org.uk/go-riding-and-learn/riding-out-hacking/what-to-wear/body-protectors/",
+        "source_title": "British Horse Society – Body protectors",
+        "evidence_text": "No body protector can prevent serious injury in every situation",
+        "evidence_text_sha256": "934a33178e1f4da608449be316d8c08288f0c44b97a11cae6f5446b84fb0fa0e",
+        "statement": "Auch eine Schutzweste verhindert nicht in jeder Situation schwere Verletzungen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F5": {
+        "source_url": "https://app.pferd-aktuell.de/spitzensport/disziplinen/vielseitigkeit/sicherheit-in-der-vielseitigkeit",
+        "source_title": "FN – Sicherheit in der Vielseitigkeit",
+        "evidence_text": "Ebenfalls vorgeschrieben ist das Tragen einer Schutzweste (Level 3) im Gelände.",
+        "evidence_text_sha256": "d58e2bac859751a494b115fdc0605463f554f371546320d03f4eb8c33c567466",
+        "statement": "Die FN nennt eine Schutzweste mit Level 3 als Pflicht im Gelände der Vielseitigkeit.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F6": {
+        "source_url": "https://www.waldhausen.com/swing-rueckenprotektor-p07-flexible-erwachsene/21486-erw/",
+        "source_title": "Waldhausen – SWING Rückenprotektor P07",
+        "evidence_text": "Leicht und flexibel",
+        "evidence_text_sha256": "e47d8128865b37e63a5766d208e1a4e70614586582929f3069693085ad0162cd",
+        "statement": "Waldhausen beschreibt den P07 als leicht und flexibel.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/sicherheitswesten-vergleich/",
+        "anchor": "Vergleich Sicherheitswesten",
+        "block": "options"
+      },
+      {
+        "role": "further_information",
+        "href": "/ausruestung/ausruestung-reiterbedarf/sicherheitswesten/",
+        "anchor": "Sicherheitswesten",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/sicherheitswesten-vergleich/",
+        "active": true,
+        "official_name": "Vergleich Sicherheitswesten"
+      },
+      {
+        "href": "/ausruestung/ausruestung-reiterbedarf/sicherheitswesten/",
+        "active": true,
+        "official_name": "Sicherheitswesten"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "sicherheitswesten-vergleich",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Sicherheitsweste",
+      "Schutzweste",
+      "Rückenprotektor",
+      "Airbagweste",
+      "Level",
+      "Schutzbereich",
+      "Passform",
+      "Reiten",
+      "Gelände"
+    ],
+    "comparison_source_bindings": [
+      {
+        "target": "Sicherheitsweste",
+        "source_fact_ids": [
+          "F1",
+          "F3",
+          "F4",
+          "F5"
+        ]
+      },
+      {
+        "target": "Rückenprotektor",
+        "source_fact_ids": [
+          "F2",
+          "F6"
+        ]
+      }
+    ],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "INCLUDE_ADDED_VALUE",
+      "rationale": "Die Unterschiede zwischen den beiden Schutzkonzepten lassen sich pro Kriterium direkt gegenüberstellen.",
+      "reader_question": "Ist es besser, eine Sicherheitsweste oder einen Rückenprotektor beim Reiten zu tragen?",
+      "reader_benefit": "Der Leser erkennt die unterschiedliche Abdeckung und die Anforderungen beim Geländereiten ohne lange Suche.",
+      "why_not_prose": "Eine Matrix trennt die Schutzbereiche, die unterschiedlichen Normen und die Einsatzbedingungen entlang derselben Kriterien.",
+      "comparison_axes": [
+        "Schutzbereich",
+        "Prüfnorm",
+        "Passform",
+        "Einsatzgrenzen"
+      ],
+      "source_fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    "semantic_rule_results": {
+      "table.value_required_if_present": "PASS"
+    },
+    "table_multiword_exceptions": [],
+    "expected_list_name": "advantages"
+  },
+  "publish_allowed": false
+}
