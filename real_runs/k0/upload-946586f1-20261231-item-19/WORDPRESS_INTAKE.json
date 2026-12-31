@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wann ist eine Reitschutzweste sinnvoll?",
+      "target_keyword": "Ist eine Reitschutzweste sinnvoll?",
+      "category": "sicherheitswesten-faq",
+      "article_type": "FAQ",
+      "plan_slot": "e2f7d531e8b4070f4d3a719233e1cac028cef1ad4e6fecc3d0a4680edb9dd47b"
+    }
+  ],
+  "batch_sha256": "9ccbe46632f9bca463c7a5bf4b08f72b7eecea5b68afe76a4d35051bff1d412c"
+}

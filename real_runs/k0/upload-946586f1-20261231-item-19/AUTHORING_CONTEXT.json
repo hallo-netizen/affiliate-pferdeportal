@@ -1,0 +1,173 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wann ist eine Reitschutzweste sinnvoll?",
+    "target_keyword": "Ist eine Reitschutzweste sinnvoll?",
+    "category": "sicherheitswesten-faq",
+    "article_type": "FAQ",
+    "plan_slot": "e2f7d531e8b4070f4d3a719233e1cac028cef1ad4e6fecc3d0a4680edb9dd47b"
+  },
+  "content_profile": {
+    "search_intent": "Wann und wofür eine Reitschutzweste beim Reiten sinnvoll sein kann und wo ihre Schutzgrenzen liegen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://app.pferd-aktuell.de/turniersport/regelwerke-und-merkblaetter/leistungs-pruefungs-ordnung/fragen-und-antworten-zur-lpo/fragen-und-antworten-zur-lpo",
+          "source_title": "FN – Fragen und Antworten zur LPO"
+        },
+        {
+          "source_url": "https://app.pferd-aktuell.de/spitzensport/disziplinen/vielseitigkeit/sicherheit-in-der-vielseitigkeit",
+          "source_title": "FN – Sicherheit in der Vielseitigkeit"
+        },
+        {
+          "source_url": "https://www.bhs.org.uk/go-riding-and-learn/riding-out-hacking/what-to-wear/body-protectors/",
+          "source_title": "British Horse Society – Body protectors"
+        }
+      ],
+      "claims": [
+        "Bei Geländeprüfungen schreibt die LPO Schutzwesten mit schützenden Elementen an Rücken und Brust vor.",
+        "Die FN nennt eine Schutzweste mit Level 3 als Pflicht im Gelände der Vielseitigkeit.",
+        "Eine Schutzweste muss korrekt passen.",
+        "Auch eine Schutzweste verhindert nicht in jeder Situation schwere Verletzungen."
+      ],
+      "fresh_research_reference_date": "2026-12-31"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Ist eine Reitschutzweste sinnvoll?",
+      "topic": "Wann ist eine Reitschutzweste sinnvoll?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "sicherheitswesten-faq",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wann ist eine Reitschutzweste sinnvoll?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://app.pferd-aktuell.de/turniersport/regelwerke-und-merkblaetter/leistungs-pruefungs-ordnung/fragen-und-antworten-zur-lpo/fragen-und-antworten-zur-lpo",
+        "source_title": "FN – Fragen und Antworten zur LPO",
+        "evidence_text": "schützenden Elementen im Rücken- und Brustbereich vorgeschrieben",
+        "evidence_text_sha256": "d21e8b70d872bc7a5fe9bc89d075effc94c9c9df1a2149fd1da4d622fbd16adb",
+        "statement": "Bei Geländeprüfungen schreibt die LPO Schutzwesten mit schützenden Elementen an Rücken und Brust vor.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://app.pferd-aktuell.de/spitzensport/disziplinen/vielseitigkeit/sicherheit-in-der-vielseitigkeit",
+        "source_title": "FN – Sicherheit in der Vielseitigkeit",
+        "evidence_text": "Ebenfalls vorgeschrieben ist das Tragen einer Schutzweste (Level 3) im Gelände.",
+        "evidence_text_sha256": "d58e2bac859751a494b115fdc0605463f554f371546320d03f4eb8c33c567466",
+        "statement": "Die FN nennt eine Schutzweste mit Level 3 als Pflicht im Gelände der Vielseitigkeit.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.bhs.org.uk/go-riding-and-learn/riding-out-hacking/what-to-wear/body-protectors/",
+        "source_title": "British Horse Society – Body protectors",
+        "evidence_text": "It is essential that your body protector fits correctly",
+        "evidence_text_sha256": "649d4872f10d386b25b1510266fae4da3e3c79884a071add1c8073ecef9dc4fb",
+        "statement": "Eine Schutzweste muss korrekt passen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.bhs.org.uk/go-riding-and-learn/riding-out-hacking/what-to-wear/body-protectors/",
+        "source_title": "British Horse Society – Body protectors",
+        "evidence_text": "No body protector can prevent serious injury in every situation",
+        "evidence_text_sha256": "934a33178e1f4da608449be316d8c08288f0c44b97a11cae6f5446b84fb0fa0e",
+        "statement": "Auch eine Schutzweste verhindert nicht in jeder Situation schwere Verletzungen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/sicherheitswesten-faq/",
+        "anchor": "FAQ Sicherheitswesten",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/ausruestung/ausruestung-reiterbedarf/sicherheitswesten/",
+        "anchor": "Sicherheitswesten",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/sicherheitswesten-faq/",
+        "active": true,
+        "official_name": "FAQ Sicherheitswesten"
+      },
+      {
+        "href": "/ausruestung/ausruestung-reiterbedarf/sicherheitswesten/",
+        "active": true,
+        "official_name": "Sicherheitswesten"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "sicherheitswesten-faq",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Sicherheitsweste",
+      "Schutzweste",
+      "Rückenprotektor",
+      "Airbagweste",
+      "Level",
+      "Schutzbereich",
+      "Passform",
+      "Reiten",
+      "Gelände"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "EXISTING_CHECKLIST_EQUIVALENT",
+      "rationale": "Eine kurze Checkliste zu Schutzbereich, Passform und Einsatzbedingungen bietet denselben Nutzen ohne vereinfachende Produktmatrix."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
