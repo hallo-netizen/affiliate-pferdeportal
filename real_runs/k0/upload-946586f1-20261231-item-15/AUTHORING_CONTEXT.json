@@ -1,0 +1,190 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Mongolische Pferde in ihrer traditionellen Haltungsumgebung",
+    "target_keyword": "mongolische pferde",
+    "category": "pferderassen-pferdetypen",
+    "article_type": "Beratung",
+    "plan_slot": "12e722fa893ff1c89d7d8d34421561eae7a4a90eb4aa043390b8b8418384760c"
+  },
+  "content_profile": {
+    "search_intent": "Mongolische Pferde als regionalen Pferdetyp kennenlernen, mit Herkunft, körperlichen Merkmalen und traditioneller Haltungsform."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://de.wikipedia.org/wiki/Mongolisches_Pferd",
+          "source_title": "Mongolisches Pferd"
+        },
+        {
+          "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
+          "source_title": "Handbuch für gute Tierwohlpraxis"
+        }
+      ],
+      "claims": [
+        "Das Mongolische Pferd ist ein Kleinpferd aus der Mongolei.",
+        "In der traditionellen Haltung leben die Pferde ganzjährig im Freien.",
+        "Die Pferde werden im Alltag der Nomaden als Reittiere und für Pferderennen genutzt.",
+        "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
+        "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "mongolische pferde",
+      "topic": "Mongolische Pferde in ihrer traditionellen Haltungsumgebung",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferderassen-pferdetypen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Mongolische Pferde als regionalen Pferdetyp kennenlernen, mit Herkunft, körperlichen Merkmalen und traditioneller Haltungsform.",
+      "decision_criteria": [
+        "Das Mongolische Pferd ist ein Kleinpferd aus der Mongolei.",
+        "In der traditionellen Haltung leben die Pferde ganzjährig im Freien.",
+        "Die Pferde werden im Alltag der Nomaden als Reittiere und für Pferderennen genutzt.",
+        "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
+        "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben.",
+        "Haltungsberatung: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://de.wikipedia.org/wiki/Mongolisches_Pferd",
+        "source_title": "Mongolisches Pferd",
+        "evidence_text": "ein Kleinpferd in der Mongolei",
+        "evidence_text_sha256": "24420185eedeadf2d0b0f1e69889c383b2d346eccdfe9569b667b18fa83e792b",
+        "statement": "Das Mongolische Pferd ist ein Kleinpferd aus der Mongolei.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://de.wikipedia.org/wiki/Mongolisches_Pferd",
+        "source_title": "Mongolisches Pferd",
+        "evidence_text": "Die Pferde leben in der Mongolei das ganze Jahr über im Freien",
+        "evidence_text_sha256": "2498aa95c08a73f1c6446c066b49dee5545957ee76d3952c5f2aaa512f8ec91f",
+        "statement": "In der traditionellen Haltung leben die Pferde ganzjährig im Freien.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://de.wikipedia.org/wiki/Mongolisches_Pferd",
+        "source_title": "Mongolisches Pferd",
+        "evidence_text": "Sie sind Reittiere für die alltägliche Arbeit der Nomaden wie auch für Pferderennen.",
+        "evidence_text_sha256": "c926ba4c53e80b0b9f357cb13bbf5b187f388a58bb987290695442387eb1ddc2",
+        "statement": "Die Pferde werden im Alltag der Nomaden als Reittiere und für Pferderennen genutzt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
+        "source_title": "Handbuch für gute Tierwohlpraxis",
+        "evidence_text": "die Liegestelle trocken sein",
+        "evidence_text_sha256": "9cab51288ad03972fabf6f678b9ad2a60543bf7cec7a7784d069a8f10e548d1b",
+        "statement": "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
+        "source_title": "Handbuch für gute Tierwohlpraxis",
+        "evidence_text": "jedem Pferd so viel Platz zu geben, dass es seine Privatsphäre wahren kann",
+        "evidence_text_sha256": "15a40214853c95c98c3b04501ddcd23abcf166070b0404d73f317bfad068a587",
+        "statement": "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferderassen-pferdetypen/",
+        "anchor": "Pferderassen & Pferdetypen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-beratung-und-partner/haltungsberatung/",
+        "anchor": "Haltungsberatung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferderassen-pferdetypen/",
+        "active": true,
+        "official_name": "Pferderassen & Pferdetypen"
+      },
+      {
+        "href": "/wissen/wissen-beratung-und-partner/haltungsberatung/",
+        "active": true,
+        "official_name": "Haltungsberatung"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferderassen-pferdetypen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Mongolische",
+      "Mongolei",
+      "Kleinpferd",
+      "Nomaden",
+      "Haltung",
+      "Freien",
+      "Haltungsberatung",
+      "Haltungsberatung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}

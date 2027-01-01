@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Mongolische Pferde in ihrer traditionellen Haltungsumgebung",
+      "target_keyword": "mongolische pferde",
+      "category": "pferderassen-pferdetypen",
+      "article_type": "Beratung",
+      "plan_slot": "12e722fa893ff1c89d7d8d34421561eae7a4a90eb4aa043390b8b8418384760c"
+    }
+  ],
+  "batch_sha256": "60ac535e6da865fb945ec2aa7eba7c51b7a94846c6703934f2eb9207ee3adc78"
+}
