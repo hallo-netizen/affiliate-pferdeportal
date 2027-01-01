@@ -16,15 +16,19 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://pubmed.ncbi.nlm.nih.gov/40550154/",
-          "source_title": "Pilot study – Core muscles during horseback riding"
+          "source_url": "https://www.bhs.org.uk/go-riding-and-learn/stable-mates/rider-fitness/",
+          "source_title": "BHS – Rider fitness"
+        },
+        {
+          "source_url": "https://www.bhs.org.uk/media/lmulbcvs/gold-about-the-rider-checklist-guidance.pdf",
+          "source_title": "BHS – Gold Awards"
         }
       ],
       "claims": [
-        "Die Pilotstudie untersuchte Rückenstrecker, große und kleine Gesäßmuskeln sowie den geraden Bauchmuskel.",
-        "Alle untersuchten Rumpfmuskeln waren beim Reiten aktiv.",
-        "Der gerade Bauchmuskel zeigte die größte Aktivität in der Untersuchung.",
-        "Die Studie fand einen positiven Zusammenhang zwischen relativer Muskelaktivität und Geschwindigkeit der Gangart."
+        "Reiter benötigen gute Rumpfkraft und Ausdauer.",
+        "Ein ausbalancierter Reiter sitzt zentral im Sattel.",
+        "Ein ausbalancierter Sitz verteilt das Gewicht gleichmäßig.",
+        "Unterer Rücken, Gesäßmuskeln und hintere Oberschenkelmuskeln werden beim Reiten eingesetzt."
       ],
       "fresh_research_reference_date": "2027-01-01"
     },
@@ -47,44 +51,44 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40550154/",
-        "source_title": "Pilot study – Core muscles during horseback riding",
-        "evidence_text": "erector spinae, gluteus maximus, gluteus minimus, and rectus abdominis",
-        "evidence_text_sha256": "2b9016578cf9080e58924ef82ff43322ab73050e5d3c080436962fd5670af701",
-        "statement": "Die Pilotstudie untersuchte Rückenstrecker, große und kleine Gesäßmuskeln sowie den geraden Bauchmuskel.",
+        "source_url": "https://www.bhs.org.uk/go-riding-and-learn/stable-mates/rider-fitness/",
+        "source_title": "BHS – Rider fitness",
+        "evidence_text": "good core strength and stamina",
+        "evidence_text_sha256": "b0729d8fd3e91c96eac7cb22bc29ba7302622282a88d24281fc79536c26b736f",
+        "statement": "Reiter benötigen gute Rumpfkraft und Ausdauer.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F2": {
-        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40550154/",
-        "source_title": "Pilot study – Core muscles during horseback riding",
-        "evidence_text": "All core muscles examined were active during horseback riding",
-        "evidence_text_sha256": "9984fd25f83e3ced3f69982d1b12c606c8016dee8a6125d8f19309d9cf9c089b",
-        "statement": "Alle untersuchten Rumpfmuskeln waren beim Reiten aktiv.",
+        "source_url": "https://www.bhs.org.uk/go-riding-and-learn/stable-mates/rider-fitness/",
+        "source_title": "BHS – Rider fitness",
+        "evidence_text": "A balanced rider will sit centrally in the saddle",
+        "evidence_text_sha256": "13a7bd9e6d0a4e69bff4e57783c3794eb8c25bfbf2355c8fdb1c73eae0909506",
+        "statement": "Ein ausbalancierter Reiter sitzt zentral im Sattel.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F3": {
-        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40550154/",
-        "source_title": "Pilot study – Core muscles during horseback riding",
-        "evidence_text": "rectus abdominis showing the greatest activity",
-        "evidence_text_sha256": "c9346103be3fd7b6c5c4a5d6f72da49014354582168327f0cc8099bcbcdf3863",
-        "statement": "Der gerade Bauchmuskel zeigte die größte Aktivität in der Untersuchung.",
+        "source_url": "https://www.bhs.org.uk/go-riding-and-learn/stable-mates/rider-fitness/",
+        "source_title": "BHS – Rider fitness",
+        "evidence_text": "distributing their weight evenly",
+        "evidence_text_sha256": "860b057d2d798f032862cd9854fef3454fbd9722d05223761a7bc3d889597907",
+        "statement": "Ein ausbalancierter Sitz verteilt das Gewicht gleichmäßig.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
         ]
       },
       "F4": {
-        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40550154/",
-        "source_title": "Pilot study – Core muscles during horseback riding",
-        "evidence_text": "positive correlation between percent maximal voluntary contraction and riding gait speed",
-        "evidence_text_sha256": "2c999dff3646c95f78afbac1da7d4989281710c708826e808890c52a4c0a5628",
-        "statement": "Die Studie fand einen positiven Zusammenhang zwischen relativer Muskelaktivität und Geschwindigkeit der Gangart.",
+        "source_url": "https://www.bhs.org.uk/media/lmulbcvs/gold-about-the-rider-checklist-guidance.pdf",
+        "source_title": "BHS – Gold Awards",
+        "evidence_text": "lower back, glutes and hamstrings; all used when riding",
+        "evidence_text_sha256": "b06d5b54163199e798aca0196cbdebe143157a280cf896aa781ad348ca0581f1",
+        "statement": "Unterer Rücken, Gesäßmuskeln und hintere Oberschenkelmuskeln werden beim Reiten eingesetzt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
