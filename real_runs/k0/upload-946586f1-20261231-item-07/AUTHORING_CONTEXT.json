@@ -1,0 +1,165 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Für welche Muskeln ist Reiten gut?",
+    "target_keyword": "Für welche Muskeln ist Reiten gut?",
+    "category": "ausbildung-reitweisen",
+    "article_type": "FAQ",
+    "plan_slot": "c71bd174be6011c7678aceda6dad8bd49b7df6535d4b72a16b36347b11c31301"
+  },
+  "content_profile": {
+    "search_intent": "Welche Muskelgruppen beim Reiten am Menschen beansprucht werden und wie die Beanspruchung von Sitz und Tätigkeit abhängt."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/40550154/",
+          "source_title": "Pilot study – Core muscles during horseback riding"
+        }
+      ],
+      "claims": [
+        "Die Pilotstudie untersuchte Rückenstrecker, große und kleine Gesäßmuskeln sowie den geraden Bauchmuskel.",
+        "Alle untersuchten Rumpfmuskeln waren beim Reiten aktiv.",
+        "Der gerade Bauchmuskel zeigte die größte Aktivität in der Untersuchung.",
+        "Die Studie fand einen positiven Zusammenhang zwischen relativer Muskelaktivität und Geschwindigkeit der Gangart."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Für welche Muskeln ist Reiten gut?",
+      "topic": "Für welche Muskeln ist Reiten gut?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "ausbildung-reitweisen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Für welche Muskeln ist Reiten gut?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40550154/",
+        "source_title": "Pilot study – Core muscles during horseback riding",
+        "evidence_text": "erector spinae, gluteus maximus, gluteus minimus, and rectus abdominis",
+        "evidence_text_sha256": "2b9016578cf9080e58924ef82ff43322ab73050e5d3c080436962fd5670af701",
+        "statement": "Die Pilotstudie untersuchte Rückenstrecker, große und kleine Gesäßmuskeln sowie den geraden Bauchmuskel.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40550154/",
+        "source_title": "Pilot study – Core muscles during horseback riding",
+        "evidence_text": "All core muscles examined were active during horseback riding",
+        "evidence_text_sha256": "9984fd25f83e3ced3f69982d1b12c606c8016dee8a6125d8f19309d9cf9c089b",
+        "statement": "Alle untersuchten Rumpfmuskeln waren beim Reiten aktiv.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40550154/",
+        "source_title": "Pilot study – Core muscles during horseback riding",
+        "evidence_text": "rectus abdominis showing the greatest activity",
+        "evidence_text_sha256": "c9346103be3fd7b6c5c4a5d6f72da49014354582168327f0cc8099bcbcdf3863",
+        "statement": "Der gerade Bauchmuskel zeigte die größte Aktivität in der Untersuchung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40550154/",
+        "source_title": "Pilot study – Core muscles during horseback riding",
+        "evidence_text": "positive correlation between percent maximal voluntary contraction and riding gait speed",
+        "evidence_text_sha256": "2c999dff3646c95f78afbac1da7d4989281710c708826e808890c52a4c0a5628",
+        "statement": "Die Studie fand einen positiven Zusammenhang zwischen relativer Muskelaktivität und Geschwindigkeit der Gangart.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/ausbildung-reitweisen/",
+        "anchor": "Ausbildung & Reitweisen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/training/training-reitplatz-training/",
+        "anchor": "Reitplatz Training",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/ausbildung-reitweisen/",
+        "active": true,
+        "official_name": "Ausbildung & Reitweisen"
+      },
+      {
+        "href": "/training/training-reitplatz-training/",
+        "active": true,
+        "official_name": "Reitplatz Training"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "ausbildung-reitweisen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Muskeln",
+      "Reiten",
+      "Bauch",
+      "Rücken",
+      "Rumpf",
+      "Training",
+      "Reitplatz",
+      "Gangart",
+      "Reitplatz Training"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}

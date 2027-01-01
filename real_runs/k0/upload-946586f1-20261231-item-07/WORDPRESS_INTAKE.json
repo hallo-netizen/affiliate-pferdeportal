@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Für welche Muskeln ist Reiten gut?",
+      "target_keyword": "Für welche Muskeln ist Reiten gut?",
+      "category": "ausbildung-reitweisen",
+      "article_type": "FAQ",
+      "plan_slot": "c71bd174be6011c7678aceda6dad8bd49b7df6535d4b72a16b36347b11c31301"
+    }
+  ],
+  "batch_sha256": "d33fcae30a34ee53f631a6b1d305f3171361c943f3f8f73dc5c5570c419e62c0"
+}
