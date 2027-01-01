@@ -16,8 +16,8 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://de.wikipedia.org/wiki/Haflinger",
-          "source_title": "Haflinger"
+          "source_url": "https://app.pferd-aktuell.de/pferdezucht/ponys/ponyrassen/haflinger",
+          "source_title": "FN – haflinger"
         },
         {
           "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/ten-things-you-should-know-about-feeding-the-mature-horse",
@@ -25,9 +25,9 @@
         }
       ],
       "claims": [
-        "Haflinger sind Gebirgspferde, heute vorwiegend robuste Freizeitpferde zum Reiten.",
-        "Haflinger wurden ursprünglich auf Hochalmen gezogen.",
-        "Haflinger gelten als sehr leichtfuttrig.",
+        "Die Vorläufer der Haflinger lebten in den Hochlagen der Tiroler Alpen.",
+        "Haflinger dienten ursprünglich als Trag- und Zugtiere.",
+        "Die Rasse wurde für vielseitigere Nutzung weitergezüchtet.",
         "Die Futtermenge hängt unter anderem vom Aktivitätsniveau, Wetter und Futterqualität ab."
       ],
       "fresh_research_reference_date": "2027-01-01"
@@ -49,42 +49,42 @@
     "type_meta": {
       "decision_goal": "Rasseporträt des Haflingers mit Herkunft, Eigenschaften, Eignung und Haltungsbedarf.",
       "decision_criteria": [
-        "Haflinger sind Gebirgspferde, heute vorwiegend robuste Freizeitpferde zum Reiten.",
-        "Haflinger wurden ursprünglich auf Hochalmen gezogen.",
-        "Haflinger gelten als sehr leichtfuttrig.",
+        "Die Vorläufer der Haflinger lebten in den Hochlagen der Tiroler Alpen.",
+        "Haflinger dienten ursprünglich als Trag- und Zugtiere.",
+        "Die Rasse wurde für vielseitigere Nutzung weitergezüchtet.",
         "Die Futtermenge hängt unter anderem vom Aktivitätsniveau, Wetter und Futterqualität ab.",
         "Fütterungsberatung: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
       ]
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://de.wikipedia.org/wiki/Haflinger",
-        "source_title": "Haflinger",
-        "evidence_text": "Der Haflinger ist ein Gebirgspferd, das heute in erster Linie als robustes Freizeitpferd zum Reiten eingesetzt wird.",
-        "evidence_text_sha256": "f94d9eb24f40dbb8e3a6839d419025c5b5807d2741c006c12c56dd24fb791ee7",
-        "statement": "Haflinger sind Gebirgspferde, heute vorwiegend robuste Freizeitpferde zum Reiten.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/ponys/ponyrassen/haflinger",
+        "source_title": "FN – haflinger",
+        "evidence_text": "in den kargen Hochlagen der Tiroler Alpen behaupten",
+        "evidence_text_sha256": "ca2882b4ee14a97e643b7b0ff7854d89f50490afb7abd981694fbca7ad4ef0ac",
+        "statement": "Die Vorläufer der Haflinger lebten in den Hochlagen der Tiroler Alpen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://de.wikipedia.org/wiki/Haflinger",
-        "source_title": "Haflinger",
-        "evidence_text": "Haflinger waren auf Hochalmen gezogene Gebirgspferde.",
-        "evidence_text_sha256": "7daaf533d5cee5f722a2dbee21807056982272647ab2902d29a96c5c29ec7d4f",
-        "statement": "Haflinger wurden ursprünglich auf Hochalmen gezogen.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/ponys/ponyrassen/haflinger",
+        "source_title": "FN – haflinger",
+        "evidence_text": "den Bauern als Trag- und Zugtier zu dienen",
+        "evidence_text_sha256": "c3de5a1ee1be73d4b3ff905d04afa0dd223afa5361e84e02bb0ec82e69b65153",
+        "statement": "Haflinger dienten ursprünglich als Trag- und Zugtiere.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://de.wikipedia.org/wiki/Haflinger",
-        "source_title": "Haflinger",
-        "evidence_text": "sodass Haflinger sehr leichtfuttrig sind.",
-        "evidence_text_sha256": "f9e120c290076c0d26b0dfceed23d62ec2bccafe501cdacc75e7b21d58c67bae",
-        "statement": "Haflinger gelten als sehr leichtfuttrig.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/ponys/ponyrassen/haflinger",
+        "source_title": "FN – haflinger",
+        "evidence_text": "zum vielseitigeren Gebrauch umzuwandeln",
+        "evidence_text_sha256": "7edd17c82ba421bbbd54aba84153d058580845765968aec07133c46e8fe967de",
+        "statement": "Die Rasse wurde für vielseitigere Nutzung weitergezüchtet.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
