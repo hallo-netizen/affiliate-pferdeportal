@@ -16,8 +16,12 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://de.wikipedia.org/wiki/Brandzeichen",
-          "source_title": "Brandzeichen"
+          "source_url": "https://www.gesetze-im-internet.de/tierschg/__6.html",
+          "source_title": "Tierschutzgesetz § 6"
+        },
+        {
+          "source_url": "https://app.pferd-aktuell.de/pferdezucht/ponys/organisationen-in-der-ponyzucht",
+          "source_title": "FN – organisationen-in-der-ponyzucht"
         },
         {
           "source_url": "https://app.pferd-aktuell.de/turniersport/turnierpferd/equidenpass/equidenpass",
@@ -25,8 +29,8 @@
         }
       ],
       "claims": [
-        "Brandzeichen können die Zugehörigkeit zu einer Tierrasse markieren.",
-        "Das Zeichen bleibt durch Narbengewebe sichtbar.",
+        "Das Tierschutzgesetz nennt den Schenkelbrand als Kennzeichnungsform.",
+        "Eintragungen in das Zuchtbuch setzen bestimmte Anforderungen an Abstammung und Identifikation voraus.",
         "Der Equidenpass dient der eindeutigen Identifikation von Pferden und Ponys.",
         "Der Equidenpass muss laut FN bei jedem Transport mitgeführt werden."
       ],
@@ -49,8 +53,8 @@
     "type_meta": {
       "decision_goal": "Bedeutung von Brandzeichen für die Identifikation von Pferden und Abgrenzung zu anderen Identifikationsmerkmalen.",
       "decision_criteria": [
-        "Brandzeichen können die Zugehörigkeit zu einer Tierrasse markieren.",
-        "Das Zeichen bleibt durch Narbengewebe sichtbar.",
+        "Das Tierschutzgesetz nennt den Schenkelbrand als Kennzeichnungsform.",
+        "Eintragungen in das Zuchtbuch setzen bestimmte Anforderungen an Abstammung und Identifikation voraus.",
         "Der Equidenpass dient der eindeutigen Identifikation von Pferden und Ponys.",
         "Der Equidenpass muss laut FN bei jedem Transport mitgeführt werden.",
         "Versicherungen & Recht: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
@@ -58,22 +62,22 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://de.wikipedia.org/wiki/Brandzeichen",
-        "source_title": "Brandzeichen",
-        "evidence_text": "markieren Brandzeichen die Zugehörigkeit zu einer Tierrasse",
-        "evidence_text_sha256": "1dfb76600a69435ede2a7a8c0e42122392a4edbfc2592a7b093549287c7500d2",
-        "statement": "Brandzeichen können die Zugehörigkeit zu einer Tierrasse markieren.",
+        "source_url": "https://www.gesetze-im-internet.de/tierschg/__6.html",
+        "source_title": "Tierschutzgesetz § 6",
+        "evidence_text": "eine Kennzeichnung von Pferden durch Schenkelbrand vorgenommen wird",
+        "evidence_text_sha256": "5422ef5cfc91ac3ed4634b1e99b87da6b84f1470032d62a6e8c61deca1adc4a4",
+        "statement": "Das Tierschutzgesetz nennt den Schenkelbrand als Kennzeichnungsform.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://de.wikipedia.org/wiki/Brandzeichen",
-        "source_title": "Brandzeichen",
-        "evidence_text": "Es bildet sich Narbengewebe, wodurch das Zeichen sichtbar bleibt.",
-        "evidence_text_sha256": "74b60e6b516035642b62b547a8cd1365fb97756e8bff723b4da35f3b01c20679",
-        "statement": "Das Zeichen bleibt durch Narbengewebe sichtbar.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/ponys/organisationen-in-der-ponyzucht",
+        "source_title": "FN – organisationen-in-der-ponyzucht",
+        "evidence_text": "bestimmte Voraussetzungen hinsichtlich seiner Abstammung und Identifizierung erfüllen",
+        "evidence_text_sha256": "3e1262067440e33ce419e8794cfdd8360df1442b6b1e401274a84d3709d9dfe9",
+        "statement": "Eintragungen in das Zuchtbuch setzen bestimmte Anforderungen an Abstammung und Identifikation voraus.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
