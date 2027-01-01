@@ -9,7 +9,10 @@
     "exception_code": "NUANCE_LOSS",
     "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
   },
-  "lt_authoritative_terms": [],
-  "revision_count": 1,
+  "lt_authoritative_terms": [
+    "Equidenpass",
+    "Equidenpasses"
+  ],
+  "revision_count": 2,
   "publish_allowed": false
 }
