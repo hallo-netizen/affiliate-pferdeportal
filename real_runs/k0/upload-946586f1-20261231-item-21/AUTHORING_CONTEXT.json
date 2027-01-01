@@ -1,0 +1,189 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Das Alter von Pferden und ihre Lebensphasen",
+    "target_keyword": "pferde alter",
+    "category": "pferdewissen-grundlagen",
+    "article_type": "Beratung",
+    "plan_slot": "8db47e93e9b7d419efe439e20ff7c8d2ad190213d3bb3266ee509ec6edefac0c"
+  },
+  "content_profile": {
+    "search_intent": "Pferdealter über die Lebensphasen hinweg, Lebenserwartung und Möglichkeiten der Altersbestimmung verstehen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+          "source_title": "University of Minnesota – Senior Horse"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/emergency-medicine-and-critical-care/emergency-medicine-in-horses/intensive-care-and-emergencies-in-neonatal-foals",
+          "source_title": "MSD – Neonatal Foals"
+        }
+      ],
+      "claims": [
+        "Viele Pferde und Ponys erreichen bei guter Gesundheitsversorgung ein Alter von über zwanzig oder dreißig Jahren.",
+        "Mit zunehmendem Alter ändern sich die gesundheitlichen Bedürfnisse des Pferdes.",
+        "Regelmäßige Zahn- und körperliche tierärztliche Untersuchungen helfen bei der Früherkennung.",
+        "Bei einem älteren Pferd sollte die Passform des Sattels an Veränderungen der Oberlinie angepasst werden.",
+        "Die meisten Fohlen sollen innerhalb einer Stunde stehen und bis zwei Stunden nach Geburt trinken."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferde alter",
+      "topic": "Das Alter von Pferden und ihre Lebensphasen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdewissen-grundlagen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Pferdealter über die Lebensphasen hinweg, Lebenserwartung und Möglichkeiten der Altersbestimmung verstehen.",
+      "decision_criteria": [
+        "Viele Pferde und Ponys erreichen bei guter Gesundheitsversorgung ein Alter von über zwanzig oder dreißig Jahren.",
+        "Mit zunehmendem Alter ändern sich die gesundheitlichen Bedürfnisse des Pferdes.",
+        "Regelmäßige Zahn- und körperliche tierärztliche Untersuchungen helfen bei der Früherkennung.",
+        "Bei einem älteren Pferd sollte die Passform des Sattels an Veränderungen der Oberlinie angepasst werden.",
+        "Die meisten Fohlen sollen innerhalb einer Stunde stehen und bis zwei Stunden nach Geburt trinken.",
+        "Senioren: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+        "source_title": "University of Minnesota – Senior Horse",
+        "evidence_text": "Many horses and ponies can live into their 20s or 30s with good health care.",
+        "evidence_text_sha256": "68aded4a4a0ffc623a4cd548b8890ae506676ffc4c4d0459478a276d3b13c164",
+        "statement": "Viele Pferde und Ponys erreichen bei guter Gesundheitsversorgung ein Alter von über zwanzig oder dreißig Jahren.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+        "source_title": "University of Minnesota – Senior Horse",
+        "evidence_text": "As horses age, their health needs change.",
+        "evidence_text_sha256": "8b962fe350a563e995a2ee3e35c1141e4fe5e92a325b39266986f184442c5092",
+        "statement": "Mit zunehmendem Alter ändern sich die gesundheitlichen Bedürfnisse des Pferdes.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+        "source_title": "University of Minnesota – Senior Horse",
+        "evidence_text": "Schedule routine dental and physical exams with your veterinarian to detect problems early.",
+        "evidence_text_sha256": "5fd91e016f3802f7bd1c3a09d98222b3a8d43a99b5a162be7c4ed2bf8d7ecbed",
+        "statement": "Regelmäßige Zahn- und körperliche tierärztliche Untersuchungen helfen bei der Früherkennung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/caring-for-your-senior-horse",
+        "source_title": "University of Minnesota – Senior Horse",
+        "evidence_text": "Make sure your saddle fits properly as your senior horse’s topline changes.",
+        "evidence_text_sha256": "ed60ee0daae1ea70f99d93361f5223a61c0f9e7388d91c0de6af614570a8433f",
+        "statement": "Bei einem älteren Pferd sollte die Passform des Sattels an Veränderungen der Oberlinie angepasst werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.msdvetmanual.com/emergency-medicine-and-critical-care/emergency-medicine-in-horses/intensive-care-and-emergencies-in-neonatal-foals",
+        "source_title": "MSD – Neonatal Foals",
+        "evidence_text": "most should stand on their own within 1 hour and nurse by 2 hours.",
+        "evidence_text_sha256": "a4e0c43354aa42937a7797719942015cfb137f833895c16d315a02e3cdd41cd4",
+        "statement": "Die meisten Fohlen sollen innerhalb einer Stunde stehen und bis zwei Stunden nach Geburt trinken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdewissen-grundlagen/",
+        "anchor": "Pferdewissen & Grundlagen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/gesundheit/gesundheit-senioren/",
+        "anchor": "Senioren",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdewissen-grundlagen/",
+        "active": true,
+        "official_name": "Pferdewissen & Grundlagen"
+      },
+      {
+        "href": "/gesundheit/gesundheit-senioren/",
+        "active": true,
+        "official_name": "Senioren"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdewissen-grundlagen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Alter",
+      "Lebensphasen",
+      "Fohlen",
+      "Senioren",
+      "Sattel",
+      "Gesundheit",
+      "Senioren"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}

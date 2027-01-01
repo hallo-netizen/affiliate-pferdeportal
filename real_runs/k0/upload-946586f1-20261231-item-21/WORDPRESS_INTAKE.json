@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Das Alter von Pferden und ihre Lebensphasen",
+      "target_keyword": "pferde alter",
+      "category": "pferdewissen-grundlagen",
+      "article_type": "Beratung",
+      "plan_slot": "8db47e93e9b7d419efe439e20ff7c8d2ad190213d3bb3266ee509ec6edefac0c"
+    }
+  ],
+  "batch_sha256": "a669f860ece638efd771e383e0012450c0a29d0b34c31e4c8f9720f244beba47"
+}
