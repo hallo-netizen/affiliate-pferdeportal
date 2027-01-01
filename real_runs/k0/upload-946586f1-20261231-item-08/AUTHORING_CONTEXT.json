@@ -16,19 +16,20 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pro/4h/Docs/Projects/PlantsAnimals/Horses/4-H-HorseProject.pdf",
-          "source_title": "University of Missouri – 4-H Horse Project"
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/stable-management-and-bedding/bedding-types/",
+          "source_title": "BHS – Bedding types"
         }
       ],
       "claims": [
-        "Holzspäne können staubig sein.",
-        "Pferde können Stroh fressen.",
-        "Holzpellets lassen sich leicht lagern.",
-        "Stroh ist schwieriger zu lagern.",
-        "Holzpellets werden als staubarm beschrieben.",
-        "Holzspäne sind leichter auszumisten.",
-        "Stroh kann schwieriger auszumisten sein.",
-        "Holzspäne und Holzpellets sind saugfähig."
+        "Manche Pferde fressen Stroheinstreu.",
+        "Stroh kann viel Staub und Schimmelsporen enthalten.",
+        "Stroh ist ein vergleichsweise günstiges Einstreumaterial.",
+        "Entstaubte Holzspäne haben einen niedrigen Staubgehalt.",
+        "Verpackte Holzspäne lassen sich einfach stapeln und lagern.",
+        "Papier hat wenig Staub und wird als nicht schmackhafte Einstreu beschrieben.",
+        "Lange Papierstreifen können das Ausmisten erschweren.",
+        "Papier zählt zu den günstigeren Einstreuarten.",
+        "Bei Stroh kann der Misthaufen groß und schwierig zu ordnen sein."
       ],
       "fresh_research_reference_date": "2027-01-01"
     },
@@ -50,99 +51,110 @@
       "comparison_targets": [
         "Stroh",
         "Holzspäne",
-        "Holzpellets"
+        "Papier"
       ],
       "comparison_criteria": [
         "Staub",
+        "Fressverhalten",
         "Lagerung",
-        "Ausmisten",
-        "Fressverhalten"
+        "Ausmisten"
       ]
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pro/4h/Docs/Projects/PlantsAnimals/Horses/4-H-HorseProject.pdf",
-        "source_title": "University of Missouri – 4-H Horse Project",
-        "evidence_text": "Can be dusty",
-        "evidence_text_sha256": "a3804ba2e2914b9fa834ed4a02fa838ff0cb90631080513671662e664e5cf6cd",
-        "statement": "Holzspäne können staubig sein.",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/stable-management-and-bedding/bedding-types/",
+        "source_title": "BHS – Bedding types",
+        "evidence_text": "Some horses will consume straw bedding",
+        "evidence_text_sha256": "5b7ca06eb561cb8063e54fbe62464bfab4091c54f345028cf3618e083284b19b",
+        "statement": "Manche Pferde fressen Stroheinstreu.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Vergleich"
         ]
       },
       "F2": {
-        "source_url": "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pro/4h/Docs/Projects/PlantsAnimals/Horses/4-H-HorseProject.pdf",
-        "source_title": "University of Missouri – 4-H Horse Project",
-        "evidence_text": "Horses may eat it",
-        "evidence_text_sha256": "0709bd3eb7fd37d3e1249d6e0ae913c77c7feb4d5c393e3384663e56683c3319",
-        "statement": "Pferde können Stroh fressen.",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/stable-management-and-bedding/bedding-types/",
+        "source_title": "BHS – Bedding types",
+        "evidence_text": "may contain high levels of dust and mould spores",
+        "evidence_text_sha256": "ec4f4166c12af163b922ed6031feedb92527e00293b142bf60a0b6532574022b",
+        "statement": "Stroh kann viel Staub und Schimmelsporen enthalten.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Vergleich"
         ]
       },
       "F3": {
-        "source_url": "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pro/4h/Docs/Projects/PlantsAnimals/Horses/4-H-HorseProject.pdf",
-        "source_title": "University of Missouri – 4-H Horse Project",
-        "evidence_text": "Easy to store",
-        "evidence_text_sha256": "18a37d7efd58d1958570874c5472afd2e9f9059cf22bda0edd7a748d57e7122d",
-        "statement": "Holzpellets lassen sich leicht lagern.",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/stable-management-and-bedding/bedding-types/",
+        "source_title": "BHS – Bedding types",
+        "evidence_text": "It is a relatively cheap bedding material",
+        "evidence_text_sha256": "7dd046808b0bbe69e5cbafa9bf9df48b608f73b0489f4cbb7d3dec1eabc4baf3",
+        "statement": "Stroh ist ein vergleichsweise günstiges Einstreumaterial.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Vergleich"
         ]
       },
       "F4": {
-        "source_url": "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pro/4h/Docs/Projects/PlantsAnimals/Horses/4-H-HorseProject.pdf",
-        "source_title": "University of Missouri – 4-H Horse Project",
-        "evidence_text": "Difficult to store",
-        "evidence_text_sha256": "f38191e99d49c3631303d64fb18ab17b2d1acd2cbf6b111673afe7575f56ce6f",
-        "statement": "Stroh ist schwieriger zu lagern.",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/stable-management-and-bedding/bedding-types/",
+        "source_title": "BHS – Bedding types",
+        "evidence_text": "Dust extracted shavings are the most popular as they are of a higher quality and have a low dust content.",
+        "evidence_text_sha256": "d9d87cc0d44070b3b2d37c37f53bd04a4856a97392770f3f97ca4126e53d6e24",
+        "statement": "Entstaubte Holzspäne haben einen niedrigen Staubgehalt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Vergleich"
         ]
       },
       "F5": {
-        "source_url": "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pro/4h/Docs/Projects/PlantsAnimals/Horses/4-H-HorseProject.pdf",
-        "source_title": "University of Missouri – 4-H Horse Project",
-        "evidence_text": "Has little dust",
-        "evidence_text_sha256": "b0d61156ab2af593d8de7339493592855d67948061d0800e51a882bae15d25c6",
-        "statement": "Holzpellets werden als staubarm beschrieben.",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/stable-management-and-bedding/bedding-types/",
+        "source_title": "BHS – Bedding types",
+        "evidence_text": "making them easy to stack and store",
+        "evidence_text_sha256": "6296737e5c5dc75b2a6994b980631e7f26300de55dc5ccf79c7da7be9141f37f",
+        "statement": "Verpackte Holzspäne lassen sich einfach stapeln und lagern.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Vergleich"
         ]
       },
       "F6": {
-        "source_url": "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pro/4h/Docs/Projects/PlantsAnimals/Horses/4-H-HorseProject.pdf",
-        "source_title": "University of Missouri – 4-H Horse Project",
-        "evidence_text": "Easier to clean out",
-        "evidence_text_sha256": "9b003db38a15443f5636d3624f0a1a3ff877da4a90633e7a04b2886624f76aee",
-        "statement": "Holzspäne sind leichter auszumisten.",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/stable-management-and-bedding/bedding-types/",
+        "source_title": "BHS – Bedding types",
+        "evidence_text": "it has low dust levels and is a non-palatable bedding material",
+        "evidence_text_sha256": "1b822b9ae9fd15116fe7029bba6552016379fe104dc432b33abf673732ab5940",
+        "statement": "Papier hat wenig Staub und wird als nicht schmackhafte Einstreu beschrieben.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Vergleich"
         ]
       },
       "F7": {
-        "source_url": "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pro/4h/Docs/Projects/PlantsAnimals/Horses/4-H-HorseProject.pdf",
-        "source_title": "University of Missouri – 4-H Horse Project",
-        "evidence_text": "Hard to clean",
-        "evidence_text_sha256": "f5a5cfe075a4dc4b49307fb6f1abd486690865ab921a24cd17b585665be7c343",
-        "statement": "Stroh kann schwieriger auszumisten sein.",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/stable-management-and-bedding/bedding-types/",
+        "source_title": "BHS – Bedding types",
+        "evidence_text": "harder to muck out as they can stick together",
+        "evidence_text_sha256": "552d7ddfcb207ab577140f4e1be5487486a08a7249f46497e4edeb2716d3bd8b",
+        "statement": "Lange Papierstreifen können das Ausmisten erschweren.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Vergleich"
         ]
       },
       "F8": {
-        "source_url": "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pro/4h/Docs/Projects/PlantsAnimals/Horses/4-H-HorseProject.pdf",
-        "source_title": "University of Missouri – 4-H Horse Project",
-        "evidence_text": "Absorbent",
-        "evidence_text_sha256": "2a4f22e1f3f6e4f1a478d1e313ac8a371afa14e6391545aef069c6e801ba247a",
-        "statement": "Holzspäne und Holzpellets sind saugfähig.",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/stable-management-and-bedding/bedding-types/",
+        "source_title": "BHS – Bedding types",
+        "evidence_text": "Paper is one of the cheaper types of bedding",
+        "evidence_text_sha256": "e4b4c60288d611f005e8dd1c5d27a40f7554715486c45a13d074a164534e0237",
+        "statement": "Papier zählt zu den günstigeren Einstreuarten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F9": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/stable-management-and-bedding/bedding-types/",
+        "source_title": "BHS – Bedding types",
+        "evidence_text": "the muckheap can be both large and difficult to keep tidy",
+        "evidence_text_sha256": "b1d536f372b96fdbc0c0fadc16340d531489df1e6b727ef71eec10f8e45be1e3",
+        "statement": "Bei Stroh kann der Misthaufen groß und schwierig zu ordnen sein.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Vergleich"
@@ -157,7 +169,8 @@
       "F5",
       "F6",
       "F7",
-      "F8"
+      "F8",
+      "F9"
     ],
     "allowed_fact_ids": [
       "F1",
@@ -167,7 +180,8 @@
       "F5",
       "F6",
       "F7",
-      "F8"
+      "F8",
+      "F9"
     ],
     "bound_links": [
       {
@@ -209,7 +223,7 @@
       "Einstreu",
       "Stroh",
       "Späne",
-      "Pellets",
+      "Papier",
       "Stall",
       "Liegeflächen",
       "Offenstall",
@@ -219,25 +233,31 @@
     "comparison_source_bindings": [
       {
         "target": "Stroh",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/stable-management-and-bedding/bedding-types/",
+        "source_title": "BHS – Bedding types",
         "source_fact_ids": [
+          "F1",
           "F2",
-          "F4",
-          "F7"
+          "F3",
+          "F9"
         ]
       },
       {
         "target": "Holzspäne",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/stable-management-and-bedding/bedding-types/",
+        "source_title": "BHS – Bedding types",
         "source_fact_ids": [
-          "F1",
-          "F6",
-          "F8"
+          "F4",
+          "F5"
         ]
       },
       {
-        "target": "Holzpellets",
+        "target": "Papier",
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/stable-management-and-bedding/bedding-types/",
+        "source_title": "BHS – Bedding types",
         "source_fact_ids": [
-          "F3",
-          "F5",
+          "F6",
+          "F7",
           "F8"
         ]
       }
@@ -251,9 +271,9 @@
       "why_not_prose": "Eine Matrix stellt die Eigenschaften der drei Einstreuarten nebeneinander.",
       "comparison_axes": [
         "Staub",
+        "Fressverhalten",
         "Lagerung",
-        "Ausmisten",
-        "Fressverhalten"
+        "Ausmisten"
       ],
       "source_fact_ids": [
         "F1",
@@ -263,7 +283,8 @@
         "F5",
         "F6",
         "F7",
-        "F8"
+        "F8",
+        "F9"
       ]
     },
     "semantic_rule_results": {
