@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Schwarzkümmelöl in der Fütterung von Pferden",
+      "target_keyword": "schwarzkümmelöl für pferde",
+      "category": "oele-fuer-pferde-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "891d669f45e7632c9e3dbd8585afbb3e354b1e5dc66f00462c2479d92c478820"
+    }
+  ],
+  "batch_sha256": "8174662de2d4be4e4c854419eccb9472cad72986793c4b5c18dede87bda02bc1"
+}

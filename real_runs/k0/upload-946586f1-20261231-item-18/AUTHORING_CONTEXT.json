@@ -1,0 +1,174 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Schwarzkümmelöl in der Fütterung von Pferden",
+    "target_keyword": "schwarzkümmelöl für pferde",
+    "category": "oele-fuer-pferde-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "891d669f45e7632c9e3dbd8585afbb3e354b1e5dc66f00462c2479d92c478820"
+  },
+  "content_profile": {
+    "search_intent": "Schwarzkümmelöl als mögliches Futteröl für Pferde fachlich einordnen, Zusammensetzung und Grenzen ohne pauschale Heilaussagen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.st-hippolyt.de/produkte/schwarzkuemmeloel/",
+          "source_title": "St. Hippolyt – Schwarzkümmelöl"
+        },
+        {
+          "source_url": "https://www.agrobs.de/de/wissen-beratung/themenwelt/energiequellen-in-der-pferdefuetterung-598/",
+          "source_title": "Agrobs – Energiequellen"
+        }
+      ],
+      "claims": [
+        "Das beschriebene Schwarzkümmelöl ist ein Einzelfuttermittel für Pferde.",
+        "Der Hersteller nennt einen hohen Anteil mehrfach ungesättigter Fettsäuren.",
+        "Der Hersteller beschreibt das Öl als kaltgepresst.",
+        "Fett ist ein Energieträger mit besonders hoher Energiedichte."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "schwarzkümmelöl für pferde",
+      "topic": "Schwarzkümmelöl in der Fütterung von Pferden",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "oele-fuer-pferde-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Schwarzkümmelöl als mögliches Futteröl für Pferde fachlich einordnen, Zusammensetzung und Grenzen ohne pauschale Heilaussagen.",
+      "decision_criteria": [
+        "Das beschriebene Schwarzkümmelöl ist ein Einzelfuttermittel für Pferde.",
+        "Der Hersteller nennt einen hohen Anteil mehrfach ungesättigter Fettsäuren.",
+        "Der Hersteller beschreibt das Öl als kaltgepresst.",
+        "Fett ist ein Energieträger mit besonders hoher Energiedichte.",
+        "Öle für Pferde: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.st-hippolyt.de/produkte/schwarzkuemmeloel/",
+        "source_title": "St. Hippolyt – Schwarzkümmelöl",
+        "evidence_text": "Einzelfuttermittel für Pferde",
+        "evidence_text_sha256": "e0ceeb19dff36077c0774b0e80826aa8417c82eeb907eb6b2700accc91665ef6",
+        "statement": "Das beschriebene Schwarzkümmelöl ist ein Einzelfuttermittel für Pferde.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.st-hippolyt.de/produkte/schwarzkuemmeloel/",
+        "source_title": "St. Hippolyt – Schwarzkümmelöl",
+        "evidence_text": "einen hohen Anteil mehrfach ungesättigter Fettsäuren",
+        "evidence_text_sha256": "c18360f82a6abb73665af3fd3ab6d9b6031583c1bae013ba6fb8066e15648f79",
+        "statement": "Der Hersteller nennt einen hohen Anteil mehrfach ungesättigter Fettsäuren.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.st-hippolyt.de/produkte/schwarzkuemmeloel/",
+        "source_title": "St. Hippolyt – Schwarzkümmelöl",
+        "evidence_text": "Schonend kaltgepresst",
+        "evidence_text_sha256": "49919f2e2f3dc6c80dbf72f3bac457524bec08fcd218aeb598d61dfb83c4ebc2",
+        "statement": "Der Hersteller beschreibt das Öl als kaltgepresst.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.agrobs.de/de/wissen-beratung/themenwelt/energiequellen-in-der-pferdefuetterung-598/",
+        "source_title": "Agrobs – Energiequellen",
+        "evidence_text": "Von allen Energieträgern hat Fett nämlich die allerhöchste Energiedichte.",
+        "evidence_text_sha256": "19a8a5c765d05ec6a2b4c10f0f623cd4e063f93fb6e479789d9ce9477b8e18d6",
+        "statement": "Fett ist ein Energieträger mit besonders hoher Energiedichte.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/oele-fuer-pferde-beratung/",
+        "anchor": "Öle für Pferde – Beratung",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/oele-fuer-pferde/",
+        "anchor": "Öle für Pferde",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/oele-fuer-pferde-beratung/",
+        "active": true,
+        "official_name": "Öle für Pferde – Beratung"
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/oele-fuer-pferde/",
+        "active": true,
+        "official_name": "Öle für Pferde"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "oele-fuer-pferde-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Schwarzkümmelöl",
+      "Öl",
+      "Fütterung",
+      "Fettsäuren",
+      "Einzelfuttermittel",
+      "Öle",
+      "Öle für Pferde"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
