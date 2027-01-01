@@ -16,20 +16,14 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://de.wikipedia.org/wiki/Fuchs_%28Pferd%29",
-          "source_title": "Fuchs %28Pferd%29"
-        },
-        {
-          "source_url": "https://de.wikipedia.org/wiki/Genetik_der_Pferdefarben",
-          "source_title": "Genetik der Pferdefarben"
+          "source_url": "https://vgl.vetmed.ucdavis.edu/resources/horse-coat-color",
+          "source_title": "UC Davis – Coat color"
         }
       ],
       "claims": [
-        "Ein Fuchs hat braunes bis rötliches Fell und gleichfarbiges oder helleres Langhaar.",
-        "Fuchs, Brauner und Rappe sind die drei Grundfarben.",
-        "Schwarzes Eumelanin und rotes Phäomelanin sind die maßgeblichen Pigmente.",
-        "Braune besitzen schwarze Bereiche im Fell.",
-        "Der Rappe ist grundsätzlich schwarz."
+        "Fuchs, Brauner und Rappe sind die Grundfarben des Pferdes.",
+        "Bei Braunen ist schwarzes Pigment auf bestimmte Körperpartien beschränkt.",
+        "Bei Rappen ist das schwarze Pigment gleichmäßig über den Körper verteilt."
       ],
       "fresh_research_reference_date": "2027-01-01"
     },
@@ -50,65 +44,41 @@
     "type_meta": {
       "decision_goal": "Häufige Fellfarben von Pferden erkennen und voneinander unterscheiden.",
       "decision_criteria": [
-        "Ein Fuchs hat braunes bis rötliches Fell und gleichfarbiges oder helleres Langhaar.",
-        "Fuchs, Brauner und Rappe sind die drei Grundfarben.",
-        "Schwarzes Eumelanin und rotes Phäomelanin sind die maßgeblichen Pigmente.",
-        "Braune besitzen schwarze Bereiche im Fell.",
-        "Der Rappe ist grundsätzlich schwarz.",
+        "Fuchs, Brauner und Rappe sind die Grundfarben des Pferdes.",
+        "Bei Braunen ist schwarzes Pigment auf bestimmte Körperpartien beschränkt.",
+        "Bei Rappen ist das schwarze Pigment gleichmäßig über den Körper verteilt.",
         "Fell & Haut: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
       ]
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://de.wikipedia.org/wiki/Fuchs_%28Pferd%29",
-        "source_title": "Fuchs %28Pferd%29",
-        "evidence_text": "Ein Fuchs ist ein Pferd, das braunes, oft rötliches Fell hat und dessen Langhaar gleichfarbig oder heller ist.",
-        "evidence_text_sha256": "4cd83a216a64dc2f726dcf41187b3b7c2cf9cd0b54a94a683b7491908d644be1",
-        "statement": "Ein Fuchs hat braunes bis rötliches Fell und gleichfarbiges oder helleres Langhaar.",
+        "source_url": "https://vgl.vetmed.ucdavis.edu/resources/horse-coat-color",
+        "source_title": "UC Davis – Coat color",
+        "evidence_text": "The base coat colors of horses include chestnut, bay, and black.",
+        "evidence_text_sha256": "6ea391d994aed11c55f16b19147fd940bb0791e19ef8df3a8e076a4a903bc24e",
+        "statement": "Fuchs, Brauner und Rappe sind die Grundfarben des Pferdes.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://de.wikipedia.org/wiki/Fuchs_%28Pferd%29",
-        "source_title": "Fuchs %28Pferd%29",
-        "evidence_text": "Fuchs ist eine der drei Grundfarben des Pferdes, neben Braunen und Rappen.",
-        "evidence_text_sha256": "c81696a18dd729b72a0f8dd89089fbe38701ad12fa196bd1199fcf572d4eb45a",
-        "statement": "Fuchs, Brauner und Rappe sind die drei Grundfarben.",
+        "source_url": "https://vgl.vetmed.ucdavis.edu/resources/horse-coat-color",
+        "source_title": "UC Davis – Coat color",
+        "evidence_text": "restricts black pigment to the points of the horse",
+        "evidence_text_sha256": "4ff183432aef764d85ba50f64eca82de112d8afe183396902f17b688821db565",
+        "statement": "Bei Braunen ist schwarzes Pigment auf bestimmte Körperpartien beschränkt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://de.wikipedia.org/wiki/Genetik_der_Pferdefarben",
-        "source_title": "Genetik der Pferdefarben",
-        "evidence_text": "schwarzes Eumelanin und rotes Phäomelanin",
-        "evidence_text_sha256": "46dc2c35c1ce4c881db50e1be97deaefb0b110cb8dc1279c4603f77049649270",
-        "statement": "Schwarzes Eumelanin und rotes Phäomelanin sind die maßgeblichen Pigmente.",
-        "claim_status": "FULLY_SUPPORTED",
-        "article_types": [
-          "Beratung"
-        ]
-      },
-      "F4": {
-        "source_url": "https://de.wikipedia.org/wiki/Genetik_der_Pferdefarben",
-        "source_title": "Genetik der Pferdefarben",
-        "evidence_text": "Braunen mit unterschiedlich großen schwarzen Bereichen im Fell",
-        "evidence_text_sha256": "de09778946610d19876e7cc81226085cca99de6d60caac97ef74fa1ec9ab62bb",
-        "statement": "Braune besitzen schwarze Bereiche im Fell.",
-        "claim_status": "FULLY_SUPPORTED",
-        "article_types": [
-          "Beratung"
-        ]
-      },
-      "F5": {
-        "source_url": "https://de.wikipedia.org/wiki/Genetik_der_Pferdefarben",
-        "source_title": "Genetik der Pferdefarben",
-        "evidence_text": "einem völlig schwarzen Pferd (a), dem Rappen.",
-        "evidence_text_sha256": "f036eccc7f1ee0e716556ed569a3f3816c859bcbf95ac20177dec58d2cbdad34",
-        "statement": "Der Rappe ist grundsätzlich schwarz.",
+        "source_url": "https://vgl.vetmed.ucdavis.edu/resources/horse-coat-color",
+        "source_title": "UC Davis – Coat color",
+        "evidence_text": "distributes black pigment uniformly over the body",
+        "evidence_text_sha256": "6cfdcc2ce979f7fc5ce5803759b5f41ac613eb8c32ebae4e5e020dae57471630",
+        "statement": "Bei Rappen ist das schwarze Pigment gleichmäßig über den Körper verteilt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
@@ -118,16 +88,12 @@
     "required_fact_ids": [
       "F1",
       "F2",
-      "F3",
-      "F4",
-      "F5"
+      "F3"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
-      "F3",
-      "F4",
-      "F5"
+      "F3"
     ],
     "bound_links": [
       {
