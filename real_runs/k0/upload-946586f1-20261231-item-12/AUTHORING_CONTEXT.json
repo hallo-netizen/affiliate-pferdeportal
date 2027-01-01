@@ -24,8 +24,8 @@
           "source_title": "MSD – Early postpartum"
         },
         {
-          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/parturition-in-horses",
-          "source_title": "MSD – Parturition"
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-the-neonate/failure-of-transfer-of-passive-immunity-in-large-animals",
+          "source_title": "MSD – Passive immunity"
         },
         {
           "source_url": "https://www.msdvetmanual.com/emergency-medicine-and-critical-care/emergency-medicine-in-horses/intensive-care-and-emergencies-in-neonatal-foals",
@@ -35,7 +35,7 @@
       "claims": [
         "Der Eisprung erfolgt bis 48 Stunden vor dem Ende der Rosse.",
         "Die durchschnittliche Trächtigkeit dauert etwa 340 Tage.",
-        "Die Biestmilch enthält Antikörper für die passive Immunität des neugeborenen Fohlens.",
+        "Gesunde Fohlen beginnen innerhalb einer bis zwei Stunden nach Geburt Biestmilch zu trinken.",
         "Die meisten Fohlen sollen innerhalb einer Stunde stehen und bis zwei Stunden nach Geburt trinken."
       ],
       "fresh_research_reference_date": "2027-01-01"
@@ -59,7 +59,7 @@
       "decision_criteria": [
         "Der Eisprung erfolgt bis 48 Stunden vor dem Ende der Rosse.",
         "Die durchschnittliche Trächtigkeit dauert etwa 340 Tage.",
-        "Die Biestmilch enthält Antikörper für die passive Immunität des neugeborenen Fohlens.",
+        "Gesunde Fohlen beginnen innerhalb einer bis zwei Stunden nach Geburt Biestmilch zu trinken.",
         "Die meisten Fohlen sollen innerhalb einer Stunde stehen und bis zwei Stunden nach Geburt trinken.",
         "Haltungsberatung: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
       ]
@@ -88,11 +88,11 @@
         ]
       },
       "F3": {
-        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/parturition-in-horses",
-        "source_title": "MSD – Parturition",
-        "evidence_text": "Antibodies will be sequestered in colostrum for passive immunity in the newborn.",
-        "evidence_text_sha256": "0117e7f28347032a236797f157e7571b38b19c5ff5c448720c9a8171c3849eb9",
-        "statement": "Die Biestmilch enthält Antikörper für die passive Immunität des neugeborenen Fohlens.",
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-the-neonate/failure-of-transfer-of-passive-immunity-in-large-animals",
+        "source_title": "MSD – Passive immunity",
+        "evidence_text": "Healthy foals begin suckling colostrum within 1–2 hours after birth",
+        "evidence_text_sha256": "0a55216f625272cb323bce751decbcddd490702a79197a12a82d084b856799ba",
+        "statement": "Gesunde Fohlen beginnen innerhalb einer bis zwei Stunden nach Geburt Biestmilch zu trinken.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
