@@ -1,0 +1,175 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Was Brandzeichen über Pferde verraten",
+    "target_keyword": "brandzeichen pferde",
+    "category": "pferdewissen-grundlagen",
+    "article_type": "Beratung",
+    "plan_slot": "861829accdabb94afb7398fa95aa0cecc5f813b15c55f695a7ecd0e46af53ab9"
+  },
+  "content_profile": {
+    "search_intent": "Bedeutung von Brandzeichen für die Identifikation von Pferden und Abgrenzung zu anderen Identifikationsmerkmalen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://de.wikipedia.org/wiki/Brandzeichen",
+          "source_title": "Brandzeichen"
+        },
+        {
+          "source_url": "https://app.pferd-aktuell.de/turniersport/turnierpferd/equidenpass/equidenpass",
+          "source_title": "FN – Equidenpass"
+        }
+      ],
+      "claims": [
+        "Brandzeichen können die Zugehörigkeit zu einer Tierrasse markieren.",
+        "Das Zeichen bleibt durch Narbengewebe sichtbar.",
+        "Der Equidenpass dient der eindeutigen Identifikation von Pferden und Ponys.",
+        "Der Equidenpass muss laut FN bei jedem Transport mitgeführt werden."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "brandzeichen pferde",
+      "topic": "Was Brandzeichen über Pferde verraten",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdewissen-grundlagen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Bedeutung von Brandzeichen für die Identifikation von Pferden und Abgrenzung zu anderen Identifikationsmerkmalen.",
+      "decision_criteria": [
+        "Brandzeichen können die Zugehörigkeit zu einer Tierrasse markieren.",
+        "Das Zeichen bleibt durch Narbengewebe sichtbar.",
+        "Der Equidenpass dient der eindeutigen Identifikation von Pferden und Ponys.",
+        "Der Equidenpass muss laut FN bei jedem Transport mitgeführt werden.",
+        "Versicherungen & Recht: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://de.wikipedia.org/wiki/Brandzeichen",
+        "source_title": "Brandzeichen",
+        "evidence_text": "markieren Brandzeichen die Zugehörigkeit zu einer Tierrasse",
+        "evidence_text_sha256": "1dfb76600a69435ede2a7a8c0e42122392a4edbfc2592a7b093549287c7500d2",
+        "statement": "Brandzeichen können die Zugehörigkeit zu einer Tierrasse markieren.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://de.wikipedia.org/wiki/Brandzeichen",
+        "source_title": "Brandzeichen",
+        "evidence_text": "Es bildet sich Narbengewebe, wodurch das Zeichen sichtbar bleibt.",
+        "evidence_text_sha256": "74b60e6b516035642b62b547a8cd1365fb97756e8bff723b4da35f3b01c20679",
+        "statement": "Das Zeichen bleibt durch Narbengewebe sichtbar.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://app.pferd-aktuell.de/turniersport/turnierpferd/equidenpass/equidenpass",
+        "source_title": "FN – Equidenpass",
+        "evidence_text": "Ziel ist eine eindeutige Identifikation der Pferde und Ponys",
+        "evidence_text_sha256": "0ba7ac82f9ea8185659c6938805b9dd3a005909c44089937e3b70eb460693dcb",
+        "statement": "Der Equidenpass dient der eindeutigen Identifikation von Pferden und Ponys.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://app.pferd-aktuell.de/turniersport/turnierpferd/equidenpass/equidenpass",
+        "source_title": "FN – Equidenpass",
+        "evidence_text": "der bei jedem Transport mitgeführt werden muss.",
+        "evidence_text_sha256": "c917ca90dccb0e76f2de8e584ebcf956ddb0f11183f71eac6b5d20e084990db0",
+        "statement": "Der Equidenpass muss laut FN bei jedem Transport mitgeführt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdewissen-grundlagen/",
+        "anchor": "Pferdewissen & Grundlagen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-versicherungen-und-recht/",
+        "anchor": "Versicherungen & Recht",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdewissen-grundlagen/",
+        "active": true,
+        "official_name": "Pferdewissen & Grundlagen"
+      },
+      {
+        "href": "/wissen/wissen-versicherungen-und-recht/",
+        "active": true,
+        "official_name": "Versicherungen & Recht"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdewissen-grundlagen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Brandzeichen",
+      "Brand",
+      "Zucht",
+      "Narbe",
+      "Identifikation",
+      "Equidenpass",
+      "Recht",
+      "Versicherungen & Recht"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
