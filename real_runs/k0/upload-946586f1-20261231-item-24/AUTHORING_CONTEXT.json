@@ -18,17 +18,12 @@
         {
           "source_url": "https://www.marstall.de/lein-oel/1liter",
           "source_title": "Marstall – Lein-Öl"
-        },
-        {
-          "source_url": "https://www.agrobs.de/de/wissen-beratung/themenwelt/energiequellen-in-der-pferdefuetterung-598/",
-          "source_title": "Agrobs – Energiequellen"
         }
       ],
       "claims": [
         "Das beschriebene Leinöl enthält mehrfach ungesättigte Omega-3-Fettsäuren und Vitamin E.",
         "Der Hersteller empfiehlt ein langsames Anfüttern über fünf bis sieben Tage.",
-        "Das beschriebene Öl ist kaltgepresst.",
-        "Fett ist ein Energieträger mit besonders hoher Energiedichte."
+        "Das beschriebene Öl ist kaltgepresst."
       ],
       "fresh_research_reference_date": "2027-01-01"
     },
@@ -52,7 +47,6 @@
         "Das beschriebene Leinöl enthält mehrfach ungesättigte Omega-3-Fettsäuren und Vitamin E.",
         "Der Hersteller empfiehlt ein langsames Anfüttern über fünf bis sieben Tage.",
         "Das beschriebene Öl ist kaltgepresst.",
-        "Fett ist ein Energieträger mit besonders hoher Energiedichte.",
         "Öle für Pferde: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
       ]
     },
@@ -89,30 +83,17 @@
         "article_types": [
           "Beratung"
         ]
-      },
-      "F4": {
-        "source_url": "https://www.agrobs.de/de/wissen-beratung/themenwelt/energiequellen-in-der-pferdefuetterung-598/",
-        "source_title": "Agrobs – Energiequellen",
-        "evidence_text": "Von allen Energieträgern hat Fett nämlich die allerhöchste Energiedichte.",
-        "evidence_text_sha256": "19a8a5c765d05ec6a2b4c10f0f623cd4e063f93fb6e479789d9ce9477b8e18d6",
-        "statement": "Fett ist ein Energieträger mit besonders hoher Energiedichte.",
-        "claim_status": "FULLY_SUPPORTED",
-        "article_types": [
-          "Beratung"
-        ]
       }
     },
     "required_fact_ids": [
       "F1",
       "F2",
-      "F3",
-      "F4"
+      "F3"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
-      "F3",
-      "F4"
+      "F3"
     ],
     "bound_links": [
       {
