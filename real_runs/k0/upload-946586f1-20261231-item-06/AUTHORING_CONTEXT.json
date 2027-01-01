@@ -16,20 +16,15 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://de.wikipedia.org/wiki/Islandpferd",
-          "source_title": "Islandpferd"
-        },
-        {
-          "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
-          "source_title": "Handbuch für gute Tierwohlpraxis"
+          "source_url": "https://app.pferd-aktuell.de/pferdezucht/ponys/ponyrassen/islandpferd",
+          "source_title": "FN – islandpferd"
         }
       ],
       "claims": [
-        "Islandpferde verfügen zusätzlich zu Schritt, Trab und Galopp über den genetisch angelegten Tölt.",
-        "Einige Islandpferde beherrschen zusätzlich den Passgang.",
-        "Der Tölt hängt von Gangveranlagung und Ausbildungsstand ab.",
-        "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
-        "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben."
+        "Die FN bezeichnet Islandpferde als Fünfgänger.",
+        "Islandpferde sind an das Leben in großen Herden gewöhnt.",
+        "Das Islandpferd entwickelt im Herbst dichtes Fell mit langem Deckhaar.",
+        "Islandpferde zeichnen sich durch Genügsamkeit in der Fütterung aus."
       ],
       "fresh_research_reference_date": "2027-01-01"
     },
@@ -50,65 +45,53 @@
     "type_meta": {
       "decision_goal": "Porträt des Islandpferds mit Rassemerkmalen, Herkunft, Gangarten und geeigneter Haltung.",
       "decision_criteria": [
-        "Islandpferde verfügen zusätzlich zu Schritt, Trab und Galopp über den genetisch angelegten Tölt.",
-        "Einige Islandpferde beherrschen zusätzlich den Passgang.",
-        "Der Tölt hängt von Gangveranlagung und Ausbildungsstand ab.",
-        "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
-        "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben.",
+        "Die FN bezeichnet Islandpferde als Fünfgänger.",
+        "Islandpferde sind an das Leben in großen Herden gewöhnt.",
+        "Das Islandpferd entwickelt im Herbst dichtes Fell mit langem Deckhaar.",
+        "Islandpferde zeichnen sich durch Genügsamkeit in der Fütterung aus.",
         "Haltungsberatung: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
       ]
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://de.wikipedia.org/wiki/Islandpferd",
-        "source_title": "Islandpferd",
-        "evidence_text": "zusätzlich über die genetisch fixierte Gangart Tölt",
-        "evidence_text_sha256": "818ca64e075b5705f930e76796a3d49c3716cd462d9af1837a596bd1c8dd6685",
-        "statement": "Islandpferde verfügen zusätzlich zu Schritt, Trab und Galopp über den genetisch angelegten Tölt.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/ponys/ponyrassen/islandpferd",
+        "source_title": "FN – islandpferd",
+        "evidence_text": "Die Fünfgänger von der Insel aus Feuer und Eis",
+        "evidence_text_sha256": "a2f6e576612f8de80f1c078950d1f9908b63425f3ef65538c13ce80b8992c03e",
+        "statement": "Die FN bezeichnet Islandpferde als Fünfgänger.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://de.wikipedia.org/wiki/Islandpferd",
-        "source_title": "Islandpferd",
-        "evidence_text": "Einige Islandpferde beherrschen über den Tölt hinaus den Passgang",
-        "evidence_text_sha256": "7d253d33c30d7f07f1bb97a19e7cb39a3d40f321e8ffec42cfdf037e9aefb058",
-        "statement": "Einige Islandpferde beherrschen zusätzlich den Passgang.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/ponys/ponyrassen/islandpferd",
+        "source_title": "FN – islandpferd",
+        "evidence_text": "im großen Herdenverband zu leben",
+        "evidence_text_sha256": "09abbe64020e991639abee21dc0fd6dba6953d5d6f880584567514d37cc7e02c",
+        "statement": "Islandpferde sind an das Leben in großen Herden gewöhnt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://de.wikipedia.org/wiki/Islandpferd",
-        "source_title": "Islandpferd",
-        "evidence_text": "Tölt kann – je nach Gangveranlagung und Ausbildungsstand des Pferdes",
-        "evidence_text_sha256": "359a0506fc0aeee00af3a076f969057e74bf8f595890c54609890a5ddd071105",
-        "statement": "Der Tölt hängt von Gangveranlagung und Ausbildungsstand ab.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/ponys/ponyrassen/islandpferd",
+        "source_title": "FN – islandpferd",
+        "evidence_text": "Das in den Herbstmonaten wachsende dichte Fell mit dem langen Deckhaar",
+        "evidence_text_sha256": "87349107a532eb5982c4508f9cb31725fbdd333f787dfe93860f3b0380c82ab0",
+        "statement": "Das Islandpferd entwickelt im Herbst dichtes Fell mit langem Deckhaar.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F4": {
-        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
-        "source_title": "Handbuch für gute Tierwohlpraxis",
-        "evidence_text": "die Liegestelle trocken sein",
-        "evidence_text_sha256": "9cab51288ad03972fabf6f678b9ad2a60543bf7cec7a7784d069a8f10e548d1b",
-        "statement": "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
-        "claim_status": "FULLY_SUPPORTED",
-        "article_types": [
-          "Beratung"
-        ]
-      },
-      "F5": {
-        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
-        "source_title": "Handbuch für gute Tierwohlpraxis",
-        "evidence_text": "jedem Pferd so viel Platz zu geben, dass es seine Privatsphäre wahren kann",
-        "evidence_text_sha256": "15a40214853c95c98c3b04501ddcd23abcf166070b0404d73f317bfad068a587",
-        "statement": "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/ponys/ponyrassen/islandpferd",
+        "source_title": "FN – islandpferd",
+        "evidence_text": "Genügsamkeit bezüglich der Fütterung",
+        "evidence_text_sha256": "a60950116517b9142435ed51b3a98ce01262a88780bd1f3466ae4122bbba24fe",
+        "statement": "Islandpferde zeichnen sich durch Genügsamkeit in der Fütterung aus.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
@@ -119,15 +102,13 @@
       "F1",
       "F2",
       "F3",
-      "F4",
-      "F5"
+      "F4"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
       "F3",
-      "F4",
-      "F5"
+      "F4"
     ],
     "bound_links": [
       {
