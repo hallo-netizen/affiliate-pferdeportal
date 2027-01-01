@@ -1,0 +1,26 @@
+{
+  "contract": "K0_RESEARCH_RETURN_V1",
+  "status": "REPAIR_REQUIRED",
+  "owner": "SAME_RESEARCH_OWNER",
+  "identity": {
+    "title": "Halfter für Pferde und ihre unterschiedlichen Einsatzbereiche",
+    "target_keyword": "halfter für pferde",
+    "category": "ausruestung-grundlagen-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "764dcadeabda6c7a3367d1fb4df72d8fbdb66d84f8ea8cd3babd258898165769"
+  },
+  "run_instance_id": "run:5f428ddd3827f25565dbd7f6",
+  "return_to": "AUTHORING_CONTEXT.json",
+  "issues": [
+    {
+      "fact_id": "F1",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    },
+    {
+      "fact_id": "F2",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    }
+  ],
+  "next_action": "RESEARCH_AGAIN_OR_PROVE_ORIGINAL_SOURCE_AND_RESUBMIT_SAME_RUN",
+  "publish_allowed": false
+}
