@@ -1,0 +1,183 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Fortpflanzung bei Pferden von der Rosse bis zur Geburt",
+    "target_keyword": "fortpflanzung pferde",
+    "category": "pferdewissen-grundlagen",
+    "article_type": "Beratung",
+    "plan_slot": "9ef5451f05544cd82dcf6f37b7c41e901a2e460efd0456b7dede27da08dda8ab"
+  },
+  "content_profile": {
+    "search_intent": "Biologische Fortpflanzung der Pferde als Gesamtzyklus mit Rosse, Befruchtung, Trächtigkeit und Geburt im Überblick."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/breeding-in-horse-reproduction",
+          "source_title": "MSD – Breeding"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/the-early-postpartum-period-in-the-mare",
+          "source_title": "MSD – Early postpartum"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/parturition-in-horses",
+          "source_title": "MSD – Parturition"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/emergency-medicine-and-critical-care/emergency-medicine-in-horses/intensive-care-and-emergencies-in-neonatal-foals",
+          "source_title": "MSD – Neonatal Foals"
+        }
+      ],
+      "claims": [
+        "Der Eisprung erfolgt bis 48 Stunden vor dem Ende der Rosse.",
+        "Die durchschnittliche Trächtigkeit dauert etwa 340 Tage.",
+        "Die Biestmilch enthält Antikörper für die passive Immunität des neugeborenen Fohlens.",
+        "Die meisten Fohlen sollen innerhalb einer Stunde stehen und bis zwei Stunden nach Geburt trinken."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "fortpflanzung pferde",
+      "topic": "Fortpflanzung bei Pferden von der Rosse bis zur Geburt",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdewissen-grundlagen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Biologische Fortpflanzung der Pferde als Gesamtzyklus mit Rosse, Befruchtung, Trächtigkeit und Geburt im Überblick.",
+      "decision_criteria": [
+        "Der Eisprung erfolgt bis 48 Stunden vor dem Ende der Rosse.",
+        "Die durchschnittliche Trächtigkeit dauert etwa 340 Tage.",
+        "Die Biestmilch enthält Antikörper für die passive Immunität des neugeborenen Fohlens.",
+        "Die meisten Fohlen sollen innerhalb einer Stunde stehen und bis zwei Stunden nach Geburt trinken.",
+        "Haltungsberatung: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/breeding-in-horse-reproduction",
+        "source_title": "MSD – Breeding",
+        "evidence_text": "Mares ovulate 0–48 hours before the end of estrus.",
+        "evidence_text_sha256": "0837850806d28df47c585a37a27cbe243fdedd85b780d97e8217cc59dc51094a",
+        "statement": "Der Eisprung erfolgt bis 48 Stunden vor dem Ende der Rosse.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/the-early-postpartum-period-in-the-mare",
+        "source_title": "MSD – Early postpartum",
+        "evidence_text": "Horses have an average gestation length of approximately 340 days",
+        "evidence_text_sha256": "60836382bc37866daff65c5eeb27670be1fd1d85a76fbdd067f72bb090dd51f5",
+        "statement": "Die durchschnittliche Trächtigkeit dauert etwa 340 Tage.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/parturition-in-horses",
+        "source_title": "MSD – Parturition",
+        "evidence_text": "Antibodies will be sequestered in colostrum for passive immunity in the newborn.",
+        "evidence_text_sha256": "0117e7f28347032a236797f157e7571b38b19c5ff5c448720c9a8171c3849eb9",
+        "statement": "Die Biestmilch enthält Antikörper für die passive Immunität des neugeborenen Fohlens.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.msdvetmanual.com/emergency-medicine-and-critical-care/emergency-medicine-in-horses/intensive-care-and-emergencies-in-neonatal-foals",
+        "source_title": "MSD – Neonatal Foals",
+        "evidence_text": "most should stand on their own within 1 hour and nurse by 2 hours.",
+        "evidence_text_sha256": "a4e0c43354aa42937a7797719942015cfb137f833895c16d315a02e3cdd41cd4",
+        "statement": "Die meisten Fohlen sollen innerhalb einer Stunde stehen und bis zwei Stunden nach Geburt trinken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdewissen-grundlagen/",
+        "anchor": "Pferdewissen & Grundlagen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-beratung-und-partner/haltungsberatung/",
+        "anchor": "Haltungsberatung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdewissen-grundlagen/",
+        "active": true,
+        "official_name": "Pferdewissen & Grundlagen"
+      },
+      {
+        "href": "/wissen/wissen-beratung-und-partner/haltungsberatung/",
+        "active": true,
+        "official_name": "Haltungsberatung"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdewissen-grundlagen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Rosse",
+      "Eisprung",
+      "Trächtigkeit",
+      "Geburt",
+      "Stute",
+      "Fohlen",
+      "Haltungsberatung",
+      "Haltungsberatung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}

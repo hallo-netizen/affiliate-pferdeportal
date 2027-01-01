@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Fortpflanzung bei Pferden von der Rosse bis zur Geburt",
+      "target_keyword": "fortpflanzung pferde",
+      "category": "pferdewissen-grundlagen",
+      "article_type": "Beratung",
+      "plan_slot": "9ef5451f05544cd82dcf6f37b7c41e901a2e460efd0456b7dede27da08dda8ab"
+    }
+  ],
+  "batch_sha256": "4d62a16144ca2e75da671557babf65afca80a937d88cd4991c666db1a932fa59"
+}
