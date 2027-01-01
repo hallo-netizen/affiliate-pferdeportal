@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie Pferde galoppieren und sich dabei bewegen",
+      "target_keyword": "pferde galoppieren",
+      "category": "pferde-verstehen",
+      "article_type": "Beratung",
+      "plan_slot": "44d8cc0a48a0f282c7012b4216bdcf8839d540083af4a57e1fadde5dd39d1858"
+    }
+  ],
+  "batch_sha256": "f8613e464879eb419cb76b24b58cf982834a49005f50fdb6158b579e0bf272b0"
+}

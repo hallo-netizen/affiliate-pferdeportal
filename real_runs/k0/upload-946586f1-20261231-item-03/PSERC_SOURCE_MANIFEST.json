@@ -1,0 +1,532 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 27,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Die natürliche Paarung von Pferden",
+        "target_keyword": "pferde paarung",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "Beratung",
+        "plan_slot": "24a86da19aabcc5720b5fe0ea9d6da276fe64720d3af5a281ad103ebbaeb0eb8"
+      },
+      {
+        "title": "Sicherheitsweste und Rückenprotektor beim Reiten im Vergleich",
+        "target_keyword": "Ist es besser, eine Sicherheitsweste oder einen Rückenprotektor beim Reiten zu tragen?",
+        "category": "sicherheitswesten-vergleich",
+        "article_type": "Vergleich",
+        "plan_slot": "aa776301d42c7c2bcf79dff1c4acbeec0f86310b83c444b409c8f776c5c6b80c"
+      },
+      {
+        "title": "Wie Pferde galoppieren und sich dabei bewegen",
+        "target_keyword": "pferde galoppieren",
+        "category": "pferde-verstehen",
+        "article_type": "Beratung",
+        "plan_slot": "44d8cc0a48a0f282c7012b4216bdcf8839d540083af4a57e1fadde5dd39d1858"
+      },
+      {
+        "title": "Was bedeutet Level 3 bei Reitwesten?",
+        "target_keyword": "Was bedeutet Level 3 bei Reitwesten?",
+        "category": "sicherheitswesten-faq",
+        "article_type": "FAQ",
+        "plan_slot": "31090acf71393ea7244d8ee9ab0b768815005e1bf8de751f8e54b77bdf5968c6"
+      },
+      {
+        "title": "Trakehner als Sportpferde und ihre Rassemerkmale",
+        "target_keyword": "pferde trakehner",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "1aac209890cad6969cf4dbb487743301b3a741ff400b43868e19432ba84f2848"
+      },
+      {
+        "title": "Isländer mit ihren besonderen Gangarten und Haltungsbedürfnissen",
+        "target_keyword": "pferde isländer",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "f822e971f724a2db9773449c8bbcfa5d5024a9d3dac81efb618c35a37d2b4efb"
+      },
+      {
+        "title": "Für welche Muskeln ist Reiten gut?",
+        "target_keyword": "Für welche Muskeln ist Reiten gut?",
+        "category": "ausbildung-reitweisen",
+        "article_type": "FAQ",
+        "plan_slot": "c71bd174be6011c7678aceda6dad8bd49b7df6535d4b72a16b36347b11c31301"
+      },
+      {
+        "title": "Einstreu für Pferde im Vergleich",
+        "target_keyword": "einstreu pferde",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "Vergleich",
+        "plan_slot": "46eb4a246d2a109defcaa1237b1e6cb5f455aa03400de5080cfb30476add0138"
+      },
+      {
+        "title": "Wie schlafen Pferde?",
+        "target_keyword": "Wie schlafen pferde?",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "c964776bdd6258c365860ca2d336ae5365b7602433d7550ee3132182c1903107"
+      },
+      {
+        "title": "Wie sich Pferdefohlen entwickeln und was sie brauchen",
+        "target_keyword": "pferde fohlen",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "Beratung",
+        "plan_slot": "305fe941294f6e524d845d263cd061abd2c226399868d32265b48c5c122a868c"
+      },
+      {
+        "title": "Was spricht für und gegen eine Airbagweste beim Reiten?",
+        "target_keyword": "Welche Vor- und Nachteile hat eine Airbag-Weste beim Reiten?",
+        "category": "sicherheitswesten-faq",
+        "article_type": "FAQ",
+        "plan_slot": "c7cff2577cc055d43834900d6d10589f81401fa2a692d835b3a6d2031ee14b6c"
+      },
+      {
+        "title": "Fortpflanzung bei Pferden von der Rosse bis zur Geburt",
+        "target_keyword": "fortpflanzung pferde",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "Beratung",
+        "plan_slot": "9ef5451f05544cd82dcf6f37b7c41e901a2e460efd0456b7dede27da08dda8ab"
+      },
+      {
+        "title": "Konikpferde und ihre Herkunft aus Polen",
+        "target_keyword": "konik-pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "94b2bde32b81ada2eb570724fd96d1557816a73b5a7b95c6be6010a2f9c838f6"
+      },
+      {
+        "title": "Schwarzwälder Pferde als vielseitige Kaltblüter",
+        "target_keyword": "schwarzwälder pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "f69227b95aa8ad6151f292769d73e99abe20e868700983897a05d416f6081fc7"
+      },
+      {
+        "title": "Mongolische Pferde in ihrer traditionellen Haltungsumgebung",
+        "target_keyword": "mongolische pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "12e722fa893ff1c89d7d8d34421561eae7a4a90eb4aa043390b8b8418384760c"
+      },
+      {
+        "title": "Falben bei Pferden an ihrer Fellfarbe erkennen",
+        "target_keyword": "falben pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "eacf3660b7494b5ba6bbd7a02f770db394a705532ee343c8745a10fe5dec43aa"
+      },
+      {
+        "title": "Warum wiehern Pferde?",
+        "target_keyword": "pferde wiehern",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "2f96a501fa75c8762f2389488008227177f68643cc2873c629f5e5e0ae0f2efe"
+      },
+      {
+        "title": "Schwarzkümmelöl in der Fütterung von Pferden",
+        "target_keyword": "schwarzkümmelöl für pferde",
+        "category": "oele-fuer-pferde-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "891d669f45e7632c9e3dbd8585afbb3e354b1e5dc66f00462c2479d92c478820"
+      },
+      {
+        "title": "Wann ist eine Reitschutzweste sinnvoll?",
+        "target_keyword": "Ist eine Reitschutzweste sinnvoll?",
+        "category": "sicherheitswesten-faq",
+        "article_type": "FAQ",
+        "plan_slot": "e2f7d531e8b4070f4d3a719233e1cac028cef1ad4e6fecc3d0a4680edb9dd47b"
+      },
+      {
+        "title": "Halfter für Pferde und ihre unterschiedlichen Einsatzbereiche",
+        "target_keyword": "halfter für pferde",
+        "category": "ausruestung-grundlagen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "764dcadeabda6c7a3367d1fb4df72d8fbdb66d84f8ea8cd3babd258898165769"
+      },
+      {
+        "title": "Das Alter von Pferden und ihre Lebensphasen",
+        "target_keyword": "pferde alter",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "Beratung",
+        "plan_slot": "8db47e93e9b7d419efe439e20ff7c8d2ad190213d3bb3266ee509ec6edefac0c"
+      },
+      {
+        "title": "Muskelaufbau beim Pferd durch abgestimmtes Training",
+        "target_keyword": "muskelaufbau pferde",
+        "category": "ausbildung-reitweisen",
+        "article_type": "Beratung",
+        "plan_slot": "b4f6863d2b275eff8fa4a500b1eb311b69e4e28e06940ab5ded726167d00ed71"
+      },
+      {
+        "title": "Kaltblutpferde mit ihren typischen Eigenschaften und Einsatzmöglichkeiten",
+        "target_keyword": "kaltblüter pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "c1a91317b299080476b1d56f44124944071db7df10b2768b7f8c137793f08c59"
+      },
+      {
+        "title": "Leinöl als Bestandteil der Pferdefütterung",
+        "target_keyword": "leinöl für pferde",
+        "category": "oele-fuer-pferde-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "729f8668db6d4b3c48446f0a5e1aa47a54c239f7447cd1b1d33a22288b7f8f35"
+      },
+      {
+        "title": "Farben von Pferden und ihre Erkennungsmerkmale",
+        "target_keyword": "pferde farben",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "d0f3c141c6ce0d162f92970246ba40633279d5c4b78fd403e4494db744a39bfe"
+      },
+      {
+        "title": "Was Brandzeichen über Pferde verraten",
+        "target_keyword": "brandzeichen pferde",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "Beratung",
+        "plan_slot": "861829accdabb94afb7398fa95aa0cecc5f813b15c55f695a7ecd0e46af53ab9"
+      },
+      {
+        "title": "Haflinger von der Herkunft bis zur heutigen Nutzung",
+        "target_keyword": "haflinger pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "cfbc34043cc528943f31441da203c27c62dc3025392ca603d5c74eaf970d39b9"
+      }
+    ],
+    "batch_sha256": "946586f1f0d1a179f74b08440f11b4386481671315fc5c2096267a6c8e16dd39"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Die natürliche Paarung von Pferden",
+        "target_keyword": "pferde paarung",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "Beratung",
+        "plan_slot": "24a86da19aabcc5720b5fe0ea9d6da276fe64720d3af5a281ad103ebbaeb0eb8"
+      },
+      "order_id": "TXE-78ec373ef6c9ba85ddd64afec5e86634",
+      "article_id": "article:537e651d10fbc5b69bb9da11",
+      "search_intent": "Wie die Paarung von Hengst und Stute natürlicherweise abläuft und welche Voraussetzungen für eine verantwortungsvolle Betreuung gelten; keine Anleitung zur eigenständigen Zucht."
+    },
+    {
+      "metadata_binding": {
+        "title": "Sicherheitsweste und Rückenprotektor beim Reiten im Vergleich",
+        "target_keyword": "Ist es besser, eine Sicherheitsweste oder einen Rückenprotektor beim Reiten zu tragen?",
+        "category": "sicherheitswesten-vergleich",
+        "article_type": "Vergleich",
+        "plan_slot": "aa776301d42c7c2bcf79dff1c4acbeec0f86310b83c444b409c8f776c5c6b80c"
+      },
+      "order_id": "TXE-72cd687ae1c7cb06ef1ece672ccecb30",
+      "article_id": "article:f8158beadb184768cc448509",
+      "search_intent": "Unterschiede zwischen Sicherheitsweste und Rückenprotektor beim Reiten, Schutzbereiche und Grenzen je Einsatz."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie Pferde galoppieren und sich dabei bewegen",
+        "target_keyword": "pferde galoppieren",
+        "category": "pferde-verstehen",
+        "article_type": "Beratung",
+        "plan_slot": "44d8cc0a48a0f282c7012b4216bdcf8839d540083af4a57e1fadde5dd39d1858"
+      },
+      "order_id": "TXE-a83cbb23764e9e573b5b4d9e1793ab8a",
+      "article_id": "article:253f3c38f2dd9a70d0f869a2",
+      "search_intent": "Bewegungsablauf des Galopps bei Pferden und seine Unterscheidung von anderen Gangarten."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was bedeutet Level 3 bei Reitwesten?",
+        "target_keyword": "Was bedeutet Level 3 bei Reitwesten?",
+        "category": "sicherheitswesten-faq",
+        "article_type": "FAQ",
+        "plan_slot": "31090acf71393ea7244d8ee9ab0b768815005e1bf8de751f8e54b77bdf5968c6"
+      },
+      "order_id": "TXE-b564d7c5e9766e92474af281c3cb497a",
+      "article_id": "article:3bd6f975cf515e56f487b0ec",
+      "search_intent": "Bedeutung von Level 3 bei Reitwesten und der zugehörigen Schutzklasse, ohne eine allgemeine Produktfreigabe."
+    },
+    {
+      "metadata_binding": {
+        "title": "Trakehner als Sportpferde und ihre Rassemerkmale",
+        "target_keyword": "pferde trakehner",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "1aac209890cad6969cf4dbb487743301b3a741ff400b43868e19432ba84f2848"
+      },
+      "order_id": "TXE-3da06d6b81617e58ea54b8f83a4e59f3",
+      "article_id": "article:171192b6505717bec337495f",
+      "search_intent": "Rasseporträt des Trakehners mit Herkunft, körperlichen Merkmalen, typischen Einsatzbereichen und individuellen Bedürfnissen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Isländer mit ihren besonderen Gangarten und Haltungsbedürfnissen",
+        "target_keyword": "pferde isländer",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "f822e971f724a2db9773449c8bbcfa5d5024a9d3dac81efb618c35a37d2b4efb"
+      },
+      "order_id": "TXE-c464627a19944a1a858576adfb6e58c6",
+      "article_id": "article:10038fee700f5d3f1b341401",
+      "search_intent": "Porträt des Islandpferds mit Rassemerkmalen, Herkunft, Gangarten und geeigneter Haltung."
+    },
+    {
+      "metadata_binding": {
+        "title": "Für welche Muskeln ist Reiten gut?",
+        "target_keyword": "Für welche Muskeln ist Reiten gut?",
+        "category": "ausbildung-reitweisen",
+        "article_type": "FAQ",
+        "plan_slot": "c71bd174be6011c7678aceda6dad8bd49b7df6535d4b72a16b36347b11c31301"
+      },
+      "order_id": "TXE-4e8f70509956187e7b54c5507d905f58",
+      "article_id": "article:f4eaa9871d5c948c6d299eb6",
+      "search_intent": "Welche Muskelgruppen beim Reiten am Menschen beansprucht werden und wie die Beanspruchung von Sitz und Tätigkeit abhängt."
+    },
+    {
+      "metadata_binding": {
+        "title": "Einstreu für Pferde im Vergleich",
+        "target_keyword": "einstreu pferde",
+        "category": "alltags-pferde-haltungsformen",
+        "article_type": "Vergleich",
+        "plan_slot": "46eb4a246d2a109defcaa1237b1e6cb5f455aa03400de5080cfb30476add0138"
+      },
+      "order_id": "TXE-1b1a64f58f047ba5c7f50aa83e0b92f2",
+      "article_id": "article:486324e33f653c1ce99d36ec",
+      "search_intent": "Unterschiede gebräuchlicher Einstreuarten für Pferdeboxen und ihre Eignung im Alltag hinsichtlich Hygiene, Liegefläche und Arbeitsabläufen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie schlafen Pferde?",
+        "target_keyword": "Wie schlafen pferde?",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "c964776bdd6258c365860ca2d336ae5365b7602433d7550ee3132182c1903107"
+      },
+      "order_id": "TXE-f1e9eb91ba86b170f0fa4b3bc53d5034",
+      "article_id": "article:6a947d3867b69e680986b7db",
+      "search_intent": "Wie Pferde stehen oder liegen, wenn sie ruhen und schlafen, und welchen Einfluss geeignete Ruhebedingungen haben."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wie sich Pferdefohlen entwickeln und was sie brauchen",
+        "target_keyword": "pferde fohlen",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "Beratung",
+        "plan_slot": "305fe941294f6e524d845d263cd061abd2c226399868d32265b48c5c122a868c"
+      },
+      "order_id": "TXE-5ac13333cfca999e1b7deaa4c042b5fb",
+      "article_id": "article:260da70ad1edaa0851d064ad",
+      "search_intent": "Entwicklung eines Fohlens und wichtige Bedürfnisse in der frühen Lebensphase."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was spricht für und gegen eine Airbagweste beim Reiten?",
+        "target_keyword": "Welche Vor- und Nachteile hat eine Airbag-Weste beim Reiten?",
+        "category": "sicherheitswesten-faq",
+        "article_type": "FAQ",
+        "plan_slot": "c7cff2577cc055d43834900d6d10589f81401fa2a692d835b3a6d2031ee14b6c"
+      },
+      "order_id": "TXE-cf1ee4876f3ebe91d22b3b65a943dcc2",
+      "article_id": "article:ec3a282ac0c28b36a1331077",
+      "search_intent": "Was eine Airbagweste beim Reiten leisten kann, welche Grenzen sie hat und welche praktischen Vor- und Nachteile zu beachten sind."
+    },
+    {
+      "metadata_binding": {
+        "title": "Fortpflanzung bei Pferden von der Rosse bis zur Geburt",
+        "target_keyword": "fortpflanzung pferde",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "Beratung",
+        "plan_slot": "9ef5451f05544cd82dcf6f37b7c41e901a2e460efd0456b7dede27da08dda8ab"
+      },
+      "order_id": "TXE-2db6361efe79c226f5c904c33be97834",
+      "article_id": "article:f3e585c94368233147603580",
+      "search_intent": "Biologische Fortpflanzung der Pferde als Gesamtzyklus mit Rosse, Befruchtung, Trächtigkeit und Geburt im Überblick."
+    },
+    {
+      "metadata_binding": {
+        "title": "Konikpferde und ihre Herkunft aus Polen",
+        "target_keyword": "konik-pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "94b2bde32b81ada2eb570724fd96d1557816a73b5a7b95c6be6010a2f9c838f6"
+      },
+      "order_id": "TXE-e51ee0de8b10d8b7d4ae51a2c62140ee",
+      "article_id": "article:50c56e89d15653f7a95adb42",
+      "search_intent": "Rasseporträt des Koniks mit Herkunft, Merkmalen, Einsatzbereichen und Haltungsbedarf."
+    },
+    {
+      "metadata_binding": {
+        "title": "Schwarzwälder Pferde als vielseitige Kaltblüter",
+        "target_keyword": "schwarzwälder pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "f69227b95aa8ad6151f292769d73e99abe20e868700983897a05d416f6081fc7"
+      },
+      "order_id": "TXE-ded91e8cec402cba4c16d89150db0be9",
+      "article_id": "article:d79d501247a198980d4c2add",
+      "search_intent": "Rasseporträt des Schwarzwälder Kaltbluts mit Herkunft, Merkmalen und Nutzung."
+    },
+    {
+      "metadata_binding": {
+        "title": "Mongolische Pferde in ihrer traditionellen Haltungsumgebung",
+        "target_keyword": "mongolische pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "12e722fa893ff1c89d7d8d34421561eae7a4a90eb4aa043390b8b8418384760c"
+      },
+      "order_id": "TXE-ebd8eaeaac6cd3429f31ca471af631f8",
+      "article_id": "article:034927af93ca3f021c5b8b88",
+      "search_intent": "Mongolische Pferde als regionalen Pferdetyp kennenlernen, mit Herkunft, körperlichen Merkmalen und traditioneller Haltungsform."
+    },
+    {
+      "metadata_binding": {
+        "title": "Falben bei Pferden an ihrer Fellfarbe erkennen",
+        "target_keyword": "falben pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "eacf3660b7494b5ba6bbd7a02f770db394a705532ee343c8745a10fe5dec43aa"
+      },
+      "order_id": "TXE-512dd0dd9b5ac8aa13a9797bc328fd25",
+      "article_id": "article:e0d1b2df0d3d0eece7a8f911",
+      "search_intent": "Was Falben bei Pferden kennzeichnet und wie sich ihre Fellfarbe von ähnlichen Färbungen unterscheidet."
+    },
+    {
+      "metadata_binding": {
+        "title": "Warum wiehern Pferde?",
+        "target_keyword": "pferde wiehern",
+        "category": "pferde-verstehen",
+        "article_type": "FAQ",
+        "plan_slot": "2f96a501fa75c8762f2389488008227177f68643cc2873c629f5e5e0ae0f2efe"
+      },
+      "order_id": "TXE-9c9e64b65d04b9715656195fa3f3aa75",
+      "article_id": "article:9d585e02bccac1e1f5910430",
+      "search_intent": "Warum Pferde wiehern und in welchen Kommunikationssituationen das Wiehern auftritt."
+    },
+    {
+      "metadata_binding": {
+        "title": "Schwarzkümmelöl in der Fütterung von Pferden",
+        "target_keyword": "schwarzkümmelöl für pferde",
+        "category": "oele-fuer-pferde-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "891d669f45e7632c9e3dbd8585afbb3e354b1e5dc66f00462c2479d92c478820"
+      },
+      "order_id": "TXE-45732af9bc17645f1c561c83602c2f7b",
+      "article_id": "article:85e27b8e6a9125d100781fab",
+      "search_intent": "Schwarzkümmelöl als mögliches Futteröl für Pferde fachlich einordnen, Zusammensetzung und Grenzen ohne pauschale Heilaussagen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Wann ist eine Reitschutzweste sinnvoll?",
+        "target_keyword": "Ist eine Reitschutzweste sinnvoll?",
+        "category": "sicherheitswesten-faq",
+        "article_type": "FAQ",
+        "plan_slot": "e2f7d531e8b4070f4d3a719233e1cac028cef1ad4e6fecc3d0a4680edb9dd47b"
+      },
+      "order_id": "TXE-fc716dc31f177d9c7f9a784b838a5244",
+      "article_id": "article:d8e438861a1fce41bd9f1384",
+      "search_intent": "Wann und wofür eine Reitschutzweste beim Reiten sinnvoll sein kann und wo ihre Schutzgrenzen liegen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Halfter für Pferde und ihre unterschiedlichen Einsatzbereiche",
+        "target_keyword": "halfter für pferde",
+        "category": "ausruestung-grundlagen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "764dcadeabda6c7a3367d1fb4df72d8fbdb66d84f8ea8cd3babd258898165769"
+      },
+      "order_id": "TXE-222dcb131385499d99db34a591cd2b49",
+      "article_id": "article:a3464067028eebdd4285b5a4",
+      "search_intent": "Arten von Halftern für Pferde und die Unterschiede ihrer vorgesehenen Aufgaben im täglichen Umgang verstehen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Das Alter von Pferden und ihre Lebensphasen",
+        "target_keyword": "pferde alter",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "Beratung",
+        "plan_slot": "8db47e93e9b7d419efe439e20ff7c8d2ad190213d3bb3266ee509ec6edefac0c"
+      },
+      "order_id": "TXE-fa9334620570c67bd92c6bd34d2e21f1",
+      "article_id": "article:1a3786826cf3bc69b37ab395",
+      "search_intent": "Pferdealter über die Lebensphasen hinweg, Lebenserwartung und Möglichkeiten der Altersbestimmung verstehen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Muskelaufbau beim Pferd durch abgestimmtes Training",
+        "target_keyword": "muskelaufbau pferde",
+        "category": "ausbildung-reitweisen",
+        "article_type": "Beratung",
+        "plan_slot": "b4f6863d2b275eff8fa4a500b1eb311b69e4e28e06940ab5ded726167d00ed71"
+      },
+      "order_id": "TXE-8d6dc0857e137b28cb04cdbf3eb62f40",
+      "article_id": "article:80b8df1da3f6860dc3733a2d",
+      "search_intent": "Wie sich Muskelaufbau beim Pferd in ein individuell geeignetes Training mit Bewegung und Erholung einfügt."
+    },
+    {
+      "metadata_binding": {
+        "title": "Kaltblutpferde mit ihren typischen Eigenschaften und Einsatzmöglichkeiten",
+        "target_keyword": "kaltblüter pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "c1a91317b299080476b1d56f44124944071db7df10b2768b7f8c137793f08c59"
+      },
+      "order_id": "TXE-9202ecd67a7c00b17d7f9bd4b3950f9a",
+      "article_id": "article:a7a7020f483214cb509e07bf",
+      "search_intent": "Kaltblutpferde als Typengruppe mit typischen Eigenschaften und Anforderungen kennenlernen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Leinöl als Bestandteil der Pferdefütterung",
+        "target_keyword": "leinöl für pferde",
+        "category": "oele-fuer-pferde-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "729f8668db6d4b3c48446f0a5e1aa47a54c239f7447cd1b1d33a22288b7f8f35"
+      },
+      "order_id": "TXE-dda1a4504c9490f04cef33ec249ca191",
+      "article_id": "article:d836cf2289125bf546228df7",
+      "search_intent": "Leinöl als Futterbestandteil für Pferde mit Eigenschaften, möglichen Einsatzbereichen und Grenzen verstehen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Farben von Pferden und ihre Erkennungsmerkmale",
+        "target_keyword": "pferde farben",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "d0f3c141c6ce0d162f92970246ba40633279d5c4b78fd403e4494db744a39bfe"
+      },
+      "order_id": "TXE-778235a08459cd288696e2a03ea49240",
+      "article_id": "article:8462d4804b07702ebbf955aa",
+      "search_intent": "Häufige Fellfarben von Pferden erkennen und voneinander unterscheiden."
+    },
+    {
+      "metadata_binding": {
+        "title": "Was Brandzeichen über Pferde verraten",
+        "target_keyword": "brandzeichen pferde",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "Beratung",
+        "plan_slot": "861829accdabb94afb7398fa95aa0cecc5f813b15c55f695a7ecd0e46af53ab9"
+      },
+      "order_id": "TXE-c37a4b41c04f30f7c0ed9c275fb5425d",
+      "article_id": "article:2ff9985d4dd5e39108144bc0",
+      "search_intent": "Bedeutung von Brandzeichen für die Identifikation von Pferden und Abgrenzung zu anderen Identifikationsmerkmalen."
+    },
+    {
+      "metadata_binding": {
+        "title": "Haflinger von der Herkunft bis zur heutigen Nutzung",
+        "target_keyword": "haflinger pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "cfbc34043cc528943f31441da203c27c62dc3025392ca603d5c74eaf970d39b9"
+      },
+      "order_id": "TXE-fafed7db5efa46b1436dbf1d73f01e5b",
+      "article_id": "article:63550eebb053e6764e7ebcc0",
+      "search_intent": "Rasseporträt des Haflingers mit Herkunft, Eigenschaften, Eignung und Haltungsbedarf."
+    }
+  ],
+  "manifest_sha256": "b6489848cbfdc47ae8d174d0c624f116e6063c0cc4dbe32b2d2aeffca1dd8474"
+}

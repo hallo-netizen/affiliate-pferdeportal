@@ -1,0 +1,156 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie Pferde galoppieren und sich dabei bewegen",
+    "target_keyword": "pferde galoppieren",
+    "category": "pferde-verstehen",
+    "article_type": "Beratung",
+    "plan_slot": "44d8cc0a48a0f282c7012b4216bdcf8839d540083af4a57e1fadde5dd39d1858"
+  },
+  "content_profile": {
+    "search_intent": "Bewegungsablauf des Galopps bei Pferden und seine Unterscheidung von anderen Gangarten."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://app.pferd-aktuell.de/ausbildung/ausbildung-des-pferdes/ausbildung-des-pferdes",
+          "source_title": "FN – Ausbildung des Pferdes"
+        }
+      ],
+      "claims": [
+        "Der Galopp ist ein Dreitakt mit sechs Phasen.",
+        "Das weiter vorgreifende seitliche Beinpaar unterscheidet Links- und Rechtsgalopp.",
+        "Ein dauerhaft falsches Tempo erschwert Gleichgewicht und Takt."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferde galoppieren",
+      "topic": "Wie Pferde galoppieren und sich dabei bewegen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Bewegungsablauf des Galopps bei Pferden und seine Unterscheidung von anderen Gangarten.",
+      "decision_criteria": [
+        "Der Galopp ist ein Dreitakt mit sechs Phasen.",
+        "Das weiter vorgreifende seitliche Beinpaar unterscheidet Links- und Rechtsgalopp.",
+        "Ein dauerhaft falsches Tempo erschwert Gleichgewicht und Takt.",
+        "Reitplatz Training: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://app.pferd-aktuell.de/ausbildung/ausbildung-des-pferdes/ausbildung-des-pferdes",
+        "source_title": "FN – Ausbildung des Pferdes",
+        "evidence_text": "Dreitakt in sechs Phasen",
+        "evidence_text_sha256": "e81d64be9e20b66b6dcbbec31f4e7988d0edcc1ec6c6d5e495e3771670149b5a",
+        "statement": "Der Galopp ist ein Dreitakt mit sechs Phasen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://app.pferd-aktuell.de/ausbildung/ausbildung-des-pferdes/ausbildung-des-pferdes",
+        "source_title": "FN – Ausbildung des Pferdes",
+        "evidence_text": "welches seitliche Beinpaar weiter vorgreift",
+        "evidence_text_sha256": "871a196ba569a4ff574b75026c7be3849adec477543f22134846b93874636f4b",
+        "statement": "Das weiter vorgreifende seitliche Beinpaar unterscheidet Links- und Rechtsgalopp.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://app.pferd-aktuell.de/ausbildung/ausbildung-des-pferdes/ausbildung-des-pferdes",
+        "source_title": "FN – Ausbildung des Pferdes",
+        "evidence_text": "Ein dauerhaft falsch gewähltes Tempo erschwert es dem Pferd, Gleichgewicht und Takt zu finden.",
+        "evidence_text_sha256": "1a4ac2a96e0f39f06f8fdddd359b4fd44ed4eabae3185cd736b53b0eb3bf6a42",
+        "statement": "Ein dauerhaft falsches Tempo erschwert Gleichgewicht und Takt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-verstehen/",
+        "anchor": "Pferde verstehen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/training/training-reitplatz-training/",
+        "anchor": "Reitplatz Training",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-verstehen/",
+        "active": true,
+        "official_name": "Pferde verstehen"
+      },
+      {
+        "href": "/training/training-reitplatz-training/",
+        "active": true,
+        "official_name": "Reitplatz Training"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Galopp",
+      "Takt",
+      "Gleichgewicht",
+      "Links-/Rechtsgalopp",
+      "Bewegung",
+      "Reitplatz",
+      "Training",
+      "Reitplatz Training"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
