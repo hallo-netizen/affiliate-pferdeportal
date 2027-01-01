@@ -1,0 +1,190 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Isländer mit ihren besonderen Gangarten und Haltungsbedürfnissen",
+    "target_keyword": "pferde isländer",
+    "category": "pferderassen-pferdetypen",
+    "article_type": "Beratung",
+    "plan_slot": "f822e971f724a2db9773449c8bbcfa5d5024a9d3dac81efb618c35a37d2b4efb"
+  },
+  "content_profile": {
+    "search_intent": "Porträt des Islandpferds mit Rassemerkmalen, Herkunft, Gangarten und geeigneter Haltung."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://de.wikipedia.org/wiki/Islandpferd",
+          "source_title": "Islandpferd"
+        },
+        {
+          "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
+          "source_title": "Handbuch für gute Tierwohlpraxis"
+        }
+      ],
+      "claims": [
+        "Islandpferde verfügen zusätzlich zu Schritt, Trab und Galopp über den genetisch angelegten Tölt.",
+        "Einige Islandpferde beherrschen zusätzlich den Passgang.",
+        "Der Tölt hängt von Gangveranlagung und Ausbildungsstand ab.",
+        "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
+        "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferde isländer",
+      "topic": "Isländer mit ihren besonderen Gangarten und Haltungsbedürfnissen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferderassen-pferdetypen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Porträt des Islandpferds mit Rassemerkmalen, Herkunft, Gangarten und geeigneter Haltung.",
+      "decision_criteria": [
+        "Islandpferde verfügen zusätzlich zu Schritt, Trab und Galopp über den genetisch angelegten Tölt.",
+        "Einige Islandpferde beherrschen zusätzlich den Passgang.",
+        "Der Tölt hängt von Gangveranlagung und Ausbildungsstand ab.",
+        "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
+        "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben.",
+        "Haltungsberatung: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://de.wikipedia.org/wiki/Islandpferd",
+        "source_title": "Islandpferd",
+        "evidence_text": "zusätzlich über die genetisch fixierte Gangart Tölt",
+        "evidence_text_sha256": "818ca64e075b5705f930e76796a3d49c3716cd462d9af1837a596bd1c8dd6685",
+        "statement": "Islandpferde verfügen zusätzlich zu Schritt, Trab und Galopp über den genetisch angelegten Tölt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://de.wikipedia.org/wiki/Islandpferd",
+        "source_title": "Islandpferd",
+        "evidence_text": "Einige Islandpferde beherrschen über den Tölt hinaus den Passgang",
+        "evidence_text_sha256": "7d253d33c30d7f07f1bb97a19e7cb39a3d40f321e8ffec42cfdf037e9aefb058",
+        "statement": "Einige Islandpferde beherrschen zusätzlich den Passgang.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://de.wikipedia.org/wiki/Islandpferd",
+        "source_title": "Islandpferd",
+        "evidence_text": "Tölt kann – je nach Gangveranlagung und Ausbildungsstand des Pferdes",
+        "evidence_text_sha256": "359a0506fc0aeee00af3a076f969057e74bf8f595890c54609890a5ddd071105",
+        "statement": "Der Tölt hängt von Gangveranlagung und Ausbildungsstand ab.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
+        "source_title": "Handbuch für gute Tierwohlpraxis",
+        "evidence_text": "die Liegestelle trocken sein",
+        "evidence_text_sha256": "9cab51288ad03972fabf6f678b9ad2a60543bf7cec7a7784d069a8f10e548d1b",
+        "statement": "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
+        "source_title": "Handbuch für gute Tierwohlpraxis",
+        "evidence_text": "jedem Pferd so viel Platz zu geben, dass es seine Privatsphäre wahren kann",
+        "evidence_text_sha256": "15a40214853c95c98c3b04501ddcd23abcf166070b0404d73f317bfad068a587",
+        "statement": "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferderassen-pferdetypen/",
+        "anchor": "Pferderassen & Pferdetypen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-beratung-und-partner/haltungsberatung/",
+        "anchor": "Haltungsberatung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferderassen-pferdetypen/",
+        "active": true,
+        "official_name": "Pferderassen & Pferdetypen"
+      },
+      {
+        "href": "/wissen/wissen-beratung-und-partner/haltungsberatung/",
+        "active": true,
+        "official_name": "Haltungsberatung"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferderassen-pferdetypen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Isländer",
+      "Islandpferd",
+      "Tölt",
+      "Pass",
+      "Gangarten",
+      "Haltung",
+      "Haltungsberatung",
+      "Haltungsberatung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}

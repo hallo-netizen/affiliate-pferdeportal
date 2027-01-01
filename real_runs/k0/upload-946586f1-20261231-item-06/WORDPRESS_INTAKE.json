@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Isländer mit ihren besonderen Gangarten und Haltungsbedürfnissen",
+      "target_keyword": "pferde isländer",
+      "category": "pferderassen-pferdetypen",
+      "article_type": "Beratung",
+      "plan_slot": "f822e971f724a2db9773449c8bbcfa5d5024a9d3dac81efb618c35a37d2b4efb"
+    }
+  ],
+  "batch_sha256": "88c3a96299a0855b9845a26fb07493dd41f03493648e2cb394d2f101d188f2fc"
+}
