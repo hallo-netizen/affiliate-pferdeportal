@@ -1,0 +1,170 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Falben bei Pferden an ihrer Fellfarbe erkennen",
+    "target_keyword": "falben pferde",
+    "category": "pferderassen-pferdetypen",
+    "article_type": "Beratung",
+    "plan_slot": "eacf3660b7494b5ba6bbd7a02f770db394a705532ee343c8745a10fe5dec43aa"
+  },
+  "content_profile": {
+    "search_intent": "Was Falben bei Pferden kennzeichnet und wie sich ihre Fellfarbe von ähnlichen Färbungen unterscheidet."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://de.wikipedia.org/wiki/Falbe_%28Pferd%29",
+          "source_title": "Falbe %28Pferd%29"
+        }
+      ],
+      "claims": [
+        "Das Falb-Gen hellt die Fellfarbe am Körper auf.",
+        "Falben besitzen dunkle Haut.",
+        "Falben haben einen deutlichen Aalstrich auf dem Rücken.",
+        "Die Haare sind in der Mitte dunkel."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "falben pferde",
+      "topic": "Falben bei Pferden an ihrer Fellfarbe erkennen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferderassen-pferdetypen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Was Falben bei Pferden kennzeichnet und wie sich ihre Fellfarbe von ähnlichen Färbungen unterscheidet.",
+      "decision_criteria": [
+        "Das Falb-Gen hellt die Fellfarbe am Körper auf.",
+        "Falben besitzen dunkle Haut.",
+        "Falben haben einen deutlichen Aalstrich auf dem Rücken.",
+        "Die Haare sind in der Mitte dunkel.",
+        "Fell & Haut: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://de.wikipedia.org/wiki/Falbe_%28Pferd%29",
+        "source_title": "Falbe %28Pferd%29",
+        "evidence_text": "Das Falb-Gen führt zu einer aufgehellten Fellfarbe am Körper",
+        "evidence_text_sha256": "387c8ceaa257a089526152cacc40d266b228374d3533c7ec5b54c9fc9437e018",
+        "statement": "Das Falb-Gen hellt die Fellfarbe am Körper auf.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://de.wikipedia.org/wiki/Falbe_%28Pferd%29",
+        "source_title": "Falbe %28Pferd%29",
+        "evidence_text": "Die Haut von Falben ist dunkel.",
+        "evidence_text_sha256": "09ca7f08e2680618ecea3f9839a11026cc4ae371499204e13139fe7c60fc2d1a",
+        "statement": "Falben besitzen dunkle Haut.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://de.wikipedia.org/wiki/Falbe_%28Pferd%29",
+        "source_title": "Falbe %28Pferd%29",
+        "evidence_text": "Auf dem Rücken findet sich immer ein deutlicher Aalstrich",
+        "evidence_text_sha256": "53992a42ef1566003991afcd4ff701738cda11e762711884fb314074df3afe7e",
+        "statement": "Falben haben einen deutlichen Aalstrich auf dem Rücken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://de.wikipedia.org/wiki/Falbe_%28Pferd%29",
+        "source_title": "Falbe %28Pferd%29",
+        "evidence_text": "In der Mitte sind die Haare dunkel",
+        "evidence_text_sha256": "3baacaaef0bf07a9ce2414d5571dec807062a39555a29d030b0c14fc01b13bab",
+        "statement": "Die Haare sind in der Mitte dunkel.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferderassen-pferdetypen/",
+        "anchor": "Pferderassen & Pferdetypen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/gesundheit/gesundheit-fell-und-haut/",
+        "anchor": "Fell & Haut",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferderassen-pferdetypen/",
+        "active": true,
+        "official_name": "Pferderassen & Pferdetypen"
+      },
+      {
+        "href": "/gesundheit/gesundheit-fell-und-haut/",
+        "active": true,
+        "official_name": "Fell & Haut"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferderassen-pferdetypen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Falben",
+      "Falb-Gen",
+      "Fell",
+      "Aalstrich",
+      "Haut",
+      "Farbe",
+      "Fell & Haut"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}

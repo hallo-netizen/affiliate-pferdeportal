@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Falben bei Pferden an ihrer Fellfarbe erkennen",
+      "target_keyword": "falben pferde",
+      "category": "pferderassen-pferdetypen",
+      "article_type": "Beratung",
+      "plan_slot": "eacf3660b7494b5ba6bbd7a02f770db394a705532ee343c8745a10fe5dec43aa"
+    }
+  ],
+  "batch_sha256": "2aaa14b60a1f8e5da2f7f903b607fdf9e88b0c5ffadede85564a8086d0256a75"
+}
