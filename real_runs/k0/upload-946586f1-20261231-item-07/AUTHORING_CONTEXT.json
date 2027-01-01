@@ -18,17 +18,13 @@
         {
           "source_url": "https://www.bhs.org.uk/go-riding-and-learn/stable-mates/rider-fitness/",
           "source_title": "BHS – Rider fitness"
-        },
-        {
-          "source_url": "https://www.bhs.org.uk/media/lmulbcvs/gold-about-the-rider-checklist-guidance.pdf",
-          "source_title": "BHS – Gold Awards"
         }
       ],
       "claims": [
         "Reiter benötigen gute Rumpfkraft und Ausdauer.",
         "Ein ausbalancierter Reiter sitzt zentral im Sattel.",
         "Ein ausbalancierter Sitz verteilt das Gewicht gleichmäßig.",
-        "Unterer Rücken, Gesäßmuskeln und hintere Oberschenkelmuskeln werden beim Reiten eingesetzt."
+        "Rumpfkraft erleichtert das Halten von Körperhaltung und Stabilität beim Reiten."
       ],
       "fresh_research_reference_date": "2027-01-01"
     },
@@ -84,11 +80,11 @@
         ]
       },
       "F4": {
-        "source_url": "https://www.bhs.org.uk/media/lmulbcvs/gold-about-the-rider-checklist-guidance.pdf",
-        "source_title": "BHS – Gold Awards",
-        "evidence_text": "lower back, glutes and hamstrings; all used when riding",
-        "evidence_text_sha256": "b06d5b54163199e798aca0196cbdebe143157a280cf896aa781ad348ca0581f1",
-        "statement": "Unterer Rücken, Gesäßmuskeln und hintere Oberschenkelmuskeln werden beim Reiten eingesetzt.",
+        "source_url": "https://www.bhs.org.uk/go-riding-and-learn/stable-mates/rider-fitness/",
+        "source_title": "BHS – Rider fitness",
+        "evidence_text": "maintain your posture and stability",
+        "evidence_text_sha256": "628dfcb063069cc297a7fd42186bb1e727cd115599c385be099adaaf36a0bb93",
+        "statement": "Rumpfkraft erleichtert das Halten von Körperhaltung und Stabilität beim Reiten.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "FAQ"
