@@ -1,0 +1,174 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie sich Pferdefohlen entwickeln und was sie brauchen",
+    "target_keyword": "pferde fohlen",
+    "category": "pferdewissen-grundlagen",
+    "article_type": "Beratung",
+    "plan_slot": "305fe941294f6e524d845d263cd061abd2c226399868d32265b48c5c122a868c"
+  },
+  "content_profile": {
+    "search_intent": "Entwicklung eines Fohlens und wichtige Bedürfnisse in der frühen Lebensphase."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/emergency-medicine-and-critical-care/emergency-medicine-in-horses/intensive-care-and-emergencies-in-neonatal-foals",
+          "source_title": "MSD – Neonatal Foals"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/parturition-in-horses",
+          "source_title": "MSD – Parturition"
+        }
+      ],
+      "claims": [
+        "Die meisten Fohlen sollen innerhalb einer Stunde stehen und bis zwei Stunden nach Geburt trinken.",
+        "Der Gang neugeborener Fohlen ist durch weites Ausgreifen und breitbeinigen Stand gekennzeichnet.",
+        "Neugeborene Fohlen reagieren ausgeprägt auf äußere Reize.",
+        "Die Biestmilch enthält Antikörper für die passive Immunität des neugeborenen Fohlens."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferde fohlen",
+      "topic": "Wie sich Pferdefohlen entwickeln und was sie brauchen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdewissen-grundlagen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Entwicklung eines Fohlens und wichtige Bedürfnisse in der frühen Lebensphase.",
+      "decision_criteria": [
+        "Die meisten Fohlen sollen innerhalb einer Stunde stehen und bis zwei Stunden nach Geburt trinken.",
+        "Der Gang neugeborener Fohlen ist durch weites Ausgreifen und breitbeinigen Stand gekennzeichnet.",
+        "Neugeborene Fohlen reagieren ausgeprägt auf äußere Reize.",
+        "Die Biestmilch enthält Antikörper für die passive Immunität des neugeborenen Fohlens.",
+        "Halftertraining Fohlen: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/emergency-medicine-and-critical-care/emergency-medicine-in-horses/intensive-care-and-emergencies-in-neonatal-foals",
+        "source_title": "MSD – Neonatal Foals",
+        "evidence_text": "most should stand on their own within 1 hour and nurse by 2 hours.",
+        "evidence_text_sha256": "a4e0c43354aa42937a7797719942015cfb137f833895c16d315a02e3cdd41cd4",
+        "statement": "Die meisten Fohlen sollen innerhalb einer Stunde stehen und bis zwei Stunden nach Geburt trinken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.msdvetmanual.com/emergency-medicine-and-critical-care/emergency-medicine-in-horses/intensive-care-and-emergencies-in-neonatal-foals",
+        "source_title": "MSD – Neonatal Foals",
+        "evidence_text": "The gait of the neonatal foal is hypermetric with a wide-based stance.",
+        "evidence_text_sha256": "fecda473ae3919df595f207088c22e66c74a1c6191046c9697410648202d1baf",
+        "statement": "Der Gang neugeborener Fohlen ist durch weites Ausgreifen und breitbeinigen Stand gekennzeichnet.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/emergency-medicine-and-critical-care/emergency-medicine-in-horses/intensive-care-and-emergencies-in-neonatal-foals",
+        "source_title": "MSD – Neonatal Foals",
+        "evidence_text": "Foals also exhibit an exaggerated response to external stimuli",
+        "evidence_text_sha256": "61d1abcf96b6848bab26d606a9c161adc93b7ea6a91b658db7a70030f0e4232d",
+        "statement": "Neugeborene Fohlen reagieren ausgeprägt auf äußere Reize.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-horses/parturition-in-horses",
+        "source_title": "MSD – Parturition",
+        "evidence_text": "Antibodies will be sequestered in colostrum for passive immunity in the newborn.",
+        "evidence_text_sha256": "0117e7f28347032a236797f157e7571b38b19c5ff5c448720c9a8171c3849eb9",
+        "statement": "Die Biestmilch enthält Antikörper für die passive Immunität des neugeborenen Fohlens.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdewissen-grundlagen/",
+        "anchor": "Pferdewissen & Grundlagen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/training/training-hilfsmittel/fohlenhalfter/",
+        "anchor": "Halftertraining Fohlen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdewissen-grundlagen/",
+        "active": true,
+        "official_name": "Pferdewissen & Grundlagen"
+      },
+      {
+        "href": "/training/training-hilfsmittel/fohlenhalfter/",
+        "active": true,
+        "official_name": "Halftertraining Fohlen"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdewissen-grundlagen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Fohlen",
+      "Geburt",
+      "Entwicklung",
+      "Biestmilch",
+      "Stand",
+      "Halftertraining",
+      "Halftertraining Fohlen"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}

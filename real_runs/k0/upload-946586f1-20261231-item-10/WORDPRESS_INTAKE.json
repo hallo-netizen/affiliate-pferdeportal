@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie sich Pferdefohlen entwickeln und was sie brauchen",
+      "target_keyword": "pferde fohlen",
+      "category": "pferdewissen-grundlagen",
+      "article_type": "Beratung",
+      "plan_slot": "305fe941294f6e524d845d263cd061abd2c226399868d32265b48c5c122a868c"
+    }
+  ],
+  "batch_sha256": "6522e2f46417bb033d264b8a0a1c40cab89b956940423b0b51f745f3861f1644"
+}
