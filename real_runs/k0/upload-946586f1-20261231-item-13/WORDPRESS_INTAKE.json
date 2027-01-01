@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Konikpferde und ihre Herkunft aus Polen",
+      "target_keyword": "konik-pferde",
+      "category": "pferderassen-pferdetypen",
+      "article_type": "Beratung",
+      "plan_slot": "94b2bde32b81ada2eb570724fd96d1557816a73b5a7b95c6be6010a2f9c838f6"
+    }
+  ],
+  "batch_sha256": "64f547f039e0be57203bfbb0dcd3d904396656d72574c150a6898f2956a7eec2"
+}

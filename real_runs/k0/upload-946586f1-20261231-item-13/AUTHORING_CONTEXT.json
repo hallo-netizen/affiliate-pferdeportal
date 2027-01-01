@@ -1,0 +1,171 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Konikpferde und ihre Herkunft aus Polen",
+    "target_keyword": "konik-pferde",
+    "category": "pferderassen-pferdetypen",
+    "article_type": "Beratung",
+    "plan_slot": "94b2bde32b81ada2eb570724fd96d1557816a73b5a7b95c6be6010a2f9c838f6"
+  },
+  "content_profile": {
+    "search_intent": "Rasseporträt des Koniks mit Herkunft, Merkmalen, Einsatzbereichen und Haltungsbedarf."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://de.wikipedia.org/wiki/Konik",
+          "source_title": "Konik"
+        }
+      ],
+      "claims": [
+        "Das Konik ist eine Ponyrasse aus Mittel- und Osteuropa.",
+        "Koniks werden in Landwirtschaft und Naturschutz eingesetzt.",
+        "Eine große Population lebt unter nahezu wilden Bedingungen in Oostvaardersplassen in den Niederlanden.",
+        "Der Name Konik bedeutet auf Polnisch kleines Pferd."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "konik-pferde",
+      "topic": "Konikpferde und ihre Herkunft aus Polen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferderassen-pferdetypen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Rasseporträt des Koniks mit Herkunft, Merkmalen, Einsatzbereichen und Haltungsbedarf.",
+      "decision_criteria": [
+        "Das Konik ist eine Ponyrasse aus Mittel- und Osteuropa.",
+        "Koniks werden in Landwirtschaft und Naturschutz eingesetzt.",
+        "Eine große Population lebt unter nahezu wilden Bedingungen in Oostvaardersplassen in den Niederlanden.",
+        "Der Name Konik bedeutet auf Polnisch kleines Pferd.",
+        "Weidecheckliste: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://de.wikipedia.org/wiki/Konik",
+        "source_title": "Konik",
+        "evidence_text": "ist eine Ponyrasse aus dem mittel- und osteuropäischen Raum",
+        "evidence_text_sha256": "0d07085fd0ac52338f6e1445fecbed55afbecc4fd90f3b9c8b59f3c27cd8f039",
+        "statement": "Das Konik ist eine Ponyrasse aus Mittel- und Osteuropa.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://de.wikipedia.org/wiki/Konik",
+        "source_title": "Konik",
+        "evidence_text": "Verwendung sowohl in der Landwirtschaft als auch bei der Erhaltung von zahlreichen Naturschutzgebieten",
+        "evidence_text_sha256": "0aa2024bdcb603e3a5a5cf7a049a432bc14823ff441371ed9eb4097df6e649dd",
+        "statement": "Koniks werden in Landwirtschaft und Naturschutz eingesetzt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://de.wikipedia.org/wiki/Konik",
+        "source_title": "Konik",
+        "evidence_text": "Die größte Population lebt in Oostvaardersplassen in den Niederlanden unter nahezu wilden Bedingungen.",
+        "evidence_text_sha256": "d0ea6d8827ab4ebf574e1d6ba1fe342c7155d5a8d130334e44f86f97b2734168",
+        "statement": "Eine große Population lebt unter nahezu wilden Bedingungen in Oostvaardersplassen in den Niederlanden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://de.wikipedia.org/wiki/Konik",
+        "source_title": "Konik",
+        "evidence_text": "Polnischen: Pferdchen, kleines Pferd",
+        "evidence_text_sha256": "81b0e666c67b5493070100e0ae0ad0401a76cb1e0077bc7f53c08c9acac4cfc5",
+        "statement": "Der Name Konik bedeutet auf Polnisch kleines Pferd.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferderassen-pferdetypen/",
+        "anchor": "Pferderassen & Pferdetypen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-vorlagen-und-planung/weidecheckliste/",
+        "anchor": "Weidecheckliste",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferderassen-pferdetypen/",
+        "active": true,
+        "official_name": "Pferderassen & Pferdetypen"
+      },
+      {
+        "href": "/wissen/wissen-vorlagen-und-planung/weidecheckliste/",
+        "active": true,
+        "official_name": "Weidecheckliste"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferderassen-pferdetypen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Konik",
+      "Polen",
+      "Ponyrasse",
+      "Herkunft",
+      "Weide",
+      "Naturschutz",
+      "Weidecheckliste",
+      "Weidecheckliste"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
