@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Einstreu für Pferde im Vergleich",
+      "target_keyword": "einstreu pferde",
+      "category": "alltags-pferde-haltungsformen",
+      "article_type": "Vergleich",
+      "plan_slot": "46eb4a246d2a109defcaa1237b1e6cb5f455aa03400de5080cfb30476add0138"
+    }
+  ],
+  "batch_sha256": "7e48b230b297e50d5961996dcf9e8a254fa7343d51fe9aa4afed3b4bda5466a0"
+}
