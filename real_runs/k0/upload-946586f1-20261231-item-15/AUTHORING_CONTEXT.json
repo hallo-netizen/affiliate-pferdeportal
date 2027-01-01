@@ -20,16 +20,16 @@
           "source_title": "Mongolisches Pferd"
         },
         {
-          "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
-          "source_title": "Handbuch für gute Tierwohlpraxis"
+          "source_url": "https://eu.worldhorsewelfare.org/documents/horse-factsheets/horse-guide-factsheets---stable---indoor-housing.pdf",
+          "source_title": "World Horse Welfare – Indoor housing"
         }
       ],
       "claims": [
         "Das Mongolische Pferd ist ein Kleinpferd aus der Mongolei.",
         "In der traditionellen Haltung leben die Pferde ganzjährig im Freien.",
         "Die Pferde werden im Alltag der Nomaden als Reittiere und für Pferderennen genutzt.",
-        "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
-        "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben."
+        "Die Liegefläche soll trocken und komfortabel sein.",
+        "Bei der Unterbringung ist das Bedürfnis nach Sozialkontakt zu berücksichtigen."
       ],
       "fresh_research_reference_date": "2027-01-01"
     },
@@ -53,8 +53,8 @@
         "Das Mongolische Pferd ist ein Kleinpferd aus der Mongolei.",
         "In der traditionellen Haltung leben die Pferde ganzjährig im Freien.",
         "Die Pferde werden im Alltag der Nomaden als Reittiere und für Pferderennen genutzt.",
-        "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
-        "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben.",
+        "Die Liegefläche soll trocken und komfortabel sein.",
+        "Bei der Unterbringung ist das Bedürfnis nach Sozialkontakt zu berücksichtigen.",
         "Haltungsberatung: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
       ]
     },
@@ -93,22 +93,22 @@
         ]
       },
       "F4": {
-        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
-        "source_title": "Handbuch für gute Tierwohlpraxis",
-        "evidence_text": "die Liegestelle trocken sein",
-        "evidence_text_sha256": "9cab51288ad03972fabf6f678b9ad2a60543bf7cec7a7784d069a8f10e548d1b",
-        "statement": "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
+        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-factsheets/horse-guide-factsheets---stable---indoor-housing.pdf",
+        "source_title": "World Horse Welfare – Indoor housing",
+        "evidence_text": "dry and comfortable",
+        "evidence_text_sha256": "8135e0efd469f159bcc1ace94bc46d1b40c9bbc3cfcb5c7aeb01e4f921b3a2b7",
+        "statement": "Die Liegefläche soll trocken und komfortabel sein.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F5": {
-        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
-        "source_title": "Handbuch für gute Tierwohlpraxis",
-        "evidence_text": "jedem Pferd so viel Platz zu geben, dass es seine Privatsphäre wahren kann",
-        "evidence_text_sha256": "15a40214853c95c98c3b04501ddcd23abcf166070b0404d73f317bfad068a587",
-        "statement": "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben.",
+        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-factsheets/horse-guide-factsheets---stable---indoor-housing.pdf",
+        "source_title": "World Horse Welfare – Indoor housing",
+        "evidence_text": "The need for social contact with other horses should be kept in mind",
+        "evidence_text_sha256": "80e73366487b45c199ddb210d318c9bc0e048c337db18681b60fd0591e2e1e54",
+        "statement": "Bei der Unterbringung ist das Bedürfnis nach Sozialkontakt zu berücksichtigen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
