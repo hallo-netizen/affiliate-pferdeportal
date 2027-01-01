@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Warum wiehern Pferde?",
+      "target_keyword": "pferde wiehern",
+      "category": "pferde-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "2f96a501fa75c8762f2389488008227177f68643cc2873c629f5e5e0ae0f2efe"
+    }
+  ],
+  "batch_sha256": "2ff5fcc5e7c958e9074f5870f99c171926676fc73d06e5085ec68db3ace706f3"
+}

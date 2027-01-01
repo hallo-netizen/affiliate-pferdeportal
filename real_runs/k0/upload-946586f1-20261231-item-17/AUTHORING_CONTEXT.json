@@ -1,0 +1,168 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Warum wiehern Pferde?",
+    "target_keyword": "pferde wiehern",
+    "category": "pferde-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "2f96a501fa75c8762f2389488008227177f68643cc2873c629f5e5e0ae0f2efe"
+  },
+  "content_profile": {
+    "search_intent": "Warum Pferde wiehern und in welchen Kommunikationssituationen das Wiehern auftritt."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4404681/",
+          "source_title": "Briefer et al. – Horse whinnies"
+        },
+        {
+          "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
+          "source_title": "Handbuch für gute Tierwohlpraxis"
+        }
+      ],
+      "claims": [
+        "Eine Studie untersuchte zwanzig Pferde verschiedener Rassen und Altersgruppen.",
+        "Die Studie untersuchte Wiehern bei Trennung und Wiedervereinigung von Pferden.",
+        "Die Wiederkehr der Gruppentiere wurde nach einer Trennung beobachtet.",
+        "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "pferde wiehern",
+      "topic": "Warum wiehern Pferde?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Warum wiehern Pferde?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4404681/",
+        "source_title": "Briefer et al. – Horse whinnies",
+        "evidence_text": "We tested 20 privately owned horses of various breeds and age",
+        "evidence_text_sha256": "80953b47c96bdd503210d1e29a4d2de7e16d1cd788f6d0a53fa76a5287199202",
+        "statement": "Eine Studie untersuchte zwanzig Pferde verschiedener Rassen und Altersgruppen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4404681/",
+        "source_title": "Briefer et al. – Horse whinnies",
+        "evidence_text": "These situations involved separation",
+        "evidence_text_sha256": "7728dc507642dcc94491bc34a84c2f19bc9e8104dfd13fac95ad792252c20d50",
+        "statement": "Die Studie untersuchte Wiehern bei Trennung und Wiedervereinigung von Pferden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4404681/",
+        "source_title": "Briefer et al. – Horse whinnies",
+        "evidence_text": "following the All-Leave situation",
+        "evidence_text_sha256": "1c117888aef5772590fc52f463336c4decdebb333795e49e56b22da65bdd4e6b",
+        "statement": "Die Wiederkehr der Gruppentiere wurde nach einer Trennung beobachtet.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
+        "source_title": "Handbuch für gute Tierwohlpraxis",
+        "evidence_text": "jedem Pferd so viel Platz zu geben, dass es seine Privatsphäre wahren kann",
+        "evidence_text_sha256": "15a40214853c95c98c3b04501ddcd23abcf166070b0404d73f317bfad068a587",
+        "statement": "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-verstehen/",
+        "anchor": "Pferde verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-beratung-und-partner/haltungsberatung/",
+        "anchor": "Haltungsberatung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-verstehen/",
+        "active": true,
+        "official_name": "Pferde verstehen"
+      },
+      {
+        "href": "/wissen/wissen-beratung-und-partner/haltungsberatung/",
+        "active": true,
+        "official_name": "Haltungsberatung"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Wiehern",
+      "Trennung",
+      "Wiederkehr",
+      "Pferde",
+      "Kommunikation",
+      "Haltungsberatung",
+      "Herde",
+      "Haltungsberatung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}
