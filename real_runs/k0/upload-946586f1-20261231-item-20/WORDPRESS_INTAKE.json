@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Halfter für Pferde und ihre unterschiedlichen Einsatzbereiche",
+      "target_keyword": "halfter für pferde",
+      "category": "ausruestung-grundlagen-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "764dcadeabda6c7a3367d1fb4df72d8fbdb66d84f8ea8cd3babd258898165769"
+    }
+  ],
+  "batch_sha256": "26df9cb0c0a33db47bde3b6f05fe24ecf51c2a36c84f85284774234d0a498568"
+}
