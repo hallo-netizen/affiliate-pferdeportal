@@ -1,0 +1,174 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Leinöl als Bestandteil der Pferdefütterung",
+    "target_keyword": "leinöl für pferde",
+    "category": "oele-fuer-pferde-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "729f8668db6d4b3c48446f0a5e1aa47a54c239f7447cd1b1d33a22288b7f8f35"
+  },
+  "content_profile": {
+    "search_intent": "Leinöl als Futterbestandteil für Pferde mit Eigenschaften, möglichen Einsatzbereichen und Grenzen verstehen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.marstall.de/lein-oel/1liter",
+          "source_title": "Marstall – Lein-Öl"
+        },
+        {
+          "source_url": "https://www.agrobs.de/de/wissen-beratung/themenwelt/energiequellen-in-der-pferdefuetterung-598/",
+          "source_title": "Agrobs – Energiequellen"
+        }
+      ],
+      "claims": [
+        "Das beschriebene Leinöl enthält mehrfach ungesättigte Omega-3-Fettsäuren und Vitamin E.",
+        "Der Hersteller empfiehlt ein langsames Anfüttern über fünf bis sieben Tage.",
+        "Das beschriebene Öl ist kaltgepresst.",
+        "Fett ist ein Energieträger mit besonders hoher Energiedichte."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "leinöl für pferde",
+      "topic": "Leinöl als Bestandteil der Pferdefütterung",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "oele-fuer-pferde-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Leinöl als Futterbestandteil für Pferde mit Eigenschaften, möglichen Einsatzbereichen und Grenzen verstehen.",
+      "decision_criteria": [
+        "Das beschriebene Leinöl enthält mehrfach ungesättigte Omega-3-Fettsäuren und Vitamin E.",
+        "Der Hersteller empfiehlt ein langsames Anfüttern über fünf bis sieben Tage.",
+        "Das beschriebene Öl ist kaltgepresst.",
+        "Fett ist ein Energieträger mit besonders hoher Energiedichte.",
+        "Öle für Pferde: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.marstall.de/lein-oel/1liter",
+        "source_title": "Marstall – Lein-Öl",
+        "evidence_text": "mehrfach ungesättigten Omega-3-Fettsäuren auch Vitamin E",
+        "evidence_text_sha256": "c0216860c132fd52202075e7bb4d9f3d23ceb03c0c494a33918b29b29fc44d05",
+        "statement": "Das beschriebene Leinöl enthält mehrfach ungesättigte Omega-3-Fettsäuren und Vitamin E.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.marstall.de/lein-oel/1liter",
+        "source_title": "Marstall – Lein-Öl",
+        "evidence_text": "Langsam über 5 bis 7 Tage anfüttern",
+        "evidence_text_sha256": "904dac2dbf4906926b6159d5585707961fef42d1556cac2b6e918983df5ecc86",
+        "statement": "Der Hersteller empfiehlt ein langsames Anfüttern über fünf bis sieben Tage.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.marstall.de/lein-oel/1liter",
+        "source_title": "Marstall – Lein-Öl",
+        "evidence_text": "Das hochwertige, kaltgepresste Öl",
+        "evidence_text_sha256": "40c09d6cdad128e5e766fce0521609f5847493d1030d0653df02a9f47c44f789",
+        "statement": "Das beschriebene Öl ist kaltgepresst.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.agrobs.de/de/wissen-beratung/themenwelt/energiequellen-in-der-pferdefuetterung-598/",
+        "source_title": "Agrobs – Energiequellen",
+        "evidence_text": "Von allen Energieträgern hat Fett nämlich die allerhöchste Energiedichte.",
+        "evidence_text_sha256": "19a8a5c765d05ec6a2b4c10f0f623cd4e063f93fb6e479789d9ce9477b8e18d6",
+        "statement": "Fett ist ein Energieträger mit besonders hoher Energiedichte.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/oele-fuer-pferde-beratung/",
+        "anchor": "Öle für Pferde – Beratung",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/fuetterung/fuetterung-spezialfutter/oele-fuer-pferde/",
+        "anchor": "Öle für Pferde",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/oele-fuer-pferde-beratung/",
+        "active": true,
+        "official_name": "Öle für Pferde – Beratung"
+      },
+      {
+        "href": "/fuetterung/fuetterung-spezialfutter/oele-fuer-pferde/",
+        "active": true,
+        "official_name": "Öle für Pferde"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "oele-fuer-pferde-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Leinöl",
+      "Öl",
+      "Fütterung",
+      "Energie",
+      "Fettsäuren",
+      "Öle",
+      "Öle für Pferde"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}

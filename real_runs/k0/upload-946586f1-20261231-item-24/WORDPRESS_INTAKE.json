@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Leinöl als Bestandteil der Pferdefütterung",
+      "target_keyword": "leinöl für pferde",
+      "category": "oele-fuer-pferde-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "729f8668db6d4b3c48446f0a5e1aa47a54c239f7447cd1b1d33a22288b7f8f35"
+    }
+  ],
+  "batch_sha256": "a40c441c70d5a254e809dd6eab9638203ca12140e70db3b247f7db587938fb95"
+}
