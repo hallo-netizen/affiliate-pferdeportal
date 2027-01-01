@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Haflinger von der Herkunft bis zur heutigen Nutzung",
+      "target_keyword": "haflinger pferde",
+      "category": "pferderassen-pferdetypen",
+      "article_type": "Beratung",
+      "plan_slot": "cfbc34043cc528943f31441da203c27c62dc3025392ca603d5c74eaf970d39b9"
+    }
+  ],
+  "batch_sha256": "711230fea0d03bb313f186929d5b60d4f440ab0747bc527faa14a5736c9b73bc"
+}

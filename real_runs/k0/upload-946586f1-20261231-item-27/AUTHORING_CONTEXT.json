@@ -1,0 +1,174 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Haflinger von der Herkunft bis zur heutigen Nutzung",
+    "target_keyword": "haflinger pferde",
+    "category": "pferderassen-pferdetypen",
+    "article_type": "Beratung",
+    "plan_slot": "cfbc34043cc528943f31441da203c27c62dc3025392ca603d5c74eaf970d39b9"
+  },
+  "content_profile": {
+    "search_intent": "Rasseporträt des Haflingers mit Herkunft, Eigenschaften, Eignung und Haltungsbedarf."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://de.wikipedia.org/wiki/Haflinger",
+          "source_title": "Haflinger"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/ten-things-you-should-know-about-feeding-the-mature-horse",
+          "source_title": "University of Minnesota – Mature Horse"
+        }
+      ],
+      "claims": [
+        "Haflinger sind Gebirgspferde, heute vorwiegend robuste Freizeitpferde zum Reiten.",
+        "Haflinger wurden ursprünglich auf Hochalmen gezogen.",
+        "Haflinger gelten als sehr leichtfuttrig.",
+        "Die Futtermenge hängt unter anderem vom Aktivitätsniveau, Wetter und Futterqualität ab."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "haflinger pferde",
+      "topic": "Haflinger von der Herkunft bis zur heutigen Nutzung",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferderassen-pferdetypen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Rasseporträt des Haflingers mit Herkunft, Eigenschaften, Eignung und Haltungsbedarf.",
+      "decision_criteria": [
+        "Haflinger sind Gebirgspferde, heute vorwiegend robuste Freizeitpferde zum Reiten.",
+        "Haflinger wurden ursprünglich auf Hochalmen gezogen.",
+        "Haflinger gelten als sehr leichtfuttrig.",
+        "Die Futtermenge hängt unter anderem vom Aktivitätsniveau, Wetter und Futterqualität ab.",
+        "Fütterungsberatung: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://de.wikipedia.org/wiki/Haflinger",
+        "source_title": "Haflinger",
+        "evidence_text": "Der Haflinger ist ein Gebirgspferd, das heute in erster Linie als robustes Freizeitpferd zum Reiten eingesetzt wird.",
+        "evidence_text_sha256": "f94d9eb24f40dbb8e3a6839d419025c5b5807d2741c006c12c56dd24fb791ee7",
+        "statement": "Haflinger sind Gebirgspferde, heute vorwiegend robuste Freizeitpferde zum Reiten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://de.wikipedia.org/wiki/Haflinger",
+        "source_title": "Haflinger",
+        "evidence_text": "Haflinger waren auf Hochalmen gezogene Gebirgspferde.",
+        "evidence_text_sha256": "7daaf533d5cee5f722a2dbee21807056982272647ab2902d29a96c5c29ec7d4f",
+        "statement": "Haflinger wurden ursprünglich auf Hochalmen gezogen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://de.wikipedia.org/wiki/Haflinger",
+        "source_title": "Haflinger",
+        "evidence_text": "sodass Haflinger sehr leichtfuttrig sind.",
+        "evidence_text_sha256": "f9e120c290076c0d26b0dfceed23d62ec2bccafe501cdacc75e7b21d58c67bae",
+        "statement": "Haflinger gelten als sehr leichtfuttrig.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/ten-things-you-should-know-about-feeding-the-mature-horse",
+        "source_title": "University of Minnesota – Mature Horse",
+        "evidence_text": "How much you need to feed your horse depends on changes in activity level, weather, and feed quality.",
+        "evidence_text_sha256": "8093acbda0d4995c58e6e3f26164a37f46586b0cc69de4beda0c489cb2b1421f",
+        "statement": "Die Futtermenge hängt unter anderem vom Aktivitätsniveau, Wetter und Futterqualität ab.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferderassen-pferdetypen/",
+        "anchor": "Pferderassen & Pferdetypen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-beratung-und-partner/fuetterungsberatung/",
+        "anchor": "Fütterungsberatung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferderassen-pferdetypen/",
+        "active": true,
+        "official_name": "Pferderassen & Pferdetypen"
+      },
+      {
+        "href": "/wissen/wissen-beratung-und-partner/fuetterungsberatung/",
+        "active": true,
+        "official_name": "Fütterungsberatung"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferderassen-pferdetypen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Haflinger",
+      "Herkunft",
+      "Gebirgspferd",
+      "Freizeitpferd",
+      "Fütterungsberatung",
+      "Futter",
+      "Fütterungsberatung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
