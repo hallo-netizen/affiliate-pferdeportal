@@ -53,7 +53,8 @@
         "Zyklus und Rosse",
         "Sicherheit und fachkundige Betreuung",
         "Tierärztliche Gesundheitsvorsorge vor der Zucht",
-        "Sozialkontakt, Gruppenzusammensetzung und Sicherheit bei der Haltung von Hengst und Stute"
+        "Sozialkontakt, Gruppenzusammensetzung und Sicherheit bei der Haltung von Hengst und Stute",
+        "Fachkundige Haltungsberatung zu Herdenstruktur und getrennten Bereichen für Hengst und Stute"
       ]
     },
     "research_claims": {
@@ -123,8 +124,8 @@
       },
       {
         "role": "further_information",
-        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
-        "anchor": "Pferdehaltung Grundlagen",
+        "href": "/wissen/wissen-beratung-und-partner/haltungsberatung/",
+        "anchor": "Haltungsberatung",
         "block": "further_information"
       }
     ],
@@ -135,9 +136,9 @@
         "official_name": "Pferdewissen & Grundlagen"
       },
       {
-        "href": "/wissen/wissen-buecher-und-ratgeber/pferdehaltung-grundlagen/",
+        "href": "/wissen/wissen-beratung-und-partner/haltungsberatung/",
         "active": true,
-        "official_name": "Pferdehaltung Grundlagen"
+        "official_name": "Haltungsberatung"
       }
     ],
     "runtime_link_roles": [
@@ -169,7 +170,9 @@
       "Sozialkontakt",
       "Gruppenzusammensetzung",
       "Platzangebot",
-      "sichere Umgebung"
+      "sichere Umgebung",
+      "Haltungsberatung",
+      "Hengsthaltung"
     ],
     "comparison_source_bindings": [],
     "table_decision": {
