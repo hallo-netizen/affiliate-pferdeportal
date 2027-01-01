@@ -16,15 +16,18 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://de.wikipedia.org/wiki/Trakehner",
-          "source_title": "Trakehner"
+          "source_url": "https://app.pferd-aktuell.de/pferdezucht/veranstaltungskalender/veranstaltungen/november/trakehner-hengstmarkt-in--neumuenster-",
+          "source_title": "FN – trakehner-hengstmarkt-in--neumuenster-"
+        },
+        {
+          "source_url": "https://app.pferd-aktuell.de/spitzensport/portraets/jessica-von-bredow-werndl",
+          "source_title": "FN – jessica-von-bredow-werndl"
         }
       ],
       "claims": [
-        "Trakehner sind eine deutsche Reitpferderasse.",
-        "Trakehner sind insbesondere im Vielseitigkeitssport erfolgreich.",
-        "Die historische Herkunft ist mit dem Hauptgestüt Trakehnen in Ostpreußen verbunden.",
-        "Trakehner kommen auch im Dressursport zum Einsatz."
+        "Die Rasse ist mit dem ostpreußischen Warmblutpferd Trakehner Abstammung verbunden.",
+        "Das erfolgreiche Dressurpferd Dalera stammt aus dem Zuchtgebiet Trakehner.",
+        "Die Stute TSF Dalera BB ist ein Beispiel für Trakehner im internationalen Dressursport."
       ],
       "fresh_research_reference_date": "2027-01-01"
     },
@@ -45,53 +48,41 @@
     "type_meta": {
       "decision_goal": "Rasseporträt des Trakehners mit Herkunft, körperlichen Merkmalen, typischen Einsatzbereichen und individuellen Bedürfnissen.",
       "decision_criteria": [
-        "Trakehner sind eine deutsche Reitpferderasse.",
-        "Trakehner sind insbesondere im Vielseitigkeitssport erfolgreich.",
-        "Die historische Herkunft ist mit dem Hauptgestüt Trakehnen in Ostpreußen verbunden.",
-        "Trakehner kommen auch im Dressursport zum Einsatz.",
+        "Die Rasse ist mit dem ostpreußischen Warmblutpferd Trakehner Abstammung verbunden.",
+        "Das erfolgreiche Dressurpferd Dalera stammt aus dem Zuchtgebiet Trakehner.",
+        "Die Stute TSF Dalera BB ist ein Beispiel für Trakehner im internationalen Dressursport.",
         "Ausbildung & Reitweisen: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
       ]
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://de.wikipedia.org/wiki/Trakehner",
-        "source_title": "Trakehner",
-        "evidence_text": "Der Trakehner ist in der Pferdezucht eine deutsche Reitpferderasse.",
-        "evidence_text_sha256": "b9b98f2ac1254bbb649fcfb327c107b8a460dad7a0b3f113936566c27a231072",
-        "statement": "Trakehner sind eine deutsche Reitpferderasse.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/veranstaltungskalender/veranstaltungen/november/trakehner-hengstmarkt-in--neumuenster-",
+        "source_title": "FN – trakehner-hengstmarkt-in--neumuenster-",
+        "evidence_text": "Verband der Züchter und Freunde des Ostpreußischen Warmblutpferdes Trakehner Abstammung",
+        "evidence_text_sha256": "33c568f1d709da9ef2fcc4793f22804b8c5c0ed41e77026dad1fd7339087b47a",
+        "statement": "Die Rasse ist mit dem ostpreußischen Warmblutpferd Trakehner Abstammung verbunden.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://de.wikipedia.org/wiki/Trakehner",
-        "source_title": "Trakehner",
-        "evidence_text": "Trakehner sind vor allem im Vielseitigkeitssport erfolgreich.",
-        "evidence_text_sha256": "86ae5bd45f6ae4e48c1cd445a51b17cecfbceb1fb8aa580c827f59a39a3b5e04",
-        "statement": "Trakehner sind insbesondere im Vielseitigkeitssport erfolgreich.",
+        "source_url": "https://app.pferd-aktuell.de/spitzensport/portraets/jessica-von-bredow-werndl",
+        "source_title": "FN – jessica-von-bredow-werndl",
+        "evidence_text": "Zuchtgebiet: Trakehner",
+        "evidence_text_sha256": "837b3abb79f56b25850e04818c11c34a7cad79dd8d475a1d7a7a1ae4aa288f78",
+        "statement": "Das erfolgreiche Dressurpferd Dalera stammt aus dem Zuchtgebiet Trakehner.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://de.wikipedia.org/wiki/Trakehner",
-        "source_title": "Trakehner",
-        "evidence_text": "Hauptgestüt Trakehnen nahe der Ortschaft Trakehnen im historischen Ostpreußen",
-        "evidence_text_sha256": "0a4dd248f23c226658da3763555f7f15206381b8dfd621d34ec5bafe95e53667",
-        "statement": "Die historische Herkunft ist mit dem Hauptgestüt Trakehnen in Ostpreußen verbunden.",
-        "claim_status": "FULLY_SUPPORTED",
-        "article_types": [
-          "Beratung"
-        ]
-      },
-      "F4": {
-        "source_url": "https://de.wikipedia.org/wiki/Trakehner",
-        "source_title": "Trakehner",
-        "evidence_text": "Auch im Dressursport werden sie immer beliebter.",
-        "evidence_text_sha256": "0339567173bc13998f25c1218748a68af8b821f9bcc6add6bb0526593b9a028e",
-        "statement": "Trakehner kommen auch im Dressursport zum Einsatz.",
+        "source_url": "https://app.pferd-aktuell.de/spitzensport/portraets/jessica-von-bredow-werndl",
+        "source_title": "FN – jessica-von-bredow-werndl",
+        "evidence_text": "TSF Dalera BB",
+        "evidence_text_sha256": "154bacfbea2ae3d701c1b59121bfcb8c20257bd7eb1148b26f6131b15deb0933",
+        "statement": "Die Stute TSF Dalera BB ist ein Beispiel für Trakehner im internationalen Dressursport.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
@@ -101,14 +92,12 @@
     "required_fact_ids": [
       "F1",
       "F2",
-      "F3",
-      "F4"
+      "F3"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
-      "F3",
-      "F4"
+      "F3"
     ],
     "bound_links": [
       {
