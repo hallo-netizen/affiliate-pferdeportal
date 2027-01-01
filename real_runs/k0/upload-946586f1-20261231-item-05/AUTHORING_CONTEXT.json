@@ -16,18 +16,14 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://app.pferd-aktuell.de/pferdezucht/veranstaltungskalender/veranstaltungen/november/trakehner-hengstmarkt-in--neumuenster-",
-          "source_title": "FN – trakehner-hengstmarkt-in--neumuenster-"
-        },
-        {
           "source_url": "https://app.pferd-aktuell.de/spitzensport/portraets/jessica-von-bredow-werndl",
           "source_title": "FN – jessica-von-bredow-werndl"
         }
       ],
       "claims": [
-        "Die Rasse ist mit dem ostpreußischen Warmblutpferd Trakehner Abstammung verbunden.",
         "Das erfolgreiche Dressurpferd Dalera stammt aus dem Zuchtgebiet Trakehner.",
-        "Die Stute TSF Dalera BB ist ein Beispiel für Trakehner im internationalen Dressursport."
+        "Die Stute TSF Dalera BB ist ein Beispiel für Trakehner im internationalen Dressursport.",
+        "Bei Dalera nennt die FN Silke Druckenmüller als Züchterin."
       ],
       "fresh_research_reference_date": "2027-01-01"
     },
@@ -48,25 +44,14 @@
     "type_meta": {
       "decision_goal": "Rasseporträt des Trakehners mit Herkunft, körperlichen Merkmalen, typischen Einsatzbereichen und individuellen Bedürfnissen.",
       "decision_criteria": [
-        "Die Rasse ist mit dem ostpreußischen Warmblutpferd Trakehner Abstammung verbunden.",
         "Das erfolgreiche Dressurpferd Dalera stammt aus dem Zuchtgebiet Trakehner.",
         "Die Stute TSF Dalera BB ist ein Beispiel für Trakehner im internationalen Dressursport.",
+        "Bei Dalera nennt die FN Silke Druckenmüller als Züchterin.",
         "Ausbildung & Reitweisen: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
       ]
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://app.pferd-aktuell.de/pferdezucht/veranstaltungskalender/veranstaltungen/november/trakehner-hengstmarkt-in--neumuenster-",
-        "source_title": "FN – trakehner-hengstmarkt-in--neumuenster-",
-        "evidence_text": "Verband der Züchter und Freunde des Ostpreußischen Warmblutpferdes Trakehner Abstammung",
-        "evidence_text_sha256": "33c568f1d709da9ef2fcc4793f22804b8c5c0ed41e77026dad1fd7339087b47a",
-        "statement": "Die Rasse ist mit dem ostpreußischen Warmblutpferd Trakehner Abstammung verbunden.",
-        "claim_status": "FULLY_SUPPORTED",
-        "article_types": [
-          "Beratung"
-        ]
-      },
-      "F2": {
         "source_url": "https://app.pferd-aktuell.de/spitzensport/portraets/jessica-von-bredow-werndl",
         "source_title": "FN – jessica-von-bredow-werndl",
         "evidence_text": "Zuchtgebiet: Trakehner",
@@ -77,12 +62,23 @@
           "Beratung"
         ]
       },
-      "F3": {
+      "F2": {
         "source_url": "https://app.pferd-aktuell.de/spitzensport/portraets/jessica-von-bredow-werndl",
         "source_title": "FN – jessica-von-bredow-werndl",
         "evidence_text": "TSF Dalera BB",
         "evidence_text_sha256": "154bacfbea2ae3d701c1b59121bfcb8c20257bd7eb1148b26f6131b15deb0933",
         "statement": "Die Stute TSF Dalera BB ist ein Beispiel für Trakehner im internationalen Dressursport.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://app.pferd-aktuell.de/spitzensport/portraets/jessica-von-bredow-werndl",
+        "source_title": "FN – jessica-von-bredow-werndl",
+        "evidence_text": "Züchter: Silke Druckenmüller",
+        "evidence_text_sha256": "f184b91aadb6a76991c1b78e206e66e643006e869bdc5771e91b06e077803ca1",
+        "statement": "Bei Dalera nennt die FN Silke Druckenmüller als Züchterin.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
