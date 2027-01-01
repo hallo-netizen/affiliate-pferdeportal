@@ -1,0 +1,167 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Wie schlafen Pferde?",
+    "target_keyword": "Wie schlafen pferde?",
+    "category": "pferde-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "c964776bdd6258c365860ca2d336ae5365b7602433d7550ee3132182c1903107"
+  },
+  "content_profile": {
+    "search_intent": "Wie Pferde stehen oder liegen, wenn sie ruhen und schlafen, und welchen Einfluss geeignete Ruhebedingungen haben."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/horse-owners/introduction-to-horses/description-and-physical-characteristics-of-horses",
+          "source_title": "MSD – Physical characteristics"
+        },
+        {
+          "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
+          "source_title": "Handbuch für gute Tierwohlpraxis"
+        }
+      ],
+      "claims": [
+        "Ein besonderer Mechanismus in den Beinen ermöglicht Pferden Schlaf im Stehen.",
+        "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
+        "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben.",
+        "Pferde brauchen täglich Schlaf in Seitenlage mit ausgestreckten Beinen und entspannter Muskulatur."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "FAQ",
+      "target_keyword": "Wie schlafen pferde?",
+      "topic": "Wie schlafen Pferde?",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferde-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "primary_question": "Wie schlafen Pferde?"
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/horse-owners/introduction-to-horses/description-and-physical-characteristics-of-horses",
+        "source_title": "MSD – Physical characteristics",
+        "evidence_text": "A special mechanism in their legs also allows horses to sleep while standing up.",
+        "evidence_text_sha256": "9ebd674ff995da7fcc724054d5ccf35cf67dacfaa26dfd733a82bde75a99a315",
+        "statement": "Ein besonderer Mechanismus in den Beinen ermöglicht Pferden Schlaf im Stehen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F2": {
+        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
+        "source_title": "Handbuch für gute Tierwohlpraxis",
+        "evidence_text": "die Liegestelle trocken sein",
+        "evidence_text_sha256": "9cab51288ad03972fabf6f678b9ad2a60543bf7cec7a7784d069a8f10e548d1b",
+        "statement": "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F3": {
+        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
+        "source_title": "Handbuch für gute Tierwohlpraxis",
+        "evidence_text": "jedem Pferd so viel Platz zu geben, dass es seine Privatsphäre wahren kann",
+        "evidence_text_sha256": "15a40214853c95c98c3b04501ddcd23abcf166070b0404d73f317bfad068a587",
+        "statement": "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      },
+      "F4": {
+        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
+        "source_title": "Handbuch für gute Tierwohlpraxis",
+        "evidence_text": "in Seitenlage ablegen, die Beine ausstrecken und die Muskulatur entspannen können",
+        "evidence_text_sha256": "a025119a630bde81674b1857e93203d6d50ad94a95f3c76475526af15e237d44",
+        "statement": "Pferde brauchen täglich Schlaf in Seitenlage mit ausgestreckten Beinen und entspannter Muskulatur.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "FAQ"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferde-verstehen/",
+        "anchor": "Pferde verstehen",
+        "block": "answer"
+      },
+      {
+        "role": "further_information",
+        "href": "/stall/stall-offenstall/liegeflaechen-im-offenstall/",
+        "anchor": "Liegeflächen im Offenstall",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferde-verstehen/",
+        "active": true,
+        "official_name": "Pferde verstehen"
+      },
+      {
+        "href": "/stall/stall-offenstall/liegeflaechen-im-offenstall/",
+        "active": true,
+        "official_name": "Liegeflächen im Offenstall"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferde-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Schlaf",
+      "Stehen",
+      "Liegen",
+      "Ruhe",
+      "Liegeflächen",
+      "Offenstall",
+      "Liegeflächen im Offenstall"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "key_answers"
+  },
+  "publish_allowed": false
+}

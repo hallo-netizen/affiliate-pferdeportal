@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Wie schlafen Pferde?",
+      "target_keyword": "Wie schlafen pferde?",
+      "category": "pferde-verstehen",
+      "article_type": "FAQ",
+      "plan_slot": "c964776bdd6258c365860ca2d336ae5365b7602433d7550ee3132182c1903107"
+    }
+  ],
+  "batch_sha256": "d4b52a8390270782f688c138b14b0ac7f406e42d3ee0f39e1bfcee5c02754ec3"
+}
