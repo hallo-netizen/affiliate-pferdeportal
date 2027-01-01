@@ -16,8 +16,8 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://www.kerbl.com/de/produkt/halfter-1062548",
-          "source_title": "Kerbl – Halfter"
+          "source_url": "https://www.waldhausen.com/select-lederhalfter-anatomic/9575101-vb/",
+          "source_title": "Waldhausen – Lederhalfter"
         },
         {
           "source_url": "https://www.waldhausen.com/halfter-clever-open/5044701-wb/",
@@ -25,8 +25,8 @@
         }
       ],
       "claims": [
-        "Ein Halfterbeispiel besitzt verstellbare Nasen- und Genickriemen.",
-        "Das Halfterbeispiel lässt sich per Karabinerhaken öffnen und schließen.",
+        "Das Lederhalfterbeispiel hat ein beidseitig verstellbares Genickstück.",
+        "Bei diesem Lederhalfterbeispiel sind Nasenriemen und Genickstück gepolstert.",
         "Ein anderes Halfterbeispiel hat einen Klettverschluss, der sich bei Belastung öffnet.",
         "Das letztgenannte Halfter wird für Paddock oder Weide angeboten."
       ],
@@ -49,8 +49,8 @@
     "type_meta": {
       "decision_goal": "Arten von Halftern für Pferde und die Unterschiede ihrer vorgesehenen Aufgaben im täglichen Umgang verstehen.",
       "decision_criteria": [
-        "Ein Halfterbeispiel besitzt verstellbare Nasen- und Genickriemen.",
-        "Das Halfterbeispiel lässt sich per Karabinerhaken öffnen und schließen.",
+        "Das Lederhalfterbeispiel hat ein beidseitig verstellbares Genickstück.",
+        "Bei diesem Lederhalfterbeispiel sind Nasenriemen und Genickstück gepolstert.",
         "Ein anderes Halfterbeispiel hat einen Klettverschluss, der sich bei Belastung öffnet.",
         "Das letztgenannte Halfter wird für Paddock oder Weide angeboten.",
         "Halfter & Stricke: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
@@ -58,22 +58,22 @@
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://www.kerbl.com/de/produkt/halfter-1062548",
-        "source_title": "Kerbl – Halfter",
-        "evidence_text": "Nasen- und Genickriemen mit Dornschnalle 2-fach verstellbar",
-        "evidence_text_sha256": "f4dc266fccf7bc09bef1163d5153960c9573df80b29529f85ea4129dabf3e3ef",
-        "statement": "Ein Halfterbeispiel besitzt verstellbare Nasen- und Genickriemen.",
+        "source_url": "https://www.waldhausen.com/select-lederhalfter-anatomic/9575101-vb/",
+        "source_title": "Waldhausen – Lederhalfter",
+        "evidence_text": "beidseitig verstellbar",
+        "evidence_text_sha256": "20423d2d4a107a7ba3b4daa9238efa0874312cc7ded581f9290666f3de38ba8e",
+        "statement": "Das Lederhalfterbeispiel hat ein beidseitig verstellbares Genickstück.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://www.kerbl.com/de/produkt/halfter-1062548",
-        "source_title": "Kerbl – Halfter",
-        "evidence_text": "praktisches Öffnen und Schließen des Halfters mit Karabinerhaken",
-        "evidence_text_sha256": "f70bb4baa15ac2c6fb24217d59dc4cfdd4087a273000698f5997bb7fdf50b6aa",
-        "statement": "Das Halfterbeispiel lässt sich per Karabinerhaken öffnen und schließen.",
+        "source_url": "https://www.waldhausen.com/select-lederhalfter-anatomic/9575101-vb/",
+        "source_title": "Waldhausen – Lederhalfter",
+        "evidence_text": "Weich gepolsterter Nasenriemen und Genickstück",
+        "evidence_text_sha256": "31e51fd1c13637eee63bb71f03b8666770740b77fef60d501f4737710a2f1e72",
+        "statement": "Bei diesem Lederhalfterbeispiel sind Nasenriemen und Genickstück gepolstert.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
