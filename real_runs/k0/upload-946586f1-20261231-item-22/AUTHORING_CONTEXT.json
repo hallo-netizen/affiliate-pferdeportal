@@ -1,0 +1,175 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Muskelaufbau beim Pferd durch abgestimmtes Training",
+    "target_keyword": "muskelaufbau pferde",
+    "category": "ausbildung-reitweisen",
+    "article_type": "Beratung",
+    "plan_slot": "b4f6863d2b275eff8fa4a500b1eb311b69e4e28e06940ab5ded726167d00ed71"
+  },
+  "content_profile": {
+    "search_intent": "Wie sich Muskelaufbau beim Pferd in ein individuell geeignetes Training mit Bewegung und Erholung einfügt."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://app.pferd-aktuell.de/ausbildung/ausbildung-des-pferdes/ausbildung-des-pferdes",
+          "source_title": "FN – Ausbildung des Pferdes"
+        },
+        {
+          "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/ten-things-you-should-know-about-feeding-the-mature-horse",
+          "source_title": "University of Minnesota – Mature Horse"
+        }
+      ],
+      "claims": [
+        "Ein dauerhaft falsches Tempo erschwert Gleichgewicht und Takt.",
+        "Taktmäßige Bewegungen sind die Grundlage der weiteren Ausbildung.",
+        "Die Futtermenge hängt unter anderem von Aktivitätsniveau und Futterqualität ab.",
+        "Die Beurteilung des Körperzustands erfolgt auch durch Abtasten, nicht nur durch Betrachten."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "muskelaufbau pferde",
+      "topic": "Muskelaufbau beim Pferd durch abgestimmtes Training",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "ausbildung-reitweisen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Wie sich Muskelaufbau beim Pferd in ein individuell geeignetes Training mit Bewegung und Erholung einfügt.",
+      "decision_criteria": [
+        "Ein dauerhaft falsches Tempo erschwert Gleichgewicht und Takt.",
+        "Taktmäßige Bewegungen sind die Grundlage der weiteren Ausbildung.",
+        "Die Futtermenge hängt unter anderem von Aktivitätsniveau und Futterqualität ab.",
+        "Die Beurteilung des Körperzustands erfolgt auch durch Abtasten, nicht nur durch Betrachten.",
+        "Trainingsplan Vorlage: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://app.pferd-aktuell.de/ausbildung/ausbildung-des-pferdes/ausbildung-des-pferdes",
+        "source_title": "FN – Ausbildung des Pferdes",
+        "evidence_text": "Ein dauerhaft falsch gewähltes Tempo erschwert es dem Pferd, Gleichgewicht und Takt zu finden.",
+        "evidence_text_sha256": "1a4ac2a96e0f39f06f8fdddd359b4fd44ed4eabae3185cd736b53b0eb3bf6a42",
+        "statement": "Ein dauerhaft falsches Tempo erschwert Gleichgewicht und Takt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://app.pferd-aktuell.de/ausbildung/ausbildung-des-pferdes/ausbildung-des-pferdes",
+        "source_title": "FN – Ausbildung des Pferdes",
+        "evidence_text": "Taktmäßige Bewegungen sind die Grundvoraussetzung für jede weitere Arbeit.",
+        "evidence_text_sha256": "77f649ac3aab7afa64b8bc16135ed548d7a5790e904dbf30f6ebde3b97e81796",
+        "statement": "Taktmäßige Bewegungen sind die Grundlage der weiteren Ausbildung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/ten-things-you-should-know-about-feeding-the-mature-horse",
+        "source_title": "University of Minnesota – Mature Horse",
+        "evidence_text": "How much you need to feed your horse depends on changes in activity level, weather, and feed quality.",
+        "evidence_text_sha256": "8093acbda0d4995c58e6e3f26164a37f46586b0cc69de4beda0c489cb2b1421f",
+        "statement": "Die Futtermenge hängt unter anderem von Aktivitätsniveau und Futterqualität ab.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://extension.umn.edu/agriculture/animals-and-livestock/horse/ten-things-you-should-know-about-feeding-the-mature-horse",
+        "source_title": "University of Minnesota – Mature Horse",
+        "evidence_text": "It is important to actually put your hands on your horse and feel them rather than just look at them from a distance.",
+        "evidence_text_sha256": "b785e447748d15194b0a5250d22d2ee9fc55c969ca3a4280681467eeb66fee22",
+        "statement": "Die Beurteilung des Körperzustands erfolgt auch durch Abtasten, nicht nur durch Betrachten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/ausbildung-reitweisen/",
+        "anchor": "Ausbildung & Reitweisen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-vorlagen-und-planung/trainingsplan-vorlage/",
+        "anchor": "Trainingsplan Vorlage",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/ausbildung-reitweisen/",
+        "active": true,
+        "official_name": "Ausbildung & Reitweisen"
+      },
+      {
+        "href": "/wissen/wissen-vorlagen-und-planung/trainingsplan-vorlage/",
+        "active": true,
+        "official_name": "Trainingsplan Vorlage"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "ausbildung-reitweisen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Muskelaufbau",
+      "Training",
+      "Takt",
+      "Gleichgewicht",
+      "Trainingsplan",
+      "Vorlage",
+      "Ration",
+      "Trainingsplan Vorlage"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
