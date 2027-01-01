@@ -1,0 +1,22 @@
+{
+  "contract": "K0_RESEARCH_RETURN_V1",
+  "status": "REPAIR_REQUIRED",
+  "owner": "SAME_RESEARCH_OWNER",
+  "identity": {
+    "title": "Warum wiehern Pferde?",
+    "target_keyword": "pferde wiehern",
+    "category": "pferde-verstehen",
+    "article_type": "FAQ",
+    "plan_slot": "2f96a501fa75c8762f2389488008227177f68643cc2873c629f5e5e0ae0f2efe"
+  },
+  "run_instance_id": "run:735f599375ffd194c150a7f8",
+  "return_to": "AUTHORING_CONTEXT.json",
+  "issues": [
+    {
+      "fact_id": "F4",
+      "reason": "ORIGINAL_SOURCE_NOT_RETRIEVABLE"
+    }
+  ],
+  "next_action": "RESEARCH_AGAIN_OR_PROVE_ORIGINAL_SOURCE_AND_RESUBMIT_SAME_RUN",
+  "publish_allowed": false
+}
