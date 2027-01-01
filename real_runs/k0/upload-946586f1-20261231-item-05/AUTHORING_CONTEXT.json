@@ -1,0 +1,171 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Trakehner als Sportpferde und ihre Rassemerkmale",
+    "target_keyword": "pferde trakehner",
+    "category": "pferderassen-pferdetypen",
+    "article_type": "Beratung",
+    "plan_slot": "1aac209890cad6969cf4dbb487743301b3a741ff400b43868e19432ba84f2848"
+  },
+  "content_profile": {
+    "search_intent": "Rasseporträt des Trakehners mit Herkunft, körperlichen Merkmalen, typischen Einsatzbereichen und individuellen Bedürfnissen."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://de.wikipedia.org/wiki/Trakehner",
+          "source_title": "Trakehner"
+        }
+      ],
+      "claims": [
+        "Trakehner sind eine deutsche Reitpferderasse.",
+        "Trakehner sind insbesondere im Vielseitigkeitssport erfolgreich.",
+        "Die historische Herkunft ist mit dem Hauptgestüt Trakehnen in Ostpreußen verbunden.",
+        "Trakehner kommen auch im Dressursport zum Einsatz."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferde trakehner",
+      "topic": "Trakehner als Sportpferde und ihre Rassemerkmale",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferderassen-pferdetypen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Rasseporträt des Trakehners mit Herkunft, körperlichen Merkmalen, typischen Einsatzbereichen und individuellen Bedürfnissen.",
+      "decision_criteria": [
+        "Trakehner sind eine deutsche Reitpferderasse.",
+        "Trakehner sind insbesondere im Vielseitigkeitssport erfolgreich.",
+        "Die historische Herkunft ist mit dem Hauptgestüt Trakehnen in Ostpreußen verbunden.",
+        "Trakehner kommen auch im Dressursport zum Einsatz.",
+        "Ausbildung & Reitweisen: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://de.wikipedia.org/wiki/Trakehner",
+        "source_title": "Trakehner",
+        "evidence_text": "Der Trakehner ist in der Pferdezucht eine deutsche Reitpferderasse.",
+        "evidence_text_sha256": "b9b98f2ac1254bbb649fcfb327c107b8a460dad7a0b3f113936566c27a231072",
+        "statement": "Trakehner sind eine deutsche Reitpferderasse.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://de.wikipedia.org/wiki/Trakehner",
+        "source_title": "Trakehner",
+        "evidence_text": "Trakehner sind vor allem im Vielseitigkeitssport erfolgreich.",
+        "evidence_text_sha256": "86ae5bd45f6ae4e48c1cd445a51b17cecfbceb1fb8aa580c827f59a39a3b5e04",
+        "statement": "Trakehner sind insbesondere im Vielseitigkeitssport erfolgreich.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://de.wikipedia.org/wiki/Trakehner",
+        "source_title": "Trakehner",
+        "evidence_text": "Hauptgestüt Trakehnen nahe der Ortschaft Trakehnen im historischen Ostpreußen",
+        "evidence_text_sha256": "0a4dd248f23c226658da3763555f7f15206381b8dfd621d34ec5bafe95e53667",
+        "statement": "Die historische Herkunft ist mit dem Hauptgestüt Trakehnen in Ostpreußen verbunden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://de.wikipedia.org/wiki/Trakehner",
+        "source_title": "Trakehner",
+        "evidence_text": "Auch im Dressursport werden sie immer beliebter.",
+        "evidence_text_sha256": "0339567173bc13998f25c1218748a68af8b821f9bcc6add6bb0526593b9a028e",
+        "statement": "Trakehner kommen auch im Dressursport zum Einsatz.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferderassen-pferdetypen/",
+        "anchor": "Pferderassen & Pferdetypen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/category/ausbildung-reitweisen/",
+        "anchor": "Ausbildung & Reitweisen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferderassen-pferdetypen/",
+        "active": true,
+        "official_name": "Pferderassen & Pferdetypen"
+      },
+      {
+        "href": "/category/ausbildung-reitweisen/",
+        "active": true,
+        "official_name": "Ausbildung & Reitweisen"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferderassen-pferdetypen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Trakehner",
+      "Rasse",
+      "Herkunft",
+      "Vielseitigkeit",
+      "Dressur",
+      "Ausbildung",
+      "Sportpferd",
+      "Ausbildung & Reitweisen"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
