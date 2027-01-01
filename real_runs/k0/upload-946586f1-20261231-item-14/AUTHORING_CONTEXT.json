@@ -16,20 +16,19 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://de.wikipedia.org/wiki/Schwarzw%C3%A4lder_Kaltblut",
-          "source_title": "Schwarzw%C3%A4lder Kaltblut"
+          "source_url": "https://app.pferd-aktuell.de/pferdezucht/fn-bundesschauen/fn-bundesschauen",
+          "source_title": "FN – fn-bundesschauen"
         },
         {
-          "source_url": "https://eu.worldhorsewelfare.org/documents/horse-factsheets/horse-guide-factsheets---stable---indoor-housing.pdf",
-          "source_title": "World Horse Welfare – Indoor housing"
+          "source_url": "https://app.pferd-aktuell.de/pferdezucht/kaltblueter/kaltblueter",
+          "source_title": "FN – kaltblueter"
         }
       ],
       "claims": [
-        "Das Schwarzwälder Kaltblut wurde insbesondere für schwere Waldarbeit im Schwarzwald gezüchtet.",
-        "Schwarzwälder Kaltblüter sind auch als Freizeitpferde beliebt.",
-        "Die Rasse wird in der Beobachtungsliste gefährdeter einheimischer Nutztierrassen geführt.",
-        "Die Liegefläche soll trocken und komfortabel sein.",
-        "Bei der Unterbringung ist das Bedürfnis nach Sozialkontakt zu berücksichtigen."
+        "Schwarzwälder Kaltblüter gehören zu den auf FN-Bundeskaltblutschauen vorgestellten Rassen.",
+        "Kaltblutpferde zeichnen sich allgemein durch Körpergewicht und ruhiges Temperament aus.",
+        "Kaltblüter wurden unter anderem in Land- und Forstwirtschaft genutzt.",
+        "Kaltblüter werden heute häufig als Fahrpferde eingesetzt."
       ],
       "fresh_research_reference_date": "2027-01-01"
     },
@@ -50,65 +49,53 @@
     "type_meta": {
       "decision_goal": "Rasseporträt des Schwarzwälder Kaltbluts mit Herkunft, Merkmalen und Nutzung.",
       "decision_criteria": [
-        "Das Schwarzwälder Kaltblut wurde insbesondere für schwere Waldarbeit im Schwarzwald gezüchtet.",
-        "Schwarzwälder Kaltblüter sind auch als Freizeitpferde beliebt.",
-        "Die Rasse wird in der Beobachtungsliste gefährdeter einheimischer Nutztierrassen geführt.",
-        "Die Liegefläche soll trocken und komfortabel sein.",
-        "Bei der Unterbringung ist das Bedürfnis nach Sozialkontakt zu berücksichtigen.",
+        "Schwarzwälder Kaltblüter gehören zu den auf FN-Bundeskaltblutschauen vorgestellten Rassen.",
+        "Kaltblutpferde zeichnen sich allgemein durch Körpergewicht und ruhiges Temperament aus.",
+        "Kaltblüter wurden unter anderem in Land- und Forstwirtschaft genutzt.",
+        "Kaltblüter werden heute häufig als Fahrpferde eingesetzt.",
         "Haltungsberatung: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
       ]
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://de.wikipedia.org/wiki/Schwarzw%C3%A4lder_Kaltblut",
-        "source_title": "Schwarzw%C3%A4lder Kaltblut",
-        "evidence_text": "insbesondere für die schwere Waldarbeit unter ungünstigen Bedingungen im Schwarzwald gezüchtet wurde",
-        "evidence_text_sha256": "2f8509436731caa4a1fb246dc497b39741f7ff381929c8d7507fdfcecf763f14",
-        "statement": "Das Schwarzwälder Kaltblut wurde insbesondere für schwere Waldarbeit im Schwarzwald gezüchtet.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/fn-bundesschauen/fn-bundesschauen",
+        "source_title": "FN – fn-bundesschauen",
+        "evidence_text": "Schwarzwälder Kaltblut",
+        "evidence_text_sha256": "1d5b0f74c834d834183e40ee720280947ba5786da0cdb7c0c496481a036cd6bb",
+        "statement": "Schwarzwälder Kaltblüter gehören zu den auf FN-Bundeskaltblutschauen vorgestellten Rassen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://de.wikipedia.org/wiki/Schwarzw%C3%A4lder_Kaltblut",
-        "source_title": "Schwarzw%C3%A4lder Kaltblut",
-        "evidence_text": "sich aber heute zunehmender Beliebtheit auch als Freizeitpferd erfreut",
-        "evidence_text_sha256": "e441aef85088ee230d12dedef772a3b7cb1e0112515fbc667f1fd083e9ff6b07",
-        "statement": "Schwarzwälder Kaltblüter sind auch als Freizeitpferde beliebt.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/kaltblueter/kaltblueter",
+        "source_title": "FN – kaltblueter",
+        "evidence_text": "hohes Körpergewicht und ein ruhiges Temperament",
+        "evidence_text_sha256": "c46d66837495db8333902441da49971806c919c8ba788eb06b3a256e565329c4",
+        "statement": "Kaltblutpferde zeichnen sich allgemein durch Körpergewicht und ruhiges Temperament aus.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://de.wikipedia.org/wiki/Schwarzw%C3%A4lder_Kaltblut",
-        "source_title": "Schwarzw%C3%A4lder Kaltblut",
-        "evidence_text": "Beobachtungsliste der Roten Liste der gefährdeten einheimischen Nutztierrassen",
-        "evidence_text_sha256": "6993b072dbd00f14aaab7fabe3db083ceac33b6a1dec4fd0e1e76557ecc5722a",
-        "statement": "Die Rasse wird in der Beobachtungsliste gefährdeter einheimischer Nutztierrassen geführt.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/kaltblueter/kaltblueter",
+        "source_title": "FN – kaltblueter",
+        "evidence_text": "in der Land- und Forstwirtschaft",
+        "evidence_text_sha256": "506959e6f60e08fa41e1f1fec40479b9e988df649f4397a492eb94ad2b8953e9",
+        "statement": "Kaltblüter wurden unter anderem in Land- und Forstwirtschaft genutzt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F4": {
-        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-factsheets/horse-guide-factsheets---stable---indoor-housing.pdf",
-        "source_title": "World Horse Welfare – Indoor housing",
-        "evidence_text": "dry and comfortable",
-        "evidence_text_sha256": "8135e0efd469f159bcc1ace94bc46d1b40c9bbc3cfcb5c7aeb01e4f921b3a2b7",
-        "statement": "Die Liegefläche soll trocken und komfortabel sein.",
-        "claim_status": "FULLY_SUPPORTED",
-        "article_types": [
-          "Beratung"
-        ]
-      },
-      "F5": {
-        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-factsheets/horse-guide-factsheets---stable---indoor-housing.pdf",
-        "source_title": "World Horse Welfare – Indoor housing",
-        "evidence_text": "The need for social contact with other horses should be kept in mind",
-        "evidence_text_sha256": "80e73366487b45c199ddb210d318c9bc0e048c337db18681b60fd0591e2e1e54",
-        "statement": "Bei der Unterbringung ist das Bedürfnis nach Sozialkontakt zu berücksichtigen.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/kaltblueter/kaltblueter",
+        "source_title": "FN – kaltblueter",
+        "evidence_text": "häufig als Fahrpferde genutzt",
+        "evidence_text_sha256": "0712b5dd172d8d356dd5a0a1a402093f0d0dfdad4c46f2a323eace77ce12f722",
+        "statement": "Kaltblüter werden heute häufig als Fahrpferde eingesetzt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
@@ -119,15 +106,13 @@
       "F1",
       "F2",
       "F3",
-      "F4",
-      "F5"
+      "F4"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
       "F3",
-      "F4",
-      "F5"
+      "F4"
     ],
     "bound_links": [
       {
