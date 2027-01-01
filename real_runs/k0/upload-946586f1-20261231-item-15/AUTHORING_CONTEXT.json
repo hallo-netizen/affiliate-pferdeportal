@@ -16,20 +16,19 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://de.wikipedia.org/wiki/Mongolisches_Pferd",
-          "source_title": "Mongolisches Pferd"
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7538334/",
+          "source_title": "Seroprevalence of equine glanders in Mongolia"
         },
         {
-          "source_url": "https://eu.worldhorsewelfare.org/documents/horse-factsheets/horse-guide-factsheets---stable---indoor-housing.pdf",
-          "source_title": "World Horse Welfare – Indoor housing"
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9854188/",
+          "source_title": "Selection signatures in Mongolian horse breeds"
         }
       ],
       "claims": [
-        "Das Mongolische Pferd ist ein Kleinpferd aus der Mongolei.",
-        "In der traditionellen Haltung leben die Pferde ganzjährig im Freien.",
-        "Die Pferde werden im Alltag der Nomaden als Reittiere und für Pferderennen genutzt.",
-        "Die Liegefläche soll trocken und komfortabel sein.",
-        "Bei der Unterbringung ist das Bedürfnis nach Sozialkontakt zu berücksichtigen."
+        "Pferde spielen eine wichtige Rolle im Arbeitsalltag nomadischer Menschen auf dem Land.",
+        "Pferderennen sind in der Mongolei ein besonders beliebter Sport.",
+        "Pferdeherden grasen und ziehen im nomadischen Haltungssystem von einem Ort zum anderen.",
+        "Das Mongolische Pferd gilt als eine der ältesten bekannten Pferderassen."
       ],
       "fresh_research_reference_date": "2027-01-01"
     },
@@ -50,65 +49,53 @@
     "type_meta": {
       "decision_goal": "Mongolische Pferde als regionalen Pferdetyp kennenlernen, mit Herkunft, körperlichen Merkmalen und traditioneller Haltungsform.",
       "decision_criteria": [
-        "Das Mongolische Pferd ist ein Kleinpferd aus der Mongolei.",
-        "In der traditionellen Haltung leben die Pferde ganzjährig im Freien.",
-        "Die Pferde werden im Alltag der Nomaden als Reittiere und für Pferderennen genutzt.",
-        "Die Liegefläche soll trocken und komfortabel sein.",
-        "Bei der Unterbringung ist das Bedürfnis nach Sozialkontakt zu berücksichtigen.",
+        "Pferde spielen eine wichtige Rolle im Arbeitsalltag nomadischer Menschen auf dem Land.",
+        "Pferderennen sind in der Mongolei ein besonders beliebter Sport.",
+        "Pferdeherden grasen und ziehen im nomadischen Haltungssystem von einem Ort zum anderen.",
+        "Das Mongolische Pferd gilt als eine der ältesten bekannten Pferderassen.",
         "Haltungsberatung: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
       ]
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://de.wikipedia.org/wiki/Mongolisches_Pferd",
-        "source_title": "Mongolisches Pferd",
-        "evidence_text": "ein Kleinpferd in der Mongolei",
-        "evidence_text_sha256": "24420185eedeadf2d0b0f1e69889c383b2d346eccdfe9569b667b18fa83e792b",
-        "statement": "Das Mongolische Pferd ist ein Kleinpferd aus der Mongolei.",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7538334/",
+        "source_title": "Seroprevalence of equine glanders in Mongolia",
+        "evidence_text": "Horses have an important role in the daily work of the nomadic people in the countryside",
+        "evidence_text_sha256": "d3ff311bbd0ce6a84e1abbd63e39dc7b5cf43dac071c8a8168696561176d16ad",
+        "statement": "Pferde spielen eine wichtige Rolle im Arbeitsalltag nomadischer Menschen auf dem Land.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://de.wikipedia.org/wiki/Mongolisches_Pferd",
-        "source_title": "Mongolisches Pferd",
-        "evidence_text": "Die Pferde leben in der Mongolei das ganze Jahr über im Freien",
-        "evidence_text_sha256": "2498aa95c08a73f1c6446c066b49dee5545957ee76d3952c5f2aaa512f8ec91f",
-        "statement": "In der traditionellen Haltung leben die Pferde ganzjährig im Freien.",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7538334/",
+        "source_title": "Seroprevalence of equine glanders in Mongolia",
+        "evidence_text": "horse racing is the most popular sport in Mongolia",
+        "evidence_text_sha256": "a0c9c9139d140ea2af36e20a51c8ad0c2e808229fbcd02167c0dafe24bb50df5",
+        "statement": "Pferderennen sind in der Mongolei ein besonders beliebter Sport.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://de.wikipedia.org/wiki/Mongolisches_Pferd",
-        "source_title": "Mongolisches Pferd",
-        "evidence_text": "Sie sind Reittiere für die alltägliche Arbeit der Nomaden wie auch für Pferderennen.",
-        "evidence_text_sha256": "c926ba4c53e80b0b9f357cb13bbf5b187f388a58bb987290695442387eb1ddc2",
-        "statement": "Die Pferde werden im Alltag der Nomaden als Reittiere und für Pferderennen genutzt.",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7538334/",
+        "source_title": "Seroprevalence of equine glanders in Mongolia",
+        "evidence_text": "horse herds graze in the fields and move from one place to another",
+        "evidence_text_sha256": "5cccb82f9851f1a7be8083e1950539054dc6281bc0f7accbcd079b8d5e793a8f",
+        "statement": "Pferdeherden grasen und ziehen im nomadischen Haltungssystem von einem Ort zum anderen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F4": {
-        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-factsheets/horse-guide-factsheets---stable---indoor-housing.pdf",
-        "source_title": "World Horse Welfare – Indoor housing",
-        "evidence_text": "dry and comfortable",
-        "evidence_text_sha256": "8135e0efd469f159bcc1ace94bc46d1b40c9bbc3cfcb5c7aeb01e4f921b3a2b7",
-        "statement": "Die Liegefläche soll trocken und komfortabel sein.",
-        "claim_status": "FULLY_SUPPORTED",
-        "article_types": [
-          "Beratung"
-        ]
-      },
-      "F5": {
-        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-factsheets/horse-guide-factsheets---stable---indoor-housing.pdf",
-        "source_title": "World Horse Welfare – Indoor housing",
-        "evidence_text": "The need for social contact with other horses should be kept in mind",
-        "evidence_text_sha256": "80e73366487b45c199ddb210d318c9bc0e048c337db18681b60fd0591e2e1e54",
-        "statement": "Bei der Unterbringung ist das Bedürfnis nach Sozialkontakt zu berücksichtigen.",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9854188/",
+        "source_title": "Selection signatures in Mongolian horse breeds",
+        "evidence_text": "the Mongolian horse is recognised as one of the oldest known horse breeds in the world",
+        "evidence_text_sha256": "c35dfeaa04d846cef82f7936465ff5f3bb21142b71c0f5d865cf9d37303a5349",
+        "statement": "Das Mongolische Pferd gilt als eine der ältesten bekannten Pferderassen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
@@ -119,15 +106,13 @@
       "F1",
       "F2",
       "F3",
-      "F4",
-      "F5"
+      "F4"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
       "F3",
-      "F4",
-      "F5"
+      "F4"
     ],
     "bound_links": [
       {
