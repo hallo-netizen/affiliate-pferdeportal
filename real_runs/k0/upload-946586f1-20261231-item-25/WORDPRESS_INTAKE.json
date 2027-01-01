@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Farben von Pferden und ihre Erkennungsmerkmale",
+      "target_keyword": "pferde farben",
+      "category": "pferderassen-pferdetypen",
+      "article_type": "Beratung",
+      "plan_slot": "d0f3c141c6ce0d162f92970246ba40633279d5c4b78fd403e4494db744a39bfe"
+    }
+  ],
+  "batch_sha256": "b4de3355bf3c6233f6312c6399da04c4f6aea2b3dd69a5833ac7f3ff132ff0a2"
+}

@@ -1,0 +1,190 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Farben von Pferden und ihre Erkennungsmerkmale",
+    "target_keyword": "pferde farben",
+    "category": "pferderassen-pferdetypen",
+    "article_type": "Beratung",
+    "plan_slot": "d0f3c141c6ce0d162f92970246ba40633279d5c4b78fd403e4494db744a39bfe"
+  },
+  "content_profile": {
+    "search_intent": "Häufige Fellfarben von Pferden erkennen und voneinander unterscheiden."
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://de.wikipedia.org/wiki/Fuchs_%28Pferd%29",
+          "source_title": "Fuchs %28Pferd%29"
+        },
+        {
+          "source_url": "https://de.wikipedia.org/wiki/Genetik_der_Pferdefarben",
+          "source_title": "Genetik der Pferdefarben"
+        }
+      ],
+      "claims": [
+        "Ein Fuchs hat braunes bis rötliches Fell und gleichfarbiges oder helleres Langhaar.",
+        "Fuchs, Brauner und Rappe sind die drei Grundfarben.",
+        "Schwarzes Eumelanin und rotes Phäomelanin sind die maßgeblichen Pigmente.",
+        "Braune besitzen schwarze Bereiche im Fell.",
+        "Der Rappe ist grundsätzlich schwarz."
+      ],
+      "fresh_research_reference_date": "2027-01-01"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferde farben",
+      "topic": "Farben von Pferden und ihre Erkennungsmerkmale",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferderassen-pferdetypen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Häufige Fellfarben von Pferden erkennen und voneinander unterscheiden.",
+      "decision_criteria": [
+        "Ein Fuchs hat braunes bis rötliches Fell und gleichfarbiges oder helleres Langhaar.",
+        "Fuchs, Brauner und Rappe sind die drei Grundfarben.",
+        "Schwarzes Eumelanin und rotes Phäomelanin sind die maßgeblichen Pigmente.",
+        "Braune besitzen schwarze Bereiche im Fell.",
+        "Der Rappe ist grundsätzlich schwarz.",
+        "Fell & Haut: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://de.wikipedia.org/wiki/Fuchs_%28Pferd%29",
+        "source_title": "Fuchs %28Pferd%29",
+        "evidence_text": "Ein Fuchs ist ein Pferd, das braunes, oft rötliches Fell hat und dessen Langhaar gleichfarbig oder heller ist.",
+        "evidence_text_sha256": "4cd83a216a64dc2f726dcf41187b3b7c2cf9cd0b54a94a683b7491908d644be1",
+        "statement": "Ein Fuchs hat braunes bis rötliches Fell und gleichfarbiges oder helleres Langhaar.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://de.wikipedia.org/wiki/Fuchs_%28Pferd%29",
+        "source_title": "Fuchs %28Pferd%29",
+        "evidence_text": "Fuchs ist eine der drei Grundfarben des Pferdes, neben Braunen und Rappen.",
+        "evidence_text_sha256": "c81696a18dd729b72a0f8dd89089fbe38701ad12fa196bd1199fcf572d4eb45a",
+        "statement": "Fuchs, Brauner und Rappe sind die drei Grundfarben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://de.wikipedia.org/wiki/Genetik_der_Pferdefarben",
+        "source_title": "Genetik der Pferdefarben",
+        "evidence_text": "schwarzes Eumelanin und rotes Phäomelanin",
+        "evidence_text_sha256": "46dc2c35c1ce4c881db50e1be97deaefb0b110cb8dc1279c4603f77049649270",
+        "statement": "Schwarzes Eumelanin und rotes Phäomelanin sind die maßgeblichen Pigmente.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://de.wikipedia.org/wiki/Genetik_der_Pferdefarben",
+        "source_title": "Genetik der Pferdefarben",
+        "evidence_text": "Braunen mit unterschiedlich großen schwarzen Bereichen im Fell",
+        "evidence_text_sha256": "de09778946610d19876e7cc81226085cca99de6d60caac97ef74fa1ec9ab62bb",
+        "statement": "Braune besitzen schwarze Bereiche im Fell.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F5": {
+        "source_url": "https://de.wikipedia.org/wiki/Genetik_der_Pferdefarben",
+        "source_title": "Genetik der Pferdefarben",
+        "evidence_text": "einem völlig schwarzen Pferd (a), dem Rappen.",
+        "evidence_text_sha256": "f036eccc7f1ee0e716556ed569a3f3816c859bcbf95ac20177dec58d2cbdad34",
+        "statement": "Der Rappe ist grundsätzlich schwarz.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferderassen-pferdetypen/",
+        "anchor": "Pferderassen & Pferdetypen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/gesundheit/gesundheit-fell-und-haut/",
+        "anchor": "Fell & Haut",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferderassen-pferdetypen/",
+        "active": true,
+        "official_name": "Pferderassen & Pferdetypen"
+      },
+      {
+        "href": "/gesundheit/gesundheit-fell-und-haut/",
+        "active": true,
+        "official_name": "Fell & Haut"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferderassen-pferdetypen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Farbe",
+      "Fell",
+      "Fuchs",
+      "Braune",
+      "Rappe",
+      "Grundfarben",
+      "Haut",
+      "Fell & Haut"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Eine erläuternde Darstellung mit konkreten Beobachtungs- und Entscheidungskriterien erleichtert die Einordnung ohne irreführende Vereinfachungen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
