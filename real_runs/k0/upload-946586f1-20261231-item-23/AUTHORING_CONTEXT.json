@@ -16,20 +16,16 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://de.wikipedia.org/wiki/Kaltbl%C3%BCter_%28Pferd%29",
-          "source_title": "Kaltbl%C3%BCter %28Pferd%29"
-        },
-        {
-          "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
-          "source_title": "Handbuch für gute Tierwohlpraxis"
+          "source_url": "https://app.pferd-aktuell.de/pferdezucht/kaltblueter/kaltblueter",
+          "source_title": "FN – kaltblueter"
         }
       ],
       "claims": [
-        "Kaltblutpferde werden typischerweise durch hohes Körpergewicht und ruhiges Temperament charakterisiert.",
-        "Kaltblüter wurden bzw. werden als schwere Zugpferde eingesetzt.",
-        "Die Bezeichnung Kaltblut bezieht sich nicht auf die Körpertemperatur.",
-        "Kaltblüter waren als Arbeitspferde in Landwirtschaft und Industrie weit verbreitet.",
-        "Pferde benötigen eine trockene, ausreichend große Liegestelle."
+        "Kaltblüter zeichnen sich durch hohes Körpergewicht und ruhiges Temperament aus.",
+        "Kaltblut bezeichnet nicht die Körpertemperatur.",
+        "Kaltblüter wurden gezielt auf Masse und Kraft gezüchtet.",
+        "Heute gibt es unter anderem in der Forstwirtschaft noch Rückepferde.",
+        "Kaltblüter werden heute häufig als Fahrpferde genutzt."
       ],
       "fresh_research_reference_date": "2027-01-01"
     },
@@ -50,65 +46,65 @@
     "type_meta": {
       "decision_goal": "Kaltblutpferde als Typengruppe mit typischen Eigenschaften und Anforderungen kennenlernen.",
       "decision_criteria": [
-        "Kaltblutpferde werden typischerweise durch hohes Körpergewicht und ruhiges Temperament charakterisiert.",
-        "Kaltblüter wurden bzw. werden als schwere Zugpferde eingesetzt.",
-        "Die Bezeichnung Kaltblut bezieht sich nicht auf die Körpertemperatur.",
-        "Kaltblüter waren als Arbeitspferde in Landwirtschaft und Industrie weit verbreitet.",
-        "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
+        "Kaltblüter zeichnen sich durch hohes Körpergewicht und ruhiges Temperament aus.",
+        "Kaltblut bezeichnet nicht die Körpertemperatur.",
+        "Kaltblüter wurden gezielt auf Masse und Kraft gezüchtet.",
+        "Heute gibt es unter anderem in der Forstwirtschaft noch Rückepferde.",
+        "Kaltblüter werden heute häufig als Fahrpferde genutzt.",
         "Haltungsberatung: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
       ]
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://de.wikipedia.org/wiki/Kaltbl%C3%BCter_%28Pferd%29",
-        "source_title": "Kaltbl%C3%BCter %28Pferd%29",
-        "evidence_text": "hohes Körpergewicht und ruhiges Temperament",
-        "evidence_text_sha256": "aad8dbe54bfca1ade8882ae9a9ec5384e1be8aa0fed699c9c2fe5635f229826b",
-        "statement": "Kaltblutpferde werden typischerweise durch hohes Körpergewicht und ruhiges Temperament charakterisiert.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/kaltblueter/kaltblueter",
+        "source_title": "FN – kaltblueter",
+        "evidence_text": "hohes Körpergewicht und ein ruhiges Temperament",
+        "evidence_text_sha256": "c46d66837495db8333902441da49971806c919c8ba788eb06b3a256e565329c4",
+        "statement": "Kaltblüter zeichnen sich durch hohes Körpergewicht und ruhiges Temperament aus.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://de.wikipedia.org/wiki/Kaltbl%C3%BCter_%28Pferd%29",
-        "source_title": "Kaltbl%C3%BCter %28Pferd%29",
-        "evidence_text": "als schwere Zugpferde eingesetzt werden",
-        "evidence_text_sha256": "551f4c3d15605ca2a0eda42ff9a88894d31b1420aa29adfb050c74006bfe8201",
-        "statement": "Kaltblüter wurden bzw. werden als schwere Zugpferde eingesetzt.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/kaltblueter/kaltblueter",
+        "source_title": "FN – kaltblueter",
+        "evidence_text": "nicht auf die Körpertemperatur",
+        "evidence_text_sha256": "c45d5eba5c33a055c4e123bbebfbe31cae18c7bf795af646f5e0f0d345a44c38",
+        "statement": "Kaltblut bezeichnet nicht die Körpertemperatur.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://de.wikipedia.org/wiki/Kaltbl%C3%BCter_%28Pferd%29",
-        "source_title": "Kaltbl%C3%BCter %28Pferd%29",
-        "evidence_text": "nicht auf die Körpertemperatur",
-        "evidence_text_sha256": "c45d5eba5c33a055c4e123bbebfbe31cae18c7bf795af646f5e0f0d345a44c38",
-        "statement": "Die Bezeichnung Kaltblut bezieht sich nicht auf die Körpertemperatur.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/kaltblueter/kaltblueter",
+        "source_title": "FN – kaltblueter",
+        "evidence_text": "Speziell auf Masse und Kraft gezüchtet",
+        "evidence_text_sha256": "af2c5a640b6caefb0792e89c5bb08b520ee2debaf647bdd8a3d4105b267ceee5",
+        "statement": "Kaltblüter wurden gezielt auf Masse und Kraft gezüchtet.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F4": {
-        "source_url": "https://de.wikipedia.org/wiki/Kaltbl%C3%BCter_%28Pferd%29",
-        "source_title": "Kaltbl%C3%BCter %28Pferd%29",
-        "evidence_text": "als Arbeitspferde in Landwirtschaft und Industrie weit verbreitet.",
-        "evidence_text_sha256": "7234d3bf2d5a7af0c4e9f7bafb99c9966a40187940933eefa32d7f054d0f747f",
-        "statement": "Kaltblüter waren als Arbeitspferde in Landwirtschaft und Industrie weit verbreitet.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/kaltblueter/kaltblueter",
+        "source_title": "FN – kaltblueter",
+        "evidence_text": "als Rückepferde in der Forstwirtschaft",
+        "evidence_text_sha256": "3183ec77ceb5b43e41fdfeb669721674208b7d787ad03d894823f13b95a2ffe4",
+        "statement": "Heute gibt es unter anderem in der Forstwirtschaft noch Rückepferde.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F5": {
-        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
-        "source_title": "Handbuch für gute Tierwohlpraxis",
-        "evidence_text": "die Liegestelle trocken sein",
-        "evidence_text_sha256": "9cab51288ad03972fabf6f678b9ad2a60543bf7cec7a7784d069a8f10e548d1b",
-        "statement": "Pferde benötigen eine trockene, ausreichend große Liegestelle.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/kaltblueter/kaltblueter",
+        "source_title": "FN – kaltblueter",
+        "evidence_text": "häufig als Fahrpferde genutzt",
+        "evidence_text_sha256": "0712b5dd172d8d356dd5a0a1a402093f0d0dfdad4c46f2a323eace77ce12f722",
+        "statement": "Kaltblüter werden heute häufig als Fahrpferde genutzt.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
