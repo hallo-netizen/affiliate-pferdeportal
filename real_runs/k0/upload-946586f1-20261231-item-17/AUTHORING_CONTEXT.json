@@ -18,17 +18,12 @@
         {
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4404681/",
           "source_title": "Briefer et al. – Horse whinnies"
-        },
-        {
-          "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
-          "source_title": "Handbuch für gute Tierwohlpraxis"
         }
       ],
       "claims": [
         "Eine Studie untersuchte zwanzig Pferde verschiedener Rassen und Altersgruppen.",
         "Die Studie untersuchte Wiehern bei Trennung und Wiedervereinigung von Pferden.",
-        "Die Wiederkehr der Gruppentiere wurde nach einer Trennung beobachtet.",
-        "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben."
+        "Die Wiederkehr der Gruppentiere wurde nach einer Trennung beobachtet."
       ],
       "fresh_research_reference_date": "2027-01-01"
     },
@@ -82,30 +77,17 @@
         "article_types": [
           "FAQ"
         ]
-      },
-      "F4": {
-        "source_url": "https://eu.worldhorsewelfare.org/documents/horse-guide/german-version-eu-horse-guide.pdf",
-        "source_title": "Handbuch für gute Tierwohlpraxis",
-        "evidence_text": "jedem Pferd so viel Platz zu geben, dass es seine Privatsphäre wahren kann",
-        "evidence_text_sha256": "15a40214853c95c98c3b04501ddcd23abcf166070b0404d73f317bfad068a587",
-        "statement": "In Gruppenhaltung muss jedes Pferd ausreichend Platz für seine Privatsphäre haben.",
-        "claim_status": "FULLY_SUPPORTED",
-        "article_types": [
-          "FAQ"
-        ]
       }
     },
     "required_fact_ids": [
       "F1",
       "F2",
-      "F3",
-      "F4"
+      "F3"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
-      "F3",
-      "F4"
+      "F3"
     ],
     "bound_links": [
       {
