@@ -16,14 +16,19 @@
       "status": "SOURCE_VERIFIED_PRODUCTION_READY",
       "sources": [
         {
-          "source_url": "https://vgl.vetmed.ucdavis.edu/resources/horse-coat-color",
-          "source_title": "UC Davis – Coat color"
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9498372/",
+          "source_title": "Breed distribution of coat color variants"
+        },
+        {
+          "source_url": "https://app.pferd-aktuell.de/pferdezucht/gendefekte/gendefekte",
+          "source_title": "FN – gendefekte"
         }
       ],
       "claims": [
-        "Fuchs, Brauner und Rappe sind die Grundfarben des Pferdes.",
-        "Bei Braunen ist schwarzes Pigment auf bestimmte Körperpartien beschränkt.",
-        "Bei Rappen ist das schwarze Pigment gleichmäßig über den Körper verteilt."
+        "Rappe, Brauner und Fuchs sind die drei Grundfarben.",
+        "Füchse besitzen rot pigmentierte Haare am Körper und an Mähne, Schweif und Beinen.",
+        "Das Silberallel beeinflusst die Produktion von schwarzem Eumelanin und hellt schwarze Haare auf.",
+        "Füchse bleiben durch das Silberallel in ihrem Aussehen unbeeinflusst."
       ],
       "fresh_research_reference_date": "2027-01-01"
     },
@@ -44,41 +49,53 @@
     "type_meta": {
       "decision_goal": "Häufige Fellfarben von Pferden erkennen und voneinander unterscheiden.",
       "decision_criteria": [
-        "Fuchs, Brauner und Rappe sind die Grundfarben des Pferdes.",
-        "Bei Braunen ist schwarzes Pigment auf bestimmte Körperpartien beschränkt.",
-        "Bei Rappen ist das schwarze Pigment gleichmäßig über den Körper verteilt.",
+        "Rappe, Brauner und Fuchs sind die drei Grundfarben.",
+        "Füchse besitzen rot pigmentierte Haare am Körper und an Mähne, Schweif und Beinen.",
+        "Das Silberallel beeinflusst die Produktion von schwarzem Eumelanin und hellt schwarze Haare auf.",
+        "Füchse bleiben durch das Silberallel in ihrem Aussehen unbeeinflusst.",
         "Fell & Haut: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
       ]
     },
     "research_claims": {
       "F1": {
-        "source_url": "https://vgl.vetmed.ucdavis.edu/resources/horse-coat-color",
-        "source_title": "UC Davis – Coat color",
-        "evidence_text": "The base coat colors of horses include chestnut, bay, and black.",
-        "evidence_text_sha256": "6ea391d994aed11c55f16b19147fd940bb0791e19ef8df3a8e076a4a903bc24e",
-        "statement": "Fuchs, Brauner und Rappe sind die Grundfarben des Pferdes.",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9498372/",
+        "source_title": "Breed distribution of coat color variants",
+        "evidence_text": "The base coat color for horses is typically characterized as one of three colors: black, bay, or chestnut.",
+        "evidence_text_sha256": "792a8602c945aa86fba7f04763957c51c46ea2e1d66631798142516b0becf832",
+        "statement": "Rappe, Brauner und Fuchs sind die drei Grundfarben.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F2": {
-        "source_url": "https://vgl.vetmed.ucdavis.edu/resources/horse-coat-color",
-        "source_title": "UC Davis – Coat color",
-        "evidence_text": "restricts black pigment to the points of the horse",
-        "evidence_text_sha256": "4ff183432aef764d85ba50f64eca82de112d8afe183396902f17b688821db565",
-        "statement": "Bei Braunen ist schwarzes Pigment auf bestimmte Körperpartien beschränkt.",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9498372/",
+        "source_title": "Breed distribution of coat color variants",
+        "evidence_text": "red-pigmented hair in the body and points",
+        "evidence_text_sha256": "a592229e2e2c268b9c163b84c23490bd338f840c8f61a93a04aed4e9a114dc76",
+        "statement": "Füchse besitzen rot pigmentierte Haare am Körper und an Mähne, Schweif und Beinen.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
         ]
       },
       "F3": {
-        "source_url": "https://vgl.vetmed.ucdavis.edu/resources/horse-coat-color",
-        "source_title": "UC Davis – Coat color",
-        "evidence_text": "distributes black pigment uniformly over the body",
-        "evidence_text_sha256": "6cfdcc2ce979f7fc5ce5803759b5f41ac613eb8c32ebae4e5e020dae57471630",
-        "statement": "Bei Rappen ist das schwarze Pigment gleichmäßig über den Körper verteilt.",
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/gendefekte/gendefekte",
+        "source_title": "FN – gendefekte",
+        "evidence_text": "eine unzureichende Produktion des schwarzen Farbpigmentes Eumelanin",
+        "evidence_text_sha256": "7404b179e782933b9885505debe8826a9b8383e197d7bc59f729bab6fc5a781f",
+        "statement": "Das Silberallel beeinflusst die Produktion von schwarzem Eumelanin und hellt schwarze Haare auf.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://app.pferd-aktuell.de/pferdezucht/gendefekte/gendefekte",
+        "source_title": "FN – gendefekte",
+        "evidence_text": "bleiben Füchse in ihrem Aussehen unbeeinflusst",
+        "evidence_text_sha256": "caebc1b6af1118dd1ee04ca73a4665eec8254497c9af83da774bb737b7bb5625",
+        "statement": "Füchse bleiben durch das Silberallel in ihrem Aussehen unbeeinflusst.",
         "claim_status": "FULLY_SUPPORTED",
         "article_types": [
           "Beratung"
@@ -88,12 +105,14 @@
     "required_fact_ids": [
       "F1",
       "F2",
-      "F3"
+      "F3",
+      "F4"
     ],
     "allowed_fact_ids": [
       "F1",
       "F2",
-      "F3"
+      "F3",
+      "F4"
     ],
     "bound_links": [
       {
