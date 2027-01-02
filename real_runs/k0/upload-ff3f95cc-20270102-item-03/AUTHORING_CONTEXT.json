@@ -1,0 +1,169 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Der Einstieg ins Reiten und der Umgang mit dem Pferd",
+    "target_keyword": "pferde reiten",
+    "category": "ausbildung-reitweisen",
+    "article_type": "Beratung",
+    "plan_slot": "54b9b14d7c1978faa7becbd3dc8cd422f571f69c5c8ddb54566f544e7cc2f0e7"
+  },
+  "content_profile": {
+    "search_intent": "Wie können Einsteiger den Umgang mit Pferden und das Reiten erlernen?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://app.pferd-aktuell.de/breitensport/reiten-lernen/reiten-lernen",
+          "source_title": "FN – Reiten lernen"
+        }
+      ],
+      "claims": [
+        "Anfänger beginnen häufig geführt.",
+        "An der Longe kann der Reitlehrer Tempo und Gangart des Pferdes kontrollieren.",
+        "Nach den Longenstunden kann der Wechsel in eine Anfängergruppe erfolgen.",
+        "Zum Reitunterricht zählen auch Pflegen, Versorgen, Führen und Vorbereiten des Pferdes."
+      ],
+      "fresh_research_reference_date": "2027-01-02"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferde reiten",
+      "topic": "Der Einstieg ins Reiten und der Umgang mit dem Pferd",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "ausbildung-reitweisen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Wie können Einsteiger den Umgang mit Pferden und das Reiten erlernen?",
+      "decision_criteria": [
+        "Anfänger beginnen häufig geführt.",
+        "An der Longe kann der Reitlehrer Tempo und Gangart des Pferdes kontrollieren.",
+        "Nach den Longenstunden kann der Wechsel in eine Anfängergruppe erfolgen.",
+        "Zum Reitunterricht zählen auch Pflegen, Versorgen, Führen und Vorbereiten des Pferdes.",
+        "Reitplatz Training: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://app.pferd-aktuell.de/breitensport/reiten-lernen/reiten-lernen",
+        "source_title": "FN – Reiten lernen",
+        "evidence_text": "Anfänger werden häufig erstmal geführt",
+        "evidence_text_sha256": "2d1cceca95bf0f5f834dc3d8be09cda8e40bb7886442025a3eabc308b8cb0368",
+        "statement": "Anfänger beginnen häufig geführt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://app.pferd-aktuell.de/breitensport/reiten-lernen/reiten-lernen",
+        "source_title": "FN – Reiten lernen",
+        "evidence_text": "Tempo und Gangart des Pferdes kontrollieren",
+        "evidence_text_sha256": "d248f9976eed22a735c578198f9fc62d7676fca0dd5b6f6a29fedafa82acd826",
+        "statement": "An der Longe kann der Reitlehrer Tempo und Gangart des Pferdes kontrollieren.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://app.pferd-aktuell.de/breitensport/reiten-lernen/reiten-lernen",
+        "source_title": "FN – Reiten lernen",
+        "evidence_text": "Wechsel in eine Anfängergruppe",
+        "evidence_text_sha256": "f9570d61802c4a3d98737a79e008fab32d3959ae8752e2d56a9902b649410bc0",
+        "statement": "Nach den Longenstunden kann der Wechsel in eine Anfängergruppe erfolgen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://app.pferd-aktuell.de/breitensport/reiten-lernen/reiten-lernen",
+        "source_title": "FN – Reiten lernen",
+        "evidence_text": "Pflegen, Versorgen, Führen und Vorbereiten",
+        "evidence_text_sha256": "e3b11357b09a7038233f663554420b976a2874c0851f334c2ddb4be199cfaaf1",
+        "statement": "Zum Reitunterricht zählen auch Pflegen, Versorgen, Führen und Vorbereiten des Pferdes.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/ausbildung-reitweisen/",
+        "anchor": "Ausbildung & Reitweisen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/training/training-reitplatz-training/",
+        "anchor": "Reitplatz Training",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/ausbildung-reitweisen/",
+        "active": true,
+        "official_name": "Ausbildung & Reitweisen"
+      },
+      {
+        "href": "/training/training-reitplatz-training/",
+        "active": true,
+        "official_name": "Reitplatz Training"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "ausbildung-reitweisen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Reiten",
+      "Reitstunde",
+      "Longe",
+      "Pferd",
+      "Sitz",
+      "Umgang"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Der konkrete Themenbezug und die individuellen Umstände erfordern erklärenden Fließtext; eine Matrix würde die fachlichen Kriterien ohne zusätzlichen Nutzen verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}

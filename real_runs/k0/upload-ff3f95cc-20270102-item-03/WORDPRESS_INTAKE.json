@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Der Einstieg ins Reiten und der Umgang mit dem Pferd",
+      "target_keyword": "pferde reiten",
+      "category": "ausbildung-reitweisen",
+      "article_type": "Beratung",
+      "plan_slot": "54b9b14d7c1978faa7becbd3dc8cd422f571f69c5c8ddb54566f544e7cc2f0e7"
+    }
+  ],
+  "batch_sha256": "7315e592c81f39d82439e6849e7793e3b2445ea93224902e1969d26f7a402115"
+}
