@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Reitschutzwesten mit Level 3 im Vergleich",
+      "target_keyword": "Welche Sicherheitsweste für Level 3 Reiten ist die beste?",
+      "category": "sicherheitswesten-vergleich",
+      "article_type": "Vergleich",
+      "plan_slot": "846b0cb4c8bc4b31463270affddf20efbbf7467042068ef07e200152a8e660ac"
+    }
+  ],
+  "batch_sha256": "f1df27d326f837d487d2b17ec182cff954b7b018c53772d6311cc4ba5177cd6f"
+}

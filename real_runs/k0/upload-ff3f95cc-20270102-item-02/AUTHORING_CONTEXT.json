@@ -1,0 +1,222 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Reitschutzwesten mit Level 3 im Vergleich",
+    "target_keyword": "Welche Sicherheitsweste für Level 3 Reiten ist die beste?",
+    "category": "sicherheitswesten-vergleich",
+    "article_type": "Vergleich",
+    "plan_slot": "846b0cb4c8bc4b31463270affddf20efbbf7467042068ef07e200152a8e660ac"
+  },
+  "content_profile": {
+    "search_intent": "Wie lassen sich Reitschutzwesten mit nachgewiesenem Schutzlevel 3 vergleichen?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.waldhausen.com/swing-bodyprotektor-p19-mit-rv-erwachsene/2148801-exs/",
+          "source_title": "Waldhausen – SWING P19"
+        },
+        {
+          "source_url": "https://www.waldhausen.com/swing-bodyprotektor-p24-max-erwachsene/2149601-em/",
+          "source_title": "Waldhausen – SWING P24 Max"
+        },
+        {
+          "source_url": "https://www.bhs.org.uk/go-riding-and-learn/riding-out-hacking/what-to-wear/body-protectors/",
+          "source_title": "British Horse Society – Body protectors"
+        }
+      ],
+      "claims": [
+        "Der P19 ist nach EN 13158-2018 Level 3 und BETA Standard 3 geprüft.",
+        "Beim P19 lässt sich die Passform mit Klettverschlüssen an Taille und Schultern einstellen.",
+        "Der Hersteller nennt für den P24 Max EN 13158:2018 Level 3 und BETA Standard 3.",
+        "Der P24 Max besitzt laut Hersteller ein vierlagiges Protektorenpanel mit 20 Millimetern Stärke.",
+        "Eine Schutzweste muss korrekt passen.",
+        "Auch eine Schutzweste verhindert nicht in jeder Situation schwere Verletzungen."
+      ],
+      "fresh_research_reference_date": "2027-01-02"
+    },
+    "production_plan_item": {
+      "article_type": "Vergleich",
+      "target_keyword": "Welche Sicherheitsweste für Level 3 Reiten ist die beste?",
+      "topic": "Reitschutzwesten mit Level 3 im Vergleich",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "sicherheitswesten-vergleich",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Wie lassen sich Reitschutzwesten mit nachgewiesenem Schutzlevel 3 vergleichen?",
+      "decision_criteria": [
+        "Der P19 ist nach EN 13158-2018 Level 3 und BETA Standard 3 geprüft.",
+        "Beim P19 lässt sich die Passform mit Klettverschlüssen an Taille und Schultern einstellen.",
+        "Der Hersteller nennt für den P24 Max EN 13158:2018 Level 3 und BETA Standard 3.",
+        "Der P24 Max besitzt laut Hersteller ein vierlagiges Protektorenpanel mit 20 Millimetern Stärke.",
+        "Eine Schutzweste muss korrekt passen.",
+        "Auch eine Schutzweste verhindert nicht in jeder Situation schwere Verletzungen.",
+        "Sicherheitswesten: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.waldhausen.com/swing-bodyprotektor-p19-mit-rv-erwachsene/2148801-exs/",
+        "source_title": "Waldhausen – SWING P19",
+        "evidence_text": "Geprüft nach BETA Standard 3 und der gültigen Europanorm EN 13158-2018, Level 3.",
+        "evidence_text_sha256": "6cb3724fc4e13888dca3a5c8b48346e3a0de92a2df454af22df0687964120611",
+        "statement": "Der P19 ist nach EN 13158-2018 Level 3 und BETA Standard 3 geprüft.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.waldhausen.com/swing-bodyprotektor-p19-mit-rv-erwachsene/2148801-exs/",
+        "source_title": "Waldhausen – SWING P19",
+        "evidence_text": "4 Klettverschlüsse an der Taille und 2 an den Schultern",
+        "evidence_text_sha256": "6675229524aeabe0f333c4f1f947585f0b5717250c490511ac8be91056ad0259",
+        "statement": "Beim P19 lässt sich die Passform mit Klettverschlüssen an Taille und Schultern einstellen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.waldhausen.com/swing-bodyprotektor-p24-max-erwachsene/2149601-em/",
+        "source_title": "Waldhausen – SWING P24 Max",
+        "evidence_text": "EN 13158:2018 Level 3 & BETA Standard 3",
+        "evidence_text_sha256": "3e7798a527c9811ee8ffc413f7e0442d4a4ccfa29dccb67d0f0738573e7e9388",
+        "statement": "Der Hersteller nennt für den P24 Max EN 13158:2018 Level 3 und BETA Standard 3.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.waldhausen.com/swing-bodyprotektor-p24-max-erwachsene/2149601-em/",
+        "source_title": "Waldhausen – SWING P24 Max",
+        "evidence_text": "4-lagigen SWING-Flex Protektoren-Panel von nur 20 mm Stärke",
+        "evidence_text_sha256": "cf02cfc4da039d19f23ee0fe3b3abaf3cc40e461b2197333c0da96c217c6f231",
+        "statement": "Der P24 Max besitzt laut Hersteller ein vierlagiges Protektorenpanel mit 20 Millimetern Stärke.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F5": {
+        "source_url": "https://www.bhs.org.uk/go-riding-and-learn/riding-out-hacking/what-to-wear/body-protectors/",
+        "source_title": "British Horse Society – Body protectors",
+        "evidence_text": "It is essential that your body protector fits correctly",
+        "evidence_text_sha256": "649d4872f10d386b25b1510266fae4da3e3c79884a071add1c8073ecef9dc4fb",
+        "statement": "Eine Schutzweste muss korrekt passen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      },
+      "F6": {
+        "source_url": "https://www.bhs.org.uk/go-riding-and-learn/riding-out-hacking/what-to-wear/body-protectors/",
+        "source_title": "British Horse Society – Body protectors",
+        "evidence_text": "No body protector can prevent serious injury in every situation",
+        "evidence_text_sha256": "934a33178e1f4da608449be316d8c08288f0c44b97a11cae6f5446b84fb0fa0e",
+        "statement": "Auch eine Schutzweste verhindert nicht in jeder Situation schwere Verletzungen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Vergleich"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/sicherheitswesten-vergleich/",
+        "anchor": "Vergleich Sicherheitswesten",
+        "block": "options"
+      },
+      {
+        "role": "further_information",
+        "href": "/ausruestung/ausruestung-reiterbedarf/sicherheitswesten/",
+        "anchor": "Sicherheitswesten",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/sicherheitswesten-vergleich/",
+        "active": true,
+        "official_name": "Vergleich Sicherheitswesten"
+      },
+      {
+        "href": "/ausruestung/ausruestung-reiterbedarf/sicherheitswesten/",
+        "active": true,
+        "official_name": "Sicherheitswesten"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "sicherheitswesten-vergleich",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Level",
+      "Schutzweste",
+      "Passform",
+      "P19",
+      "P24",
+      "Beweglichkeit"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "INCLUDE_ADDED_VALUE",
+      "rationale": "Die beiden nachweislich normgeprüften Westen lassen sich anhand ihrer dokumentierten Eigenschaften direkt gegenüberstellen.",
+      "reader_question": "Welche Sicherheitsweste für Level 3 Reiten ist die beste?",
+      "reader_benefit": "Die Kriterien Norm, Verstellung und Aufbau stehen für beide konkreten Modelle direkt nebeneinander.",
+      "why_not_prose": "Die Tabelle erleichtert den direkten Vergleich derselben Eigenschaften und trennt belegte von nicht belegten Merkmalen.",
+      "comparison_axes": [
+        "Norm",
+        "Größenanpassung",
+        "Protektorenaufbau"
+      ],
+      "source_fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ]
+    },
+    "semantic_rule_results": {
+      "table.value_required_if_present": "PASS"
+    },
+    "table_multiword_exceptions": [],
+    "expected_list_name": "options"
+  },
+  "publish_allowed": false
+}
