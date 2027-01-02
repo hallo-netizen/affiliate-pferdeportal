@@ -1,0 +1,158 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Unterstände für Pferde planen und beurteilen",
+    "target_keyword": "pferde unterstand",
+    "category": "weideunterstaende-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "6de761b740d3006acdc9aba9d3cc4699e63ed92791b5ee3d4b5df5005946de68"
+  },
+  "content_profile": {
+    "search_intent": "Welche Anforderungen sollte ein Pferdeunterstand im Alltag erfüllen?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://tierschutz.hessen.de/sites/tierschutz.hessen.de/files/2025-01/leitlinien2009.pdf",
+          "source_title": "Leitlinien Pferdehaltung 2009"
+        },
+        {
+          "source_url": "https://tierschutz.hessen.de/sites/tierschutz.hessen.de/files/2022-11/hmuelv_pferdefibel_din_a4_lores.pdf",
+          "source_title": "Hessen – Pferdefibel"
+        }
+      ],
+      "claims": [
+        "Ein Witterungsschutz muss gleichzeitig allen Pferden Schutz bieten.",
+        "Ein Witterungsschutz kann künstlich oder natürlich sein.",
+        "Auch alte und rangniedere Tiere müssen den Schutz nutzen können."
+      ],
+      "fresh_research_reference_date": "2027-01-02"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferde unterstand",
+      "topic": "Unterstände für Pferde planen und beurteilen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "weideunterstaende-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Welche Anforderungen sollte ein Pferdeunterstand im Alltag erfüllen?",
+      "decision_criteria": [
+        "Ein Witterungsschutz muss gleichzeitig allen Pferden Schutz bieten.",
+        "Ein Witterungsschutz kann künstlich oder natürlich sein.",
+        "Auch alte und rangniedere Tiere müssen den Schutz nutzen können.",
+        "Weideunterstände: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://tierschutz.hessen.de/sites/tierschutz.hessen.de/files/2025-01/leitlinien2009.pdf",
+        "source_title": "Leitlinien Pferdehaltung 2009",
+        "evidence_text": "wenn er alle Tiere gleichzeitig vor",
+        "evidence_text_sha256": "0dfbc7849201b2fc739a9084777f7f1b84e4b78d730d82dca907da79f6e43dc8",
+        "statement": "Ein Witterungsschutz muss gleichzeitig allen Pferden Schutz bieten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://tierschutz.hessen.de/sites/tierschutz.hessen.de/files/2022-11/hmuelv_pferdefibel_din_a4_lores.pdf",
+        "source_title": "Hessen – Pferdefibel",
+        "evidence_text": "durch einen Unterstand, aber auch manchmal durch Wald",
+        "evidence_text_sha256": "5fa7c4d2698646df4f737efaa6725e894a0de2761a3d71f12407dbb51ce3051e",
+        "statement": "Ein Witterungsschutz kann künstlich oder natürlich sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://tierschutz.hessen.de/sites/tierschutz.hessen.de/files/2022-11/hmuelv_pferdefibel_din_a4_lores.pdf",
+        "source_title": "Hessen – Pferdefibel",
+        "evidence_text": "auch alte und rangniedere Tiere",
+        "evidence_text_sha256": "b08fadf574016469fa2204365cc396c9f460ad9fba61cb9b74c22dd9eb9089a2",
+        "statement": "Auch alte und rangniedere Tiere müssen den Schutz nutzen können.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/weideunterstaende-beratung/",
+        "anchor": "Beratung Weideunterstände",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/stall/stall-unterstaende/weideunterstaende/",
+        "anchor": "Weideunterstände",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/weideunterstaende-beratung/",
+        "active": true,
+        "official_name": "Beratung Weideunterstände"
+      },
+      {
+        "href": "/stall/stall-unterstaende/weideunterstaende/",
+        "active": true,
+        "official_name": "Weideunterstände"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "weideunterstaende-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Unterstand",
+      "Witterungsschutz",
+      "Herde",
+      "Zugang",
+      "Weide",
+      "Boden"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Der konkrete Themenbezug und die individuellen Umstände erfordern erklärenden Fließtext; eine Matrix würde die fachlichen Kriterien ohne zusätzlichen Nutzen verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}

@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Unterstände für Pferde planen und beurteilen",
+      "target_keyword": "pferde unterstand",
+      "category": "weideunterstaende-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "6de761b740d3006acdc9aba9d3cc4699e63ed92791b5ee3d4b5df5005946de68"
+    }
+  ],
+  "batch_sha256": "6b18f58c2679ec36661cfb45db3ffd838656a53210a7bc83bd64b7cc79b9a6f1"
+}
