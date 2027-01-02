@@ -47,3 +47,6 @@ Ziel ist nicht möglichst viel Content oder laufende technische Detailarbeit, so
 4. Zusätzliche Einnahmequelle testen: Das Pferdeatelier besitzt bereits einen öffentlich sichtbaren [Anzeigenmarkt](https://pferde-atelier.de/anzeigenmarkt/) für Stallplätze, Dienstleister und weitere Pferdeangebote. Prüfen, ob über vorhandene Funktionen besonders sichtbare Einträge oder vermarktbare Anbieterprofile möglich sind, bevor eine neue Lösung in Betracht kommt. Erst echte Reichweite und Anbieter-Nutzen prüfen; keine Akquise, Preisversprechen oder Änderungen ohne Freigabe.
 
 Die nächsten Arbeitsergebnisse sollen jeweils konkrete Umsetzungsvorschläge mit messbarem Test sein, keine bloß längeren Ideenlisten. Verwende vorhandene Zahlen; falls diese nicht zugänglich sind, einmal gezielt nach Search Console und Affiliate-/KDP-Berichten fragen. Keine privaten Ertragsdaten im öffentlichen Repo.
+
+## Pinterest: konkrete Umsetzung
+[Gemeinsamer Pinterest-Umsetzungsplan](PINTEREST_UMSETZUNG.md) führt die drei bestehenden Pinterest-Fachbüros zusammen: Markenprofile getrennt, Vorbereitung und spätere freigegebene Veröffentlichung gemeinsam. Keine Doppelbüros und keine neue Technik vor dem Pilot. API-Status und reale Veröffentlichung noch ausstehend.
