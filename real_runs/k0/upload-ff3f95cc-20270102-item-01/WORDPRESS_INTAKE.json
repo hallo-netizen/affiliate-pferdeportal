@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Kräuter für Pferde in der täglichen Fütterung",
+      "target_keyword": "kräuter für pferde",
+      "category": "pferdeernaehrung-verstehen",
+      "article_type": "Beratung",
+      "plan_slot": "be18304cec2faee14821b96671cc1af57bee8e392fb3fbfb5e16a3366da83202"
+    }
+  ],
+  "batch_sha256": "b38bd1c6fd2153fb2f6e8438db01d835b8721d3aaf3c8b648ad55d367c04d82f"
+}

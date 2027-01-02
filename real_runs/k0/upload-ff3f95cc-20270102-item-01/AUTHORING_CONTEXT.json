@@ -1,0 +1,177 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Kräuter für Pferde in der täglichen Fütterung",
+    "target_keyword": "kräuter für pferde",
+    "category": "pferdeernaehrung-verstehen",
+    "article_type": "Beratung",
+    "plan_slot": "be18304cec2faee14821b96671cc1af57bee8e392fb3fbfb5e16a3366da83202"
+  },
+  "content_profile": {
+    "search_intent": "Welche Kräuter können als Bestandteil der Pferdefütterung sinnvoll sein?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.st-hippolyt.de/produkte/struktur-e/?c=50",
+          "source_title": "St. Hippolyt – Struktur-E"
+        },
+        {
+          "source_url": "https://www.agrobs.de/de/kraeutermix-1-kg-p3018/",
+          "source_title": "Agrobs – Kräutermix"
+        },
+        {
+          "source_url": "https://www.st-hippolyt.de/produkte/kernkraft-pur-getreidefrei/",
+          "source_title": "St. Hippolyt – Kernkraft Pur"
+        }
+      ],
+      "claims": [
+        "Struktur-E ist als Ergänzungsfuttermittel für Pferde deklariert.",
+        "Ein Kräutermüsli kann neben Kräutern auch Ölsaaten, Algen und Obst enthalten.",
+        "Kräutersaat für eine Pferdeweide ist kein direkt zu verfütterndes Kräuterprodukt.",
+        "Kräuterhaltige Ergänzungsfutter können strukturreiche Gräser und Luzerne enthalten."
+      ],
+      "fresh_research_reference_date": "2027-01-02"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "kräuter für pferde",
+      "topic": "Kräuter für Pferde in der täglichen Fütterung",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdeernaehrung-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Welche Kräuter können als Bestandteil der Pferdefütterung sinnvoll sein?",
+      "decision_criteria": [
+        "Struktur-E ist als Ergänzungsfuttermittel für Pferde deklariert.",
+        "Ein Kräutermüsli kann neben Kräutern auch Ölsaaten, Algen und Obst enthalten.",
+        "Kräutersaat für eine Pferdeweide ist kein direkt zu verfütterndes Kräuterprodukt.",
+        "Kräuterhaltige Ergänzungsfutter können strukturreiche Gräser und Luzerne enthalten.",
+        "Fütterungsberatung: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.st-hippolyt.de/produkte/struktur-e/?c=50",
+        "source_title": "St. Hippolyt – Struktur-E",
+        "evidence_text": "Ergänzungsfuttermittel für Pferde",
+        "evidence_text_sha256": "77329900930d433a1737a906d89535fb81eabfcae59cbb13d36a3337eecbde8f",
+        "statement": "Struktur-E ist als Ergänzungsfuttermittel für Pferde deklariert.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.st-hippolyt.de/produkte/struktur-e/?c=50",
+        "source_title": "St. Hippolyt – Struktur-E",
+        "evidence_text": "verschiedene Ölsaaten, Seealgen, Obst und vielfältige Kräuterkomponenten",
+        "evidence_text_sha256": "662dba27176ce3703ab37d8260dd3facb09ee31ea42aa605027691f38667ae2b",
+        "statement": "Ein Kräutermüsli kann neben Kräutern auch Ölsaaten, Algen und Obst enthalten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.agrobs.de/de/kraeutermix-1-kg-p3018/",
+        "source_title": "Agrobs – Kräutermix",
+        "evidence_text": "Kräutersaat für die Pferdeweide",
+        "evidence_text_sha256": "d9fac7cf3b36a15b08955f932e209219f33773999f77f3a05d175e76c7e5a106",
+        "statement": "Kräutersaat für eine Pferdeweide ist kein direkt zu verfütterndes Kräuterprodukt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.st-hippolyt.de/produkte/kernkraft-pur-getreidefrei/",
+        "source_title": "St. Hippolyt – Kernkraft Pur",
+        "evidence_text": "Strukturreiche Gräser- und Luzernehäcksel werden kombiniert",
+        "evidence_text_sha256": "e300df2dab5398e56044f48171f58c73d08d63c3a22814e54df86021370fc4c0",
+        "statement": "Kräuterhaltige Ergänzungsfutter können strukturreiche Gräser und Luzerne enthalten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "anchor": "Pferdeernährung verstehen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-beratung-und-partner/fuetterungsberatung/",
+        "anchor": "Fütterungsberatung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdeernaehrung-verstehen/",
+        "active": true,
+        "official_name": "Pferdeernährung verstehen"
+      },
+      {
+        "href": "/wissen/wissen-beratung-und-partner/fuetterungsberatung/",
+        "active": true,
+        "official_name": "Fütterungsberatung"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdeernaehrung-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Kräuter",
+      "Futter",
+      "Ration",
+      "Mischung",
+      "Deklaration",
+      "Weide"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Der konkrete Themenbezug und die individuellen Umstände erfordern erklärenden Fließtext; eine Matrix würde die fachlichen Kriterien ohne zusätzlichen Nutzen verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
