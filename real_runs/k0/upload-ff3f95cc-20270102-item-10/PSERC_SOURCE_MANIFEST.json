@@ -1,0 +1,247 @@
+{
+  "contract": "WP_K0_SOURCE_RECEIPT_V1",
+  "source": "CENTRAL_WORDPRESS_ORDER_REGISTRY",
+  "site_host": "pferde-atelier.de",
+  "publish_allowed": false,
+  "next_textmachine_metadata_batch": {
+    "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+    "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+    "item_count": 12,
+    "publish_allowed": false,
+    "content_or_format_payload_present": false,
+    "items": [
+      {
+        "title": "Kräuter für Pferde in der täglichen Fütterung",
+        "target_keyword": "kräuter für pferde",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "Beratung",
+        "plan_slot": "be18304cec2faee14821b96671cc1af57bee8e392fb3fbfb5e16a3366da83202"
+      },
+      {
+        "title": "Reitschutzwesten mit Level 3 im Vergleich",
+        "target_keyword": "Welche Sicherheitsweste für Level 3 Reiten ist die beste?",
+        "category": "sicherheitswesten-vergleich",
+        "article_type": "Vergleich",
+        "plan_slot": "846b0cb4c8bc4b31463270affddf20efbbf7467042068ef07e200152a8e660ac"
+      },
+      {
+        "title": "Der Einstieg ins Reiten und der Umgang mit dem Pferd",
+        "target_keyword": "pferde reiten",
+        "category": "ausbildung-reitweisen",
+        "article_type": "Beratung",
+        "plan_slot": "54b9b14d7c1978faa7becbd3dc8cd422f571f69c5c8ddb54566f544e7cc2f0e7"
+      },
+      {
+        "title": "Pferde pflegen vom Fell bis zu den Hufen",
+        "target_keyword": "pferde pflegen",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "Pflege",
+        "plan_slot": "9a47b094c4ecf5c8a4095c2eb5a1cb90b5b18fb34e627d7ad456d6851da58e00"
+      },
+      {
+        "title": "Günstig ein Pferd kaufen und die laufenden Kosten einschätzen",
+        "target_keyword": "günstig pferde kaufen",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "15e97a5edea18e57d27bcae543a35efc889356cc068652444f6acd72e194ad1c"
+      },
+      {
+        "title": "Was in einen Pferdekaufvertrag gehört",
+        "target_keyword": "kaufvertrag pferde",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "ea645f1247a6b7d09f3883405144803aa51a9010742f115cdd50184382fed5fc"
+      },
+      {
+        "title": "Stirnriemen passend zur Trense auswählen",
+        "target_keyword": "stirnriemen für pferde",
+        "category": "trensen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "c76f0af764d4bd06bc9ac2ea1b6c8a752a4fe96b40449d728da3d1c70a08cb7d"
+      },
+      {
+        "title": "Große Pferderassen und ihre Besonderheiten",
+        "target_keyword": "große pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "c592ea3f0ed96f070041d6f4900c11ea3ecdbae5199840d25462db8676606252"
+      },
+      {
+        "title": "Pferden in Not verantwortungsvoll helfen",
+        "target_keyword": "pferde retten",
+        "category": "reiterleben-community",
+        "article_type": "Beratung",
+        "plan_slot": "9e646bbe5bf141cbf595ce4f5096a2e344973a2ba73efd587becf7b70913a1d9"
+      },
+      {
+        "title": "Braune Pferde an Fell und Abzeichen erkennen",
+        "target_keyword": "braune pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "634ff9837ee417065dbdf1c5c2e152a149658190f98a739b8a47a5c1280db74c"
+      },
+      {
+        "title": "Unterstände für Pferde planen und beurteilen",
+        "target_keyword": "pferde unterstand",
+        "category": "weideunterstaende-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "6de761b740d3006acdc9aba9d3cc4699e63ed92791b5ee3d4b5df5005946de68"
+      },
+      {
+        "title": "Durchfall beim Pferd und Warnzeichen für den Tierarztbesuch",
+        "target_keyword": "pferde durchfall",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "Beratung",
+        "plan_slot": "bd4524284358305d379e39f8553bc889f150c0650103241993d5eb43b5e7c3c4"
+      }
+    ],
+    "batch_sha256": "ff3f95ccfa64b1a5528d458e0123f2fdf8f54b5e4839f47cfa9ffe6187ccfc57"
+  },
+  "items": [
+    {
+      "metadata_binding": {
+        "title": "Kräuter für Pferde in der täglichen Fütterung",
+        "target_keyword": "kräuter für pferde",
+        "category": "pferdeernaehrung-verstehen",
+        "article_type": "Beratung",
+        "plan_slot": "be18304cec2faee14821b96671cc1af57bee8e392fb3fbfb5e16a3366da83202"
+      },
+      "order_id": "TXE-71e0d35a4fed9b2d54cd021dbe676377",
+      "article_id": "article:2e2cea12bd75bb0dfddacf6b",
+      "search_intent": "Welche Kräuter können als Bestandteil der Pferdefütterung sinnvoll sein?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Reitschutzwesten mit Level 3 im Vergleich",
+        "target_keyword": "Welche Sicherheitsweste für Level 3 Reiten ist die beste?",
+        "category": "sicherheitswesten-vergleich",
+        "article_type": "Vergleich",
+        "plan_slot": "846b0cb4c8bc4b31463270affddf20efbbf7467042068ef07e200152a8e660ac"
+      },
+      "order_id": "TXE-cf34e650aa14bb877022750e8c1bc8ce",
+      "article_id": "article:ff94de6250f69648f4d65df3",
+      "search_intent": "Wie lassen sich Reitschutzwesten mit nachgewiesenem Schutzlevel 3 vergleichen?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Der Einstieg ins Reiten und der Umgang mit dem Pferd",
+        "target_keyword": "pferde reiten",
+        "category": "ausbildung-reitweisen",
+        "article_type": "Beratung",
+        "plan_slot": "54b9b14d7c1978faa7becbd3dc8cd422f571f69c5c8ddb54566f544e7cc2f0e7"
+      },
+      "order_id": "TXE-b41e981ff3c4b798b040cbb7d3e48101",
+      "article_id": "article:d092fea84e66c6e566dae6ec",
+      "search_intent": "Wie können Einsteiger den Umgang mit Pferden und das Reiten erlernen?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Pferde pflegen vom Fell bis zu den Hufen",
+        "target_keyword": "pferde pflegen",
+        "category": "pferdewissen-grundlagen",
+        "article_type": "Pflege",
+        "plan_slot": "9a47b094c4ecf5c8a4095c2eb5a1cb90b5b18fb34e627d7ad456d6851da58e00"
+      },
+      "order_id": "TXE-f64942ed2e7dea48fb4e5b6b32339e33",
+      "article_id": "article:51171079697f516e7c9c80b9",
+      "search_intent": "Welche regelmäßigen Pflegeschritte sind im Pferdealltag wichtig?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Günstig ein Pferd kaufen und die laufenden Kosten einschätzen",
+        "target_keyword": "günstig pferde kaufen",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "15e97a5edea18e57d27bcae543a35efc889356cc068652444f6acd72e194ad1c"
+      },
+      "order_id": "TXE-ab14c04514c50081c4b44f426a2ad496",
+      "article_id": "article:87e02f7cc8f84ffcea75f1ab",
+      "search_intent": "Welche Kosten und Kriterien sollten beim Kauf eines günstigen Pferdes berücksichtigt werden?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Was in einen Pferdekaufvertrag gehört",
+        "target_keyword": "kaufvertrag pferde",
+        "category": "recht-finanzen-organisation",
+        "article_type": "Beratung",
+        "plan_slot": "ea645f1247a6b7d09f3883405144803aa51a9010742f115cdd50184382fed5fc"
+      },
+      "order_id": "TXE-5975709ee40aaf0c74be65172c5ec370",
+      "article_id": "article:51504715d355250bbdc8b9eb",
+      "search_intent": "Welche Punkte gehören in einen Pferdekaufvertrag?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Stirnriemen passend zur Trense auswählen",
+        "target_keyword": "stirnriemen für pferde",
+        "category": "trensen-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "c76f0af764d4bd06bc9ac2ea1b6c8a752a4fe96b40449d728da3d1c70a08cb7d"
+      },
+      "order_id": "TXE-40db43f22b38fe6681e6b4c6a995c710",
+      "article_id": "article:3b685bfab93e03c80f3d41dc",
+      "search_intent": "Wie wählt man einen zur Trense passenden Stirnriemen aus?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Große Pferderassen und ihre Besonderheiten",
+        "target_keyword": "große pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "c592ea3f0ed96f070041d6f4900c11ea3ecdbae5199840d25462db8676606252"
+      },
+      "order_id": "TXE-49fcf92d0c05d67e5d0783360aaab23d",
+      "article_id": "article:d693b0555ef626d5b0f9ba06",
+      "search_intent": "Welche großen Pferderassen gibt es und was unterscheidet sie?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Pferden in Not verantwortungsvoll helfen",
+        "target_keyword": "pferde retten",
+        "category": "reiterleben-community",
+        "article_type": "Beratung",
+        "plan_slot": "9e646bbe5bf141cbf595ce4f5096a2e344973a2ba73efd587becf7b70913a1d9"
+      },
+      "order_id": "TXE-873329f655df6b61ce98d97e8b55bbf0",
+      "article_id": "article:f92b97d7e39a3a7b81536491",
+      "search_intent": "Wie lässt sich Pferden in Not verantwortungsvoll helfen?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Braune Pferde an Fell und Abzeichen erkennen",
+        "target_keyword": "braune pferde",
+        "category": "pferderassen-pferdetypen",
+        "article_type": "Beratung",
+        "plan_slot": "634ff9837ee417065dbdf1c5c2e152a149658190f98a739b8a47a5c1280db74c"
+      },
+      "order_id": "TXE-849f1d32636860a488abab611cee1723",
+      "article_id": "article:01b209840219163b4166db3c",
+      "search_intent": "Welche Merkmale unterscheiden braune Pferde von anderen Fellfarben?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Unterstände für Pferde planen und beurteilen",
+        "target_keyword": "pferde unterstand",
+        "category": "weideunterstaende-beratung",
+        "article_type": "Beratung",
+        "plan_slot": "6de761b740d3006acdc9aba9d3cc4699e63ed92791b5ee3d4b5df5005946de68"
+      },
+      "order_id": "TXE-a3a559ccaa403f571b670033a44b0d20",
+      "article_id": "article:796dce2333fdee869e7e5b93",
+      "search_intent": "Welche Anforderungen sollte ein Pferdeunterstand im Alltag erfüllen?"
+    },
+    {
+      "metadata_binding": {
+        "title": "Durchfall beim Pferd und Warnzeichen für den Tierarztbesuch",
+        "target_keyword": "pferde durchfall",
+        "category": "pferdegesundheit-verstehen",
+        "article_type": "Beratung",
+        "plan_slot": "bd4524284358305d379e39f8553bc889f150c0650103241993d5eb43b5e7c3c4"
+      },
+      "order_id": "TXE-7d5b389117f85601724aeabbc5bf4966",
+      "article_id": "article:02beb12487981c3b01ce5073",
+      "search_intent": "Was sollten Halter bei Durchfall ihres Pferdes beobachten und wann tierärztliche Hilfe holen?"
+    }
+  ],
+  "manifest_sha256": "7c1c54ab2e5e51f22153f32723ce0b29fb0024143ba631636a562d1ae1441f2a"
+}

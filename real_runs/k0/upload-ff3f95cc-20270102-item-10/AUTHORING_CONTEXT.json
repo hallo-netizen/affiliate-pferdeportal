@@ -1,0 +1,173 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Braune Pferde an Fell und Abzeichen erkennen",
+    "target_keyword": "braune pferde",
+    "category": "pferderassen-pferdetypen",
+    "article_type": "Beratung",
+    "plan_slot": "634ff9837ee417065dbdf1c5c2e152a149658190f98a739b8a47a5c1280db74c"
+  },
+  "content_profile": {
+    "search_intent": "Welche Merkmale unterscheiden braune Pferde von anderen Fellfarben?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://vgl.vetmed.ucdavis.edu/resources/horse-coat-color",
+          "source_title": "UC Davis – Equine Coat Color Genetics"
+        },
+        {
+          "source_url": "https://vgl.vetmed.ucdavis.edu/test/agouti-horse",
+          "source_title": "UC Davis – Agouti"
+        }
+      ],
+      "claims": [
+        "Fuchs, Brauner und Rappe sind die drei Grundfellfarben.",
+        "Beim Braunen ist das schwarze Pigment auf Mähne, Schweif, untere Beine und Ohrränder beschränkt.",
+        "Das Agouti-Gen beeinflusst die Verteilung des schwarzen Pigments.",
+        "Beim Fuchs wird bei entsprechender Genvariante ausschließlich rotes Pigment gebildet."
+      ],
+      "fresh_research_reference_date": "2027-01-02"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "braune pferde",
+      "topic": "Braune Pferde an Fell und Abzeichen erkennen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferderassen-pferdetypen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Welche Merkmale unterscheiden braune Pferde von anderen Fellfarben?",
+      "decision_criteria": [
+        "Fuchs, Brauner und Rappe sind die drei Grundfellfarben.",
+        "Beim Braunen ist das schwarze Pigment auf Mähne, Schweif, untere Beine und Ohrränder beschränkt.",
+        "Das Agouti-Gen beeinflusst die Verteilung des schwarzen Pigments.",
+        "Beim Fuchs wird bei entsprechender Genvariante ausschließlich rotes Pigment gebildet.",
+        "Fell & Haut: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://vgl.vetmed.ucdavis.edu/resources/horse-coat-color",
+        "source_title": "UC Davis – Equine Coat Color Genetics",
+        "evidence_text": "chestnut, bay, and black",
+        "evidence_text_sha256": "8f7c009fd5c7fac90d77ff4ccd75f4442f6894ba06bf05661070ae3b8d637848",
+        "statement": "Fuchs, Brauner und Rappe sind die drei Grundfellfarben.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://vgl.vetmed.ucdavis.edu/resources/horse-coat-color",
+        "source_title": "UC Davis – Equine Coat Color Genetics",
+        "evidence_text": "mane, tail, lower legs, ear rims",
+        "evidence_text_sha256": "a9341820e587a9c0bd9c72931b0f88c0cc614455e662d39403682e2152e50c10",
+        "statement": "Beim Braunen ist das schwarze Pigment auf Mähne, Schweif, untere Beine und Ohrränder beschränkt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://vgl.vetmed.ucdavis.edu/test/agouti-horse",
+        "source_title": "UC Davis – Agouti",
+        "evidence_text": "controls the distribution of black pigment",
+        "evidence_text_sha256": "235f02cf899cb223f2dd25aafc5e71bec547d53923abfd0c94b0119bb3a344a9",
+        "statement": "Das Agouti-Gen beeinflusst die Verteilung des schwarzen Pigments.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://vgl.vetmed.ucdavis.edu/resources/horse-coat-color",
+        "source_title": "UC Davis – Equine Coat Color Genetics",
+        "evidence_text": "Only red pigment is produced in homozygous individuals",
+        "evidence_text_sha256": "02433469a09091bcc20663704e8da4be88c0f9d28e97691743013974c0dc7b37",
+        "statement": "Beim Fuchs wird bei entsprechender Genvariante ausschließlich rotes Pigment gebildet.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferderassen-pferdetypen/",
+        "anchor": "Pferderassen & Pferdetypen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/gesundheit/gesundheit-fell-und-haut/",
+        "anchor": "Fell & Haut",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferderassen-pferdetypen/",
+        "active": true,
+        "official_name": "Pferderassen & Pferdetypen"
+      },
+      {
+        "href": "/gesundheit/gesundheit-fell-und-haut/",
+        "active": true,
+        "official_name": "Fell & Haut"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferderassen-pferdetypen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Braune",
+      "Fell",
+      "Abzeichen",
+      "Rappe",
+      "Fuchs",
+      "Mähne"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Der konkrete Themenbezug und die individuellen Umstände erfordern erklärenden Fließtext; eine Matrix würde die fachlichen Kriterien ohne zusätzlichen Nutzen verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}

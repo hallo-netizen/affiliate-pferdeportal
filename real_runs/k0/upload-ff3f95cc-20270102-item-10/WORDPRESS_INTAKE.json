@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Braune Pferde an Fell und Abzeichen erkennen",
+      "target_keyword": "braune pferde",
+      "category": "pferderassen-pferdetypen",
+      "article_type": "Beratung",
+      "plan_slot": "634ff9837ee417065dbdf1c5c2e152a149658190f98a739b8a47a5c1280db74c"
+    }
+  ],
+  "batch_sha256": "664e0ad6a9ac7cc27d339ab1bcc08c21f18674a5e74c9420387a2599fdd03ab0"
+}
