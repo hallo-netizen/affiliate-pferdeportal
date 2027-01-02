@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Durchfall beim Pferd und Warnzeichen für den Tierarztbesuch",
+      "target_keyword": "pferde durchfall",
+      "category": "pferdegesundheit-verstehen",
+      "article_type": "Beratung",
+      "plan_slot": "bd4524284358305d379e39f8553bc889f150c0650103241993d5eb43b5e7c3c4"
+    }
+  ],
+  "batch_sha256": "c7cf4d3189b8906fd718a1f816fbdeb80e75ab03dc6b9689aa3e1ecfea06e0d7"
+}

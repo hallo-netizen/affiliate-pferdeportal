@@ -1,0 +1,162 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Durchfall beim Pferd und Warnzeichen für den Tierarztbesuch",
+    "target_keyword": "pferde durchfall",
+    "category": "pferdegesundheit-verstehen",
+    "article_type": "Beratung",
+    "plan_slot": "bd4524284358305d379e39f8553bc889f150c0650103241993d5eb43b5e7c3c4"
+  },
+  "content_profile": {
+    "search_intent": "Was sollten Halter bei Durchfall ihres Pferdes beobachten und wann tierärztliche Hilfe holen?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.msdvetmanual.com/multimedia/table/diarrhea-in-horses",
+          "source_title": "MSD Veterinary Manual – Diarrhea in Horses"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/emergency-care-for-horses",
+          "source_title": "MSD Veterinary Manual – Emergency Care"
+        },
+        {
+          "source_url": "https://www.msdvetmanual.com/digestive-system/miscellaneous-intestinal-diseases-in-horses/miscellaneous-causes-of-diarrhea-in-horses",
+          "source_title": "MSD Veterinary Manual – Miscellaneous Causes of Diarrhea"
+        }
+      ],
+      "claims": [
+        "Durchfall kann beim Pferd in kurzer Zeit erhebliche Flüssigkeitsverluste auslösen.",
+        "Insbesondere bei Fohlen kann Durchfall zu Austrocknung führen.",
+        "Tierärztliche Untersuchung und geeignete Laboruntersuchungen können Infektionsursachen abklären."
+      ],
+      "fresh_research_reference_date": "2027-01-02"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferde durchfall",
+      "topic": "Durchfall beim Pferd und Warnzeichen für den Tierarztbesuch",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdegesundheit-verstehen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Was sollten Halter bei Durchfall ihres Pferdes beobachten und wann tierärztliche Hilfe holen?",
+      "decision_criteria": [
+        "Durchfall kann beim Pferd in kurzer Zeit erhebliche Flüssigkeitsverluste auslösen.",
+        "Insbesondere bei Fohlen kann Durchfall zu Austrocknung führen.",
+        "Tierärztliche Untersuchung und geeignete Laboruntersuchungen können Infektionsursachen abklären.",
+        "Gesundheitsvorsorge Grundlagen: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.msdvetmanual.com/multimedia/table/diarrhea-in-horses",
+        "source_title": "MSD Veterinary Manual – Diarrhea in Horses",
+        "evidence_text": "massive fluid losses can occur in a short time",
+        "evidence_text_sha256": "1339318d593b9ff79a417b48752461aa01f25de405b880da86739adefa200543",
+        "statement": "Durchfall kann beim Pferd in kurzer Zeit erhebliche Flüssigkeitsverluste auslösen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/emergency-care-for-horses",
+        "source_title": "MSD Veterinary Manual – Emergency Care",
+        "evidence_text": "Diarrhea is a major cause of dehydration, especially in foals.",
+        "evidence_text_sha256": "bc57a1118aa8d9a6f99b10ec250bddac72fa05aaa5334284038f138bc97eec25",
+        "statement": "Insbesondere bei Fohlen kann Durchfall zu Austrocknung führen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.msdvetmanual.com/digestive-system/miscellaneous-intestinal-diseases-in-horses/miscellaneous-causes-of-diarrhea-in-horses",
+        "source_title": "MSD Veterinary Manual – Miscellaneous Causes of Diarrhea",
+        "evidence_text": "appropriate laboratory tests to exclude infectious causes",
+        "evidence_text_sha256": "2370bbe1aad16ee8e58e59e9386395d787ff6ec9989ca9d58ed0b5d460ef5709",
+        "statement": "Tierärztliche Untersuchung und geeignete Laboruntersuchungen können Infektionsursachen abklären.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdegesundheit-verstehen/",
+        "anchor": "Pferdegesundheit verstehen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-buecher-und-ratgeber/gesundheitsvorsorge-grundlagen/",
+        "anchor": "Gesundheitsvorsorge Grundlagen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdegesundheit-verstehen/",
+        "active": true,
+        "official_name": "Pferdegesundheit verstehen"
+      },
+      {
+        "href": "/wissen/wissen-buecher-und-ratgeber/gesundheitsvorsorge-grundlagen/",
+        "active": true,
+        "official_name": "Gesundheitsvorsorge Grundlagen"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdegesundheit-verstehen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Durchfall",
+      "Pferd",
+      "Flüssigkeit",
+      "Tierarzt",
+      "Kot",
+      "Warnzeichen"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Der konkrete Themenbezug und die individuellen Umstände erfordern erklärenden Fließtext; eine Matrix würde die fachlichen Kriterien ohne zusätzlichen Nutzen verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
