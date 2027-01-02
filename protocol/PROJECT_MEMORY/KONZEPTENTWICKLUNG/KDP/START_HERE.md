@@ -103,3 +103,6 @@ Damit können wir alle drei Grundvorlagen einmal entwickeln. Falls die gezielte 
 - Polizeiliche Beratung zur sicheren Dokumentation: https://www.polizei-beratung.de/fileadmin/Medien/001-BR-Sicher-wohnen.pdf
 
 Marktlücken, Absatzprognosen und Preise sind noch nicht belastbar geprüft. Das Büro enthält keine privaten Daten, Zugangsdaten oder unveröffentlichten Buchmanuskripte. Das Repository ist öffentlich; vor vertraulichen Entwürfen einen geschützten Arbeitsort festlegen.
+
+## Gemeinsame Produktionsbasis
+Der [konkrete Produktionsbaukasten](PRODUKTIONSPLATTFORM.md) setzt den ursprünglichen Zielvertrag mit einem Generator und drei Layoutprofilen um. Er enthält die nächsten Schritte und wirtschaftliche Rechenbasis. Status: Umsetzungsentwurf; Musterproduktion noch ausstehend.
