@@ -37,3 +37,13 @@ Täglich: eine oder mehrere echte neue Chancen recherchieren; Aufwand, Kosten, W
 - Amazon KDP Low Content: https://kdp.amazon.com/en_US/help/topic/GGE5T76TWKA85DJM
 - Amazon KDP A+-Inhalte: https://kdp.amazon.com/de_DE/help/topic/GHL7P99B7AA543CN
 - A+-Richtlinien: https://kdp.amazon.com/de_DE/help/topic/G4WB7VPPEAREHAAD
+
+## 02.01.2027 – Priorität: möglichst schnell profitables Wachstum
+Ziel ist nicht möglichst viel Content oder laufende technische Detailarbeit, sondern zusätzlicher Umsatz und Reichweite der drei Portale. Einzelne Artikelerstellungsläufe bleiben ausdrücklich unbeachtet. Priorisierung nach realistischen Ertragshebeln, erreichbarer Reichweite, Aufwand und belastbaren Daten.
+
+1. Bestehende Besucher zuerst besser monetarisieren: Sobald echte Search-Console- und Affiliate-Zahlen vorliegen, wenige hoch relevante bestehende Seiten mit Suchimpressionen, Klicks und Kaufabsicht auswählen. Konkrete Produktvergleichs-/Kaufberatungs-Themen und passende Angebote am vorhandenen System vorbereiten, ohne bestehende Workflows umzubauen. Kein Ausbau auf Verdacht.
+2. Reichweite mit geringem Zusatzaufwand: aus bereits vorhandenen nützlichen Artikeln eigenständige Pinterest-Pins, gezielte saisonale Serien und wiederverwendbare Werbemotive erstellen; nur tatsächlich passende Zielseiten. Messgröße: ausgehende Klicks und tatsächliche Portalbesuche.
+3. Eigene Produkte: die bereits veröffentlichten Hobbydepot-Bücher zuerst vermarkten; neue Nischen nur bei nachvollziehbar plausiblem Absatz. A+ und direkte Produktlinks vorbereiten.
+4. Zusätzliche Einnahmequelle testen: Das Pferdeatelier besitzt bereits einen öffentlich sichtbaren [Anzeigenmarkt](https://pferde-atelier.de/anzeigenmarkt/) für Stallplätze, Dienstleister und weitere Pferdeangebote. Prüfen, ob über vorhandene Funktionen besonders sichtbare Einträge oder vermarktbare Anbieterprofile möglich sind, bevor eine neue Lösung in Betracht kommt. Erst echte Reichweite und Anbieter-Nutzen prüfen; keine Akquise, Preisversprechen oder Änderungen ohne Freigabe.
+
+Die nächsten Arbeitsergebnisse sollen jeweils konkrete Umsetzungsvorschläge mit messbarem Test sein, keine bloß längeren Ideenlisten. Verwende vorhandene Zahlen; falls diese nicht zugänglich sind, einmal gezielt nach Search Console und Affiliate-/KDP-Berichten fragen. Keine privaten Ertragsdaten im öffentlichen Repo.
