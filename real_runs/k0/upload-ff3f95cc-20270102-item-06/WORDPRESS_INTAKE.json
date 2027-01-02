@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Was in einen Pferdekaufvertrag gehört",
+      "target_keyword": "kaufvertrag pferde",
+      "category": "recht-finanzen-organisation",
+      "article_type": "Beratung",
+      "plan_slot": "ea645f1247a6b7d09f3883405144803aa51a9010742f115cdd50184382fed5fc"
+    }
+  ],
+  "batch_sha256": "5fb25dbdf0509e08ccf8e8e597e9db7d932f71c36a5054ca4894868a2ebe30fd"
+}
