@@ -1,0 +1,173 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Pferde pflegen vom Fell bis zu den Hufen",
+    "target_keyword": "pferde pflegen",
+    "category": "pferdewissen-grundlagen",
+    "article_type": "Pflege",
+    "plan_slot": "9a47b094c4ecf5c8a4095c2eb5a1cb90b5b18fb34e627d7ad456d6851da58e00"
+  },
+  "content_profile": {
+    "search_intent": "Welche regelmäßigen Pflegeschritte sind im Pferdealltag wichtig?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/hoof-care/essential-care-for-your-horses-hooves",
+          "source_title": "BHS – Essential hoof care"
+        },
+        {
+          "source_url": "https://www.bhs.org.uk/media/olhitar4/bronze-about-the-horse-checklist-guidance.pdf",
+          "source_title": "BHS – About the Horse"
+        }
+      ],
+      "claims": [
+        "Die Hufe sollen mindestens einmal täglich ausgekratzt werden.",
+        "Bei der Hufkontrolle achtet man auf Steine, Schmutz, Risse und Zeichen von Strahlfäule.",
+        "Beim Putzen kann man Knoten, Wärme und Schwellungen am Pferd entdecken.",
+        "Hufkratzer und Wurzelbürste gehören zu einer Putzausrüstung."
+      ],
+      "fresh_research_reference_date": "2027-01-02"
+    },
+    "production_plan_item": {
+      "article_type": "Pflege",
+      "target_keyword": "pferde pflegen",
+      "topic": "Pferde pflegen vom Fell bis zu den Hufen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "pferdewissen-grundlagen",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Welche regelmäßigen Pflegeschritte sind im Pferdealltag wichtig?",
+      "decision_criteria": [
+        "Die Hufe sollen mindestens einmal täglich ausgekratzt werden.",
+        "Bei der Hufkontrolle achtet man auf Steine, Schmutz, Risse und Zeichen von Strahlfäule.",
+        "Beim Putzen kann man Knoten, Wärme und Schwellungen am Pferd entdecken.",
+        "Hufkratzer und Wurzelbürste gehören zu einer Putzausrüstung.",
+        "Hufberatung: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/hoof-care/essential-care-for-your-horses-hooves",
+        "source_title": "BHS – Essential hoof care",
+        "evidence_text": "Pick out your horse’s feet at least once a day",
+        "evidence_text_sha256": "590d3ca23eac58419f28f37d797eac70b19309e753ce6b8051768b98553922eb",
+        "statement": "Die Hufe sollen mindestens einmal täglich ausgekratzt werden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/hoof-care/essential-care-for-your-horses-hooves",
+        "source_title": "BHS – Essential hoof care",
+        "evidence_text": "stones, debris, cracks, splits, thrush",
+        "evidence_text_sha256": "1d14a77276c5ad3decdca3c6bd7930e5453b3bc6bc747594b924e2cf2e4c439b",
+        "statement": "Bei der Hufkontrolle achtet man auf Steine, Schmutz, Risse und Zeichen von Strahlfäule.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.bhs.org.uk/media/olhitar4/bronze-about-the-horse-checklist-guidance.pdf",
+        "source_title": "BHS – About the Horse",
+        "evidence_text": "check horse for lumps, bumps, heat and swelling",
+        "evidence_text_sha256": "025af2802e806599e61ad240a1dbe49e5b2c7d37bca27ff74519f24802afe08e",
+        "statement": "Beim Putzen kann man Knoten, Wärme und Schwellungen am Pferd entdecken.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.bhs.org.uk/media/olhitar4/bronze-about-the-horse-checklist-guidance.pdf",
+        "source_title": "BHS – About the Horse",
+        "evidence_text": "hoof pick, dandy brush",
+        "evidence_text_sha256": "fba26155effd0fad01fb39961b1dda5998a851f664b151287f046d1e48cfdafc",
+        "statement": "Hufkratzer und Wurzelbürste gehören zu einer Putzausrüstung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Pflege"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/pferdewissen-grundlagen/",
+        "anchor": "Pferdewissen & Grundlagen",
+        "block": "procedure"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-beratung-und-partner/hufberatung/",
+        "anchor": "Hufberatung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/pferdewissen-grundlagen/",
+        "active": true,
+        "official_name": "Pferdewissen & Grundlagen"
+      },
+      {
+        "href": "/wissen/wissen-beratung-und-partner/hufberatung/",
+        "active": true,
+        "official_name": "Hufberatung"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "pferdewissen-grundlagen",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pflege",
+      "Fell",
+      "Hufe",
+      "Bürsten",
+      "Kontrolle",
+      "Schweiß"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Der konkrete Themenbezug und die individuellen Umstände erfordern erklärenden Fließtext; eine Matrix würde die fachlichen Kriterien ohne zusätzlichen Nutzen verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "procedure"
+  },
+  "publish_allowed": false
+}
