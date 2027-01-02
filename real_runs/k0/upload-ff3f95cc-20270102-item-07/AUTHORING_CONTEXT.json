@@ -1,0 +1,158 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Stirnriemen passend zur Trense auswählen",
+    "target_keyword": "stirnriemen für pferde",
+    "category": "trensen-beratung",
+    "article_type": "Beratung",
+    "plan_slot": "c76f0af764d4bd06bc9ac2ea1b6c8a752a4fe96b40449d728da3d1c70a08cb7d"
+  },
+  "content_profile": {
+    "search_intent": "Wie wählt man einen zur Trense passenden Stirnriemen aus?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.waldhausen.com/waldhausen-s-line-trense-grace/9809201-wb/",
+          "source_title": "Waldhausen – S-Line Trense Grace"
+        },
+        {
+          "source_url": "https://www.waldhausen.com/waldhausen-x-line-trensenzaum-supersoft/9571530-xwb/",
+          "source_title": "Waldhausen – X-Line Supersoft"
+        }
+      ],
+      "claims": [
+        "Beim Trensenbeispiel Grace hat das Stirnband eine geschwungene Form.",
+        "Das Genickstück des Beispiels besitzt eine separate weiche Polsterung.",
+        "Beim Beispiel Supersoft sind Nasenriemen, Stirnband und Genickstück weich unterlegt."
+      ],
+      "fresh_research_reference_date": "2027-01-02"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "stirnriemen für pferde",
+      "topic": "Stirnriemen passend zur Trense auswählen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "trensen-beratung",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Wie wählt man einen zur Trense passenden Stirnriemen aus?",
+      "decision_criteria": [
+        "Beim Trensenbeispiel Grace hat das Stirnband eine geschwungene Form.",
+        "Das Genickstück des Beispiels besitzt eine separate weiche Polsterung.",
+        "Beim Beispiel Supersoft sind Nasenriemen, Stirnband und Genickstück weich unterlegt.",
+        "Trensen: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.waldhausen.com/waldhausen-s-line-trense-grace/9809201-wb/",
+        "source_title": "Waldhausen – S-Line Trense Grace",
+        "evidence_text": "Geschwungenes Stirnband mit glänzenden Kristallen",
+        "evidence_text_sha256": "1ba4b0591f1b1a43893ac018401f7cdc428e81294a1428a198331c3b6cb58fb6",
+        "statement": "Beim Trensenbeispiel Grace hat das Stirnband eine geschwungene Form.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.waldhausen.com/waldhausen-s-line-trense-grace/9809201-wb/",
+        "source_title": "Waldhausen – S-Line Trense Grace",
+        "evidence_text": "Separates, weiches Polster im Genick",
+        "evidence_text_sha256": "80d9c3939630803e5138fef82c3c7e33cdc3e3dac639b9d454b50c167094f2cf",
+        "statement": "Das Genickstück des Beispiels besitzt eine separate weiche Polsterung.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.waldhausen.com/waldhausen-x-line-trensenzaum-supersoft/9571530-xwb/",
+        "source_title": "Waldhausen – X-Line Supersoft",
+        "evidence_text": "Nasenriemen, Stirnband und Genickstück weich unterlegt",
+        "evidence_text_sha256": "52da2528ab70052fe8040abe7da14f806da4a00f4a74b6c3ec20ee65f8d7bb39",
+        "statement": "Beim Beispiel Supersoft sind Nasenriemen, Stirnband und Genickstück weich unterlegt.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/trensen-beratung/",
+        "anchor": "Beratung Trensen",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/ausruestung/ausruestung-trensen-und-gebisse/trensen/",
+        "anchor": "Trensen",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/trensen-beratung/",
+        "active": true,
+        "official_name": "Beratung Trensen"
+      },
+      {
+        "href": "/ausruestung/ausruestung-trensen-und-gebisse/trensen/",
+        "active": true,
+        "official_name": "Trensen"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "trensen-beratung",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Stirnriemen",
+      "Trense",
+      "Stirnband",
+      "Genick",
+      "Passform",
+      "Leder"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Der konkrete Themenbezug und die individuellen Umstände erfordern erklärenden Fließtext; eine Matrix würde die fachlichen Kriterien ohne zusätzlichen Nutzen verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}

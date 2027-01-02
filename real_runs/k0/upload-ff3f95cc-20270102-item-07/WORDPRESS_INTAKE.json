@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Stirnriemen passend zur Trense auswählen",
+      "target_keyword": "stirnriemen für pferde",
+      "category": "trensen-beratung",
+      "article_type": "Beratung",
+      "plan_slot": "c76f0af764d4bd06bc9ac2ea1b6c8a752a4fe96b40449d728da3d1c70a08cb7d"
+    }
+  ],
+  "batch_sha256": "6e328defbdc7def01c858d65c4ce9f4b36a176e5ae3bde5bc32c8f078074925a"
+}
