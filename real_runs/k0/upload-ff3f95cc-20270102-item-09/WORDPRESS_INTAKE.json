@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Pferden in Not verantwortungsvoll helfen",
+      "target_keyword": "pferde retten",
+      "category": "reiterleben-community",
+      "article_type": "Beratung",
+      "plan_slot": "9e646bbe5bf141cbf595ce4f5096a2e344973a2ba73efd587becf7b70913a1d9"
+    }
+  ],
+  "batch_sha256": "6dafdd4fe59e9981bd65a790f2d003a00126086b3096874f0b190496f4daa4b7"
+}

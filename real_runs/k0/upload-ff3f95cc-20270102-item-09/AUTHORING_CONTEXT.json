@@ -1,0 +1,169 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Pferden in Not verantwortungsvoll helfen",
+    "target_keyword": "pferde retten",
+    "category": "reiterleben-community",
+    "article_type": "Beratung",
+    "plan_slot": "9e646bbe5bf141cbf595ce4f5096a2e344973a2ba73efd587becf7b70913a1d9"
+  },
+  "content_profile": {
+    "search_intent": "Wie lässt sich Pferden in Not verantwortungsvoll helfen?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.tierschutzbund.de/tiere-themen/haustiere/pferde/vermittlung-notfallpferde/",
+          "source_title": "Deutscher Tierschutzbund – Notfallpferde"
+        }
+      ],
+      "claims": [
+        "Notfallpferde brauchen erfahrene Halter.",
+        "Fehlendes Trinkwasser und schmerzhafte Huferkrankungen können Hinweise auf Missstände sein.",
+        "Tierschutzvereine haben oft begrenzte Aufnahmekapazitäten.",
+        "Bei Überforderung empfiehlt der Tierschutzbund Kontakt zum nächstgelegenen Tierschutzverein."
+      ],
+      "fresh_research_reference_date": "2027-01-02"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "pferde retten",
+      "topic": "Pferden in Not verantwortungsvoll helfen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "reiterleben-community",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Wie lässt sich Pferden in Not verantwortungsvoll helfen?",
+      "decision_criteria": [
+        "Notfallpferde brauchen erfahrene Halter.",
+        "Fehlendes Trinkwasser und schmerzhafte Huferkrankungen können Hinweise auf Missstände sein.",
+        "Tierschutzvereine haben oft begrenzte Aufnahmekapazitäten.",
+        "Bei Überforderung empfiehlt der Tierschutzbund Kontakt zum nächstgelegenen Tierschutzverein.",
+        "Haltungsberatung: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.tierschutzbund.de/tiere-themen/haustiere/pferde/vermittlung-notfallpferde/",
+        "source_title": "Deutscher Tierschutzbund – Notfallpferde",
+        "evidence_text": "ein neues Zuhause bei erfahrenen Halter*innen",
+        "evidence_text_sha256": "12f3e75232b10cb0ac3990ce0f8d843860507e1a7ddbf893dc5c351b0e570c24",
+        "statement": "Notfallpferde brauchen erfahrene Halter.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.tierschutzbund.de/tiere-themen/haustiere/pferde/vermittlung-notfallpferde/",
+        "source_title": "Deutscher Tierschutzbund – Notfallpferde",
+        "evidence_text": "fehlendes Trinkwasser und schmerzhafte Huferkrankungen",
+        "evidence_text_sha256": "c80472255996c53694a097f3bd5c12460084f9b640ec6c3e36ed0838ec2f94ca",
+        "statement": "Fehlendes Trinkwasser und schmerzhafte Huferkrankungen können Hinweise auf Missstände sein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.tierschutzbund.de/tiere-themen/haustiere/pferde/vermittlung-notfallpferde/",
+        "source_title": "Deutscher Tierschutzbund – Notfallpferde",
+        "evidence_text": "fehlt es oftmals an Kapazitäten",
+        "evidence_text_sha256": "9ba5ba77f03130c7dca18ad03c018348b4c37f58cacee84f40182be49f862f15",
+        "statement": "Tierschutzvereine haben oft begrenzte Aufnahmekapazitäten.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.tierschutzbund.de/tiere-themen/haustiere/pferde/vermittlung-notfallpferde/",
+        "source_title": "Deutscher Tierschutzbund – Notfallpferde",
+        "evidence_text": "nächstgelegenen Tierschutzverein",
+        "evidence_text_sha256": "9551a337805ffd365344225437b084653d2ddefa30a25c8383680d9575a513d1",
+        "statement": "Bei Überforderung empfiehlt der Tierschutzbund Kontakt zum nächstgelegenen Tierschutzverein.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/reiterleben-community/",
+        "anchor": "Reiterleben & Miteinander",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-beratung-und-partner/haltungsberatung/",
+        "anchor": "Haltungsberatung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/reiterleben-community/",
+        "active": true,
+        "official_name": "Reiterleben & Miteinander"
+      },
+      {
+        "href": "/wissen/wissen-beratung-und-partner/haltungsberatung/",
+        "active": true,
+        "official_name": "Haltungsberatung"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "reiterleben-community",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Notfallpferde",
+      "Tierschutz",
+      "Haltung",
+      "Versorgung",
+      "Hilfe",
+      "Vermittlung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Der konkrete Themenbezug und die individuellen Umstände erfordern erklärenden Fließtext; eine Matrix würde die fachlichen Kriterien ohne zusätzlichen Nutzen verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}
