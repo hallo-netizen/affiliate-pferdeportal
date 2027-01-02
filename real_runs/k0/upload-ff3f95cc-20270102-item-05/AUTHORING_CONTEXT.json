@@ -1,0 +1,173 @@
+{
+  "contract": "K0_AUTHORING_CONTEXT_V1",
+  "identity": {
+    "title": "Günstig ein Pferd kaufen und die laufenden Kosten einschätzen",
+    "target_keyword": "günstig pferde kaufen",
+    "category": "recht-finanzen-organisation",
+    "article_type": "Beratung",
+    "plan_slot": "15e97a5edea18e57d27bcae543a35efc889356cc068652444f6acd72e194ad1c"
+  },
+  "content_profile": {
+    "search_intent": "Welche Kosten und Kriterien sollten beim Kauf eines günstigen Pferdes berücksichtigt werden?"
+  },
+  "production_context": {
+    "fact_pack": {
+      "contract": "canonical_fact_pack_v1",
+      "status": "SOURCE_VERIFIED_PRODUCTION_READY",
+      "sources": [
+        {
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/ownership-loaning/horse-cost-guide-uk-how-much-does-it-cost-to-own-a-horse/",
+          "source_title": "BHS – Horse Cost Guide"
+        },
+        {
+          "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/ownership-loaning/guide-to-buying-a-horse-questions-to-ask-and-more/",
+          "source_title": "BHS – Guide to buying a horse"
+        }
+      ],
+      "claims": [
+        "Unterhaltskosten hängen vom individuellen Bedarf und der gewählten Unterbringung ab.",
+        "Tierarztkosten und Versicherungen sind bei der Budgetplanung zu berücksichtigen.",
+        "Hufbearbeitung, Zahnpflege und Sattelanpassung sind weitere Kostenblöcke.",
+        "Unerfahrene Käufer sollten sehr junge oder noch nicht ausgebildete Pferde eher meiden."
+      ],
+      "fresh_research_reference_date": "2027-01-02"
+    },
+    "production_plan_item": {
+      "article_type": "Beratung",
+      "target_keyword": "günstig pferde kaufen",
+      "topic": "Günstig ein Pferd kaufen und die laufenden Kosten einschätzen",
+      "quality_binding": {
+        "wordpress_category": {
+          "slug": "recht-finanzen-organisation",
+          "taxonomy": "category"
+        }
+      }
+    }
+  },
+  "rule_context": {
+    "contract": "K0_AUTHORING_RULE_CONTEXT_V1",
+    "type_meta": {
+      "decision_goal": "Welche Kosten und Kriterien sollten beim Kauf eines günstigen Pferdes berücksichtigt werden?",
+      "decision_criteria": [
+        "Unterhaltskosten hängen vom individuellen Bedarf und der gewählten Unterbringung ab.",
+        "Tierarztkosten und Versicherungen sind bei der Budgetplanung zu berücksichtigen.",
+        "Hufbearbeitung, Zahnpflege und Sattelanpassung sind weitere Kostenblöcke.",
+        "Unerfahrene Käufer sollten sehr junge oder noch nicht ausgebildete Pferde eher meiden.",
+        "Haltungsberatung: fachliche Einordnung der zum Thema passenden praktischen Kriterien"
+      ]
+    },
+    "research_claims": {
+      "F1": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/ownership-loaning/horse-cost-guide-uk-how-much-does-it-cost-to-own-a-horse/",
+        "source_title": "BHS – Horse Cost Guide",
+        "evidence_text": "what your horse needs and the type of livery you choose",
+        "evidence_text_sha256": "5892e648e5bcc00657a2b95d43dcb9fa1af676936ef287412444268945d3c858",
+        "statement": "Unterhaltskosten hängen vom individuellen Bedarf und der gewählten Unterbringung ab.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F2": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/ownership-loaning/horse-cost-guide-uk-how-much-does-it-cost-to-own-a-horse/",
+        "source_title": "BHS – Horse Cost Guide",
+        "evidence_text": "Veterinary fees and insurance",
+        "evidence_text_sha256": "3a639c940d09516e2d0ec8af36d77a886af5a2135df649b20fba90ccc1a74467",
+        "statement": "Tierarztkosten und Versicherungen sind bei der Budgetplanung zu berücksichtigen.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F3": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/ownership-loaning/horse-cost-guide-uk-how-much-does-it-cost-to-own-a-horse/",
+        "source_title": "BHS – Horse Cost Guide",
+        "evidence_text": "Farrier, equine dental technician and saddle fitter",
+        "evidence_text_sha256": "280adbe77a62bc0e5efa3eb59b4fe267687c59084ad87dbae55102cc7dda834f",
+        "statement": "Hufbearbeitung, Zahnpflege und Sattelanpassung sind weitere Kostenblöcke.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      },
+      "F4": {
+        "source_url": "https://www.bhs.org.uk/horse-care-and-welfare/ownership-loaning/guide-to-buying-a-horse-questions-to-ask-and-more/",
+        "source_title": "BHS – Guide to buying a horse",
+        "evidence_text": "avoid very young, unbacked or “green” horses",
+        "evidence_text_sha256": "c4ec9445d87412477c2a43ff3cf9b77dfd824e620db3a7b3091bde1291f5b134",
+        "statement": "Unerfahrene Käufer sollten sehr junge oder noch nicht ausgebildete Pferde eher meiden.",
+        "claim_status": "FULLY_SUPPORTED",
+        "article_types": [
+          "Beratung"
+        ]
+      }
+    },
+    "required_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "allowed_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "bound_links": [
+      {
+        "role": "parent_category",
+        "href": "/category/recht-finanzen-organisation/",
+        "anchor": "Recht, Finanzen & Organisation",
+        "block": "criteria"
+      },
+      {
+        "role": "further_information",
+        "href": "/wissen/wissen-beratung-und-partner/haltungsberatung/",
+        "anchor": "Haltungsberatung",
+        "block": "further_information"
+      }
+    ],
+    "link_registry": [
+      {
+        "href": "/category/recht-finanzen-organisation/",
+        "active": true,
+        "official_name": "Recht, Finanzen & Organisation"
+      },
+      {
+        "href": "/wissen/wissen-beratung-und-partner/haltungsberatung/",
+        "active": true,
+        "official_name": "Haltungsberatung"
+      }
+    ],
+    "runtime_link_roles": [
+      "parent_category",
+      "further_information"
+    ],
+    "wordpress_category": {
+      "id": 0,
+      "slug": "recht-finanzen-organisation",
+      "taxonomy": "category",
+      "id_source": "WORDPRESS_REST_RESOLVE_AT_RUNTIME"
+    },
+    "heading_intent_terms": [
+      "Pferdekauf",
+      "Kaufpreis",
+      "Kosten",
+      "Haltung",
+      "Budget",
+      "Ausbildung"
+    ],
+    "comparison_source_bindings": [],
+    "table_decision": {
+      "k0_policy": "K0_TABLE_MEANINGFUL_ONLY_V1",
+      "decision": "OMIT_NO_ADDED_VALUE",
+      "exception_code": "NUANCE_LOSS",
+      "rationale": "Der konkrete Themenbezug und die individuellen Umstände erfordern erklärenden Fließtext; eine Matrix würde die fachlichen Kriterien ohne zusätzlichen Nutzen verkürzen."
+    },
+    "semantic_rule_results": {},
+    "table_multiword_exceptions": [],
+    "expected_list_name": "criteria"
+  },
+  "publish_allowed": false
+}

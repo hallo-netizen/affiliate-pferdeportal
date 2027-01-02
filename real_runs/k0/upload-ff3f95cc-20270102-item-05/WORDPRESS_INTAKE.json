@@ -1,0 +1,17 @@
+{
+  "contract": "PSERC_TEXTMACHINE_METADATA_BATCH_V2",
+  "status": "READY_FOR_TEXTMACHINE_METADATA_INTAKE",
+  "item_count": 1,
+  "publish_allowed": false,
+  "content_or_format_payload_present": false,
+  "items": [
+    {
+      "title": "Günstig ein Pferd kaufen und die laufenden Kosten einschätzen",
+      "target_keyword": "günstig pferde kaufen",
+      "category": "recht-finanzen-organisation",
+      "article_type": "Beratung",
+      "plan_slot": "15e97a5edea18e57d27bcae543a35efc889356cc068652444f6acd72e194ad1c"
+    }
+  ],
+  "batch_sha256": "65cf9c67928f71199a669e0bb8559078e79fc42e1565b1f7676712dc0addc5f4"
+}
